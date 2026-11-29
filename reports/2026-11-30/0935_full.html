@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 30 Nov 2026, 9:35am</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#1b2129; --muted:#5b6472;
+    --border:#dfe3e8; --accent:#2457c5; --accent-soft:#eaf0fd;
+    --green:#1e7a3d; --green-bg:#eaf7ee; --red:#b3261e; --red-bg:#fdecea;
+    --amber:#9a6a00; --amber-bg:#fff6e0;
+    --hi-bg:#fff1f1; --watch-bg:#fff8e8; --avoid-bg:#f1f3f5;
+    --th-bg:#eef1f5; --row-alt:#fafbfc;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14171c; --card:#1c2026; --text:#e8eaed; --muted:#a3abb5;
+      --border:#30363d; --accent:#7fa8ff; --accent-soft:#1e2a42;
+      --green:#7fd79a; --green-bg:#142a1c; --red:#ff8a80; --red-bg:#2a1414;
+      --amber:#e0b84d; --amber-bg:#2a2210;
+      --hi-bg:#2a1414; --watch-bg:#2a2210; --avoid-bg:#22262b;
+      --th-bg:#242931; --row-alt:#20242a;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14171c; --card:#1c2026; --text:#e8eaed; --muted:#a3abb5;
+    --border:#30363d; --accent:#7fa8ff; --accent-soft:#1e2a42;
+    --green:#7fd79a; --green-bg:#142a1c; --red:#ff8a80; --red-bg:#2a1414;
+    --amber:#e0b84d; --amber-bg:#2a2210;
+    --hi-bg:#2a1414; --watch-bg:#2a2210; --avoid-bg:#22262b;
+    --th-bg:#242931; --row-alt:#20242a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:16px;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:32px 16px 80px;}
+  header.title-block{
+    background:var(--card); border:1px solid var(--border); border-radius:12px;
+    padding:24px; margin-bottom:28px;
+  }
+  h1{font-size:1.5rem; margin:0 0 12px; letter-spacing:-0.01em;}
+  h2{
+    font-size:1.2rem; margin:40px 0 14px; padding-bottom:8px;
+    border-bottom:2px solid var(--accent); color:var(--text);
+  }
+  h3{font-size:1.05rem; margin:26px 0 8px;}
+  p{margin:0 0 12px;}
+  .meta{color:var(--muted); font-size:0.92rem;}
+  .meta strong{color:var(--text);}
+  .disclaimer{
+    font-size:0.85rem; color:var(--muted); font-style:italic; margin-top:14px;
+    border-top:1px solid var(--border); padding-top:12px;
+  }
+  table{
+    width:100%; border-collapse:collapse; margin:14px 0 20px;
+    font-size:0.92rem; background:var(--card); border:1px solid var(--border);
+    border-radius:8px; overflow:hidden;
+  }
+  th,td{padding:9px 11px; border:1px solid var(--border); text-align:left; vertical-align:top;}
+  th{background:var(--th-bg); font-weight:600; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.02em; color:var(--muted);}
+  tbody tr:nth-child(even){background:var(--row-alt);}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin-bottom:18px; border-left:5px solid var(--border);
+  }
+  .card.dir-green{border-left-color:var(--green); background:linear-gradient(to right, var(--green-bg), var(--card) 10%);}
+  .card.dir-red{border-left-color:var(--red); background:linear-gradient(to right, var(--red-bg), var(--card) 10%);}
+  .card.dir-amber{border-left-color:var(--amber); background:linear-gradient(to right, var(--amber-bg), var(--card) 10%);}
+  .card-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; margin-bottom:8px;}
+  .ticker{font-weight:700; font-size:1.1rem;}
+  .badge{
+    display:inline-block; padding:2px 9px; border-radius:999px; font-size:0.78rem;
+    font-weight:600; background:var(--accent-soft); color:var(--accent);
+  }
+  .score{font-weight:700; color:var(--text); font-size:0.9rem;}
+  .tag-line{color:var(--muted); font-size:0.85rem; margin-bottom:10px;}
+  .card dl{margin:10px 0 0;}
+  .card dt{font-weight:600; margin-top:10px; font-size:0.88rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.02em;}
+  .card dd{margin:4px 0 0; padding:0;}
+  ul{margin:6px 0 12px; padding-left:22px;}
+  li{margin-bottom:4px;}
+  .sources{font-size:0.85rem; color:var(--muted); margin-top:10px;}
+  .sources a{color:var(--accent); text-decoration:none;}
+  .sources a:hover{text-decoration:underline;}
+  .watchlist-group{border-radius:10px; padding:16px 18px; margin-bottom:14px; border:1px solid var(--border);}
+  .watchlist-group.hi{background:var(--hi-bg);}
+  .watchlist-group.watch{background:var(--watch-bg);}
+  .watchlist-group.avoid{background:var(--avoid-bg);}
+  .watchlist-group h3{margin-top:0;}
+  .watchlist-group ul{margin-bottom:0;}
+  .summary-box{
+    background:var(--accent-soft); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin:18px 0;
+  }
+  .summary-box ol, .summary-box ul{margin-bottom:0;}
+  .not-verified{color:var(--muted); font-style:italic;}
+  footer{color:var(--muted); font-size:0.8rem; text-align:center; margin-top:50px;}
+  code{background:var(--th-bg); padding:1px 5px; border-radius:4px; font-size:0.85em;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="title-block">
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <p class="meta"><strong>Date:</strong> Monday, 30 November 2026 &nbsp;|&nbsp; <strong>Scan time:</strong> ~9:35am AEDT (Melbourne)</p>
+  <p class="meta"><strong>Announcements reviewed:</strong> ~180 ASX company announcements lodged since the 8:16am sweep &nbsp;|&nbsp; <strong>Material found:</strong> ~20 assessed &nbsp;|&nbsp; <strong>High-priority candidates:</strong> CGF, AZY, OBM, CVV</p>
+  <p class="disclaimer">This is a research/screening tool, not financial advice. It does not recommend buying, selling, entering, or exiting any position — evidence is presented for the reader's own judgement.</p>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">1. CGF — Challenger Limited</span>
+    <span class="badge">Takeover</span>
+    <span class="score">Score 76/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">8:10am · "Challenger receives updated offer, grants due diligence" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Third step in an escalating approach from TAL Daiichi Life Australia (TDA, ~20.5% holder): an initial A$11.80/share proposal was rejected 26 October, a revised A$12.20/share proposal was also rejected ("does not adequately represent fair value... in the context of a control transaction"), and today Challenger has received a <strong>further updated offer</strong> and granted <strong>due diligence access</strong> — a real escalation in posture beyond a third rejection.</dd>
+    <dt>What changed</dt>
+    <dd>"Rejected, no engagement" → "updated offer + due diligence granted."</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified — exact revised price, implied deal value, and DD terms (exclusivity, timeframe) not retrievable in this scan. Prior rejected offer (A$12.20/share) implied ~A$8.17bn.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Partially anticipated — further engagement had been expected, but confirmed DD access is a genuine escalation versus the alternative of a third rejection.</dd>
+    <dt>Market/sector context</dt>
+    <dd class="not-verified">Not verified for today specifically.</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>No certainty a binding proposal eventuates</li>
+        <li>DD could end in a fourth rejection or a disappointing revised price</li>
+        <li>APRA/FIRB change-of-control conditions for a life insurer add execution risk</li>
+        <li>Exact offer price unconfirmed</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>The full ASX text for revised price and DD exclusivity/timeframe; CGF's opening price reaction.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.lifeinsuranceinternational.com/news/challenger-rejects-daiichi-lifes-acquisition-proposal/">Challenger rejects Daiichi's proposal</a> · <a href="https://grafa.com/en/news/australia/challenger-knocks-back-sweetened-8-2b-tal-daiichi-offer">Challenger knocks back sweetened $8.2bn offer</a></div>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head">
+    <span class="ticker">2. AZY — Antipa Minerals</span>
+    <span class="badge">Resource upgrade / Feasibility</span>
+    <span class="score">Score 74/100</span>
+    <span>🟢</span>
+  </div>
+  <div class="tag-line">8:17am · "Minyari PFS delivers A$1.6B NPV &amp; Maiden 1.7 Moz Ore Reserve" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>First-ever PFS and first Ore Reserve (vs. resource) for the Minyari Dome gold project. Converting resource (~3.6Moz AuEq most recently reported) into a PFS-backed 1.7Moz reserve with a headline A$1.6bn NPV is a substantial de-risking step and gives the market a hard valuation anchor.</dd>
+    <dt>What changed</dt>
+    <dd>Resource-stage disclosure → PFS with quantified Ore Reserve and project economics.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified in detail — discount rate basis, IRR, capex and gold-price assumption behind A$1.6bn not retrievable (178-page document). Prior unconnected broker estimates cited a A$600m–A$1.2bn range depending on gold price — context only, not confirmation.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>PFS timing was guided to Q3 CY2026; this lands slightly later, but the NPV figure itself is new information.</dd>
+    <dt>Market/sector context</dt>
+    <dd>Gold sector generally supportive through 2026 (not verified for today specifically).</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>PFS-level economics carry wide error bars vs. DFS</li>
+        <li>No financing/permitting/offtake detail in the headline</li>
+        <li>Long runway to a reported ~mid-2028 investment decision</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Opening price move relative to market cap; analyst commentary on NPV assumptions once available.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.proactiveinvestors.com.au/companies/news/1084470/">Antipa advances PFS workstreams</a> · <a href="https://www.smallcaps.com.au/article/antipa-minerals-boosts-minyari-resource-to-3-6-moz-gold-equivalent">Antipa boosts Minyari resource to 3.6Moz AuEq</a></div>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head">
+    <span class="ticker">3. OBM — Ora Banda Mining</span>
+    <span class="badge">Resource upgrade</span>
+    <span class="score">Score 73/100</span>
+    <span>🟢</span>
+  </div>
+  <div class="tag-line">8:35am · "Little Gem Delivers 1 Million oz Maiden Resource" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Ora Banda is an established, producing WA gold miner (Davyhurst/Riverina hub). A maiden 1Moz resource at Little Gem — a near-mine discovery drilled intensively through 2026 — materially extends inventory with a more direct path to cash flow than a pure explorer's discovery.</dd>
+    <dt>What changed</dt>
+    <dd>Exploration/drilling narrative → defined, quantified 1Moz maiden Mineral Resource.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified — tonnage, grade, and Measured/Indicated/Inferred split not retrievable in this scan.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Broadly anticipated in direction (guided "on track for late CY2026"); the 1Moz scale itself is new concrete information.</dd>
+    <dt>Market/sector context</dt>
+    <dd>Gold miners generally well-supported through 2026 (not verified for today).</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>Grade/tonnage mix unconfirmed — a low-grade/Inferred-weighted 1Moz reads very differently to a high-grade, high-confidence one</li>
+        <li>Mine-plan integration and processing capacity constraints not yet addressed</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Grade/category breakdown once available; management commentary on mine-plan integration.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://kalkinemedia.com/au/news/announcements/ora-banda-mining-extends-sapphire-lode-to-26km-at-little-gem-aims-for-maiden-resource-by-late-2026">Ora Banda extends Sapphire lode to 2.6km</a> · <a href="https://www.fool.com.au/2026/07/31/ora-banda-mining-expands-high-grade-gold-footprint-at-little-gem/">Ora Banda expands high-grade gold footprint</a></div>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head">
+    <span class="ticker">4. CVV — Caravel Minerals</span>
+    <span class="badge">Feasibility study</span>
+    <span class="score">Score 64/100</span>
+    <span>🟢</span>
+  </div>
+  <div class="tag-line">8:48am · "Definitive Feasibility Study, Caravel Copper Project" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Final, bankable-grade feasibility milestone for a large WA copper project (June 2026 reserve: 597Mt @ 0.24% Cu, 1.42Mt contained Cu). A DFS of this scale on the ASX small/mid-cap board has relative scarcity value given a structurally supported copper macro thesis.</dd>
+    <dt>What changed</dt>
+    <dd>"DFS nearing completion" (13 Aug 2026 update) → completed, lodged DFS.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified — NPV, IRR, capex, AISC/C1, copper-price assumption and payback period not retrievable (121-page document).</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Broadly anticipated; guided to ~September 2026 release, so today's release is later than guidance — a mild timing negative pending confirmation of cause.</dd>
+    <dt>Market/sector context</dt>
+    <dd>Copper macro broadly constructive on electrification/grid demand through 2026 (not verified for today).</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>Large-scale, low-grade open-pit project highly sensitive to capex inflation and copper price</li>
+        <li>Still requires FID and financing; regulatory approvals previously targeted only for late 2027</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Headline NPV/IRR/capex; funding or strategic-partner commentary.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.finnewsnetwork.com.au/archives/finance_news_network5483259.html">Caravel Copper Project nears DFS completion</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">5. CRN — Coronado Global Resources</span>
+    <span class="badge">Strategic review / M&amp;A-adjacent</span>
+    <span class="score">Score 56/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">9:24am · "Market Update, Media Speculation" · Price-sensitive: not flagged in feed</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Coronado has a recent history of responding to speculation about selling metallurgical coal assets. A response issued during an active sale-process narrative can move the stock materially depending on whether it confirms, denies, or declines to comment.</dd>
+    <dt>What changed</dt>
+    <dd class="not-verified">Not verified — content not retrieved; only headline and 9:24am timestamp confirmed from the primary feed.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Cannot be assessed without content — confirmation of a process would be a positive surprise; a flat denial would likely read negatively if a deal had been priced in.</dd>
+    <dt>Key risks</dt>
+    <dd>Coronado has previously confirmed only "no binding proposals" despite active talks — a repeat would be a non-event dressed as news.</dd>
+    <dt>What to watch</dt>
+    <dd>Actual text of the update; any named assets or counterparties.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.tipranks.com/news/company-announcements/coronado-global-resources-addresses-asset-sale-speculation">Coronado addresses asset sale speculation</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">6. MP1 — Megaport</span>
+    <span class="badge">Acquisition</span>
+    <span class="score">Score 56/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">8:26am · "Aryaka Networks Acquisition" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Megaport has an active bolt-on M&amp;A strategy (Latitude.sh ~US$150m Nov 2025; Extreme IX Dec 2025). Materiality depends heavily on deal size/funding, neither confirmed here.</dd>
+    <dt>What changed</dt>
+    <dd class="not-verified">Not verified — deal value, funding structure, and strategic rationale not retrieved.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Megaport's M&amp;A appetite is well-established, so the fact of a deal isn't itself surprising; target/terms are the unknown.</dd>
+    <dt>Key risks</dt>
+    <dd>If funded via a dilutive placement (as with Latitude.sh's A$200m raise), market reaction could be negative despite sound rationale; integration risk on a rapid third acquisition.</dd>
+    <dt>What to watch</dt>
+    <dd>Deal value and funding structure; whether a capital raise is attached.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.businesswire.com/news/home/20251110715690/en/">Megaport to acquire Latitude.sh</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">7. CXO — Core Lithium</span>
+    <span class="badge">Exploration</span>
+    <span class="score">Score 49/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">8:36am · "Exceptional High-Grade Lithium Intersection at Blackbeard" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Underpins the Finniss restart case (FID March 2026). Prior disclosed hole (19 Oct 2026: 92m @ 1.25% Li2O incl. 73m @ 1.45%) was already the longest downhole intersection at Blackbeard to date — today implies a further result, but this is drill-stage, not resource/reserve.</dd>
+    <dt>What changed</dt>
+    <dd class="not-verified">Not verified — exact assays for today's intersection not retrieved.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Consistent with trend (strong updates in Aug/Oct 2026) rather than a one-off surprise.</dd>
+    <dt>Key risks</dt>
+    <dd>Drill results ≠ reserves; restart economics depend on lithium price recovery, which remains uncertain.</dd>
+    <dt>What to watch</dt>
+    <dd>Whether this prompts an updated resource timeline; broader lithium price action.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://business-news-today.com/core-lithium-asx-cxo-intersects-92m-of-high-grade-lithium-at-blackbeard-near-finniss-processing-plant/">Core Lithium Blackbeard drill results</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">8. RML — Resolution Minerals</span>
+    <span class="badge">Exploration</span>
+    <span class="score">Score 44/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">8:20am · "Significant Tungsten Discovery at Horse Heaven Project" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Builds a US critical-minerals (Idaho) story aligned with US domestic supply-chain policy themes that have moved other ASX-listed US-asset names in 2026. Adds a tungsten leg alongside the existing antimony/gold narrative.</dd>
+    <dt>What changed</dt>
+    <dd class="not-verified">Not verified in detail — prior disclosures already flagged tungsten identification; today's "significant discovery" framing implies a step-change, but underlying assays not retrieved.</dd>
+    <dt>Key risks</dt>
+    <dd>Early-stage, pre-resource; small-cap liquidity/volatility; US policy support, while currently favourable, isn't guaranteed.</dd>
+    <dt>What to watch</dt>
+    <dd>Follow-up assay detail; read-through to the antimony story.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://smallcaps.com.au/article/resolution-minerals-builds-us-critical-minerals-momentum-at-horse-heaven">Resolution Minerals builds US critical minerals momentum</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">9. IVZ — Invictus Energy</span>
+    <span class="badge">Capital raising / Production</span>
+    <span class="score">Score 41/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">9:23–9:30am · "$10.7m Raised for Drilling High Impact Musuma-1 Well" / "Rig Acceptance Completed" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Resolves a funding overhang (previously an unresolved carried-forward halt item) ahead of spudding a high-impact well; de-risks timeline, though the well outcome itself — the real re-rating catalyst — is still ahead.</dd>
+    <dt>What changed</dt>
+    <dd>Funding gap closed ($10.7m raised); rig readiness confirmed.</dd>
+    <dt>Key risks</dt>
+    <dd>Exploration outcome is binary and unaffected by funding certainty; raise terms/dilution not verified.</dd>
+    <dt>What to watch</dt>
+    <dd>Confirmed spud date; well outcome timeline.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a></div>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>LEG</td><td>9:31am</td><td class="not-verified">Not retrieved</td><td>Suspended</td><td>Compliance/fees or pending announcement — not verified</td></tr>
+<tr><td>A8G</td><td>9:21am</td><td class="not-verified">Not retrieved</td><td>Halted</td><td>Prior history tied to capital raising; not confirmed for today</td></tr>
+<tr><td>TAR</td><td>9:19am</td><td class="not-verified">Not retrieved</td><td>Halted</td><td>Not verified</td></tr>
+<tr><td>SUH</td><td>9:19am</td><td class="not-verified">Not retrieved</td><td>Halted</td><td>Not verified</td></tr>
+<tr><td>CBE</td><td>8:59am</td><td class="not-verified">Not retrieved</td><td>Halted</td><td>Not verified</td></tr>
+<tr><td>HPC</td><td>8:54am</td><td>Security Class Suspension</td><td>Suspended</td><td>Not verified</td></tr>
+</tbody>
+</table>
+<p class="meta">All six confirmed on today's primary ASX feed at ticker/time/headline level; underlying reason/content not retrievable in this scan — flag for follow-up.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>SBZ</td><td>Preliminary Final Report + FY (year ended 30 Sept 2026) presentation, 9:14–9:15am</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified — flag for follow-up against actual figures</td></tr>
+</tbody>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>IVZ</td><td>A$10.7m</td><td class="not-verified">N/V</td><td class="not-verified">N/V</td><td class="not-verified">N/V</td><td>Drilling Musuma-1</td><td>Dilution unconfirmed; well outcome is a separate binary risk</td></tr>
+<tr><td>EGY</td><td class="not-verified">N/V (Completion of Institutional Entitlement Offer, 9:17am)</td><td class="not-verified">N/V</td><td class="not-verified">N/V</td><td class="not-verified">N/V</td><td class="not-verified">N/V</td><td>Original raise terms not identified in this scan</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>HVY</td><td>Garnet</td><td>Red Hill large maiden garnet resource confirmed</td><td class="not-verified">Not verified</td><td>Niche, less liquid end-market — materiality hinges on offtake/pricing</td></tr>
+<tr><td>WCN</td><td>Copper</td><td>Danvers maiden resource on &lt;9% of assayed strike</td><td>Potentially significant</td><td>Implies most known strike not yet captured — upside drilling ahead</td></tr>
+<tr><td>FRS / RGL</td><td>Iron ore</td><td>Ore purchase agreement signed; FRS also updated Johnson Range MRE</td><td>Moderate</td><td>Deal terms/pricing not verified</td></tr>
+<tr><td>DUN</td><td>Gold</td><td>Resource extended and open, high-grade result</td><td class="not-verified">Not verified</td><td>Figures not verified</td></tr>
+<tr><td>LRM</td><td>Not specified</td><td>Growing expansion of Minta's mineralised province</td><td class="not-verified">Not verified</td><td>Early-stage regional framing</td></tr>
+<tr><td>FMR</td><td>Gold</td><td>First drill results confirm visuals at La Martuca</td><td>Early-stage</td><td>Assays pending</td></tr>
+<tr><td>AUG</td><td>Gold</td><td>Strong new gold-in-soil anomaly at Music Well</td><td>Early-stage</td><td>Target-generation only, not a resource indicator</td></tr>
+<tr><td>AM5 / IDA / ODY / NAE / WRX / DEV / TM1 / GGP</td><td>Gold / PGM / various</td><td>Assorted drilling/geophysics updates</td><td class="not-verified">Not verified</td><td>Cluster of typical small-cap exploration news flow</td></tr>
+<tr><td>ERE</td><td>Rare earths</td><td>Independent research achieves up to 95% REE extraction</td><td>Potentially significant if verified</td><td>Needs scale/methodology check (lab vs. pilot vs. commercial)</td></tr>
+</tbody>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<ul>
+  <li><strong>US markets / Wall Street overnight:</strong> <span class="not-verified">Not verified</span> for this session. Treat the open as unknown-direction from a macro standpoint. — <strong>NEUTRAL (unverified)</strong></li>
+  <li><strong>Iron ore / copper / gold / lithium prices:</strong> <span class="not-verified">Not verified</span> for today. Dated background only: mid-November secondary sources described iron ore/copper softening and "precious metals continuing to sell off against a hawkish global rate outlook." Not a same-day read. — <strong>NEUTRAL (unverified)</strong></li>
+  <li><strong>AUD/USD and rates:</strong> RBA raised the cash rate to 4.85% on 3 November 2026 (split 6–3 vote); AUD/USD traded near 0.6975–0.698 immediately after. Next RBA decision 8 December 2026. No more recent data retrieved. — <strong>NEUTRAL (dated context only)</strong></li>
+  <li><strong>Sector read-through — Gold:</strong> AZY/OBM catalysts are company-specific, not evidence of a sector-wide re-rating; no verified same-day gold price move. — <strong>NEUTRAL</strong></li>
+  <li><strong>Sector read-through — Copper:</strong> CVV's DFS lands against a generally constructive 2026 copper demand narrative; no verified same-day price data. — <strong>NEUTRAL (unverified)</strong></li>
+  <li><strong>Sector read-through — Lithium:</strong> CXO's result lands amid a volatile 2026 lithium backdrop; no verified same-day price data. — <strong>NEUTRAL (unverified)</strong></li>
+  <li><strong>Non-ASX-native catalyst check:</strong> Searched specifically for new US federal court/agency rulings affecting ASX-listed critical-minerals names with US assets (Dateline Resources/Colosseum pattern, Ioneer/Rhyolite Ridge pattern). <strong>No new ruling or filing dated this week was found.</strong> Most recent confirmed development remains the Ninth Circuit appeal process in the Dateline Resources (DTR) Colosseum case (stay decision reserved as of 26 October). — <strong>NO CHANGE</strong></li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group hi">
+  <h3>🔥 High Priority</h3>
+  <ul>
+    <li><strong>CGF</strong> — Takeover escalation; highest-certainty materiality, pending confirmation of exact price terms.</li>
+    <li><strong>AZY</strong> — Maiden PFS/Ore Reserve with large headline NPV; high re-rating potential if assumptions hold up.</li>
+    <li><strong>OBM</strong> — Maiden 1Moz resource at a near-mine discovery for an established producer.</li>
+    <li><strong>CVV</strong> — Completed DFS on a large-scale copper project; de-risking milestone, full economics unverified.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group watch">
+  <h3>👀 Watch</h3>
+  <ul>
+    <li><strong>CRN</strong> — Market update on asset-sale speculation; could move either way.</li>
+    <li><strong>MP1</strong> — Further bolt-on M&amp;A; watch deal size/funding, dilution risk.</li>
+    <li><strong>CXO</strong> — Further strong Blackbeard intersection; drill-stage, not resource-defining.</li>
+    <li><strong>RML</strong> — Tungsten discovery aligned with US critical-minerals policy theme.</li>
+    <li><strong>IVZ</strong> — Funding/rig readiness for Musuma-1; well outcome still ahead.</li>
+    <li><strong>ERE</strong> — Claimed high REE extraction rate; needs scale/methodology verification.</li>
+    <li><strong>SBZ</strong> — Preliminary final report; needs figures vs. guidance/consensus.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group avoid">
+  <h3>⚠️ Avoid/Low Priority — unresolved, verify before acting</h3>
+  <ul>
+    <li><strong>AUE</strong> — Boundiali MRE "Clarification and Retraction" (carried forward) — no record found of what this actually says; status genuinely unclear.</li>
+    <li><strong>TZL</strong> — Suspension from Quotation (carried forward) — reason unconfirmed; search results conflated TZL with a differently-coded company (TTI), underscoring the need to verify the correct ticker's primary page.</li>
+    <li><strong>HAV</strong> — Quarterly Appendix 5B (carried forward) — a November-quarter report not located; last confirmed figures are for quarter ended 31 July 2026 (~A$40.89m cash).</li>
+    <li><strong>LEG, A8G, TAR, SUH, CBE, HPC</strong> — Today's new halts/suspensions — reasons not yet retrievable.</li>
+    <li><strong>FDR, NTU, COB</strong> — Carried forward unresolved halts, no reinstatement news found. <strong>IVZ</strong> has effectively resolved out of this list (see Section 1.9).</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. CGF (Challenger)</h3>
+<dl>
+  <dt>Why it made the list</dt><dd>Largest-cap, highest-certainty-of-materiality item today — a live takeover approach from a ~20.5% shareholder now with due diligence access granted.</dd>
+  <dt>What the market may be reacting to</dt><dd>Engagement moving from rejection to information-sharing, often (not always) a precursor to a recommendable deal.</dd>
+  <dt>What would confirm/invalidate</dt><dd>Confirmation of revised price/DD terms; a Scheme Implementation Agreement would confirm, a fourth rejection or stalled DD would invalidate.</dd>
+  <dt>Biggest risk</dt><dd>No certainty of a binding proposal; APRA/FIRB conditions add a long, uncertain path even with agreed terms.</dd>
+  <dt>What to monitor</dt><dd>Full ASX text; opening price move; analyst notes on deal probability.</dd>
+</dl>
+
+<h3>2. AZY (Antipa Minerals)</h3>
+<dl>
+  <dt>Why it made the list</dt><dd>Headline NPV large relative to market cap; first PFS-level economics and first Ore Reserve — a genuine valuation step-change, not an incremental update.</dd>
+  <dt>What the market may be reacting to</dt><dd>Concrete, bankable-study-adjacent economics replacing resource-only disclosure.</dd>
+  <dt>What would confirm/invalidate</dt><dd>Underlying assumptions (discount rate, gold price, capex) once the full PFS is reviewed.</dd>
+  <dt>Biggest risk</dt><dd>PFS-level (not DFS) economics carry wide uncertainty; long runway to a ~mid-2028 investment decision leaves execution/financing risk unaddressed.</dd>
+  <dt>What to monitor</dt><dd>Broker reaction to assumptions; financing/partnering updates; opening price move relative to NPV scale.</dd>
+</dl>
+
+<h3>3. OBM (Ora Banda Mining)</h3>
+<dl>
+  <dt>Why it made the list</dt><dd>Already cash-generating — a maiden 1Moz resource near existing infrastructure has a more direct, nearer-term path to mine-plan value than pre-production peers.</dd>
+  <dt>What the market may be reacting to</dt><dd>Confirmation that 2026's drilling campaign converted into a material, quantified resource.</dd>
+  <dt>What would confirm/invalidate</dt><dd>Grade/category breakdown — high-confidence, high-grade weighting confirms; Inferred/low-grade weighting weakens the case.</dd>
+  <dt>Biggest risk</dt><dd>Processing capacity/mine-plan integration timing unaddressed; gold price remains the dominant swing factor regardless.</dd>
+  <dt>What to monitor</dt><dd>Detailed resource table; mine-plan integration commentary; updated production guidance.</dd>
+</dl>
+
+<div class="summary-box">
+  <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>CGF</strong> — Challenger receives updated offer, grants due diligence — Score 76 — highest-confidence materiality; a step toward a recommendable deal for the ASX's largest pure annuities business.</li>
+    <li><strong>AZY</strong> — Minyari PFS delivers A$1.6B NPV &amp; Maiden 1.7 Moz Ore Reserve — Score 74 — first quantified project economics for a small-cap explorer; a genuine valuation step-change if assumptions hold up.</li>
+    <li><strong>OBM</strong> — Little Gem Delivers 1 Million oz Maiden Resource — Score 73 — material resource addition at a near-mine discovery with a direct path to near-term mine-plan value.</li>
+  </ol>
+</div>
+
+<div class="summary-box">
+  <h3 style="margin-top:0;">Key market-wide risks today</h3>
+  <ul>
+    <li><strong>Unverified overnight macro backdrop</strong> — Friday's Wall Street close, SPI 200 futures positioning, and current commodity prices could not be confirmed for this session; check a live source before drawing conclusions.</li>
+    <li><strong>A cluster of unresolved trading halts/suspensions</strong> (LEG, A8G, TAR, SUH, CBE, HPC, plus carried-forward FDR, NTU, COB) with reasons not yet retrievable.</li>
+    <li><strong>RBA policy stance remains hawkish</strong> (cash rate 4.85% as of 3 November, split vote, inflation seen above 3% into late 2027) — a persistent headwind for rate-sensitive sectors.</li>
+    <li><strong>Takeover/M&amp;A-linked names (CGF, MP1, CRN, INV/TIP) carry binary, event-driven risk</strong> — none confirm a completed, binding transaction today.</li>
+    <li><strong>Several headline figures in Section 1 could not be independently verified</strong> against primary documents in this scan — treat as directionally indicative only until confirmed.</li>
+  </ul>
+</div>
+
+<footer>Research/screening tool only — not financial advice. Generated from ASX primary announcements and secondary public sources as of the scan time above.</footer>
+
+</div>
+</body>
+</html>
