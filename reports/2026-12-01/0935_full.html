@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 1 Dec 2026, 9:35am</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1b1f24;
+    --muted: #5b6472;
+    --border: #dfe3e8;
+    --accent: #2b5fd9;
+    --green-bg: #eafaf1;
+    --green-border: #2fa65a;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff7e6;
+    --amber-border: #d79b1c;
+    --table-stripe: #f2f4f7;
+    --code-bg: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161a;
+      --card-bg: #1c1f24;
+      --text: #e7e9ec;
+      --muted: #9aa3ad;
+      --border: #30343b;
+      --accent: #6e93f0;
+      --green-bg: #113322;
+      --green-border: #2fa65a;
+      --red-bg: #3a1a1a;
+      --red-border: #d64545;
+      --amber-bg: #332a10;
+      --amber-border: #d79b1c;
+      --table-stripe: #22262c;
+      --code-bg: #22262c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161a;
+    --card-bg: #1c1f24;
+    --text: #e7e9ec;
+    --muted: #9aa3ad;
+    --border: #30343b;
+    --accent: #6e93f0;
+    --green-bg: #113322;
+    --green-border: #2fa65a;
+    --red-bg: #3a1a1a;
+    --red-border: #d64545;
+    --amber-bg: #332a10;
+    --amber-border: #d79b1c;
+    --table-stripe: #22262c;
+    --code-bg: #22262c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 16px 80px;
+  }
+  header.hero {
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 6px;
+    line-height: 1.25;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    margin-top: 14px;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--muted);
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 10px 14px;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 26px 0 8px;
+  }
+  h3 .rank {
+    color: var(--accent);
+    margin-right: 6px;
+  }
+  p { margin: 0 0 10px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .tag-row b { color: var(--text); }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    font-size: 0.85rem;
+  }
+  .catalyst-card {
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+  }
+  .catalyst-card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg), var(--card-bg) 10%); }
+  .catalyst-card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg), var(--card-bg) 10%); }
+  .catalyst-card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg), var(--card-bg) 10%); }
+  .catalyst-card h3 { margin-top: 0; }
+  .field-label {
+    font-weight: 600;
+    font-size: 0.88rem;
+    margin-top: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 24px;
+    font-size: 0.9rem;
+    border: 1px solid var(--border);
+  }
+  caption {
+    text-align: left;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--code-bg);
+    font-weight: 700;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  tr.row-green td:first-child { border-left: 4px solid var(--green-border); }
+  tr.row-red td:first-child { border-left: 4px solid var(--red-border); }
+  tr.row-amber td:first-child { border-left: 4px solid var(--amber-border); }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--green-bg); border-color: var(--green-border); }
+  .watchlist-group.watch { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watchlist-group.avoid { background: var(--red-bg); border-color: var(--red-border); }
+  .watchlist-group h4 { margin: 0 0 8px; font-size: 1rem; }
+  .watchlist-group ul { margin-bottom: 0; }
+  .research-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    background: var(--card-bg);
+  }
+  .research-card h3 { margin-top: 0; }
+  .footer-box {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-top: 28px;
+    background: var(--card-bg);
+  }
+  .footer-box h2 { border-bottom: none; margin-top: 0; }
+  .source-line { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Tuesday, 1 December 2026 &nbsp;|&nbsp;
+    <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) &nbsp;|&nbsp;
+    <strong>Announcements reviewed:</strong> ~190 &nbsp;|&nbsp;
+    <strong>Material found:</strong> 8 &nbsp;|&nbsp;
+    <strong>High priority:</strong> SLX, EDU, BRU, COB
+  </div>
+  <div class="disclaimer">This is a research/screening tool, not financial advice. It does not recommend buying, selling, entering, or exiting any position — evidence is presented for the reader's own judgement.</div>
+</header>
+
+<h2>Section 1 — Top Catalysts</h2>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">1.</span>SLX — Silex Systems <span class="score">Score 58/100</span></h3>
+  <div class="tag-row">
+    <span><b>Time:</b> 8:23am</span>
+    <span><b>Type:</b> Regulatory approval</span>
+    <span><b>Price-sensitive:</b> Y</span>
+    <span><b>Direction:</b> 🟡 (likely 🟢 if confirmed)</span>
+  </div>
+  <p><b>Announcement:</b> "US NRC issues licence for the PLEF" (Paducah Laser Enrichment Facility)</p>
+  <p class="field-label">Why it matters</p>
+  <p>Silex holds 51% of Global Laser Enrichment (GLE, with Cameco 49%), developer of the PLEF — a commercial-scale uranium laser-enrichment plant in Kentucky. An NRC construction-and-operation licence is the single largest regulatory gate for this project.</p>
+  <p class="field-label">What changed</p>
+  <p>The ASX feed headline states the NRC "issues licence for the PLEF." This is <b>not yet independently corroborated</b>. Late-October 2026 reporting (American Nuclear Society, World Nuclear News) had the NRC issuing only the final Environmental Impact Statement, with the CEO guiding the safety evaluation report (SER) by end of contract year 2026 and final licence approval in <b>early 2027</b>. A licence today would be ahead of that guidance.</p>
+  <p class="field-label">Financial impact</p>
+  <p>Not verified — no detail on licence conditions, scope, or timeline to first enrichment revenue retrieved.</p>
+  <p class="field-label">Expectation/surprise</p>
+  <p>If read literally, a significant <b>positive surprise</b> vs. the company's own early-2027 guidance — but treat as unconfirmed pending the primary document.</p>
+  <p class="field-label">Market/sector context</p>
+  <p>US nuclear fuel-cycle/enrichment sector has strong 2026 policy tailwinds (DOE/DOD domestic enrichment push); not independently verified for today.</p>
+  <p class="field-label">Technical context</p>
+  <p>Not verified — no live price data available.</p>
+  <p class="field-label">Key risks</p>
+  <ul>
+    <li>Headline could reflect an interim procedural step (e.g. SER release) mischaracterised in feed scraping.</li>
+    <li>Even a genuine licence leaves construction, financing and ramp-up risk ahead for an unbuilt facility.</li>
+  </ul>
+  <p class="field-label">What to watch</p>
+  <p>Primary ASX PDF for exact scope of what the NRC issued; SLX's opening price reaction.</p>
+  <p class="source-line"><b>Sources:</b> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://ans.org/news/2026-10-27/article-8521/gle-and-silex-announce-final-eis-for-paducah-enrichment-facility">GLE/Silex final EIS announcement</a> · <a href="https://www.world-nuclear-news.org/articles/regulatory-milestone-for-us-laser-enrichment-plant">Regulatory milestone for US laser enrichment plant</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">2.</span>EDU — EDU Holdings <span class="score">Score 55/100</span></h3>
+  <div class="tag-row">
+    <span><b>Time:</b> 9:29am</span>
+    <span><b>Type:</b> Earnings/Guidance upgrade</span>
+    <span><b>Price-sensitive:</b> Y</span>
+    <span><b>Direction:</b> 🟢</span>
+  </div>
+  <p><b>Announcement:</b> "FY26 net profit after tax guidance up 39%" (per feed headline)</p>
+  <p class="field-label">Why it matters</p>
+  <p>EDU has been on an improving trajectory: 1H26 NPAT rose 49% YoY to $9.3m, and the 27 Aug 2026 outlook flagged FY26 revenue/EBITDA/NPAT all higher than FY25 ($14.8m NPAT), with numeric guidance "later in the year." Today appears to be that update.</p>
+  <p class="field-label">What changed</p>
+  <p>From a qualitative "higher than FY25" outlook to an explicit, quantified <b>+39% FY26 NPAT guidance</b> figure.</p>
+  <p class="field-label">Financial impact</p>
+  <p>Not independently verified. Illustratively, +39% on FY25's $14.8m NPAT base would imply ~$20.6m — arithmetic only, not confirmed against the company's stated base.</p>
+  <p class="field-label">Expectation/surprise</p>
+  <p>A genuine step from "higher, direction only" to a specific, large upgrade — new quantified information.</p>
+  <p class="field-label">Market/sector context</p>
+  <p>International education sector has mixed 2026 visa-policy read-throughs; not independently verified for today.</p>
+  <p class="field-label">Technical context</p>
+  <p>Not verified.</p>
+  <p class="field-label">Key risks</p>
+  <ul>
+    <li>Base period/methodology (statutory vs underlying) not confirmed.</li>
+    <li>A large percentage upgrade on a small-cap NPAT base can be sensitive to one-off items.</li>
+  </ul>
+  <p class="field-label">What to watch</p>
+  <p>Primary PDF dollar figure and comparative base.</p>
+  <p class="source-line"><b>Sources:</b> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://smallcaps.com.au/article/edu-holdings-targeting-record-1h26-as-higher-education-enrolments-jump-57percent">EDU Holdings targeting record 1H26</a></p>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">3.</span>BRU — Buru Energy <span class="score">Score 48/100</span></h3>
+  <div class="tag-row">
+    <span><b>Time:</b> 8:22am</span>
+    <span><b>Type:</b> Government-permit</span>
+    <span><b>Price-sensitive:</b> Y</span>
+    <span><b>Direction:</b> 🟡 (direction unconfirmed)</span>
+  </div>
+  <p><b>Announcement:</b> "WA EPA decision on the Rafael Project"</p>
+  <p class="field-label">Why it matters</p>
+  <p>Buru's Rafael conventional gas project (Canning Basin, WA) has been in WA EPA referral/assessment since 2026. An EPA decision is a binary regulatory gate affecting project timeline, readable either way by the market.</p>
+  <p class="field-label">What changed</p>
+  <p>Not verified — could not confirm whether the decision requires formal assessment, clears a faster path, or is a substantive outcome. A 2023 decision on an earlier (seismic) referral was "not assessed," but that does not confirm today's outcome.</p>
+  <p class="field-label">Financial impact</p>
+  <p>Not verified — pre-development gas project.</p>
+  <p class="field-label">Expectation/surprise</p>
+  <p>Cannot be assessed without the decision's direction.</p>
+  <p class="field-label">Market/sector context</p>
+  <p>WA domestic/east-coast gas supply remains a policy focus; not independently verified for today.</p>
+  <p class="field-label">Technical context</p>
+  <p>Not verified.</p>
+  <p class="field-label">Key risks</p>
+  <ul>
+    <li>A formal-assessment requirement would be a negative timeline surprise.</li>
+    <li>Genuinely two-sided until the decision text is read.</li>
+  </ul>
+  <p class="field-label">What to watch</p>
+  <p>Primary ASX PDF for the EPA's actual decision and reasons.</p>
+  <p class="source-line"><b>Sources:</b> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">4.</span>COB — Cobalt Blue Holdings <span class="score">Score 40/100</span></h3>
+  <div class="tag-row">
+    <span><b>Time:</b> 9:19am</span>
+    <span><b>Type:</b> Partnership/Contract</span>
+    <span><b>Price-sensitive:</b> Y</span>
+    <span><b>Direction:</b> 🟡</span>
+  </div>
+  <p><b>Announcement:</b> "Term sheet for US$36M IP transaction and KCR partnership" (per feed headline)</p>
+  <p class="field-label">Why it matters</p>
+  <p>Cobalt Blue is developing the Kwinana Cobalt Refinery (KCR) with partner Iwatani Australia and has recently signed a non-binding offtake term sheet with Swiss trader STG Metals (19 Oct 2026). Today's headline describes a different, uncorroborated US$36m IP-transaction term sheet tied to KCR.</p>
+  <p class="field-label">What changed</p>
+  <p>Not verified against any secondary source — may simply be too fresh to be indexed.</p>
+  <p class="field-label">Financial impact</p>
+  <p>Not verified. Scale context only: last reported quarter-end cash ~A$2.85m; KCR's indicative (unrelated) study points to ~A$155m after-tax NPV and ~A$60–80m capex. US$36m, if confirmed, would be meaningful against current cash.</p>
+  <p class="field-label">Expectation/surprise</p>
+  <p>Cannot be assessed without the primary document; term sheets of this kind are typically non-binding with conditions precedent.</p>
+  <p class="field-label">Market/sector context</p>
+  <p>Cobalt/battery-materials sector; not independently verified for today.</p>
+  <p class="field-label">Technical context</p>
+  <p>Not verified.</p>
+  <p class="field-label">Key risks</p>
+  <ul>
+    <li>"Term sheet" language typically signals non-binding, conditional intent, not secured funding.</li>
+    <li>KCR's definitive agreement and financing remain outstanding regardless.</li>
+  </ul>
+  <p class="field-label">What to watch</p>
+  <p>Primary PDF for counterparty identity, binding status, conditions precedent.</p>
+  <p class="source-line"><b>Sources:</b> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.marketindex.com.au/asx/cob/announcements/cobalt-blue-advances-kwinana-with-offtake-term-sheet-2A1704764">Cobalt Blue advances Kwinana with offtake term sheet</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">5.</span>29M — 29Metals <span class="score">Score 42/100</span></h3>
+  <div class="tag-row">
+    <span><b>Time:</b> 8:25am</span>
+    <span><b>Type:</b> Government-permit/Production continuity</span>
+    <span><b>Price-sensitive:</b> Y</span>
+    <span><b>Direction:</b> 🟢</span>
+  </div>
+  <p><b>Announcement:</b> "Final approval for TSF3 received from DETSI"</p>
+  <p class="field-label">Why it matters</p>
+  <p>Final approval of a third tailings storage facility removes a potential production-continuity constraint for an operating miner.</p>
+  <p class="field-label">What changed</p>
+  <p>From "approval pending" to "final approval received."</p>
+  <p class="field-label">Financial impact</p>
+  <p>Not verified — no disclosed TSF3 capex or quantified mine-life extension.</p>
+  <p class="field-label">Expectation/surprise</p>
+  <p>Likely anticipated in direction; removes a genuine overhang regardless.</p>
+  <p class="field-label">Key risks</p>
+  <ul><li>Approval alone doesn't confirm construction timeline/cost.</li></ul>
+  <p class="field-label">What to watch</p>
+  <p>Any mine-plan/production guidance update referencing TSF3 capacity.</p>
+  <p class="source-line"><b>Sources:</b> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+</div>
+
+<div class="catalyst-card dir-red">
+  <h3><span class="rank">6.</span>NTU — Northern Minerals <span class="score">Score 38/100</span></h3>
+  <div class="tag-row">
+    <span><b>Time:</b> 9:25am</span>
+    <span><b>Type:</b> Capital raising</span>
+    <span><b>Price-sensitive:</b> Y</span>
+    <span><b>Direction:</b> 🔴 (dilutive)</span>
+  </div>
+  <p><b>Announcement:</b> "Up to A$30m capital raise to fund potential JV" — see Section 4 for full detail.</p>
+</div>
+
+<p style="color:var(--muted); font-size:0.9rem;">Early-stage exploration headlines from NXM, GG1, SX2, TAR and JLL sit below this section's cut-line — see Section 5. None independently verified beyond feed headlines; all at a stage (single drill-hole/soil/trend results) where materiality is inherently capped pending follow-up assay context.</p>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr class="row-amber"><td>DAL</td><td>Dalaroo Metals</td><td>~9:25am</td><td>Not verified</td><td>Halted</td><td>Unknown pending primary announcement</td></tr>
+<tr class="row-amber"><td>CLA (CLAO)</td><td>Celsius Resources (one security class)</td><td>~9:26am</td><td>Not verified</td><td>Suspended</td><td>Only one security class affected; company-wide status unconfirmed</td></tr>
+<tr class="row-amber"><td>FDR</td><td>Not independently confirmed</td><td>~9:14am</td><td>Not verified</td><td>Suspended</td><td>Not verified</td></tr>
+<tr class="row-amber"><td>LEG, A8G, TAR*, SUH, CBE, HPC, AQD</td><td>Carried forward from Mon 30 Nov</td><td>Various</td><td>Unresolved from Monday evening sweep</td><td>Could not re-verify reinstatement this morning</td><td>Treat as unresolved/carried forward pending open</td></tr>
+</tbody>
+</table>
+<p style="font-size:0.85rem;color:var(--muted);">*TAR also lodged a new exploration announcement (Weioko drill result) this morning — not a confirmation of reinstatement from any carried-forward halt; tracked separately.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr class="row-green"><td>EDU</td><td>1H26 NPAT +49% YoY to $9.3m (reported Aug)</td><td>New: FY26 NPAT guidance <b>+39%</b> (per feed, not independently verified)</td><td>Positive — first numeric full-year figure after qualitative outlook</td><td>Moderate-high if $ figure confirms meaningfully above FY25's $14.8m NPAT base</td></tr>
+</tbody>
+</table>
+<p>No other results/guidance announcements cleared the materiality bar in this window; the rest of the morning's lodgements were dominated by routine AGM/results-of-meeting notices, director's interest notices, and distribution/NTA notices across LIC/ETF tickers.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr class="row-red"><td>NTU (Northern Minerals)</td><td>Up to A$30m</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Fund the company through to a potential JV</td><td>Dilution quantum unknown; "fund through to a potential JV" suggests a bridge rather than fully-committed growth capital</td></tr>
+<tr class="row-amber"><td>KKO (Kinetiko Energy)</td><td>A$5.4m placement</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Advance the Brakfontein project</td><td>Smaller, targeted raise; dilution quantum not confirmed</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr class="row-green"><td>NXM (Nexus Minerals)</td><td>Gold</td><td>17m @ 19.57 g/t at Paynes deposit ("bonanza grade" per headline)</td><td>Moderate-high if confirmed</td><td>Single interval; down-hole/true-width, continuity and surrounding assay context not verified</td></tr>
+<tr><td>GG1 (ticker unconfirmed)</td><td>Gold</td><td>"Bonanza drill result" at Mt Wandoo</td><td>Unconfirmed</td><td>Headline-only; no grade/width figure retrieved</td></tr>
+<tr class="row-amber"><td>SX2 (Southern Cross Gold)</td><td>Gold</td><td>Sunday Creek model repeats, visible gold 3.5km along trend</td><td>Moderate</td><td>Visible gold over long strike is encouraging but qualitative — no assay yet</td></tr>
+<tr class="row-amber"><td>TAR (ticker unconfirmed)</td><td>Gold</td><td>First drill hole at Weioko: 44.4m @ 2.37 g/t</td><td>Moderate</td><td>Single hole; step-out/continuity unconfirmed</td></tr>
+<tr class="row-amber"><td>JLL (ticker unconfirmed)</td><td>Magnesium</td><td>Positive MgO trade-off study + maiden magnesium resource</td><td>Moderate</td><td>Scale/grade of maiden resource and study assumptions not verified</td></tr>
+</tbody>
+</table>
+<p style="font-size:0.85rem;color:var(--muted);">Several tickers above could not be cross-checked against company names with full confidence — treat ticker-to-company mapping as indicative pending the primary ASX PDFs.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><b>This section is materially data-constrained this morning.</b> Standard web search could not confirm same-session figures for:</p>
+<ul>
+  <li><b>US equities close (Mon 30 Nov session):</b> Not verified — <span class="score" style="background:var(--amber-bg);border-color:var(--amber-border);">NEUTRAL (unverified)</span></li>
+  <li><b>ASX SPI 200 futures / implied open:</b> Not verified. Last confirmed ASX 200 level was from 16 Nov 2026 (down 0.4% to 9,044.7) — too stale to use.</li>
+  <li><b>Commodities (iron ore, gold, lithium, copper, uranium, oil):</b> Not verified for today. Last dated points (iron ore ~US$84.50–90/t late Oct/10 Nov; gold ~US$3,937/oz 30 Oct) are weeks old.</li>
+  <li><b>AUD/USD:</b> Not verified.</li>
+  <li><b>US 10-year yield / Fed commentary:</b> Not verified for this week.</li>
+  <li><b>Critical-minerals/rare-earths policy:</b> No fresh (this-week) news found. Australia's Critical Minerals Strategic Reserve remains in development; no new dated announcement this window.</li>
+</ul>
+<p>Sector read-through: <b>UNVERIFIED across the board</b> — a standing data gap flagged in multiple recent sweeps/full reports from this desk. This should not be read as "no overnight catalysts," only as "not independently confirmable with the tools available in this environment."</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><b>SLX</b> — Potential NRC PLEF licence issuance; verify primary document urgently, large positive surprise if confirmed as stated.</li>
+    <li><b>EDU</b> — Quantified +39% FY26 NPAT guidance upgrade; confirm dollar figure at open.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group watch">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><b>BRU</b> — WA EPA decision on Rafael; two-sided until direction confirmed.</li>
+    <li><b>COB</b> — Unconfirmed US$36m IP/KCR term sheet; treat with caution pending primary PDF.</li>
+    <li><b>29M</b> — TSF3 approval; incremental de-risking for an operating producer.</li>
+    <li><b>CGF</b> (carried forward) — TAL Daiichi takeover approach; board called last offer inadequate on 26 Oct and said it would engage further; no confirmed update since.</li>
+    <li><b>Dateline Resources (DTR)</b> (carried forward) — Colosseum Rare Metals Ninth Circuit stay application remains undecided.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group avoid">
+  <h4>⚠️ Avoid / Low Priority</h4>
+  <ul>
+    <li><b>NXM / GG1 / SX2 / TAR / JLL</b> — Early-stage exploration headlines ("bonanza," "visible gold," single drill holes); low verification depth — avoid treating headline adjectives as confirmed grade/continuity.</li>
+    <li><b>NTU</b> — Capital raise is dilutive by nature and funds only a "potential" JV, not a secured one.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<div class="research-card">
+  <h3>1. SLX (Silex Systems)</h3>
+  <p><b>Why it made the list:</b> Highest potential materiality of anything in this window — a confirmed NRC licence for the PLEF would be a step-change de-risking event, apparently ahead of the company's own early-2027 guidance.</p>
+  <p><b>What the market may be reacting to:</b> The possibility that US nuclear regulatory approval arrived faster than guided, amid strong US policy support for domestic enrichment capacity.</p>
+  <p><b>What would confirm/invalidate:</b> The primary ASX PDF confirming a full construction-and-operation licence (not an SER or interim step) confirms it; an overstated intermediate milestone invalidates it.</p>
+  <p><b>Biggest risk:</b> Could not corroborate "licence issued" against any secondary source; very recent reporting pointed to a pending SER and 2027 target.</p>
+  <p><b>What to monitor:</b> SLX's own ASX text; GLE/Cameco joint statements; NRC's public PLEF licensing page.</p>
+</div>
+
+<div class="research-card">
+  <h3>2. EDU (EDU Holdings)</h3>
+  <p><b>Why it made the list:</b> A concrete, quantified earnings upgrade (+39% FY26 NPAT) following a half-year result that already showed 49% NPAT growth.</p>
+  <p><b>What the market may be reacting to:</b> Confirmation that the qualitative August outlook has crystallised into a large, specific percentage upgrade.</p>
+  <p><b>What would confirm/invalidate:</b> The primary PDF's dollar NPAT figure and comparative base; a smaller absolute number or one-off items would weaken the case.</p>
+  <p><b>Biggest risk:</b> Base-period/methodology ambiguity; international education sector carries policy (visa) headline risk independent of execution.</p>
+  <p><b>What to monitor:</b> The primary ASX announcement; broker notes on the implied dollar figure.</p>
+</div>
+
+<div class="research-card">
+  <h3>3. BRU (Buru Energy)</h3>
+  <p><b>Why it made the list:</b> A binary regulatory gate for an ASX-listed gas developer, with genuine two-sided outcome risk at the open.</p>
+  <p><b>What the market may be reacting to:</b> Resolution, in either direction, of regulatory uncertainty hanging over the Rafael project.</p>
+  <p><b>What would confirm/invalidate:</b> The EPA's actual decision text — "not assessed"/cleared is a positive timeline catalyst; referral to full formal assessment is a negative timeline event.</p>
+  <p><b>Biggest risk:</b> Without the decision's direction, this is currently a coin-flip catalyst.</p>
+  <p><b>What to monitor:</b> The primary ASX PDF; any Buru investor update clarifying next steps.</p>
+</div>
+
+<div class="footer-box">
+  <h2>Today's 3 most important catalysts</h2>
+  <ol>
+    <li><b>SLX</b> — Potential NRC licence issuance for the Paducah Laser Enrichment Facility — Score 58 — Largest potential read-through if confirmed as stated, though verification against the company's own recent guidance is the key open question.</li>
+    <li><b>EDU</b> — FY26 NPAT guidance upgraded +39% (per feed) — Score 55 — A concrete, quantified earnings upgrade continuing an already-strong 1H26 growth trajectory.</li>
+    <li><b>BRU</b> — WA EPA decision on the Rafael Project — Score 48 — A genuine binary regulatory catalyst with two-sided outcome risk, warranting an urgent primary-source check at open.</li>
+  </ol>
+
+  <h2>Key market-wide risks today</h2>
+  <ul>
+    <li><b>Overnight market and commodity data is entirely unverified this morning</b> (US close, ASX SPI futures, iron ore, gold, lithium, oil, AUD/USD, yields) — a standing tooling gap across this desk's recent reports. Treat all sector/macro context as background, not same-day fact.</li>
+    <li><b>Several of today's top headlines (SLX, EDU, COB) rest on ASX-feed headline text</b> that could not be independently corroborated — the SLX item in particular appears to run ahead of the company's own most recent public guidance; verify before treating as confirmed.</li>
+    <li><b>CGF (Challenger) takeover approach remains unresolved</b> — board called TAL Daiichi's revised proposal inadequate on 26 Oct with intention to keep engaging; no confirmed update since. Binary, event-driven risk stays live.</li>
+    <li><b>Dateline Resources (DTR)/Colosseum Ninth Circuit stay decision remains outstanding</b> — a ruling could land at any time and would be a same-day, non-ASX-native catalyst.</li>
+    <li><b>Seven trading halts/suspensions carried forward from Monday</b> (LEG, A8G, TAR, SUH, CBE, HPC, AQD) remain unresolved, alongside three new ones this morning (DAL, CLA/CLAO, FDR) — a source of fresh news risk through the session.</li>
+  </ul>
+</div>
+
+</div>
+</body>
+</html>
