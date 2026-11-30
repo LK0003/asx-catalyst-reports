@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 30 Nov 2026, 3:46pm</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#1b2129; --muted:#5b6472;
+    --border:#dfe3e8; --accent:#2457c5; --accent-soft:#eaf0fd;
+    --green:#1e7a3d; --green-bg:#eaf7ee; --red:#b3261e; --red-bg:#fdecea;
+    --amber:#9a6a00; --amber-bg:#fff6e0;
+    --hi-bg:#fff1f1; --watch-bg:#fff8e8; --avoid-bg:#f1f3f5;
+    --th-bg:#eef1f5; --row-alt:#fafbfc;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14171c; --card:#1c2026; --text:#e8eaed; --muted:#a3abb5;
+      --border:#30363d; --accent:#7fa8ff; --accent-soft:#1e2a42;
+      --green:#7fd79a; --green-bg:#142a1c; --red:#ff8a80; --red-bg:#2a1414;
+      --amber:#e0b84d; --amber-bg:#2a2210;
+      --hi-bg:#2a1414; --watch-bg:#2a2210; --avoid-bg:#22262b;
+      --th-bg:#242931; --row-alt:#20242a;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14171c; --card:#1c2026; --text:#e8eaed; --muted:#a3abb5;
+    --border:#30363d; --accent:#7fa8ff; --accent-soft:#1e2a42;
+    --green:#7fd79a; --green-bg:#142a1c; --red:#ff8a80; --red-bg:#2a1414;
+    --amber:#e0b84d; --amber-bg:#2a2210;
+    --hi-bg:#2a1414; --watch-bg:#2a2210; --avoid-bg:#22262b;
+    --th-bg:#242931; --row-alt:#20242a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:16px;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:32px 16px 80px;}
+  header.title-block{
+    background:var(--card); border:1px solid var(--border); border-radius:12px;
+    padding:24px; margin-bottom:28px;
+  }
+  h1{font-size:1.5rem; margin:0 0 12px; letter-spacing:-0.01em;}
+  h2{
+    font-size:1.2rem; margin:40px 0 14px; padding-bottom:8px;
+    border-bottom:2px solid var(--accent); color:var(--text);
+  }
+  h3{font-size:1.05rem; margin:26px 0 8px;}
+  p{margin:0 0 12px;}
+  .meta{color:var(--muted); font-size:0.92rem;}
+  .meta strong{color:var(--text);}
+  .carryover-note{
+    background:var(--accent-soft); border:1px solid var(--border); border-radius:8px;
+    padding:12px 14px; margin-top:12px; font-size:0.88rem;
+  }
+  .disclaimer{
+    font-size:0.85rem; color:var(--muted); font-style:italic; margin-top:14px;
+    border-top:1px solid var(--border); padding-top:12px;
+  }
+  table{
+    width:100%; border-collapse:collapse; margin:14px 0 20px;
+    font-size:0.92rem; background:var(--card); border:1px solid var(--border);
+    border-radius:8px; overflow:hidden;
+  }
+  th,td{padding:9px 11px; border:1px solid var(--border); text-align:left; vertical-align:top;}
+  th{background:var(--th-bg); font-weight:600; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.02em; color:var(--muted);}
+  tbody tr:nth-child(even){background:var(--row-alt);}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin-bottom:18px; border-left:5px solid var(--border);
+  }
+  .card.dir-green{border-left-color:var(--green); background:linear-gradient(to right, var(--green-bg), var(--card) 10%);}
+  .card.dir-red{border-left-color:var(--red); background:linear-gradient(to right, var(--red-bg), var(--card) 10%);}
+  .card.dir-amber{border-left-color:var(--amber); background:linear-gradient(to right, var(--amber-bg), var(--card) 10%);}
+  .card-head{display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; margin-bottom:8px;}
+  .ticker{font-weight:700; font-size:1.1rem;}
+  .badge{
+    display:inline-block; padding:2px 9px; border-radius:999px; font-size:0.78rem;
+    font-weight:600; background:var(--accent-soft); color:var(--accent);
+  }
+  .score{font-weight:700; color:var(--text); font-size:0.9rem;}
+  .tag-line{color:var(--muted); font-size:0.85rem; margin-bottom:10px;}
+  .card dl{margin:10px 0 0;}
+  .card dt{font-weight:600; margin-top:10px; font-size:0.88rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.02em;}
+  .card dd{margin:4px 0 0; padding:0;}
+  ul{margin:6px 0 12px; padding-left:22px;}
+  li{margin-bottom:4px;}
+  .sources{font-size:0.85rem; color:var(--muted); margin-top:10px;}
+  .sources a{color:var(--accent); text-decoration:none;}
+  .sources a:hover{text-decoration:underline;}
+  .watchlist-group{border-radius:10px; padding:16px 18px; margin-bottom:14px; border:1px solid var(--border);}
+  .watchlist-group.hi{background:var(--hi-bg);}
+  .watchlist-group.watch{background:var(--watch-bg);}
+  .watchlist-group.avoid{background:var(--avoid-bg);}
+  .watchlist-group h3{margin-top:0;}
+  .watchlist-group ul{margin-bottom:0;}
+  .summary-box{
+    background:var(--accent-soft); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin:18px 0;
+  }
+  .summary-box ol, .summary-box ul{margin-bottom:0;}
+  .not-verified{color:var(--muted); font-style:italic;}
+  footer{color:var(--muted); font-size:0.8rem; text-align:center; margin-top:50px;}
+  code{background:var(--th-bg); padding:1px 5px; border-radius:4px; font-size:0.85em;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="title-block">
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <p class="meta"><strong>Date:</strong> Monday, 30 November 2026 &nbsp;|&nbsp; <strong>Scan time:</strong> ~3:46pm AEDT (Melbourne), ahead of the 4:00pm close</p>
+  <p class="meta"><strong>Announcements reviewed:</strong> ~156 lodged since the 12:51pm midday sweep &nbsp;|&nbsp; <strong>Material found:</strong> 5 new &nbsp;|&nbsp; <strong>High-priority:</strong> WDS (new); CGF/AZY/OBM/CVV carried forward unchanged</p>
+  <div class="carryover-note"><strong>What's carried over vs new:</strong> CGF, AZY, OBM, CVV, MP1, CXO, RML, IVZ, CRN (all covered in full in the 9:35am report) have <strong>no confirmed follow-up</strong> since then — not re-reported in full here; see Section 7. Everything in Section 1 below is new since 9:35am.</div>
+  <p class="disclaimer">This is a research/screening tool, not financial advice. It does not recommend buying, selling, entering, or exiting any position — evidence is presented for the reader's own judgement.</p>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked, all new since 9:35am)</h2>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">1. WDS — Woodside Energy Group</span>
+    <span class="badge">Acquisition / Asset transaction</span>
+    <span class="score">Score 58/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">12:52pm · "Woodside Completes NWS Asset Swap Transaction" · Price-sensitive: not flagged in feed</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Headline from today's primary ASX feed indicates completion of the long-running Woodside–Chevron North West Shelf (NWS) asset swap, originally agreed December 2024: Woodside takes Chevron's 16.67% interests in the NWS Project and NWS Oil Project plus 20% of Angel CCS, in exchange for Woodside's Wheatstone and Julimar-Brunello interests. Background only (not today's announcement): completion would lift Woodside's NWS Project stake from 33.33% to 50% and NWS Oil Project stake from 50% to 66.67%. A top-20 ASX energy major completing a multi-year, multi-conditional transaction is a genuine portfolio-simplification milestone, though it had been guided for H2 2026.</dd>
+    <dt>What changed</dt>
+    <dd>"Expected to complete H2 2026" (per a July 2026 secondary report) → reported completion today. Actual announcement text (consideration true-up, residual conditions) <strong>not retrieved</strong> — ASX PDF inaccessible from this environment.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified for today's completion terms. Background only: original Dec 2024 agreement included a US$100m advance payment from Chevron to Woodside, refundable if the deal failed — not confirmed as applying to today's completion specifically.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Largely anticipated in direction/timing; the event itself (actual completion vs. further delay) is the new confirmable fact, not a surprise outcome.</dd>
+    <dt>Market/sector context</dt>
+    <dd class="not-verified">Energy majors/LNG sector; not independently verified for today's move.</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified — no live price data retrievable in this scan (same gap as today's 10:15am/12:51pm sweeps).</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>Full completed terms (price adjustments, residual conditions, operatorship/CCS handover) unconfirmed</li>
+        <li>A deal struck in Dec 2024 is more "closing the loop" than new value creation — much may already be priced in</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Full announcement text for final consideration/true-up detail; analyst commentary on production/reserve mix changes into FY27 guidance.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.streetinsider.com/Press+Releases/Woodside+Simplifies+Portfolio+and+Unlocks+Long-Term+Value/24122412.html">Woodside Simplifies Portfolio and Unlocks Long-Term Value (Dec 2024)</a> · <a href="https://www.rigzone.com/news/woodside_assumes_operatorship_of_aussie_gas_assets_from_exxonmobil-03-jul-2026-184053-article/">Woodside Assumes Operatorship of Aussie Gas Assets (context)</a></div>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head">
+    <span class="ticker">2. DEL — Delorean Corporation</span>
+    <span class="badge">Production (commissioning)</span>
+    <span class="score">Score 46/100</span>
+    <span>🟢</span>
+  </div>
+  <div class="tag-line">1:52pm · "SA1 Salisbury Bioenergy Facility Receives First Waste" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>First waste intake is the operational milestone immediately preceding commissioning/commercial operation for Delorean's SA1 Salisbury biomethane facility in Edinburgh Parks, SA — reportedly the first Australian facility designed to export biomethane into the gas network from processed commercial/industrial organic waste. SA EPA operational licence granted 20 Oct 2026 at ~90% construction.</dd>
+    <dt>What changed</dt>
+    <dd>"Licensed, ~90% built, awaiting first waste/commissioning" → first waste physically received.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified — no update on revenue timing, gate-fee pricing, or the originally-guided November 2026 biomethane-injection target retrieved.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Broadly in line with the company's May 2026 guidance window (waste acceptance originally targeted August 2026 — today's event is later, a mild negative timing signal).</dd>
+    <dt>Market/sector context</dt>
+    <dd class="not-verified">Waste-to-energy/biogas niche sub-sector; no verified same-day read.</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>First-waste intake ≠ steady-state commissioning or confirmed biomethane injection</li>
+        <li>Ramp-up risk at a first-of-kind anaerobic-digestion facility</li>
+        <li>Further projects (NSW1, VIC1) depend on SA1 proving the model</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Confirmation of first biomethane injection; subsequent quarterly cash-flow reports for SA1 revenue recognition.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://stockwirex.com/?p=51562">Delorean Gains Operational Licence for SA1 Salisbury</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">3. KCN — Kingsgate Consolidated</span>
+    <span class="badge">Other (AGM/guidance-adjacent)</span>
+    <span class="score">Score 38/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">1:17pm · "Annual General Meeting Presentation" + Chair's Address · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Kingsgate operates the Chatree gold mine in Thailand (FY26 guidance per last year's AGM: 85–95koz at AISC US$1,550–1,750/oz) and is advancing Nueva Esperanza (Chile). An AGM deck flagged price-sensitive sometimes carries revised guidance beyond the standard script.</dd>
+    <dt>What changed</dt>
+    <dd class="not-verified">Not verified — actual slide content/guidance figures not retrieved in this scan.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd class="not-verified">Cannot be assessed without the content.</dd>
+    <dt>Market/sector context</dt>
+    <dd>Gold sector broadly supported through 2026 (background only, not verified for today).</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>PS flag does not guarantee new information — may simply restate known guidance</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Any revised FY27 production/cost guidance; Nueva Esperanza permitting/financing updates.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://investorpa.com/announcement/226532/">Kingsgate 2025 AGM presentation (for comparison)</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">4. TVN — Tivan Limited</span>
+    <span class="badge">Government-permit</span>
+    <span class="score">Score 35/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">2:38pm · "Speewah ERD opens to public comment" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Tivan's Speewah vanadium-titanium-iron project (WA) has been working through EPA environmental approvals ahead of a previously flagged Q1 2026 FID target. Opening the Environmental Review Document (ERD) for public comment is a defined procedural milestone in the WA EPA pathway (comparable projects run ~8-week comment windows) — a step along the pathway, not the approval itself.</dd>
+    <dt>What changed</dt>
+    <dd>"Environmental works/scoping underway" → ERD formally in public comment window.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified — pre-development, no production economics attached to this step.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd>Consistent with the known approvals timeline; specific date had not been pinned down in prior secondary sources.</dd>
+    <dt>Market/sector context</dt>
+    <dd class="not-verified">Vanadium/critical-minerals thematic; no verified same-day move.</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>Public comment can surface objections that extend timelines</li>
+        <li>Process step only — final EPA assessment and government approval remain ahead</li>
+        <li>Company's own Q1 2026 FID target already appears to have slipped</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Length/substance of the comment period; any objections lodged; subsequent EPA assessment timeline.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a> · <a href="https://www.miningweekly.com/article/speewah-vanadiumtitaniumiron-project-australia-update-2024-12-13">Speewah project update</a></div>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head">
+    <span class="ticker">5. ABG — Abacus Group</span>
+    <span class="badge">Other (REIT quarterly)</span>
+    <span class="score">Score 34/100</span>
+    <span>🟡</span>
+  </div>
+  <div class="tag-line">2:41pm · "AGM Address and Quarterly Update" · Price-sensitive: Yes</div>
+  <dl>
+    <dt>Why it matters</dt>
+    <dd>Abacus Group is a diversified real-estate REIT (split from Abacus Storage King in Aug 2023). A quarterly update bundled into an AGM address can carry distribution guidance or portfolio metrics relevant to a rate-sensitive sector, with the RBA cash rate at 4.85% (3 Nov 2026 decision; next decision 8 Dec 2026).</dd>
+    <dt>What changed</dt>
+    <dd class="not-verified">Not verified — content not retrieved in this scan.</dd>
+    <dt>Financial impact</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Expectation / surprise</dt>
+    <dd class="not-verified">Cannot be assessed without the content.</dd>
+    <dt>Market/sector context</dt>
+    <dd>REITs remain sensitive to the RBA's hawkish stance; no verified same-day sector move.</dd>
+    <dt>Technical context</dt>
+    <dd class="not-verified">Not verified.</dd>
+    <dt>Key risks</dt>
+    <dd>
+      <ul>
+        <li>A standard AGM/quarterly bundle with no guidance revision would be a "no new information" outcome</li>
+      </ul>
+    </dd>
+    <dt>What to watch</dt>
+    <dd>Any distribution guidance revision; gearing/portfolio metric commentary relative to peers.</dd>
+  </dl>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/markets/trade-our-cash-market/announcements">ASX announcements</a></div>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time (halted)</th><th>Reason</th><th>Status as of ~3:46pm</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>LEG</td><td class="not-verified">Not verified</td><td>9:31am</td><td>Suspension from Quotation — reason not retrieved</td><td><strong>Still suspended</strong> — no reinstatement found</td><td class="not-verified">Not verified; carried from 9:35am report</td></tr>
+<tr><td>A8G</td><td class="not-verified">Not verified</td><td>9:21am</td><td>Trading Halt — reason not retrieved</td><td><strong>Still halted</strong> — no reinstatement found</td><td class="not-verified">Not verified; carried from 9:35am report</td></tr>
+<tr><td>TAR</td><td class="not-verified">Not verified</td><td>9:19am</td><td>Trading Halt — reason not retrieved</td><td><strong>Still halted</strong>; lodged "Results of Meeting" 2:18pm — AGM proceeds independent of halt status, not a reinstatement</td><td class="not-verified">Not verified</td></tr>
+<tr><td>SUH</td><td class="not-verified">Not verified</td><td>9:19am</td><td>Trading Halt — reason not retrieved</td><td><strong>Still halted</strong>; lodged AGM results (2:01pm) and presentation (2:46pm) — same caveat as TAR</td><td class="not-verified">Not verified</td></tr>
+<tr><td>CBE</td><td class="not-verified">Not verified</td><td>8:59am</td><td>Trading Halt — reason not retrieved</td><td><strong>Still halted</strong> — no reinstatement found</td><td class="not-verified">Not verified</td></tr>
+<tr><td>HPC</td><td class="not-verified">Not verified</td><td>8:54am</td><td>Security Class Suspension from Quotation</td><td><strong>Still suspended</strong> — no reinstatement found</td><td class="not-verified">Not verified</td></tr>
+<tr><td>AQD</td><td class="not-verified">Not verified</td><td>9:45am (per 10:15am sweep)</td><td>Trading Halt — reason not retrieved</td><td><strong>Still halted</strong> — no reinstatement found</td><td class="not-verified">Not verified</td></tr>
+</tbody>
+</table>
+<p class="meta">All seven halts/suspensions identified across today's sweeps remain unresolved as of this scan — none has a confirmed reinstatement in the full-day feed re-checked for this report. Standard two-trading-day halt rules mean several should be approaching a reinstatement-or-further-halt decision point early this week.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>KCN</td><td>AGM Presentation + Chair's Address (1:17pm)</td><td class="not-verified">Not verified — content not retrieved</td><td class="not-verified">Not verified</td><td>Flag for follow-up; gold producer AGM decks can carry revised FY27 guidance</td></tr>
+<tr><td>ABG</td><td>AGM Address and Quarterly Update (2:41pm)</td><td class="not-verified">Not verified — content not retrieved</td><td class="not-verified">Not verified</td><td>Flag for follow-up; REIT quarterly metrics in a hawkish-rate environment</td></tr>
+</tbody>
+</table>
+<p class="meta">No standalone earnings/trading-update announcement beyond these two AGM-bundled items was identified as new in this window.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>BPG</td><td class="not-verified">Not verified — "Capital Raising Update" + "Capital Change Notice" lodged 3:08pm</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Black Pearl Group is a dual NZX/ASX-listed small-cap with a prior (Nov 2025) placement of up to A$10.2m; content not retrieved — low confidence this is individually market-moving given company scale</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<p>No new material mining/exploration (drill result, resource/reserve update, or production announcement) beyond TVN's regulatory-process item (Section 1.4) was identified in the post-12:51pm window. The day's exploration-news cluster (HVY, WCN, FRS/RGL, DUN, LRM, FMR, AUG, AM5/IDA/ODY/NAE/WRX/DEV/TM1/GGP, ERE, GMN) was already covered across the 9:35am full report and the 12:51pm midday sweep — see those documents for detail; nothing in this category is new since 12:51pm.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<ul>
+  <li><strong>ASX 200 today's session/close:</strong> <span class="not-verified">Not verified.</span> As with the 10:15am and 12:51pm sweeps today, no live or same-session index-level, closing-price, or intraday-move data could be retrieved from this environment. Recurring tooling gap, not a finding that the market was flat. — <strong>NEUTRAL (unverified)</strong></li>
+  <li><strong>Commodity prices (iron ore/copper/gold/lithium) and AUD/USD today:</strong> <span class="not-verified">Not verified</span> for the current session. — <strong>NEUTRAL (unverified)</strong></li>
+  <li><strong>RBA/rates:</strong> Unchanged background — cash rate 4.85% as of the 3 November 2026 decision (split 6–3 vote), next decision 8 December 2026. Persistent headwind context for rate-sensitive sectors (REITs — see ABG above — and highly-geared small caps) independent of today's company news. — <em>Dated context only, not a same-day read</em></li>
+  <li><strong>Sector read-through — Energy/LNG:</strong> WDS's reported NWS swap completion (Section 1.1) is a company-specific portfolio event; no verified same-day sector-wide move. — <strong>NEUTRAL</strong></li>
+  <li><strong>Sector read-through — Vanadium/critical minerals:</strong> TVN's regulatory step (Section 1.4) is early-stage and procedural; no verified same-day sector move. — <strong>NEUTRAL</strong></li>
+  <li><strong>Sector read-through — REITs:</strong> ABG's quarterly update (Section 1.5) lands against the unchanged hawkish RBA backdrop; no verified same-day REIT-sector move. — <strong>NEUTRAL</strong></li>
+  <li><strong>Non-ASX-native catalyst check (US court/agency actions):</strong> Re-ran the search for new US federal court/agency rulings affecting ASX-listed critical-minerals/resource names with US assets. <strong>No new ruling or filing dated this week was found</strong>, consistent with the 9:35am report. Dateline Resources (DTR) Colosseum case remains the most recent live thread (10 Aug 2026 preliminary injunction proceedings, DOJ moved to lift it, 26 Oct hearing outcome not independently confirmed); ioneer (INR) Rhyolite Ridge permit ruling (March 2026) and Resolution Copper rulings (not ASX-listed) remain the most recent confirmed precedents, both pre-dating today. — <strong>NO CHANGE</strong> (no fresh same-day catalyst in this category)</li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group hi">
+  <h3>🔥 High Priority</h3>
+  <ul>
+    <li><strong>WDS</strong> — Reported completion of the long-running Chevron NWS asset swap; large-cap, real portfolio event, though timing was already guided and full terms unconfirmed.</li>
+    <li><strong>CGF</strong> <em>(carried forward, unchanged)</em> — Takeover escalation from this morning (updated offer + DD granted); no follow-up found this afternoon. Still the single highest-conviction story of the day pending confirmation of exact terms.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group watch">
+  <h3>👀 Watch</h3>
+  <ul>
+    <li><strong>DEL</strong> — First-waste milestone at SA1 Salisbury; concrete operational progress, modest scale.</li>
+    <li><strong>KCN</strong> — AGM presentation flagged price-sensitive; needs content check for guidance revision.</li>
+    <li><strong>TVN</strong> — Speewah ERD opens for public comment; procedural but real approvals progress.</li>
+    <li><strong>ABG</strong> — AGM/quarterly update; needs content check, rate-sensitive sector.</li>
+    <li><strong>AZY, OBM, CVV</strong> <em>(carried forward, unchanged)</em> — This morning's resource-upgrade/DFS stories; no follow-up found this afternoon.</li>
+    <li><strong>MP1, CXO, RML, IVZ, CRN</strong> <em>(carried forward, unchanged)</em> — This morning's M&amp;A/exploration/funding stories; no follow-up found this afternoon.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group avoid">
+  <h3>⚠️ Avoid/Low Priority — unresolved or unverified</h3>
+  <ul>
+    <li><strong>BPG</strong> — Capital raising/capital change notices with no terms retrieved; small dual-listed company, low individual materiality until terms confirmed.</li>
+    <li><strong>LEG, A8G, TAR, SUH, CBE, HPC, AQD</strong> — All seven halts/suspensions tracked across today's reports remain unresolved as of ~3:46pm; do not assume any outcome without the primary document once reinstated.</li>
+    <li><strong>AUE, TZL, HAV, FDR, NTU, COB</strong> <em>(carried forward from Friday via the 9:35am report)</em> — Still unresolved; no new information found today.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. WDS (Woodside Energy Group)</h3>
+<p><strong>Why it made the list:</strong> The single largest-cap, most liquid name with a genuinely new (if long-anticipated) corporate event today — completion of a multi-year asset swap with Chevron.<br>
+<strong>What the market may be reacting to:</strong> Portfolio simplification finally crystallising — removal of a multi-year "pending completion" overhang, and clarity on Woodside's post-completion NWS/NWS Oil/Angel CCS ownership stakes.<br>
+<strong>What would confirm/invalidate:</strong> Full announcement text confirming final consideration/true-up terms and any residual conditions would confirm; a disclosed adverse purchase-price adjustment would weaken the positive read.<br>
+<strong>Biggest risk:</strong> The deal's broad terms and timing were already known/guided for ~2 years — much economic substance may already be priced in, limiting fresh re-rating potential.<br>
+<strong>What to monitor:</strong> Primary ASX text once accessible; analyst notes on production/reserve mix; Woodside's next FY27 guidance update.</p>
+
+<h3>2. CGF (Challenger) — carried forward from this morning</h3>
+<p><strong>Why it made the list:</strong> Still today's highest-conviction, highest-certainty-of-materiality story even with no afternoon follow-up — a ~20.5% shareholder's takeover approach has moved from two rejections to due diligence access.<br>
+<strong>What the market may be reacting to:</strong> The absence of further announcement today could read either way — DD proceeding normally, or simply nothing new since the 8:10am update.<br>
+<strong>What would confirm/invalidate:</strong> A subsequent binding Scheme Implementation Agreement would confirm progress; a fourth rejection or stalled DD would invalidate it.<br>
+<strong>Biggest risk:</strong> No certainty a binding proposal results; APRA/FIRB conditions for a licensed life insurer add a long, uncertain execution path even with agreed commercial terms.<br>
+<strong>What to monitor:</strong> Any CGF-specific announcement over the coming days; full text of the original 8:10am update if it becomes accessible.</p>
+
+<h3>3. DEL (Delorean Corporation)</h3>
+<p><strong>Why it made the list:</strong> A concrete, verifiable operational milestone (first waste received) at a first-of-its-kind Australian biomethane facility, with the company's near-term equity story depending on SA1 proving the model ahead of two further flagged projects (NSW1, VIC1).<br>
+<strong>What the market may be reacting to:</strong> Tangible progress from "licensed and built" to "operating," de-risking the path to first revenue.<br>
+<strong>What would confirm/invalidate:</strong> Confirmed biomethane injection and early throughput/gate-fee commentary would confirm; a commissioning delay reported in the next quarterly would weaken it.<br>
+<strong>Biggest risk:</strong> Small-cap single-facility proof-of-concept riding on ramp-up execution; teething issues are common at first-of-kind facilities and would directly undercut the multi-project thesis.<br>
+<strong>What to monitor:</strong> Next Delorean quarterly Appendix 4C/cash-flow report; any announcement confirming biomethane injection and initial revenue.</p>
+
+<div class="summary-box">
+  <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>CGF</strong> — Challenger receives updated offer, grants due diligence — <strong>Score 76</strong> — why: unchanged leader for the day; highest-confidence materiality of any story today, carried forward from the 9:35am report with no afternoon follow-up to add or detract from the thesis.</li>
+    <li><strong>AZY</strong> — Minyari PFS delivers A$1.6B NPV &amp; Maiden 1.7 Moz Ore Reserve — <strong>Score 74</strong> — why: carried forward from this morning; no afternoon item exceeded this in materiality.</li>
+    <li><strong>OBM</strong> — Little Gem Delivers 1 Million oz Maiden Resource — <strong>Score 73</strong> — why: carried forward from this morning; the best new afternoon story (WDS, Score 58) did not surpass the morning's top three, reflecting a genuinely quiet afternoon news session.</li>
+  </ol>
+  <p style="margin-top:12px; margin-bottom:0; font-style:italic; color:var(--muted);">(WDS — Woodside Completes NWS Asset Swap Transaction — Score 58 — is the top <strong>new</strong> story since 9:35am and is covered in full in Section 1.)</p>
+</div>
+
+<div class="summary-box">
+  <h3 style="margin-top:0;">Key market-wide risks today</h3>
+  <ul>
+    <li><strong>Unverified live market/commodity data persists across all three of today's intraday reports</strong> (10:15am, 12:51pm, and this 3:46pm scan) — this environment could not retrieve a same-session ASX 200 level, close, or commodity/AUD price at any point today. Treat all price-reaction commentary in today's reports as a known gap, not evidence of "no reaction."</li>
+    <li><strong>Seven unresolved trading halts/suspensions</strong> (LEG, A8G, TAR, SUH, CBE, HPC, AQD) remain outstanding into the close — several are approaching the point where ASX rules typically force a reinstatement-or-further-halt decision, which could bring fresh news early in the coming session(s).</li>
+    <li><strong>RBA policy stance remains hawkish</strong> (cash rate 4.85% as of 3 November, split board vote, next decision 8 December 2026) — a continuing headwind for rate-sensitive sectors (REITs, including today's ABG update; highly-geared small caps) independent of company-specific news.</li>
+    <li><strong>Takeover/M&amp;A-linked names (CGF, MP1, CRN) carry binary, event-driven risk</strong> that remains entirely unresolved into the close — none of today's deal-related announcements confirm a completed, binding transaction.</li>
+    <li><strong>Several headline figures across today's reports</strong> (WDS deal terms, KCN/ABG guidance content, CGF offer price, AZY/CVV project economics) could not be independently verified against primary ASX documents in this scan — treat headline-level readings as directionally indicative only until confirmed against the full announcement text.</li>
+  </ul>
+</div>
+
+<footer>ASX Afternoon Catalyst Report · Generated 30 Nov 2026, ~3:46pm AEDT · Research/screening tool only, not financial advice</footer>
+
+</div>
+</body>
+</html>
