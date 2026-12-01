@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 2 Dec 2026, 9:35am</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1c2430;
+    --muted: #5a6472;
+    --border: #dfe3e8;
+    --accent: #2457b0;
+    --green-bg: #eef9f0;
+    --green-border: #2f9e52;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff8e6;
+    --amber-border: #d99a1f;
+    --table-head: #eef1f5;
+    --table-stripe: #f6f8fa;
+    --code-bg: #f1f3f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181d;
+      --card-bg: #1b2027;
+      --text: #e4e7eb;
+      --muted: #9aa5b1;
+      --border: #30363f;
+      --accent: #6fa0e8;
+      --green-bg: #15291c;
+      --green-border: #3bb86a;
+      --red-bg: #2c1818;
+      --red-border: #e06464;
+      --amber-bg: #2b2412;
+      --amber-border: #e0ad3b;
+      --table-head: #232a33;
+      --table-stripe: #1f252d;
+      --code-bg: #232a33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181d;
+    --card-bg: #1b2027;
+    --text: #e4e7eb;
+    --muted: #9aa5b1;
+    --border: #30363f;
+    --accent: #6fa0e8;
+    --green-bg: #15291c;
+    --green-border: #3bb86a;
+    --red-bg: #2c1818;
+    --red-border: #e06464;
+    --amber-bg: #2b2412;
+    --amber-border: #e0ad3b;
+    --table-head: #232a33;
+    --table-stripe: #1f252d;
+    --code-bg: #232a33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  header.masthead {
+    padding: 32px 0 20px;
+    border-bottom: 3px solid var(--accent);
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 12px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    font-size: 0.92rem;
+    color: var(--muted);
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 4px 10px;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    margin-top: 14px;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--muted);
+  }
+  .methodology {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: var(--code-bg);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 28px 0 8px;
+  }
+  .catalyst-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+  }
+  .catalyst-card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg), var(--card-bg) 12%); }
+  .catalyst-card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg), var(--card-bg) 12%); }
+  .catalyst-card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg), var(--card-bg) 12%); }
+  .catalyst-head {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .tagline {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+  .tagline span strong { color: var(--text); }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: var(--table-head);
+    border: 1px solid var(--border);
+  }
+  dl.fields { margin: 10px 0 0; }
+  dl.fields dt {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 10px;
+  }
+  dl.fields dd {
+    margin: 2px 0 0;
+    font-size: 0.93rem;
+  }
+  ul.risks { margin: 4px 0 0 20px; padding: 0; font-size: 0.93rem; }
+  .sources { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
+  .sources a { color: var(--accent); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 0.88rem;
+  }
+  caption { text-align: left; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 700;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .row-green td:first-child { border-left: 4px solid var(--green-border); }
+  .row-red td:first-child { border-left: 4px solid var(--red-border); }
+  .row-amber td:first-child { border-left: 4px solid var(--amber-border); }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .watch-high { background: var(--green-bg); border-color: var(--green-border); }
+  .watch-mid { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watch-low { background: var(--red-bg); border-color: var(--red-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 6px 0 0 18px; padding: 0; }
+  .summary-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 16px 0;
+  }
+  .summary-box ol, .summary-box ul { margin: 8px 0 0 20px; padding: 0; }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <h1>ASX Pre-Market Catalyst Report</h1>
+    <div class="meta">
+      <span>Date:</span><strong>Wednesday, 2 December 2026</strong>
+      <span>Scan time:</span><strong>~9:35am AEDT (Melbourne), ~25 minutes before the 10:00am open</strong>
+      <span>Announcements reviewed:</span><strong>~198 lodgements, 7:30am–9:32am, plus prior sweeps (0816, 1904 1&nbsp;Dec)</strong>
+      <span>Material found:</span><strong>9 ranked catalysts; dozens of routine notices screened out</strong>
+      <span>High priority:</span><strong>ZIP, SRG, CBE, CMM</strong>
+    </div>
+    <p class="disclaimer">This is a research/screening tool, not financial advice. It presents evidenced research so the reader can form their own view — it does not tell anyone to buy, sell, enter, or exit any position.</p>
+    <p class="methodology"><strong>Methodology note:</strong> ASX gates its own announcement PDFs behind an access-terms wall that this environment's tools cannot pass, so for several items only the headline, ticker and timestamp could be independently confirmed from the live ASX feed — detailed figures inside primary documents are flagged "Not verified" rather than invented.</p>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst-card dir-amber">
+    <div class="catalyst-head">1. ZIP — Zip Co</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> ~8:36am</span>
+      <span><strong>Type:</strong> Strategic review / Corporate restructuring</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟡</span>
+      <span class="score">Score 75/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"Proposed demerger and 2Q27 trading update"</dd>
+      <dt>Why it matters</dt><dd>Zip has proposed splitting into two standalone listed entities — Zip Australia remaining on the ASX, and Zip US seeking its own Nasdaq listing (with CHESS depositary instruments on the ASX) — via a scheme of arrangement. The most structurally significant announcement from an ASX top-200 name so far today.</dd>
+      <dt>What changed</dt><dd>From a single dual-market BNPL group to a proposed clean separation of the higher-growth US business from the Australian business. The company simultaneously confirmed FY27 guidance and reported a record Black Friday–Cyber Monday period, with November US transaction value topping US$1 billion.</dd>
+      <dt>Financial impact</dt><dd>No exchange ratio, valuation split, or transaction costs disclosed in reporting reviewed. FY26 delivered record cash EBTDA of A$268.9m (+57.9%) on TTV of A$16.7bn (+27.2%), with US TTV growth of 42.5% — the growth engine the demerger aims to unlock on a US-comparable rating.</dd>
+      <dt>Expectation/surprise</dt><dd>Genuinely new information, though a US/ASX split had been publicly speculated before — today is the first confirmed board-level proposal.</dd>
+      <dt>Market/sector context</dt><dd>Lands the same week normal trading resumes after Zip's shareholder-approved 5-for-1 share consolidation. Zip shares have fallen from a 2026 peak of ~$17.50 to a recent $9.17 (pre-consolidation-adjusted).</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified — no live intraday price data accessible in this scan.</dd>
+      <dt>Key risks</dt>
+      <dd><ul class="risks">
+        <li>No financial terms disclosed; completion guided to end-2027 with shareholder-vote, court and regulatory conditions, plus Nasdaq-listing execution risk.</li>
+        <li>US net bad debts running at 1.97% of TTV (near the top of the 1.5–2% target band); a ~US$7.2m October fraud incident was separately disclosed.</li>
+      </ul></dd>
+      <dt>What to watch</dt><dd>Scheme booklet / timetable and valuation terms; independent expert's report; US bad-debt trend next quarterly.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.investing.com/news/stock-market-news/zip-co-eyes-split-of-australia-us-businesses-us-unit-to-seek-nasdaq-listing-5059871">Reuters via Investing.com</a> · <a href="https://michaelwest.com.au/aussie-buy-now-pay-later-leader-to-spin-off-us-business">Michael West</a> · <a href="https://www.fool.com.au/2026/12/01/when-will-zip-shares-start-trading-normally-again/">Motley Fool AU</a></div>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="catalyst-head">2. SRG — SRG Global</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 8:18am</span>
+      <span><strong>Type:</strong> Contract</span>
+      <span><strong>Price-sensitive:</strong> Not flagged, but clearly material</span>
+      <span><strong>Direction:</strong> 🟢</span>
+      <span class="score">Score 63/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"$1.25b of Contracts Secured in Diverse Sectors"</dd>
+      <dt>Why it matters</dt><dd>A$1.25bn of newly secured contracts across water, defence, energy, industrial, resources, ports/marine, digital infrastructure, transport, health and education, with clients including Rio Tinto, Lendlease, Multiplex, Chevron Australia, Fonterra, Sydney Water and others, with tails to 2031.</dd>
+      <dt>What changed</dt><dd>SRG's third large contract-win disclosure in roughly six months (A$850m Jun-25, A$1.85bn Jun-26 with an FY26 guidance upgrade, now A$1.25bn today), extending its "annuity earnings profile" framing.</dd>
+      <dt>Financial impact</dt><dd>No individual contract values or revenue-recognition split disclosed; no guidance upgrade accompanied today's release, unlike June 2026.</dd>
+      <dt>Expectation/surprise</dt><dd>Moderate — the market has been trained to expect periodic large contract batches, so this reads as continuation rather than step-change.</dd>
+      <dt>Market/sector context</dt><dd>Continues the infrastructure-services/maintenance thematic that has supported SRG's 2026 re-rating.</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Contract "wins" may be panel variations rather than new standalone projects; margin delivery on a growing book is the ongoing risk.</li></ul></dd>
+      <dt>What to watch</dt><dd>Half-year guidance commentary; cash conversion on the expanding backlog.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://stockwirex.com/asx-stock-news/industrials/srg-global-secures-1-25b-contracts-december-2026/">StockWireX</a> · <a href="https://www.tipranks.com/news/company-announcements/srg-global-secures-1-25-billion-in-contracts-across-diverse-sectors">TipRanks</a></div>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="catalyst-head">3. CBE — Cobre Limited</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 9:08am</span>
+      <span><strong>Type:</strong> Exploration (new discovery)</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟡</span>
+      <span class="score">Score 60/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"MAJOR NEW COPPER DISCOVERY AT COBRE ATACAMA"</dd>
+      <dt>Why it matters</dt><dd>Cobre has been building its Sierra Atacama (Chile) district position through 2026 (adjacent concessions option, staged expansion study, controlling-ownership raise). Today's capitalised "major new discovery" headline is the strongest language this project has generated to date.</dd>
+      <dt>What changed</dt><dd>From incremental district consolidation to a claimed new discovery. Grades, widths and tonnage/grade implications could not be verified — the primary PDF is gated and no secondary reporting had picked up today's release at scan time.</dd>
+      <dt>Financial impact</dt><dd>Not quantifiable without the primary document; surface/early-stage results do not by themselves establish a resource.</dd>
+      <dt>Expectation/surprise</dt><dd>Cannot be assessed without the primary document — "major new discovery" is the company's own characterisation.</dd>
+      <dt>Market/sector context</dt><dd>Copper remains a well-supported macro theme into 2027; Chile's Atacama has drawn multiple exploration plays this year.</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Micro-cap explorers in recent reports (e.g. GG1, 1 Dec) have shown a recurring pattern of same-day dilutive raises riding on strong drill news. Cobre's own 2026 history includes repeated raises tied to Sierra Atacama ownership increases.</li></ul></dd>
+      <dt>What to watch</dt><dd>Primary PDF confirmation of intercepts; any same-day capital raising notice; independent broker coverage.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.miningweekly.com/article/cobre-defines-staged-modular-expansion-plan-for-sierra-atacama-copper-mine-2026-10-13">Mining Weekly</a></div>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="catalyst-head">4. CMM — Capricorn Metals</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 8:18–8:19am</span>
+      <span><strong>Type:</strong> Resource upgrade / Exploration</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟢</span>
+      <span class="score">Score 57/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"Mt Gibson Underground Resource Grows to 2.3Moz" and "High-grade results confirm Lexington underground potential"</dd>
+      <dt>Why it matters</dt><dd>Mt Gibson already carries a large total resource (188.9Mt at 0.9g/t for 5.67Moz per the July 2026 PFS update) with an underground component growing steadily through 2025–26. Today's figure is a further step at an already-producing ASX200 gold miner.</dd>
+      <dt>What changed</dt><dd>Exact tonnes/grade behind today's figure, and whether this restates or adds to the prior underground resource category, could not be verified. Lexington's companion release reinforces underground potential where prior intercepts included 13.1m at 13.93g/t Au.</dd>
+      <dt>Financial impact</dt><dd>Not quantified in dollar terms; supports mine-life extension potential rather than being a standalone earnings event today.</dd>
+      <dt>Expectation/surprise</dt><dd>Low-to-moderate — continuation of a well-flagged, actively drilled growth story rather than a maiden discovery.</dd>
+      <dt>Market/sector context</dt><dd>Gold-sector sentiment broadly constructive through 2026; Capricorn is one of the sector's larger-cap growth names.</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Underground resource growth does not automatically convert to reserve/mine-plan inclusion; conversion economics not disclosed in this scan.</li></ul></dd>
+      <dt>What to watch</dt><dd>Inclusion in the next formal Resource/Reserve statement; maiden Lexington underground estimate; next quarterly mine-plan commentary.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.miningweekly.com/article/pfs-update-for-capricorn-metalsgold-project-indicates-production-ramp-up-to-260000-ozy-2026-07-27">Mining Weekly</a></div>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <div class="catalyst-head">5. BET / TAH — BetMakers Technology Group / Tabcorp Holdings</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 9:13–9:14am</span>
+      <span><strong>Type:</strong> Regulatory (M&amp;A delay)</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🔴</span>
+      <span class="score">Score 55/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"Tabcorp's BetMakers acquisition requires Phase 2 ACCC review"</dd>
+      <dt>Why it matters</dt><dd>The proposed acquisition has moved from the ACCC's first-phase informal assessment into a Phase 2 review — a materially longer and more uncertain approval path than a clean Phase 1 clearance.</dd>
+      <dt>What changed</dt><dd>From "under review" (notification received 15 Oct 2026, reportedly still Phase 1 as of mid-November) to a confirmed Phase 2 referral — a negative surprise given BetMakers' platform relationships with ~60 bookmaking operators that competitors could raise foreclosure/data-access concerns about.</dd>
+      <dt>Financial impact</dt><dd>Deal economics unchanged, but completion-timing risk has risen materially; Phase 2 reviews typically run several additional months with a non-trivial risk of conditions or non-clearance.</dd>
+      <dt>Expectation/surprise</dt><dd>A genuine negative surprise on process/timing, even though the deal's commercial logic is unaffected today.</dd>
+      <dt>Market/sector context</dt><dd>Tabcorp's CEO has already been publicly managing bookmaker-customer data-access concerns — today's referral suggests the ACCC shares at least part of that concern profile.</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Could be cleared with conditions, cleared unconditionally after a longer wait, or — lowest probability — opposed outright.</li></ul></dd>
+      <dt>What to watch</dt><dd>ACCC's published Phase 2 timetable; management commentary on expected resolution timing; rival operator submissions.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.mlex.com/mlex/articles/2538750">MLex</a> · <a href="https://www.gambling.com/news/tabcorp-chief-says-it-won-t-access-rival-bookmakers-data-in-betmakers-deal">Gambling.com</a></div>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="catalyst-head">6. STK — Strickland Metals</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 8:39am</span>
+      <span><strong>Type:</strong> Resource/Development milestone</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟢</span>
+      <span class="score">Score 51/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"Scoping Study Completed on Stage 1 Rogozna Development"</dd>
+      <dt>Why it matters</dt><dd>Rogozna (Serbia) hosts a substantial inferred resource at Gradina (previously ~1.8Moz inferred gold); a completed Stage 1 scoping study is the first formal economic study de-risking a path toward a PFS (guided 1H 2027).</dd>
+      <dt>What changed</dt><dd>From "underway/targeted" (with some prior timeline slippage from an original year-end-2025 target) to "completed." Specific economic outputs (capex, opex, NPV/IRR) could not be verified.</dd>
+      <dt>Financial impact</dt><dd>Not quantified without the primary document; would be the first concrete economic validation of Rogozna's development case.</dd>
+      <dt>Expectation/surprise</dt><dd>Low-to-moderate — broadly anticipated, though previously delayed from original guidance.</dd>
+      <dt>Market/sector context</dt><dd>Gold-sector development stories well-supported; Strickland reported well-funded (~A$81m cash/liquids at 31 Mar 2026).</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Scoping studies are preliminary (±35-40% accuracy typical), not bankable; Serbian permitting/sovereign-risk factors not reassessed here.</li></ul></dd>
+      <dt>What to watch</dt><dd>Study economics once available; progression toward the guided 1H 2027 PFS.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://discoveryalert.com.au/strickland-metals-exploration-drilling-expansion-2026/">Discovery Alert</a></div>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="catalyst-head">7. TRE — Toubani Resources</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 9:20am</span>
+      <span><strong>Type:</strong> Resource upgrade</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟢</span>
+      <span class="score">Score 49/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"Kobada MRE Grows by Over 50% to 3.4Moz"</dd>
+      <dt>Why it matters</dt><dd>Kobada (Mali) has been on a multi-year resource growth trajectory (2.2Moz in 2024, later ~2.4Moz). A reported 50%+ increase to 3.4Moz would be a step-change versus the prior base, consistent with prior management commentary that drilling was intersecting mineralisation outside the current MRE.</dd>
+      <dt>What changed</dt><dd>Tonnage/grade breakdown, Indicated-vs-Inferred split, and whether satellite deposits are now included could not be verified from the primary document.</dd>
+      <dt>Financial impact</dt><dd>Directionally positive for development economics ahead of a targeted early-2027 production start; not independently quantified.</dd>
+      <dt>Expectation/surprise</dt><dd>A genuine positive surprise on magnitude if confirmed — larger than this project's typical incremental upgrades.</dd>
+      <dt>Market/sector context</dt><dd>West African gold development remains active, though Mali sovereign/permitting risk is a standing consideration.</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified; micro-cap with likely thin, episodic liquidity.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Resource growth ahead of an imminent development decision raises execution/financing risk rather than reducing it.</li></ul></dd>
+      <dt>What to watch</dt><dd>Full MRE breakdown; subsequent reserve statement; financing plan for development.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.miningweekly.com/article/kobada-gold-project-mali-update-2026-07-17">Mining Weekly</a></div>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="catalyst-head">8. GRE — (ASX: GRE)</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 8:23am</span>
+      <span><strong>Type:</strong> Resource definition</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟡</span>
+      <span class="score">Score 45/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"2Moz 4PGE Resource Defined at Munni Munni"</dd>
+      <dt>Why it matters</dt><dd>Munni Munni is a long-known PGE prospect in WA's Pilbara; a newly defined 2Moz 4PGE resource would be a meaningful scale milestone in a niche commodity with relatively few ASX pure plays.</dd>
+      <dt>What changed</dt><dd>Headline/timestamp confirmed via the live feed; tonnes, grade, and resource classification split could not be verified, nor could full corporate background be confirmed in the time available.</dd>
+      <dt>Financial impact</dt><dd>Not quantified without the primary document.</dd>
+      <dt>Expectation/surprise</dt><dd>Cannot be assessed without further verification.</dd>
+      <dt>Market/sector context</dt><dd>PGE pricing/demand is a more niche, volatile backdrop than base/precious metals — not independently re-verified today.</dd>
+      <dt>Technical/price-reaction context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Low independent verification this scan; treat all figures as provisional.</li></ul></dd>
+      <dt>What to watch</dt><dd>Primary PDF confirmation of classification/grade; broker commentary once available.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></div>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="catalyst-head">9. SAU — (ASX: SAU) — low-confidence, heavily caveated</div>
+    <div class="tagline">
+      <span><strong>Time:</strong> 9:16am</span>
+      <span><strong>Type:</strong> Debt / Litigation</span>
+      <span><strong>Price-sensitive:</strong> Y</span>
+      <span><strong>Direction:</strong> 🟡</span>
+      <span class="score">Score 42/100</span>
+    </div>
+    <dl class="fields">
+      <dt>Announcement</dt><dd>"Repays US$100m Debt – ANM and Court Uphold Mining Rights"</dd>
+      <dt>Why it matters</dt><dd>On its face, a US$100m debt repayment plus a court ruling upholding mining rights against a party referred to as "ANM" would materially de-risk the company simultaneously.</dd>
+      <dt>What changed</dt><dd><strong>This item carries the highest identification uncertainty in today's report.</strong> This scan could not reliably confirm which company trades under code SAU, what "ANM" refers to, the jurisdiction, or the dispute's nature — attempts returned conflicting/unrelated results, including an unrelated company (Southern Gold) whose profile does not obviously match a US$100m figure.</dd>
+      <dt>Financial / expectation / market / technical</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Readers should check the primary ASX announcement directly rather than rely on any characterisation here — identity, materiality and sector are unconfirmed.</li></ul></dd>
+      <dt>What to watch</dt><dd>Primary-source confirmation of company identity and content.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></div>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <caption>Carried-forward halts could not be directly re-verified; status inferred from today's feed where a plausible follow-on announcement appeared.</caption>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>A8G</td><td>Australasian Metals (per recent halt notice)</td><td>Carried from Mon</td><td>Pending announcement</td><td><strong>Likely resolved</strong> — lodged option exercise + cap raising at 9:25am today</td><td>Option exercise + raising suggests halt-triggering news released</td></tr>
+      <tr class="row-green"><td>SUH</td><td>—</td><td>Carried from Mon</td><td>Pending announcement</td><td><strong>Likely resolved</strong> — placement notice at 9:26am</td><td>Capital raising appears to be the halt catalyst</td></tr>
+      <tr class="row-green"><td>AQD</td><td>—</td><td>Carried from Mon</td><td>Pending announcement</td><td><strong>Likely resolved</strong> — "Completes A$5.5M Placement" at 8:49am</td><td>Consistent with halt resolution</td></tr>
+      <tr class="row-amber"><td>CBE</td><td>Cobre Limited</td><td>Carried from Mon (per recent history)</td><td>Not confirmed this scan</td><td><strong>Unclear</strong> — major discovery announcement lodged at 9:08am; halt-link unconfirmed</td><td>See Section 1, item 3</td></tr>
+      <tr><td>LEG</td><td>—</td><td>Carried from Mon</td><td>Not confirmed</td><td><strong>Unresolved / no update found</strong></td><td>Carry forward</td></tr>
+      <tr><td>TAR</td><td>—</td><td>Carried from Mon</td><td>Not confirmed</td><td><strong>Unresolved / no update found</strong></td><td>Carry forward</td></tr>
+      <tr><td>HPC</td><td>—</td><td>Carried from Mon</td><td>Not confirmed</td><td><strong>Unresolved / no update found</strong></td><td>Carry forward</td></tr>
+      <tr><td>DAL</td><td>—</td><td>Carried from Mon</td><td>Not confirmed</td><td><strong>Unresolved / no update found</strong></td><td>Carry forward</td></tr>
+      <tr><td>CLA / CLAO</td><td>—</td><td>Carried from Mon</td><td>Not confirmed</td><td><strong>Unresolved / no update found</strong></td><td>Carry forward</td></tr>
+      <tr><td>FDR</td><td>—</td><td>Carried from Mon</td><td>Not confirmed</td><td><strong>Unresolved / no update found</strong></td><td>Carry forward</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>ZIP</td><td>2Q27 trading update (details not itemised from today's release)</td><td>FY27 guidance <strong>reaffirmed</strong>; record Black Friday–Cyber Monday; Nov US TTV &gt;US$1bn</td><td>Low on guidance (unchanged); demerger proposal dominates — see Section 1</td><td>High — see Section 1</td></tr>
+      <tr><td>VEA</td><td>"Geelong Refinery – Insurance Claim Progress and October GRM"</td><td>Not verified</td><td>Not verified</td><td>Potential earnings relevance for refining segment; content not independently confirmed</td></tr>
+      <tr><td>CRN</td><td>"Market update"</td><td>Not verified</td><td>Not verified</td><td>Generic headline; content not reviewed</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.88rem;color:var(--muted)">No Appendix 4E/4D full-year or half-year results releases were identified in today's 7:30–9:32am window.</p>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>AQD</td><td>A$5.5m (placement, <strong>completed</strong>)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Completed (not pending) — lower uncertainty</td></tr>
+      <tr><td>A8G</td><td>Not verified (tied to Atex/Alliance option exercise)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Funding option exercise over Atex and Alliance assets</td><td>Raise paired with option exercise increases near-term share-count growth</td></tr>
+      <tr><td>SUH</td><td>Not verified (placement)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Unverified — flag only</td></tr>
+      <tr><td>NSC</td><td>Share purchase plan (SPP) offer</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>SPPs typically smaller/retail-directed and less dilutive per-raise, terms unconfirmed</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>CMM</td><td>Gold</td><td>Mt Gibson underground resource to 2.3Moz; Lexington high-grade results</td><td>High (large-cap producer)</td><td>See Section 1, item 4</td></tr>
+      <tr class="row-green"><td>TRE</td><td>Gold</td><td>Kobada MRE +50%+ to 3.4Moz</td><td>Moderate (pre-production micro-cap)</td><td>See Section 1, item 7</td></tr>
+      <tr class="row-amber"><td>CBE</td><td>Copper</td><td>"Major new copper discovery" at Cobre Atacama, Chile</td><td>Moderate-high (headline framing); unverified detail</td><td>See Section 1, item 3</td></tr>
+      <tr class="row-amber"><td>GRE</td><td>PGE (Pt/Pd/Rh/Au)</td><td>2Moz 4PGE resource at Munni Munni</td><td>Moderate; unverified detail</td><td>See Section 1, item 8</td></tr>
+      <tr><td>AZ9</td><td>Copper-gold</td><td>"Red Hill assays confirm high-grade copper-gold at North Zone"</td><td>Not verified</td><td>Headline/time confirmed only</td></tr>
+      <tr><td>GTE</td><td>Gold-copper</td><td>"New priority gold-copper target defined at Deere"</td><td>Not verified; target definition, not resource</td><td>Early-stage target generation</td></tr>
+      <tr><td>BTR</td><td>Gold</td><td>"High-grade results continue from Sandstone open pit drilling"</td><td>Not verified</td><td>Continuation of active drill campaign</td></tr>
+      <tr><td>A1M</td><td>Copper-gold</td><td>"Further high-grade copper-gold at Brumby"</td><td>Not verified</td><td>Continuation of active drill campaign</td></tr>
+      <tr><td>PHO</td><td>Not specified</td><td>"Drilling delivers big step-out to known mineralisation"</td><td>Not verified</td><td>Extends known footprint, not a new discovery</td></tr>
+      <tr><td>SGQ</td><td>Not specified</td><td>"Assays confirm high-grade mineralisation at East Araxa"</td><td>Not verified</td><td>—</td></tr>
+      <tr><td>AZY</td><td>Gold</td><td>Further high-grade intercepts at Minyari (carried from 0816 sweep)</td><td>Incremental</td><td>Continuation of long-running Antipa drill-out on ~2.4Moz resource</td></tr>
+      <tr><td>IVR</td><td>Not specified</td><td>"Paris infill resource drilling initial results"</td><td>Not verified</td><td>Infill drilling, not discovery-stage</td></tr>
+      <tr><td>BCA</td><td>Manganese/Iron</td><td>"Wandanya Mn and Fe scoping study"</td><td>Not verified</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <div class="summary-box">
+    <ul>
+      <li><strong>US equity futures</strong> (~8–9pm UTC 1 Dec / ~7–8am AEDT 2 Dec): S&amp;P 500 futures +0.95%, Nasdaq 100 futures +1.8%, Dow futures +0.29% — tech/AI-levered names leading (NVDA +2.86%, INTC +5.75%). <strong>Read-through for ASX tech/growth: SUPPORTED</strong> (imperfect beta, not independently modelled).</li>
+      <li><strong>Oil:</strong> WTI +4.77% to ~US$86.33/bbl, Brent +4.69% to ~US$94.68/bbl in the same window. Cause <strong>not verified</strong> for this specific session. <strong>Read-through for ASX energy/refiners: SUPPORTED</strong> if the move holds into the local session.</li>
+      <li><strong>Gold, copper, iron ore, AUD/USD, rates:</strong> <strong>Not verified</strong> — no live same-day pricing retrievable in this scan. Given today's heavy gold/copper company-news flow, a live commodity-price check before the open would sharpen interpretation.</li>
+      <li><strong>Rates/Fed:</strong> One secondary snapshot noted Treasury yields surged alongside crude oil overnight, no magnitude given — <strong>not verified</strong>.</li>
+    </ul>
+  </div>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group watch-high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>ZIP</strong> — large-cap structural demerger proposal; highly liquid; genuinely market-moving.</li>
+      <li><strong>SRG</strong> — large contract disclosure continuing an established re-rating pattern.</li>
+      <li><strong>CBE</strong> — "major new discovery" headline on an active copper-district story; check for same-day dilution.</li>
+      <li><strong>CMM</strong> — large-cap gold producer resource growth; genuine fundamental support.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group watch-mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>BET/TAH</strong> — ACCC Phase 2 referral; deal-timing risk event for both.</li>
+      <li><strong>STK</strong> — Rogozna scoping study completion; development de-risking milestone.</li>
+      <li><strong>TRE</strong> — large resource upgrade but micro-cap/thin liquidity.</li>
+      <li><strong>GRE</strong> — PGE resource milestone; low independent verification.</li>
+      <li><strong>CAY</strong> — ongoing Takeovers Panel dispute over A2MP bid.</li>
+      <li>Carried-forward halts (LEG, TAR, HPC, DAL, CLA/CLAO, FDR) — unresolved, watch for reinstatement.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group watch-low">
+    <h3>⚠️ Avoid-Low Priority / Low Confidence</h3>
+    <ul>
+      <li><strong>SAU</strong> — identity/content could not be reliably verified; do not act on this report's characterisation without checking the primary source.</li>
+      <li>Routine buy-back updates, NTA/fund distributions, director's-interest forms — screened out as immaterial.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="catalyst-card">
+    <div class="catalyst-head">ZIP — Zip Co</div>
+    <dl class="fields">
+      <dt>Why it made the list</dt><dd>Largest-cap, most structurally significant, most liquid catalyst today — a proposed ASX/Nasdaq demerger is a genuine re-rating event type.</dd>
+      <dt>What the market may be reacting to</dt><dd>The prospect of the faster-growing US BNPL business obtaining a standalone Nasdaq listing and a US-comparable growth rating.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>Confirm: a detailed scheme booklet with credible terms and a clean approval path. Invalidate: continued US credit deterioration, listing execution risk, or scheme failing shareholder/court approval.</dd>
+      <dt>Biggest risk</dt><dd>No financial terms yet; ~2027 completion timeline leaves room for the credit cycle to shift.</dd>
+      <dt>What to monitor</dt><dd>Scheme booklet release; US quarterly bad-debt trend; analyst re-rating commentary once terms are known.</dd>
+    </dl>
+  </div>
+
+  <div class="catalyst-card">
+    <div class="catalyst-head">SRG — SRG Global</div>
+    <dl class="fields">
+      <dt>Why it made the list</dt><dd>Repeated, large-dollar contract disclosures across a diversified blue-chip client base suggest a durable earnings-annuity model.</dd>
+      <dt>What the market may be reacting to</dt><dd>Visibility and duration of secured work (contracts to 2031) supporting medium-term earnings durability.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>Confirm: continued margin delivery/cash conversion at the next half-year result. Invalidate: low-margin renewals rather than accretive new work, or cost pressure eroding margins.</dd>
+      <dt>Biggest risk</dt><dd>Execution risk scaling a services business across a much larger book; no guidance upgrade accompanied today's release.</dd>
+      <dt>What to monitor</dt><dd>Half-year result commentary; further guidance updates.</dd>
+    </dl>
+  </div>
+
+  <div class="catalyst-card">
+    <div class="catalyst-head">CMM — Capricorn Metals</div>
+    <dl class="fields">
+      <dt>Why it made the list</dt><dd>A large-cap, already-producing gold miner with a continuing, well-documented underground resource growth story — lower idiosyncratic risk than today's micro-cap explorers.</dd>
+      <dt>What the market may be reacting to</dt><dd>Underground resource growth supporting mine-life extension and underground development economics at a cash-generating asset.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>Confirm: inclusion in the next formal resource/reserve statement with a supportive mine-plan update. Invalidate: uneconomic underground development economics, or the figure reflecting reclassification rather than net growth.</dd>
+      <dt>Biggest risk</dt><dd>Primary-document detail unverified in this scan.</dd>
+      <dt>What to monitor</dt><dd>Primary PDF once accessible; next quarterly production/resource update.</dd>
+    </dl>
+  </div>
+
+  <h2>Today's 3 most important catalysts</h2>
+  <div class="summary-box">
+    <ol>
+      <li><strong>ZIP</strong> — Proposed ASX/Nasdaq demerger + reaffirmed FY27 guidance — Score 75 — largest-cap, most structurally significant, most liquid catalyst in today's scan.</li>
+      <li><strong>SRG</strong> — A$1.25bn of contracts secured across diverse sectors — Score 63 — continuation of a well-established, large-dollar recurring contract-win pattern with long-dated client commitments.</li>
+      <li><strong>CBE</strong> — "Major new copper discovery" at Cobre Atacama — Score 60 — strongest headline language of the resource-sector cluster, tempered by unverified detail and a sector pattern of attached dilution.</li>
+    </ol>
+  </div>
+
+  <h2>Key market-wide risks today</h2>
+  <div class="summary-box">
+    <ul>
+      <li>A dense cluster of same-morning gold/copper exploration and resource-upgrade announcements (CMM, TRE, CBE, GRE, AZ9, A1M, BTR, PHO, SGQ and others) could not be verified beyond headline/timestamp — primary documents were gated by ASX's access-terms wall; treat all specific figures in Sections 1 and 5 as provisional.</li>
+      <li>Overnight US equity futures were constructive and WTI oil moved sharply higher (+4.77%), but same-day gold/copper/iron ore/AUD pricing — directly relevant to today's resource-heavy flow — could not be independently verified before this report's cutoff.</li>
+      <li>Several trading halts carried forward from Monday (LEG, TAR, HPC, DAL, CLA/CLAO, FDR) remain unresolved with no update found in today's feed; their reinstatement announcements are binary events for those names.</li>
+      <li>The SAU item (Section 1, item 9) carries unusually low identification confidence — a reminder that not every price-sensitive headline in a fast pre-open scan can be reliably characterised without primary-source access.</li>
+      <li>The BET/TAH ACCC Phase 2 referral is a reminder that regulatory process risk can re-price announced M&amp;A deals well after the initial announcement, independent of any change in underlying deal economics.</li>
+    </ul>
+  </div>
+
+  <footer>
+    Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a><br>
+    This is a research/screening tool, not financial advice.
+  </footer>
+
+</div>
+</body>
+</html>
