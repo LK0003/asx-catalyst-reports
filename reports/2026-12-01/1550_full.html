@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASX Afternoon Catalyst Report — 1 Dec 2026</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d2230;
+    --muted: #5b6472;
+    --border: #d9dee4;
+    --row-alt: #f5f7fa;
+    --accent: #2c5282;
+    --green-bg: #eafaf0;
+    --green-border: #2f9e5c;
+    --red-bg: #fdecec;
+    --red-border: #c53030;
+    --amber-bg: #fef6e7;
+    --amber-border: #d69e2e;
+    --hot-bg: #fdecec;
+    --hot-border: #c53030;
+    --watch-bg: #fef6e7;
+    --watch-border: #d69e2e;
+    --avoid-bg: #f0f1f3;
+    --avoid-border: #8a93a0;
+    --card-bg: #fafbfc;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+    margin: 0 0 0.3rem;
+    letter-spacing: -0.01em;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+    margin: 2.4rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+
+  h3 {
+    font-size: 1.1rem;
+    margin: 1.8rem 0 0.6rem;
+  }
+
+  p { margin: 0.6rem 0; }
+
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-top: 0.8rem;
+  }
+  .meta strong { color: var(--text); }
+
+  .disclaimer {
+    margin-top: 1rem;
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-left: 3px solid var(--border);
+    padding-left: 0.8rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8rem 0 1.4rem;
+    font-size: 0.93rem;
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 0.4rem; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.7rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--row-alt); }
+
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.3rem 0; }
+
+  .card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    margin: 1rem 0 1.6rem;
+    background: var(--card-bg);
+  }
+  .card.dir-green { border-left: 5px solid var(--green-border); background: var(--green-bg); }
+  .card.dir-red { border-left: 5px solid var(--red-border); background: var(--red-bg); }
+  .card.dir-amber { border-left: 5px solid var(--amber-border); background: var(--amber-bg); }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .card-head .ticker {
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+  .card-head .company {
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .score {
+    margin-left: auto;
+    font-weight: 700;
+    font-size: 0.95rem;
+    background: var(--accent);
+    color: #fff;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.7rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .tags span {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.1rem 0.5rem;
+    background: rgba(255,255,255,0.6);
+  }
+
+  .card dl { margin: 0; }
+  .card dt {
+    font-weight: 600;
+    margin-top: 0.7rem;
+    font-size: 0.92rem;
+  }
+  .card dd {
+    margin: 0.15rem 0 0;
+  }
+  .card .sources { font-size: 0.85rem; margin-top: 0.8rem; color: var(--muted); }
+  .card .sources a { color: var(--accent); }
+
+  .carryover-box {
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    background: var(--row-alt);
+    font-size: 0.93rem;
+    margin: 1.2rem 0;
+  }
+
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin: 0.8rem 0;
+  }
+  .watchlist-group.hot { background: var(--hot-bg); border: 1px solid var(--hot-border); }
+  .watchlist-group.watch { background: var(--watch-bg); border: 1px solid var(--watch-border); }
+  .watchlist-group.avoid { background: var(--avoid-bg); border: 1px solid var(--avoid-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 0.4rem 0 0; }
+
+  .research-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+    background: var(--card-bg);
+  }
+
+  .closing-box {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.3rem;
+    margin: 1.4rem 0;
+    background: var(--row-alt);
+  }
+  .closing-box h2 { border: none; margin-top: 0; padding-bottom: 0; }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  code { background: var(--row-alt); padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>ASX Afternoon Catalyst Report</h1>
+    <p class="meta"><strong>Date:</strong> Tuesday, 1 December 2026<br>
+    <strong>Scan time:</strong> ~3:50pm AEDT (Melbourne), ~10 minutes ahead of the 4:00pm close<br>
+    <strong>Announcements reviewed:</strong> ~465 ASX announcements lodged today to ~3:41pm; this report's primary new-data window is the ~171 lodgements between 9:29am and the 12:48pm sweep, plus the ~80 lodgements between ~12:44pm and ~3:41pm (the genuinely new afternoon window).<br>
+    <strong>Material announcements found:</strong> 6 assessed as price-relevant and worth featuring, of which 2 (CGF, EOS) were missed by earlier reports today and 1 (OCT) is genuinely new this afternoon.<br>
+    <strong>High-priority candidates:</strong> CGF, EOS, GG1. SLX, EDU, BRU, COB carried forward from <code>0935_full.md</code> — no confirmed new development found for any of them this afternoon, so they are not re-reported in full.</p>
+    <p class="meta"><strong>What's carried over vs new:</strong> This report builds on <code>0935_full.md</code> (9:35am), <code>1016_sweep.md</code> (10:16am) and <code>1248_sweep.md</code> (12:48pm). New-to-this-desk items below: CGF (Fidante merger completion, lodged 8:24am but missed earlier), EOS (Kuwait contract amendment, lodged 9:33am, missed until the 12:48pm sweep), AUC and PM1/SVY (also first caught in the 12:48pm sweep), and OCT (genuinely new, lodged 3:19pm — the only price-sensitive-flagged announcement in the entire 12:44pm–3:41pm afternoon window).</p>
+    <p class="disclaimer">This is a research/screening tool, not financial advice. It does not recommend buying, selling, entering, or exiting any position — evidence is presented for the reader's own judgement.</p>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="card dir-green">
+    <div class="card-head">
+      <span class="ticker">1. CGF</span>
+      <span class="company">Challenger Limited</span>
+      <span class="score">Score 52/100</span>
+    </div>
+    <div class="tags">
+      <span>8:24am</span><span>Strategic review / Divestment</span><span>🟢 Direction</span><span>Not flagged PS, clearly material</span>
+    </div>
+    <dl>
+      <dt>Announcement</dt><dd>"Fidante merger completes"</dd>
+      <dt>Why it matters</dt><dd>Challenger previously agreed to merge its Fidante funds-management business with Channel Capital to form "Channel Group," retaining a 45% stake and receiving up to A$172m cash, guided to complete in 1H FY27. Today's announcement confirms completion — simplifying Challenger into a more focused life/annuities business.</dd>
+      <dt>What changed</dt><dd>From "on track for completion" to a firm, dated close-out of the transaction.</dd>
+      <dt>Financial impact</dt><dd>Up to A$172m in cash payments per original deal terms; exact amount received on completion not verified (primary PDF gated — see Section 6).</dd>
+      <dt>Expectation/surprise</dt><dd>Low surprise on direction (completion was guided); the exact timing/terms are the new information.</dd>
+      <dt>Market/sector context</dt><dd>Occurs while Challenger is still fielding Dai-ichi Life/TAL's non-binding A$12.20/share proposal (rejected as inadequate 26 Oct, no confirmed update since). A simpler post-Fidante Challenger could reframe valuation discussions either way — not verified which.</dd>
+      <dt>Technical/price-reaction</dt><dd>Not verified — no live price data accessible.</dd>
+      <dt>Key risks</dt><dd>Primary PDF text could not be retrieved (ASX access-terms gate); cash-received figures and conditions not independently confirmed beyond the headline and prior deal terms.</dd>
+      <dt>What to watch</dt><dd>Confirmation of actual cash received vs the "up to $172m" ceiling; any commentary linking this to the TAL Daiichi approach.</dd>
+    </dl>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.businessnewsaustralia.com/articles/challengers-largest-shareholder-lobs-79b-takeover-bid-as-transformative-fidante-merger-nears-completion.html">Challenger's largest shareholder lobs $7.9b bid</a> · <a href="https://www.adviservoice.com.au/2026/06/channel-capital-and-fidante-combine-forming-channel-group/">Channel Capital and Fidante combine</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <div class="card-head">
+      <span class="ticker">2. EOS</span>
+      <span class="company">Electro Optic Systems</span>
+      <span class="score">Score 60/100</span>
+    </div>
+    <div class="tags">
+      <span>9:33am</span><span>Contract</span><span>🟢 Direction</span><span>Price-sensitive: Y</span>
+    </div>
+    <dl>
+      <dt>Announcement</dt><dd>"Amendment to Bring Kuwait Contract Into Force"</dd>
+      <dt>Why it matters</dt><dd>EOS's £370m (~A$700m) nationwide counter-drone contract with Kuwait (via MARSS Systems) is, per the company's own November quarterly, still subject to conditions precedent and explicitly not yet treated as executable backlog. An amendment bringing it "into force" would convert it from conditional to live — EOS's largest-ever contract.</dd>
+      <dt>What changed</dt><dd>From "conditional, not yet backlog" to an amendment specifically framed around bringing the contract into force.</dd>
+      <dt>Financial impact</dt><dd>If the full ~A$700m is now in force, this is transformative relative to EOS's revenue base (recent Middle East counter-drone orders have been US$16–45m). Exact scope of the amendment not verified — primary PDF not re-readable in this scan (gated), though the 12:48pm sweep recorded it as read at the time.</dd>
+      <dt>Expectation/surprise</dt><dd>Genuine positive surprise if conditions are now satisfied, given the company's own recent caution.</dd>
+      <dt>Market/sector context</dt><dd>Global counter-drone/C-UAS spending is a well-documented 2026 growth theme, with repeated Gulf-state order flow for EOS this year.</dd>
+      <dt>Technical/price-reaction</dt><dd>Not verified — no live price data accessible.</dd>
+      <dt>Key risks</dt><dd>"Amendment" could mean a partial variation rather than full effectiveness; residual termination risk (e.g. export licensing) if conditions remain unmet.</dd>
+      <dt>What to watch</dt><dd>Primary PDF confirmation of exactly what changed; backlog/revenue guidance in the next quarterly.</dd>
+    </dl>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://grafa.com/en/news/australia/electro-optic-systems-reveals-kuwait-in-700m-deal">Electro Optic Systems reveals Kuwait in $700m deal</a> · <a href="https://www.edrmagazine.eu/?p=54901">MARSS signs £370m contract for Kuwait</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <div class="card-head">
+      <span class="ticker">3. GG1</span>
+      <span class="company">Green &amp; Gold Minerals</span>
+      <span class="score">Score 46/100</span>
+    </div>
+    <div class="tags">
+      <span>9:09am</span><span>Exploration/Resource upgrade</span><span>🟡 Direction</span><span>Price-sensitive: Y</span>
+    </div>
+    <dl>
+      <dt>Announcement</dt><dd>"Bonanza Drill Result at Mt Wandoo"</dd>
+      <dt>Why it matters</dt><dd>Mt Wandoo already hosts a small Inferred JORC resource (~32,400oz Au, ~387,000oz Ag) within the Chillagoe Gold Project. Today's infill result — 6m@28.6g/t Au and 3m@56.1g/t Au from 36m (WBR100), with 1m assays to 75.2g/t Au — is the company's own "best ever result at Mt Wandoo."</dd>
+      <dt>What changed</dt><dd>A materially higher-grade intercept than prior Mt Wandoo results, on the company's own best hole to date.</dd>
+      <dt>Financial impact</dt><dd>Not quantified in dollar terms; market cap ~A$5.1m (per TradingView header data at 12:45pm) — proportionally significant to the register, but the existing resource base remains small.</dd>
+      <dt>Expectation/surprise</dt><dd>Positive on grade continuity, tempered by this being the latest in an ongoing campaign rather than a maiden discovery.</dd>
+      <dt>Market/sector context</dt><dd>Gold sector sentiment broadly constructive through 2026 (not independently re-verified for today).</dd>
+      <dt>Technical/price-reaction</dt><dd>At the 12:48pm sweep's data timestamp, screener and ASX header price-change figures conflicted (+38.9% vs +45.8%, &gt;5pp gap) — neither should be treated as confirmed. Traded value at that point was ~A$258,752.</dd>
+      <dt>Key risks</dt><dd>Within ~2 hours of the result, GG1 lodged a quotation-of-securities application and a cleansing statement — consistent with (not confirmed as) a capital raise riding the news. Read the drill result alongside likely dilution; down-hole/true-width continuity unconfirmed.</dd>
+      <dt>What to watch</dt><dd>Confirmation of the raise's size/price/dilution; any broker commentary on continuity for WBR100.</dd>
+    </dl>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://investingnews.com/high-grade-drill-results-extend-gold-mineralisation-at-mt-wandoo/">High grade drill results extend gold mineralisation at Mt Wandoo</a> · <a href="https://www.marketindex.com.au/asx/gg1/announcements/mt-wandoo-and-herberton-drilling-update-2A1703410">Mt Wandoo and Herberton drilling update</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <div class="card-head">
+      <span class="ticker">4. AUC</span>
+      <span class="company">Ausgold</span>
+      <span class="score">Score 35/100</span>
+    </div>
+    <div class="tags">
+      <span>11:32am</span><span>Takeover/M&amp;A</span><span>🟢 Direction</span><span>Price-sensitive: Y</span>
+    </div>
+    <dl>
+      <dt>Announcement</dt><dd>"Court Approves Scheme" (OceanaGold acquisition of Ausgold)</dd>
+      <dt>Why it matters</dt><dd>The Federal Court has approved the scheme of arrangement under which OceanaGold (TSX/NYSE: OGC) acquires Ausgold — removing the last major conditionality on an already-disclosed, board-recommended deal.</dd>
+      <dt>What changed</dt><dd>From "pending court approval" to "approved"; shares expected to be suspended from close 2 December, implementation ~11 December.</dd>
+      <dt>Financial impact</dt><dd>Deal terms already disclosed; this reduces execution/completion risk rather than changing economics.</dd>
+      <dt>Expectation/surprise</dt><dd>Low — the expected outcome; main new content is the confirmed timetable.</dd>
+      <dt>Market/sector context</dt><dd>Continuation of 2026's active gold-sector M&amp;A theme.</dd>
+      <dt>Key risks</dt><dd>None significant — a completion-mechanics event for an already-agreed, board-recommended deal.</dd>
+      <dt>What to watch</dt><dd>Implementation proceeding on schedule (~11 Dec).</dd>
+    </dl>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <div class="card-head">
+      <span class="ticker">5. PM1 / SVY</span>
+      <span class="company">Palisade Mining / Stavely Minerals</span>
+      <span class="score">Score 28/100</span>
+    </div>
+    <div class="tags">
+      <span>9:32–9:34am</span><span>Partnership / Contract</span><span>🟡 Direction</span><span>Price-sensitive: Y</span>
+    </div>
+    <dl>
+      <dt>Announcement</dt><dd>Binding Heads of Agreement — Stavely to acquire Palisade's Chain Bore and Benalla (Leonora, WA) gold projects for up to A$500k cash</dd>
+      <dt>Why it matters</dt><dd>A binding (not non-binding) agreement under which Stavely re-enters the WA goldfields while Palisade refocuses on North American assets.</dd>
+      <dt>Financial impact</dt><dd>Up to A$500k cash — small for both companies, but a full WA-ground divestment for Palisade and a new entry point for Stavely.</dd>
+      <dt>Expectation/surprise</dt><dd>Genuinely new; not previously flagged in recent reports.</dd>
+      <dt>Key risks</dt><dd>Modest scale; any conditions precedent to completion not independently confirmed beyond the "binding HoA" framing.</dd>
+      <dt>What to watch</dt><dd>Formal completion; Stavely's follow-up exploration plans.</dd>
+    </dl>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+  </div>
+
+  <div class="card dir-red">
+    <div class="card-head">
+      <span class="ticker">6. OCT</span>
+      <span class="company">Octava Minerals</span>
+      <span class="score">Score 18/100</span>
+    </div>
+    <div class="tags">
+      <span>3:19pm</span><span>Capital raising</span><span>🔴 Direction</span><span>Price-sensitive: Y</span>
+    </div>
+    <dl>
+      <dt>Announcement</dt><dd>"Update on SPP and Placement"</dd>
+      <dt>Why it matters</dt><dd>The only price-sensitive-flagged announcement in the entire 12:44pm–3:41pm afternoon window. Per secondary reporting (Kalkine, not verified against the primary PDF, which this scan could not retrieve past ASX's access-terms gate), Octava had a placement of ~A$1.8m at A$0.018/share (~99m shares, 1-for-2 attaching option) plus an SPP of up to A$0.5m capped at A$30,000/shareholder, originally expected to close ~18 December. The same reporting flagged the company's near-term cash position depends on this raise completing.</dd>
+      <dt>What changed</dt><dd>Not verified — could be completion, shortfall, or timetable update.</dd>
+      <dt>Financial impact</dt><dd>Small in absolute terms (≤~A$2.3m) but potentially significant relative to Octava's own balance sheet.</dd>
+      <dt>Key risks</dt><dd>Secondary reporting ties completion to the company's cash runway — read any "update" in that light, not as routine good news.</dd>
+      <dt>What to watch</dt><dd>Primary PDF for completion vs shortfall vs delay.</dd>
+    </dl>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+  </div>
+
+  <div class="carryover-box">
+    <strong>Carried forward, unresolved, not re-reported in full</strong> (see <code>0935_full.md</code> for full write-ups): SLX (potential NRC PLEF licence — still not corroborated by any secondary source checked this afternoon; most recent independent reporting still points to a pending safety evaluation report and an early-2027 licence target), EDU (FY26 NPAT +39% guidance — no further confirmation found, but nothing contradicting it either), BRU (WA EPA Rafael decision — secondary sources now say a decision was "expected by year-end," consistent with something landing today, but the direction remains unconfirmed), COB (US$36m IP/KCR term sheet — still uncorroborated).
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>DAL</td><td>Dalaroo Metals</td><td>~9:25am</td><td>Not verified</td><td>Halted, unresolved</td><td>No reinstatement or follow-up notice found through 3:41pm</td></tr>
+      <tr><td>CLA (CLAO)</td><td>Celsius Resources (security class)</td><td>~9:26am</td><td>Suspension from quotation</td><td>Unresolved</td><td>No follow-up notice found through 3:41pm</td></tr>
+      <tr><td>FDR</td><td>(ticker not independently confirmed)</td><td>~9:14am</td><td>Suspension from quotation</td><td>Unresolved</td><td>No follow-up notice found through 3:41pm</td></tr>
+      <tr><td>LEG, A8G, TAR, SUH, CBE, HPC, AQD</td><td>Carried forward from Monday 30 Nov</td><td>Various</td><td>Unresolved as of this morning</td><td>No reinstatement or further-halt notice found through 3:41pm today</td><td>Approaching durations where ASX rules typically force a decision — live news risk into the close and tomorrow</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>No new halts or suspensions were identified beyond the three already reported this morning; none show a resolving announcement as of ~3:41pm.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <p>No new results or guidance announcements cleared the materiality bar in the afternoon window. EDU's FY26 NPAT +39% guidance (9:29am, already covered in <code>0935_full.md</code>) remains today's only guidance-type catalyst; no follow-up numeric detail (dollar NPAT figure) was found in this scan.</p>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>OCT (Octava Minerals)</td><td>Placement ~A$1.8m (per secondary source, not verified) + SPP up to A$0.5m</td><td>~A$0.018/share (placement, per secondary source)</td><td>Not verified</td><td>~99m new shares + 1-for-2 options (per secondary source)</td><td>Not verified for today's update specifically</td><td>Secondary reporting ties completion to the company's cash runway — treat as a going-concern-adjacent item pending primary confirmation</td></tr>
+      <tr><td>GG1 (Green &amp; Gold Minerals)</td><td>Quotation application + cleansing statement lodged ~2h after today's drill result</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Likely further Mt Wandoo drilling (inferred, not confirmed)</td><td>Appears to ride on today's strong assay news; dilution quantum unconfirmed</td></tr>
+      <tr><td>NTU (carried forward)</td><td>Up to A$30m</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>To fund through to a potential JV</td><td>Dilutive; JV remains non-binding</td></tr>
+      <tr><td>KKO (carried forward)</td><td>A$5.4m placement</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Brakfontein project</td><td>Dilution quantum not confirmed</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>GG1 (Green &amp; Gold Minerals)</td><td>Gold/Silver</td><td>6m@28.6g/t Au &amp; 3m@56.1g/t Au from 36m (WBR100), 1m assays to 75.2g/t Au at Mt Wandoo — company's "best ever result"</td><td>Moderate-high for a microcap, but against an existing sub-50koz resource base</td><td>Same-day quotation/cleansing notice suggests attached dilution; screener price-change data conflicted</td></tr>
+      <tr><td>ROG (Red Sky Energy)</td><td>Oil/Gas</td><td>"Yarrow Stimulation Program Deferred Due to Wet Weather" (2:54pm)</td><td>Low — operational delay, not a result</td><td>Red Sky holds a minority (~20%) stake in the Santos-operated Yarrow program (Cooper Basin); a weather delay to the flagged "late November" start is a minor negative timing slip, not a change in reserves/resources</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>No other new drill-result or resource-upgrade announcements cleared the materiality bar; the morning's exploration cluster (NXM, GG1's earlier release, SX2, TAR, JLL, plus AXL/REE/ENT's rare-earths cluster) remains as characterised in earlier reports today.</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <p>This section remains materially data-constrained, as in every report from this desk today. Repeated web searches this afternoon could not confirm same-session figures for: ASX 200 close/intraday level, US equities overnight, ASX SPI futures, commodities (iron ore, gold, lithium, copper, uranium, oil), AUD/USD, or US 10-year yields. Direct attempts to pull live quotes (Google Finance, Market Index) were blocked (device-unsupported response from Google Finance; HTTP 403 from Market Index) or geo/access-gated (ASX's own announcement-display pages return an access-terms interstitial that this environment's tools cannot click through, so several primary PDFs referenced above — CGF, EOS — could not be independently re-read this afternoon, even though the 12:48pm sweep's tools were apparently able to retrieve them).</p>
+  <p>Sector read-through: <strong>UNVERIFIED across the board</strong> — this is a standing, repeated data gap across today's reports and should not be read as "nothing happened," only as "not independently confirmable with the tools available in this environment this afternoon."</p>
+  <p><strong>Non-ASX-native catalyst check</strong> (per standing instruction): re-searched for (a) a Ninth Circuit ruling on the Dateline Resources (DTR)/Colosseum stay motion, and (b) any other 1 December 2026 US federal court/agency action touching ASX-listed critical-minerals/resource names. No ruling or new action found for either. Background: Ioneer's Rhyolite Ridge lithium-boron project had US District Court approval upheld in March 2026 (unrelated, no new development today); Dateline/Colosseum's stay motion remains before a three-judge Ninth Circuit panel with no decision found as of this scan.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group hot">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>CGF</strong> — Fidante merger completion (missed by the 9:35am report) lands the same day the TAL Daiichi takeover situation remains unresolved; watch for any read-through between the two.</li>
+      <li><strong>EOS</strong> — Possible conversion of its largest-ever contract (Kuwait, ~A$700m) from conditional to in-force; verify primary document urgently.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group watch">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>GG1</strong> — Genuinely strong assay result, but same-day capital-raise signals warrant caution before reading the drill result in isolation.</li>
+      <li><strong>AUC</strong> — Mechanical de-risking step on an already-agreed scheme; low surprise, but confirms a firm timetable.</li>
+      <li><strong>PM1/SVY</strong> — Small but binding WA goldfields asset transaction; watch for Stavely's follow-up plans.</li>
+      <li><strong>SLX</strong> (carried forward) — Potential NRC PLEF licence still unconfirmed against secondary sources; unresolved all day.</li>
+      <li><strong>BRU</strong> (carried forward) — WA EPA Rafael decision; secondary sources now consistent with a year-end decision window, but direction still unconfirmed.</li>
+      <li><strong>CGF — TAL Daiichi approach</strong> (carried forward) — board rejected A$12.20/share on/around 26 October as inadequate; no confirmed update since, now overlapping with today's Fidante completion.</li>
+      <li><strong>Dateline Resources (DTR)</strong> (carried forward) — Ninth Circuit stay ruling on the Colosseum injunction remains outstanding; could land any day as a non-ASX-native, same-day catalyst.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group avoid">
+    <h3>⚠️ Avoid / Low Priority</h3>
+    <ul>
+      <li><strong>OCT</strong> — Capital-raising update where secondary reporting ties completion to the company's cash runway; low priority but worth a primary-document check.</li>
+      <li><strong>Nine trading halts/suspensions</strong> (LEG, A8G, TAR, SUH, CBE, HPC, AQD, DAL, CLA/CLAO, FDR) remain unresolved with no reinstatement notices found through 3:41pm — a standing source of fresh news risk into tomorrow.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="research-item">
+    <h3>1. EOS (Electro Optic Systems)</h3>
+    <dl>
+      <dt>Why it made the list</dt><dd>The clearest potential step-change catalyst today — converting EOS's largest-ever contract from "conditional, not backlog" to "in force" would be transformative relative to its existing order book.</dd>
+      <dt>What the market may be reacting to</dt><dd>Confirmation that outstanding conditions precedent (e.g. export licensing) on the Kuwait deal have been satisfied or amended in EOS's favour.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>The primary ASX PDF's exact description of what the amendment changed — full unconditional effectiveness confirms; a partial variation or extended conditions weakens it.</dd>
+      <dt>Biggest risk</dt><dd>This report could not independently re-read the primary document this afternoon; the characterisation relies on the headline and the 12:48pm sweep's earlier read.</dd>
+      <dt>What to monitor</dt><dd>EOS's own announcement text; any follow-up on backlog/revenue-recognition guidance.</dd>
+    </dl>
+  </div>
+
+  <div class="research-item">
+    <h3>2. CGF (Challenger)</h3>
+    <dl>
+      <dt>Why it made the list</dt><dd>Two live, large-scale corporate threads intersect on the same day — Fidante merger completion and an unresolved A$12.20/share non-binding takeover approach from TAL Daiichi Life.</dd>
+      <dt>What the market may be reacting to</dt><dd>A cleaner, more focused Challenger balance sheet just as takeover discussions remain live — a combination that could cut either way on perceived takeover value.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>Confirmation of actual cash received on completion; any fresh board or TAL Daiichi statement referencing the merger in a takeover context.</dd>
+      <dt>Biggest risk</dt><dd>No primary-document confirmation of completion terms; the takeover situation has been quiet since 26 October, so this could be two unrelated threads coinciding.</dd>
+      <dt>What to monitor</dt><dd>Challenger's ASX feed for any statement linking the two; TAL Daiichi's next move.</dd>
+    </dl>
+  </div>
+
+  <div class="research-item">
+    <h3>3. GG1 (Green &amp; Gold Minerals)</h3>
+    <dl>
+      <dt>Why it made the list</dt><dd>A microcap with a genuinely improving high-grade story at a known deposit, explicitly called its best-ever result there — but immediately followed by signals consistent with a capital raise.</dd>
+      <dt>What the market may be reacting to</dt><dd>Grade continuity/upgrade potential at an already-defined small resource, tempered by same-day dilution risk.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>True-width and down-hole geometry for WBR100; confirmation (or absence) of a placement and its size/discount.</dd>
+      <dt>Biggest risk</dt><dd>Screener price-change data conflicted by nearly 7 percentage points at the 12:48pm check — treat any single-source price move with caution; single-interval assays don't guarantee continuity.</dd>
+      <dt>What to monitor</dt><dd>The cleansing statement/quotation application for raise terms; any broker note on resource-upgrade potential.</dd>
+    </dl>
+  </div>
+
+  <div class="closing-box">
+    <h2>Today's 3 most important catalysts</h2>
+    <ol>
+      <li><strong>EOS</strong> — Amendment to bring Kuwait contract into force — Score 60 — why: potentially converts the company's largest-ever contract (~A$700m) from conditional to live.</li>
+      <li><strong>CGF</strong> — Fidante merger completes — Score 52 — why: a large, previously-guided corporate simplification reaching completion while a takeover approach remains in play.</li>
+      <li><strong>GG1</strong> — Best-ever Mt Wandoo drill result — Score 46 — why: genuinely strong grades at a known deposit, though same-day capital-raise signals warrant reading it alongside likely dilution.</li>
+    </ol>
+  </div>
+
+  <div class="closing-box">
+    <h2>Key market-wide risks today</h2>
+    <ul>
+      <li>Overnight and intraday market/commodity data remains entirely unverified today, across all three reports from this desk — ASX 200 level, US close, futures, commodities, AUD/USD and yields could not be confirmed by any tool available in this environment. Treat all sector/macro framing above as background, not same-day fact.</li>
+      <li>Primary ASX announcement PDFs were not independently re-readable this afternoon (ASX's own announcement-display pages returned an access-terms interstitial) — several items above (CGF, EOS) rely on headlines plus the earlier sweep's primary-document reads or secondary sources, not a fresh independent read.</li>
+      <li>CGF's TAL Daiichi takeover approach remains unresolved — the board rejected A$12.20/share as inadequate on/around 26 October with no confirmed update since, now overlapping with today's separate Fidante merger completion.</li>
+      <li>Dateline Resources (DTR)/Colosseum Ninth Circuit stay decision remains outstanding — a ruling (either direction) could land at any time as a same-day, non-ASX-native catalyst.</li>
+      <li>Ten trading halts/suspensions (LEG, A8G, TAR, SUH, CBE, HPC, AQD, DAL, CLA/CLAO, FDR) remain unresolved with no reinstatement notices found through 3:41pm, approaching durations where ASX rules typically force a decision — a continuing source of fresh news risk into tomorrow's session.</li>
+    </ul>
+  </div>
+
+  <footer>
+    ASX Afternoon Catalyst Report — generated 1 December 2026, ~3:50pm AEDT (Melbourne). Research/screening tool only — not financial advice.
+  </footer>
+
+</div>
+</body>
+</html>
