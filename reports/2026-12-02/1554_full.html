@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 2 Dec 2026, 3:54pm</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1c2430;
+    --muted: #5a6472;
+    --border: #dfe3e8;
+    --accent: #2457b0;
+    --green-bg: #eef9f0;
+    --green-border: #2f9e52;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff8e6;
+    --amber-border: #d99a1f;
+    --table-head: #eef1f5;
+    --table-stripe: #f6f8fa;
+    --code-bg: #f1f3f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181d;
+      --card-bg: #1b2027;
+      --text: #e4e7eb;
+      --muted: #9aa5b1;
+      --border: #30363f;
+      --accent: #6fa0e8;
+      --green-bg: #15291c;
+      --green-border: #3bb86a;
+      --red-bg: #2c1818;
+      --red-border: #e06464;
+      --amber-bg: #2b2412;
+      --amber-border: #e0ad3b;
+      --table-head: #232a33;
+      --table-stripe: #1f252d;
+      --code-bg: #232a33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181d;
+    --card-bg: #1b2027;
+    --text: #e4e7eb;
+    --muted: #9aa5b1;
+    --border: #30363f;
+    --accent: #6fa0e8;
+    --green-bg: #15291c;
+    --green-border: #3bb86a;
+    --red-bg: #2c1818;
+    --red-border: #e06464;
+    --amber-bg: #2b2412;
+    --amber-border: #e0ad3b;
+    --table-head: #232a33;
+    --table-stripe: #1f252d;
+    --code-bg: #232a33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page { max-width: 880px; margin: 0 auto; }
+  header.masthead {
+    padding: 32px 0 20px;
+    border-bottom: 3px solid var(--accent);
+    margin-bottom: 24px;
+  }
+  h1 { font-size: 1.7rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+  .meta {
+    font-size: 0.92rem;
+    color: var(--muted);
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 4px 10px;
+  }
+  .meta dt { font-weight: 600; color: var(--text); }
+  .meta dd { margin: 0; }
+  .disclaimer {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.88rem;
+    margin: 20px 0;
+  }
+  .methodology {
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.86rem;
+    margin: 16px 0 28px;
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+  h3 { font-size: 1.08rem; margin: 28px 0 6px; }
+  h4 { font-size: 0.95rem; margin: 20px 0 4px; color: var(--muted); }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 24px;
+  }
+  .card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 14%); }
+  .card-title { font-size: 1.1rem; font-weight: 700; margin: 0 0 6px; }
+  .card-sub {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1px 8px;
+    color: var(--accent);
+  }
+  .card h5 { margin: 12px 0 2px; font-size: 0.88rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+  .card p { margin: 2px 0 8px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 24px;
+    font-size: 0.88rem;
+    border: 1px solid var(--border);
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 6px; color: var(--muted); }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--table-head); font-weight: 700; }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .src { font-size: 0.85rem; color: var(--muted); }
+  .src a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--green-bg); border-color: var(--green-border); }
+  .watchlist-group.watch { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watchlist-group.avoid { background: var(--red-bg); border-color: var(--red-border); }
+  .watchlist-group h4 { margin-top: 0; color: var(--text); font-size: 1rem; }
+  .final-box {
+    background: var(--card-bg);
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 28px 0;
+  }
+  .final-box h3 { margin-top: 0; color: var(--accent); }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="masthead">
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <dl class="meta">
+    <dt>Date</dt><dd>Wednesday, 2 December 2026</dd>
+    <dt>Scan time</dt><dd>~3:54pm AEDT (Melbourne), ~6 minutes ahead of the 4:00pm close</dd>
+    <dt>Announcements reviewed</dt><dd>~390 ASX lodgements from market open (~7:30am) through 3:46pm; incremental focus on ~81 lodgements (4 price-sensitive) since the 12:49pm sweep, plus a same-day live markets blog for confirmed intraday price action</dd>
+    <dt>Material found</dt><dd>1 major large-cap item missed by the 9:35am report (STO/MidOcean) with a dramatic confirmed reaction; 2 confirmed price reactions on known catalysts (ZIP, CBE); 1 new negative insider-selling signal (MI6)</dd>
+    <dt>High priority</dt><dd>STO, CBE, ZIP</dd>
+  </dl>
+</header>
+
+<div class="disclaimer">
+  This is a research/screening tool, not financial advice. It presents evidenced research so the reader can form their own view — it does not tell anyone to buy, sell, enter, or exit any position.
+</div>
+
+<div class="methodology">
+  <strong>What's carried vs new:</strong> ZIP, SRG, CBE, CMM, BET/TAH, STK, TRE, GRE, SAU were fully detailed in <code>0935_full.md</code> and are not re-reported in full here unless a material new development occurred (ZIP and CBE qualify — confirmed price reactions with new detail; SRG and CMM have no confirmed update and are carried to the watchlist only). <strong>STO is new to this report's Section 1</strong> despite its lodgements predating the 9:35am cutoff — it was missed by that report and is today's single biggest confirmed mover.
+  <br><br>
+  <strong>Methodology note:</strong> ASX's own announcement PDFs remain gated behind an access-terms wall this environment's tools cannot pass (confirmed again this scan). Where this report states a figure as confirmed, it is sourced either from a same-day, dated secondary report (a live ABC News markets blog for 2 Dec 2026, read in full) or from this desk's own <code>1249_sweep.md</code>, which read the primary CBE PDF directly via a workaround no longer reproducible this scan. Live ASX intraday price/volume data could not be independently retrieved for most tickers.
+</div>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="card dir-green">
+  <div class="card-title">1. STO — Santos Ltd</div>
+  <div class="card-sub">
+    <span>Time: 8:42am &amp; 9:26am</span>
+    <span>Type: Other (substantial shareholding change / takeover-speculation driver)</span>
+    <span>Price-sensitive: Not flagged PS in feed marker</span>
+    <span>Direction: 🟢 (confirmed)</span>
+    <span class="score">Score 78/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>Today's single biggest confirmed ASX mover and the most significant item on this desk's board today — yet it was <strong>missed entirely by <code>0935_full.md</code></strong>, despite both lodgements predating that report's 9:32am cutoff. US-based MidOcean disclosed an economic interest in Santos and then a formal substantial-holder notice taking its interest to <strong>13.05%</strong>, confirmed via the ASX feed and a same-day live markets blog. Santos shares reportedly jumped <strong>14.3% to $10.28</strong> by 10:51am and were flagged as the ASX's "top mover" into early afternoon, with the energy sector leading the whole index.</p>
+  <h5>Fact</h5>
+  <p>ASX lodgements confirm "Disclosure of MidOcean's economic interest" (8:42am) and "Becoming a substantial holder" (9:26am) for STO. A same-day secondary source (ABC News live blog) reports the 13.05% figure and the $10.28 / +14.3% price move.</p>
+  <h5>Interpretation</h5>
+  <p>MidOcean Energy is a known, well-capitalised LNG-focused investor (backed by EIG) previously reported eyeing a stake in Santos's Barossa gas project, and has bought Australian LNG interests from JERA before. Santos was itself the target of a withdrawn US$18.7bn indicative takeover approach (ADNOC-led XRG consortium, 2025). Against that history, the market's reaction reads as renewed takeover/consolidation speculation.</p>
+  <h5>Speculation (flagged as such)</h5>
+  <p>Whether MidOcean intends to seek board influence, build toward a full bid, or simply hold a large strategic/financial stake is <strong>not disclosed</strong> anywhere this scan could access. A substantial-holder notice alone confers no control rights.</p>
+  <h5>Financial impact / expectation</h5>
+  <p>No direct impact on Santos's own earnings/balance sheet from a third-party shareholding change — the ~14% move is a pure re-rating/speculation effect. High surprise: not flagged by any of today's three prior desk reports.</p>
+  <h5>Market/sector context</h5>
+  <p>Lands on a day oil prices extended their overnight surge, now attributed by the live blog to "conflict near the Strait of Hormuz" — closing the loop on a cause flagged "not verified" in <code>0935_full.md</code>. Energy led the ASX all session (Woodside +3.3% also cited).</p>
+  <h5>Key risks</h5>
+  <p>The stake could be purely financial/passive; no bid, scheme or formal approach has been disclosed. A one-day, momentum-driven re-rating can unwind on clarification. The oil-price risk premium (Strait of Hormuz) is itself volatile.</p>
+  <h5>What to watch</h5>
+  <p>Any follow-up notice from STO/MidOcean clarifying intent; further substantial-holder movements; re-entry of other historically interested bidders; oil-price follow-through.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496">ABC News markets live blog, 2 Dec 2026</a> · <a href="https://energynewsbulletin.net/oil-gas/news-articles/4409909/us-firm-midocean-eyes-stake-santos-barossa-gas-project">MidOcean's prior Barossa stake interest — Energy News Bulletin</a></p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-title">2. CBE — Cobre Limited <small>(update — carried from <code>0935_full.md</code> item 3 &amp; <code>1249_sweep.md</code>)</small></div>
+  <div class="card-sub">
+    <span>Time: 9:08am</span>
+    <span>Type: Exploration (confirmed high-grade discovery)</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🟢</span>
+    <span class="score">Score 70/100</span>
+  </div>
+  <h5>What's new since 9:35am</h5>
+  <p>The 9:35am report could not verify the "major new discovery" headline's underlying detail. This desk's own 12:49pm sweep subsequently read the primary PDF directly and confirmed genuinely strong numbers: <strong>218.1m @ 0.84% CuT &amp; 7.0g/t Ag from 282.3m</strong>, incl. <strong>90.8m @ 1.52% CuT &amp; 13.3g/t Ag</strong> from 374.4m, incl. <strong>28.9m @ 2.06% CuT &amp; 18.9g/t Ag</strong>, beneath the existing Nicolasa underground mine at Cobre Atacama, Chile. Price reaction confirmed at <strong>+23.8% (TradingView) / +26.2% (ASX header)</strong>, 3.21x relative volume, A$3.35m traded value as at ~12:45pm.</p>
+  <h5>Why it still matters / risks</h5>
+  <p>Long, high-grade intercepts directly beneath an existing mine are a genuine resource-extension candidate, not just a speculative target. Assay-only result, no updated resource/reserve yet; this desk has flagged a recurring pattern of capital raises riding strong Cobre drill news — check for a same-day cleansing notice before close.</p>
+  <h5>What to watch</h5>
+  <p>Any same-day capital raising/cleansing notice; updated resource statement; further assay batches.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · full detail in <code>reports/2026-12-02/1249_sweep.md</code></p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-title">3. ZIP — Zip Co <small>(update — carried from <code>0935_full.md</code> item 1)</small></div>
+  <div class="card-sub">
+    <span>Time: 8:36am</span>
+    <span>Type: Strategic review / Corporate restructuring</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🟢 (confirmed reaction)</span>
+    <span class="score">Score 72/100</span>
+  </div>
+  <h5>What's new since 9:35am</h5>
+  <p>The 10:15am sweep could not verify any price reaction to the demerger proposal. A same-day live markets blog now confirms Zip shares <strong>rose as much as 8% to $9.90</strong> by 11:04am following the proposed ASX/Nasdaq split announcement.</p>
+  <h5>Why it still matters / risks</h5>
+  <p>Confirms the market read this morning's proposal as a genuine positive catalyst. No financial terms disclosed; completion guided to end-2027; US bad-debt trend and Nasdaq-listing execution risk remain live considerations (full detail in <code>0935_full.md</code>).</p>
+  <h5>What to watch</h5>
+  <p>Scheme booklet; whether the +8% gain holds into the close or fades on profit-taking.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · <a href="https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496">ABC News markets live blog, 2 Dec 2026</a></p>
+</div>
+
+<div class="card dir-red">
+  <div class="card-title">4. MI6 — Minerals 260 Limited</div>
+  <div class="card-sub">
+    <span>Time: Afternoon (not independently timestamped)</span>
+    <span>Type: Management/Insider change</span>
+    <span>Price-sensitive: Not confirmed as formal PS lodgement under this ticker</span>
+    <span>Direction: 🔴</span>
+    <span class="score">Score 42/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>Minerals 260 (ASX: MI6) was today's reported <strong>bottom mover (-5.0%)</strong> after non-executive chair Tim Goyder sold approximately 20 million shares (~A$15m), per a same-day live markets blog. Goyder is a well-known WA mining-sector figure; he reportedly retains ~136 million shares.</p>
+  <h5>What changed / risks</h5>
+  <p>A material, dollar-value-large insider sale by the company's own chair — a negative sentiment signal independent of operational news. Cannot assess whether this was pre-arranged vs discretionary — not verified. This item's detail is sourced from a single secondary report and has not been independently matched to the primary ASX filing in this scan.</p>
+  <h5>What to watch</h5>
+  <p>The formal ASX director's-interest/substantial-holder notice when identified; any company statement on rationale; whether the stock stabilises into the close.</p>
+  <p class="src">Sources: <a href="https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496">ABC News markets live blog, 2 Dec 2026</a> (primary ASX filing not independently located this scan)</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-title">5. A4N — Alpha HPA Limited</div>
+  <div class="card-sub">
+    <span>Time: 1:42pm</span>
+    <span>Type: Debt / Financing milestone</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🟢</span>
+    <span class="score">Score 48/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>Alpha HPA's high-purity-alumina project is backed by a ~A$400m joint NAIF/Export Finance Australia (EFA) debt package under EFA's Critical Minerals Facility. As of January 2026 drawdown was outstanding pending conditions precedent; by November 2026 progressive drawdown was reported to have commenced. Today's lodgement is company-confirmed receipt of the <strong>first EFA tranche</strong> — a genuine de-risking milestone, not merely a commencement notice.</p>
+  <h5>Expectation / risks</h5>
+  <p>Low surprise — broadly anticipated given prior-month reporting. Project-financing milestones de-risk funding but do not reduce construction/commissioning/ramp-up risk for a first-of-kind HPA plant.</p>
+  <h5>What to watch</h5>
+  <p>Subsequent drawdown tranches; construction progress updates.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-title">6. TDO — Tamboran Resources <small>(update — carried from <code>1249_sweep.md</code>, no new development)</small></div>
+  <div class="card-sub">
+    <span>Time: 12:33pm</span>
+    <span>Type: Partnership / Operator change</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🟡</span>
+    <span class="score">Score 35/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>ConocoPhillips has given notice to withdraw and resign as operator of the T/49P permit in the Otway Basin; TDO holds a 20% non-operating interest. Flagged here only because it falls inside this report's window technically and has had no follow-up since the 1249 sweep. TradingView showed 0% price change at the time of that sweep — consistent with low materiality for a non-operated interest.</p>
+  <h5>What to watch</h5>
+  <p>Who assumes operatorship; any change to the permit's work program or timeline.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a></p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Halt/Suspension Start</th><th>Status as at 3:54pm</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>AXL</td><td>Axel REE (per code)</td><td>Trading Halt, 2 Dec, 9:36am</td><td><strong>Unresolved</strong> — no update since; ~6+ hours outstanding</td><td>New today; watch for resolution before close/tomorrow's open</td></tr>
+<tr><td>MMA</td><td>Maronan Metals</td><td>Trading Halt, 2 Dec, 9:36am</td><td><strong>Unresolved</strong> — no update since</td><td>New today; same pattern as AXL</td></tr>
+<tr><td>DAL</td><td>Dalaroo Metals</td><td>Trading Halt, 1 Dec, 9:25am</td><td><strong>Unresolved</strong> — into a second trading day</td><td>Carried from Monday; a reinstatement/suspension step is due imminently</td></tr>
+<tr><td>LEG</td><td>—</td><td>Suspension from Quotation, 30 Nov, 9:31am</td><td><strong>Still suspended</strong></td><td>Full suspension — more serious, open-ended status than a halt</td></tr>
+<tr><td>HPC</td><td>—</td><td>Security Class Suspension, 30 Nov, 8:54am</td><td><strong>Still suspended</strong></td><td>As above</td></tr>
+<tr><td>FDR</td><td>—</td><td>Suspension from Quotation, 1 Dec, 9:14am</td><td><strong>Still suspended</strong></td><td>As above</td></tr>
+<tr><td>CLA / CLAO</td><td>Celsius Resources</td><td>Security Class Suspension — CLAO, 1 Dec, 9:26am</td><td><strong>CLAO still suspended</strong>; ordinary CLA not halted</td><td>Suspension confined to the CLAO security class</td></tr>
+<tr><td>TAR</td><td>—</td><td>Trading Halt, 30 Nov, 9:19am</td><td><strong>RESOLVED</strong> — resumed 1 Dec, 9:35am with drill-result announcement</td><td>Remove from carry-forward list</td></tr>
+</tbody>
+</table>
+<p class="src">Built directly from each ticker's per-company ASX announcement history, not carried forward by assumption. ASX rules generally require resumption or a further halt/suspension before the next session's trading begins (longer for full suspensions), so AXL, MMA and DAL should be watched closely.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>A4N</td><td>First EFA debt-facility drawdown received (Alpha HPA)</td><td>N/A — financing milestone</td><td>Low — anticipated</td><td>Moderate — de-risks project funding; see Section 1 item 5</td></tr>
+<tr><td>LIT</td><td>Livium — further A$532k R&amp;D rebate (Envirostream), follows A$546k rebate (VSPC) this morning</td><td>N/A</td><td>Low — routine</td><td>Low — small in absolute dollar terms</td></tr>
+</tbody>
+</table>
+<p>No Appendix 4E/4D full- or half-year results releases were identified in the 12:30pm–3:46pm window.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>AXP</td><td>Tranche 1 Rights Issue shortfall placement — "successful" per headline</td><td>Not verified</td><td>Not verified</td><td>Likely meaningful — reported ~A$6–7m market-cap microcap</td><td>Not verified</td><td>Very small, thinly traded microcap; "successful" framing from the company itself, not independently assessed</td></tr>
+</tbody>
+</table>
+<p>No other new capital raising/dilution notices identified in the 12:30pm–3:46pm window beyond AXP.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>CBE</td><td>Copper/silver</td><td>Confirmed high-grade assays beneath Nicolasa underground mine, Cobre Atacama</td><td>High — confirmed, not just headline</td><td>See Section 1, item 2</td></tr>
+<tr><td>TDO</td><td>Oil/gas (Otway Basin)</td><td>ConocoPhillips to withdraw as T/49P operator</td><td>Low-moderate (20% non-op interest)</td><td>See Section 1, item 6</td></tr>
+</tbody>
+</table>
+<p>No new resource-upgrade, discovery or drilling announcements beyond those already covered in <code>0935_full.md</code> and <code>1249_sweep.md</code> were identified this afternoon.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><strong>How today's session actually traded (confirmed via same-day live markets blog):</strong> ASX 200 opened +0.8–0.9% at ~9,071–9,075, then pared gains to ~+0.2% by midday as a softer-than-expected Q3 GDP print weighed, before rebounding to +0.5–0.6% by early afternoon (~9,050 at 1:40pm) as the energy sector surged. Close not yet confirmed as at this report's cutoff.</p>
+<ul>
+<li><strong>Sector leaders:</strong> Energy (Santos +14.3%, Woodside +3.3%); Industrials/WiseTech (+2.1%); Rio Tinto (+0.9%).</li>
+<li><strong>Sector laggards:</strong> Healthcare broadly softer (ResMed -1.7%, though CSL +0.4% and Cochlear +0.6% exceptions); gold miners softer with a weaker gold price (Northern Star -1.5%, Newmont -0.9%); banks mixed (ANZ +0.8%, CBA -0.6%).</li>
+<li><strong>Macro:</strong> Q3 GDP +0.3% q/q (below the RBA's ~0.4% expectation), 1.9% annual. Household consumption +0.5%, business investment +6.6% (data-centre-driven), household saving ratio fell to 5.1%. <em>Read-through: mixed-to-modestly-negative for domestic-consumer-facing names, broadly neutral-to-supportive for AUD-sensitive exporters given the softer currency.</em></li>
+<li><strong>AUD/USD:</strong> -0.1% to 66.18 US cents. <strong>SUPPORTED</strong> for AUD-earning exporters; mild headwind for importers.</li>
+<li><strong>Commodities (~1:40pm):</strong> Spot gold -0.8% to US$3,572/oz (<strong>CONTRADICTED</strong> for gold-sector sentiment, consistent with softer gold miners above); LME copper +1.4% to US$12,274/t (<strong>SUPPORTED</strong> for copper names, consistent with CBE's strong day); Brent +0.2% to US$94.98/bbl, WTI +0.1% to US$86.52/bbl, with a later update attributing the overnight surge to "conflict near the Strait of Hormuz" (<strong>SUPPORTED</strong> for STO, WDS — closes the loop on the "not verified" cause flagged in <code>0935_full.md</code>); iron ore flat/+0.5% at ~US$90.00/t (<strong>NEUTRAL</strong>).</li>
+<li><strong>Bonds:</strong> US 10-year 5.07%, Australian 10-year 4.91% — elevated, a mild headwind for rate-sensitive sectors though not reflected negatively in today's sector performance.</li>
+<li><strong>Market-wide sentiment (not a tradeable ASX catalyst):</strong> Warren Buffett's death was reported at 10:08am AEDT; Berkshire Hathaway Class B shares were down 0.9% in US after-hours trading. No direct ASX-listed read-through identified.</li>
+<li><strong>Other items:</strong> Virgin Australia's Flight Attendants' Association flagged planned industrial action (two one-hour stoppages, 7 December) — not independently matched to a specific ASX ticker this scan. Tesla/Polestar November EV sales nearly doubled year-on-year. ABARES revised the winter crop estimate up 13% to 68.9Mt.</li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>STO</strong> — today's biggest confirmed mover; missed by this desk's own 9:35am report; genuine takeover-speculation overtones though intent is unconfirmed.</li>
+    <li><strong>CBE</strong> — confirmed high-grade assays beneath an existing mine, +23–26% confirmed reaction; check for a same-day capital raise before the close.</li>
+    <li><strong>ZIP</strong> — confirmed +8% reaction to this morning's demerger proposal.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group watch">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>MI6</strong> — chair insider sale, -5%; verify the primary filing and rationale before drawing conclusions.</li>
+    <li><strong>A4N</strong> — financing de-risking milestone; no price reaction confirmed this scan.</li>
+    <li><strong>AXL, MMA, DAL</strong> — trading halts now 6+ hours (AXL/MMA) to a second day (DAL) without resolution.</li>
+    <li><strong>LEG, HPC, FDR, CLAO</strong> — full suspensions (not mere halts), open-ended, no update today.</li>
+    <li><strong>SRG, CMM</strong> — carried from <code>0935_full.md</code>; no confirmed update, but CMM sits in a sector (gold) that traded softer this afternoon.</li>
+    <li><strong>TDO</strong> — ConocoPhillips operator withdrawal from Otway Basin T/49P; low materiality but worth tracking.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group avoid">
+  <h4>⚠️ Avoid / Low Priority / Low Confidence</h4>
+  <ul>
+    <li><strong>AXP</strong> — microcap rights-issue-shortfall placement; terms not independently verified.</li>
+    <li><strong>LIT</strong> — routine, small-dollar R&amp;D tax rebate notices; not a trading catalyst.</li>
+    <li><strong>TCL/TA1 (Westlink M7)</strong> — A$440m AMTN debt pricing; routine, not flagged price-sensitive.</li>
+    <li>Routine substantial-holder/cessation-of-securities/director's-interest/NTA notices lodged through the afternoon (not itemised) — screened out as immaterial.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>STO — Santos Ltd</h3>
+<p><strong>Why it made the list:</strong> Largest, most liquid, most surprising catalyst of the day — missed by this desk's own morning report despite the underlying lodgements predating its cutoff.<br>
+<strong>What the market may be reacting to:</strong> Renewed takeover/consolidation speculation given MidOcean's known prior interest in Santos's LNG/Barossa assets and Santos's history as a target of a withdrawn US$18.7bn approach.<br>
+<strong>What would confirm/invalidate:</strong> Confirmation via a formal approach, scheme proposal, or explicit statement of intent; invalidation via a clarifying "passive/financial" notice or a price fade without follow-through.<br>
+<strong>Biggest risk:</strong> The entire re-rating could be a one-day speculative overreaction to a notice that confers no control rights.<br>
+<strong>What to monitor:</strong> Further ASX notices from STO/MidOcean; oil-price follow-through (Strait of Hormuz); re-emergence of other historically interested bidders.</p>
+
+<h3>CBE — Cobre Limited</h3>
+<p><strong>Why it made the list:</strong> A confirmed, high-grade, mine-adjacent discovery with independently-read assay detail and a large, volume-backed price reaction.<br>
+<strong>What the market may be reacting to:</strong> Long, high-grade copper-silver intercepts directly beneath an existing producing underground mine.<br>
+<strong>What would confirm/invalidate:</strong> Confirmation via a follow-up resource update and continued drilling success with no dilutive raise; invalidation via a same-day raise or assays that fail to extend the zone.<br>
+<strong>Biggest risk:</strong> A recurring pattern at Cobre of capital raises following strong drill news — check for a cleansing notice before close.<br>
+<strong>What to monitor:</strong> Cleansing/placement notices; follow-up assays; updated resource statement.</p>
+
+<h3>ZIP — Zip Co</h3>
+<p><strong>Why it made the list:</strong> Confirms this morning's highest-conviction structural catalyst produced a genuine, meaningful positive market reaction.<br>
+<strong>What the market may be reacting to:</strong> The prospect of the faster-growing US BNPL business obtaining a standalone Nasdaq listing and a US-comparable rating.<br>
+<strong>What would confirm/invalidate:</strong> Confirmation via the gain holding into the close and a credible scheme booklet; invalidation via profit-taking fade or deteriorating US bad-debt metrics.<br>
+<strong>Biggest risk:</strong> No financial/exchange-ratio terms disclosed yet; ~2027 completion timeline.<br>
+<strong>What to monitor:</strong> Close-of-day price action; scheme booklet timing; US quarterly bad-debt trend.</p>
+
+<div class="final-box">
+  <h3>Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>STO</strong> — MidOcean discloses 13.05% substantial holding; shares confirmed +14.3% — Score 78 — today's biggest mover, missed entirely by this desk's 9:35am report.</li>
+    <li><strong>CBE</strong> — Confirmed high-grade copper-silver assays beneath Nicolasa mine; +23–26% confirmed — Score 70 — this morning's headline is now independently verified as genuinely strong.</li>
+    <li><strong>ZIP</strong> — Confirmed +8% reaction to the proposed ASX/Nasdaq demerger — Score 72 — validates this morning's highest-conviction large-cap structural catalyst.</li>
+  </ol>
+</div>
+
+<h3>Key market-wide risks today</h3>
+<ul>
+  <li>A Q3 GDP print that missed the RBA's own expectation initially knocked both the ASX and the AUD before an energy-led afternoon rebound — today's index-level strength is sector-concentrated (energy), not broad-based; healthcare and gold miners were laggards.</li>
+  <li>The STO/MidOcean situation is, on the facts available, a substantial-shareholding disclosure, not a confirmed takeover approach — today's ~14% move prices in considerable unconfirmed speculation that could partially unwind on any clarifying statement.</li>
+  <li>Three trading halts (AXL, MMA, DAL) remain unresolved for 6+ hours to a second trading day, alongside four open-ended suspensions (LEG, HPC, FDR, CLAO) with no update today — each is a binary reinstatement-announcement risk.</li>
+  <li>Oil's continued overnight surge is now attributed to Strait of Hormuz tensions — a genuine geopolitical-risk-premium move that is inherently volatile and disproportionately affects today's biggest mover (STO) and the broader energy sector.</li>
+  <li>Gold's -0.8% pullback is a same-day headwind for the gold-miner cohort (CMM, TRE, GRE and others) that dominated this morning's resource-sector announcement flow.</li>
+</ul>
+
+<footer>
+  Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> ·
+  <a href="https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496">ABC News markets live blog, 2 Dec 2026</a> ·
+  this desk's own prior reports today (<code>0935_full.md</code>, <code>1015_sweep.md</code>, <code>1249_sweep.md</code>)
+</footer>
+
+</div>
+</body>
+</html>
