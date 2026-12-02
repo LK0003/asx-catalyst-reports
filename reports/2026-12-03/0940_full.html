@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 3 Dec 2026</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card-bg: #ffffff;
+    --text: #1d1f23;
+    --muted: #5a5f66;
+    --border: #e1e3e6;
+    --accent: #0f5fa0;
+    --green-bg: #eafaf0;
+    --green-border: #2fa85a;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff6e0;
+    --amber-border: #d99a1b;
+    --table-head: #f0f1f3;
+    --table-stripe: #fafafa;
+    --hi-bg: #fff1ee;
+    --hi-border: #e2622f;
+    --watch-bg: #f0f6ff;
+    --watch-border: #3a7bd5;
+    --avoid-bg: #f2f2f2;
+    --avoid-border: #9a9a9a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171a;
+      --card-bg: #1d2024;
+      --text: #e7e9ec;
+      --muted: #a2a8b1;
+      --border: #30343a;
+      --accent: #6cb4f0;
+      --green-bg: #11271a;
+      --green-border: #2fa85a;
+      --red-bg: #2c1515;
+      --red-border: #d64545;
+      --amber-bg: #2a2410;
+      --amber-border: #d99a1b;
+      --table-head: #25282d;
+      --table-stripe: #202327;
+      --hi-bg: #2a1a14;
+      --hi-border: #e2622f;
+      --watch-bg: #15202e;
+      --watch-border: #3a7bd5;
+      --avoid-bg: #222326;
+      --avoid-border: #6c6c6c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15171a;
+    --card-bg: #1d2024;
+    --text: #e7e9ec;
+    --muted: #a2a8b1;
+    --border: #30343a;
+    --accent: #6cb4f0;
+    --green-bg: #11271a;
+    --green-border: #2fa85a;
+    --red-bg: #2c1515;
+    --red-border: #d64545;
+    --amber-bg: #2a2410;
+    --amber-border: #d99a1b;
+    --table-head: #25282d;
+    --table-stripe: #202327;
+    --hi-bg: #2a1a14;
+    --hi-border: #e2622f;
+    --watch-bg: #15202e;
+    --watch-border: #3a7bd5;
+    --avoid-bg: #222326;
+    --avoid-border: #6c6c6c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 16px 80px;
+  }
+  header.masthead {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 16px;
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 10px;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 42px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 26px 0 8px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 14px 0 22px;
+  }
+  .card.dir-green { border-left: 5px solid var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-red { border-left: 5px solid var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-amber { border-left: 5px solid var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 14%); }
+  .tagrow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 6px 0 14px;
+    font-size: 0.82rem;
+  }
+  .tag {
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 3px 11px;
+    color: var(--muted);
+  }
+  .tag.score {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .card p { margin: 8px 0; }
+  .card strong.lbl { color: var(--accent); }
+  ul.risks { margin: 6px 0; padding-left: 22px; }
+  ul.risks li { margin: 4px 0; }
+  .sources { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 24px;
+    font-size: 0.92rem;
+  }
+  caption { text-align: left; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .dirmark { font-size: 1.05em; }
+  .watchlist-group {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.hi { background: var(--hi-bg); border-left: 5px solid var(--hi-border); }
+  .watchlist-group.watch { background: var(--watch-bg); border-left: 5px solid var(--watch-border); }
+  .watchlist-group.avoid { background: var(--avoid-bg); border-left: 5px solid var(--avoid-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 6px 0; padding-left: 20px; }
+  .top3 {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .top3 ol { padding-left: 22px; }
+  .top3 li { margin: 8px 0; }
+  .risk-bullets { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--accent); }
+  code { background: var(--table-head); padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="masthead">
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Thursday, 3 December 2026 &nbsp;·&nbsp;
+    <strong>Scan time:</strong> ~9:40am AEDT (Melbourne) &nbsp;·&nbsp;
+    <strong>Announcements reviewed:</strong> ~190 &nbsp;·&nbsp;
+    <strong>Material items found:</strong> ~25 &nbsp;·&nbsp;
+    <strong>High-priority candidates:</strong> 4 (NST, FDR, INA, IVZ)
+  </div>
+  <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to evaluate.</div>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<h3>1. NST — Northern Star Resources — "Response to Gold Fields Revised Offer" (8:35am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Takeover / M&amp;A</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 74/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Latest step in a four-month contested-takeover saga. Gold Fields' original 14 Sept 2026 non-binding proposal (~A$38.7bn; 0.3125 GFI shares + A$7.25 cash/share) was unanimously rejected by NST as "highly opportunistic." On 2 Dec 2026 Gold Fields submitted a revised, still non-binding and conditional proposal lifting the cash component by A$2.50/share to <strong>A$9.75 cash + 0.3125 GFI shares</strong> — implying ~A$26.83/share, a 9.2% premium to NST's prior close of A$24.57 (~10.3% higher implied value than the original approach). Today's 8:35am announcement is understood to be NST's formal response.</p>
+  <p><strong class="lbl">What changed:</strong> Cash sweetener added; share-exchange ratio unchanged — partly addresses the board's scrip-heavy objection, but the increase is modest relative to deal size.</p>
+  <p><strong class="lbl">Financial impact:</strong> Potentially transformational if a binding deal eventuates (~9% premium to last close); a second rejection could remove near-term takeover-premium support.</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Partly anticipated — media had flagged a higher cash offer since mid-October. <strong>Not verified:</strong> exact wording of NST's board response (engage / reject again / seek more) — primary PDF not read this scan.</p>
+  <p><strong class="lbl">Market/sector context:</strong> Gold firm overnight (+1.47%) is macro-supportive of gold M&amp;A generally.</p>
+  <p><strong class="lbl">Technical context:</strong> Not verified.</p>
+  <p><strong class="lbl">Key risks:</strong></p>
+  <ul class="risks">
+    <li>Still entirely non-binding — no certainty of a binding offer or completion.</li>
+    <li>A repeat rejection could see takeover-speculation premium unwind.</li>
+    <li>Large scrip component exposes NST holders to Gold Fields' share price and South African jurisdictional risk.</li>
+  </ul>
+  <p><strong class="lbl">What to watch:</strong> NST price action for direction of travel; any Gold Fields follow-up statement; primary board-response text once available.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://www.northernminer.com/news/gold-fields-adds-cash-to-northern-star-proposal/1003898537/">Northern Miner</a> · <a href="http://www.miningmx.com/2026-12-02-gold-fields-sweetens-northern-star-bid-by-a-3-6bn/">miningmx</a> · <a href="https://www.cnbcafrica.com/2026/south-africas-gold-fields-sweetens-bid-for-northern-star">CNBC Africa</a></div>
+</div>
+
+<h3>2. FDR — Finder Energy Holdings — "KTJ Project – Final Investment Decision" &amp; "Reserves Upgrade &amp; EPC Award" (8:18am)</h3>
+<div class="card dir-green">
+  <div class="tagrow">
+    <span class="tag">FID / Resource upgrade / Contract</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 67/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟢</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Finder Energy and JV partner TIMOR GAP have taken FID on the Kuda Tasi &amp; Jahal (KTJ) oil project offshore Timor-Leste, reportedly around a <strong>US$574m</strong> sanctioned budget — the biggest de-risking event available to a pre-revenue, single-asset developer, converting years of approvals into a funded, under-construction project.</p>
+  <p><strong class="lbl">What changed:</strong> FID taken; gross 2P reserves reportedly upgraded further from the prior independent classification (gross 2P 22.2 MMstb; Finder's net 14.4 MMstb 2P / 15.8 MMstb 2P+2C) — <strong>not verified</strong> precise new figure this scan. Early-works subsea contract awarded to SLB OneSubsea; full EPC to follow. Hakuryu-5 semi-submersible rig already contracted with ENEOS Drilling (~US$42.3m gross JV basis).</p>
+  <p><strong class="lbl">Financial impact:</strong> Transformational for a company of FDR's size; targeted first oil ~H2 2028 (reports vary late-2027 to H2-2028).</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Largely expected — management guided to FID by 30 Nov 2026; actual decision (reported taken 27 Nov, disclosed today) is a short delay vs. guidance, not a beat. Debt financing reportedly still outstanding.</p>
+  <p><strong class="lbl">Market/sector context:</strong> Oil firm overnight (+1.19%) — modest tailwind.</p>
+  <p><strong class="lbl">Technical context:</strong> Not verified.</p>
+  <p><strong class="lbl">Key risks:</strong></p>
+  <ul class="risks">
+    <li>Full EPC and project debt financing reportedly not yet finalised — "FID subject to" these closing is a different risk profile to fully-funded.</li>
+    <li>Single-asset, offshore, emerging-market (Timor-Leste) execution/cost risk on a ~US$574m build.</li>
+    <li>First oil ~2 years away — a de-risking re-rating catalyst, not near-term cash flow.</li>
+  </ul>
+  <p><strong class="lbl">What to watch:</strong> Confirmed reserves-upgrade figures and EPC scope; capital-raising tied to sanctioned capex; debt-financing/rig updates.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://discoveryalert.com/asx-stock-news/energy/fdr-finder-energy-holdings-ktj-project-sanction-december-2026/">Discovery Alert</a> · <a href="https://www.offshore-technology.com/news/finder-energy-fid-ktj-oil-project/">offshore-technology.com</a> · <a href="https://business-news-today.com/finder-energy-and-timor-gap-sanction-kuda-tasi-jahal-oil-project-as-2028-first-oil-target-emerges/">business-news-today.com</a></div>
+</div>
+
+<h3>3. INA — Ingenia Communities Group — "Update on Warburg Pincus and AVID Non-Exclusive Proposals" (8:48am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Takeover / M&amp;A</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 61/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Ingenia has had competing bidders since Sept 2026 — Warburg Pincus (with Discovery Parks and LDR Capital) vs. AVID Property Group, both repeatedly matching/raising. Reported offers moved from ~A$5.25–5.35 up to <strong>A$5.55–5.60 cash</strong>/security. Both bidders sit in non-exclusive process deeds, with <strong>binding offers reportedly due 5:00pm 8 December 2026</strong> — six days away.</p>
+  <p><strong class="lbl">What changed:</strong> Not verified in detail — specific content of today's update not confirmed against the primary document.</p>
+  <p><strong class="lbl">Financial impact:</strong> At ~A$5.55–5.60/security, implied value ~A$2.2–2.3bn — a material realised-value event if a binding deal lands; disappointment risk if a bidder walks this close to the deadline.</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Largely "more of the same" ahead of 8 Dec; a withdrawal or a jump straight to binding would be genuinely new.</p>
+  <p><strong class="lbl">Market/sector context:</strong> Not verified — no REIT/land-lease sector read-through identified this scan.</p>
+  <p><strong class="lbl">Key risks:</strong></p>
+  <ul class="risks">
+    <li>Ingenia's own disclosure: no certainty either proposal becomes binding, or that any transaction completes.</li>
+    <li>Current price likely already prices in some probability of deal completion — disappointment risk if the process stalls.</li>
+  </ul>
+  <p><strong class="lbl">What to watch:</strong> Any price terms in today's update; whether the 8 Dec deadline is reaffirmed or extended.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://stockwirex.com/asx-stock-news/real-estate-reits/ina-ingenia-communities-avid-matching-proposal-november-2026/">stockwirex</a> · <a href="https://www.businessnewsaustralia.com/articles/avid-matches-warburg-pincus-ingenia-bid-as-us-giant-is-locked-out-of-the-books-again.html">businessnewsaustralia.com</a></div>
+</div>
+
+<h3>4. IVZ — Invictus Energy — "Invictus spuds Musuma-1 exploration well" (8:53am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Exploration (high-impact drilling)</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 51/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Musuma-1 targets an estimated gross mean unrisked prospective resource of <strong>1.2 Tcf gas and 73 MMbbl condensate</strong> in the Cabora Bassa Basin, Zimbabwe. Today's spud starts a multi-week drilling/testing program — the actual catalyst (discovery or dry hole) is still ahead.</p>
+  <p><strong class="lbl">What changed:</strong> Drilling commenced after Exalo Rig 202 and SLB drilling/well-services contracts were locked in; well pad completed/handed over ahead of spud.</p>
+  <p><strong class="lbl">Financial impact:</strong> Binary/optionality — a near-pre-drill-estimate discovery would be transformational; a dry/sub-commercial result would likely see a sharp de-rating. No impact crystallises until logging/testing.</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Mild negative-surprise-on-timing — guided for November 2026, slipped into December, continuing a pattern of slippage (originally targeted H2 2025).</p>
+  <p><strong class="lbl">Market/sector context:</strong> Oil/gas firm overnight — mild tailwind; outcome dominated by company-specific drilling result.</p>
+  <p><strong class="lbl">Technical context:</strong> Not verified.</p>
+  <p><strong class="lbl">Key risks:</strong></p>
+  <ul class="risks">
+    <li>Pure exploration risk — unrisked pre-drill estimates can differ enormously from outcomes.</li>
+    <li>Results typically weeks away; near-term moves may be sentiment-driven.</li>
+    <li>Repeated timeline slippage raises execution-risk questions independent of geology.</li>
+  </ul>
+  <p><strong class="lbl">What to watch:</strong> Indicative logging timeline; rig-time/cost updates; funding news for testing.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://drillingcontractor.org/invictus-locks-in-november-spud-for-musuma-1-in-zimbabwe-79289">drillingcontractor.org</a> · <a href="https://smallcaps.com.au/article/invictus-energy-advances-musuma-1-drilling-preparations-in-zimbabwe">smallcaps.com.au</a></div>
+</div>
+
+<h3>5. MHC — "Omega Gold Discovery Opens 19km Banded Iron Formation" (9:13am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Exploration</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 49/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> A 19km BIF target, if grades/continuity stand up, is a large-scale gold target. <strong>Not verified</strong> this scan — primary announcement not read for assay grades, intercept widths or resource-stage classification; headline-only, taken from the live ASX feed.</p>
+  <p><strong class="lbl">Key risks:</strong> Headline framing ("opens 19km BIF") can overstate significance without supporting assay data; typical junior dilution/placement risk for follow-up drilling.</p>
+  <p><strong class="lbl">What to watch:</strong> Primary ASX PDF for assay/geological data.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a></div>
+</div>
+
+<h3>6. VAL — Valiant Gold — "Significant Gold Mineralisation Beyond Boomerang Resource" (9:27am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Exploration</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 44/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Boomerang already carries a defined resource (5.26Mt @ 2.17g/t Au, 367koz); an 8,000m resource-definition diamond program has been underway since 27 Aug 2026. Today's release reports mineralisation beyond the current resource envelope — generally lower-risk than a greenfield discovery.</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Partly anticipated — consistent with the program's stated aim. <strong>Not verified:</strong> specific grades/intercepts in today's release.</p>
+  <p><strong class="lbl">Key risks:</strong> Extension ≠ upgrade until a revised JORC estimate is published; price may already reflect expectation of a positive result.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://kalkine.com.au/news/mining/valiant-gold-asxval-posts-6m-at-570gt-gold-in-first-five-boomerang-diamond-holes">kalkine.com.au</a></div>
+</div>
+
+<h3>7. RCR — Rincon Resources — "Rock Chip Results Expand Copper-Gold Telfer South Footprint" (8:58am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Exploration</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 40/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Telfer South sits adjacent to the long-running Telfer gold-copper district, so footprint-extending results carry read-through given proximity to established infrastructure and historical high-grade hits (up to 37g/t Au and 21% Cu in historical reviews; a 1.1km-strike Hasties zone). Rock-chip sampling is reconnaissance, not resource-definition.</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Consistent with the stated 2026 work program; not confirmed as a surprise beat.</p>
+  <p><strong class="lbl">Key risks:</strong> Surface-biased sampling cannot infer grade/continuity at depth; actual drilling is the more decisive next catalyst.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://kalkinemedia.com/au/news/announcements/rincon-resources-expands-hasties-zone-to-11km-and-secures-11m-deal-for-west-arunta-divestment">kalkinemedia.com</a></div>
+</div>
+
+<h3>8. TYX — "Soils up to 21.84% Fluorine Define Drill Target at Coola" (8:18am)</h3>
+<div class="card dir-amber">
+  <div class="tagrow">
+    <span class="tag">Exploration (critical minerals)</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 39/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟡</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> Fluorine/fluorspar is a niche but genuine critical-mineral theme (semiconductor, HF acid, battery electrolyte supply chains). A soil-geochemistry result defines where to drill — it does not confirm what exists at depth.</p>
+  <p><strong class="lbl">Key risks:</strong> Soil anomalies can be surface-enrichment artifacts; no drill/assay-at-depth data yet; thin-liquidity microcap theme prone to sharp moves that may not survive drill testing.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a></div>
+</div>
+
+<h3>9. HMY — Harmoney Corp — carried forward: "New intermediary channel grows to over $10m in November" (7:55am)</h3>
+<div class="card dir-green">
+  <div class="tagrow">
+    <span class="tag">Guidance / Growth update</span>
+    <span class="tag">Price-sensitive: Y</span>
+    <span class="tag score">Score: 38/100</span>
+    <span class="tag">Direction: <span class="dirmark">🟢</span></span>
+  </div>
+  <p><strong class="lbl">Why it matters:</strong> A new broker/intermediary channel reaching &gt;$10m in a month (likely cumulative originations — <strong>not verified</strong> which) supports the diversification strategy beyond direct-to-consumer lending. Context found: first Australian intermediary partnership funded &gt;$1m in secured auto loans within two weeks, ten more partners reportedly in the FY27 pipeline, with a target of $100m+ annual funded volume from 10+ partners by FY2028, underpinning FY27 cash NPAT guidance of "$16m-plus."</p>
+  <p><strong class="lbl">Financial impact:</strong> Modest against HMY's ~$780m+ loan book, but directionally consistent with the growth thesis.</p>
+  <p><strong class="lbl">Expectation/surprise:</strong> Not verified — no explicit prior guidance figure for this specific channel to compare against.</p>
+  <p><strong class="lbl">Key risks:</strong> A single month's volume in a new channel is not yet a trend; scale remains small relative to total book.</p>
+  <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> · <a href="https://fnarena.com/stock-price-analysis/sector/HMY">FNArena</a> · <code>reports/2026-12-03/0815_sweep.md</code></div>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>CQT</td><td>Conneqt Health</td><td>9:31am</td><td>Not verified — primary notice not read; feed shows only "Trading Halt"</td><td>Halted</td><td>Thinly-traded microcap; past halts tied to capital raisings. Needs primary PDF.</td></tr>
+<tr><td>LEG</td><td>Legacy Minerals (or namesake code)</td><td>9:05am</td><td>"Continuation of Suspension from Quotation"</td><td>Suspended (continuing)</td><td>Not a new event — pre-existing suspension continuing; low near-term tradability.</td></tr>
+<tr><td>FDR</td><td>Finder Energy Holdings</td><td>9:28am</td><td>"Reinstatement to Quotation"</td><td>Reinstated</td><td>Resumption of trading following the FID-related halt — corroborates Section 1 #2.</td></tr>
+<tr><td>AXL</td><td>Axel REE</td><td>—</td><td>Carried forward: halt unresolved as of 1903 sweep (2 Dec)</td><td><strong>Resolved this scan</strong> — see Section 4</td><td>Today's "fully committed" $3m ISR raise (9:29am) confirms the halt was financing-related, not adverse news.</td></tr>
+<tr><td>DAL</td><td>(tracked from prior sweeps)</td><td>—</td><td>Carried forward: unresolved as of 1903/0815 sweeps</td><td><strong>Still not verified</strong></td><td>No new lodgement/reinstatement found this scan. Needs direct primary-source check next sweep.</td></tr>
+</tbody>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No standard full/half-year/quarterly results releases were identified as new and price-sensitive beyond items already covered in Sections 1 and 5. TA1 and TCL lodged routine six-month distribution-rate announcements (8:49am, 8:32am) — mechanical trust/LIC mechanics, not earnings surprises; screened out as routine.</p>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>HMY</td><td>New intermediary channel &gt;$10m in November (Section 1 #9)</td><td>FY27 cash NPAT "$16m-plus" (context, not confirmed in today's release)</td><td>Not verified</td><td>Low-to-moderate; supportive data point only</td></tr>
+</tbody>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>AXL (Axel REE)</td><td>~$3m, "fully committed"</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>ISR field-trial acceleration at Caladão/Woolrich REE project, Brazil</td><td>Pre-revenue; ISR unproven at commercial scale for this deposit; further raises likely before any production decision</td></tr>
+<tr><td>RKB</td><td>Not verified (SPP completion notice only)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Routine SPP completion — low materiality absent detail</td></tr>
+<tr><td>CYM</td><td>Not verified (SPP results notice only)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Routine</td></tr>
+<tr><td>ZNO</td><td>$1,121,319 raised; shortfall notice issued</td><td>Not verified</td><td>Not verified</td><td>Shortfall implies rights issue not fully subscribed</td><td>Not verified</td><td>Shortfall can signal weak existing-holder support; routine small-cap mechanics</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>IVZ</td><td>Oil/gas</td><td>Musuma-1 well spudded (Cabora Bassa Basin, Zimbabwe)</td><td>High (Section 1 #4)</td><td>Results weeks away; spud ≠ discovery</td></tr>
+<tr><td>MHC</td><td>Gold</td><td>19km BIF target opened at "Omega" discovery</td><td>Potentially high if confirmed</td><td>Headline-only; primary data not verified</td></tr>
+<tr><td>VAL</td><td>Gold</td><td>Mineralisation beyond current Boomerang resource envelope</td><td>Moderate</td><td>Resource-definition drilling in progress; extension ≠ upgrade yet</td></tr>
+<tr><td>RCR</td><td>Copper-gold</td><td>Rock-chip results expand Telfer South footprint</td><td>Low-moderate</td><td>Surface sampling only; drilling is the next decisive test</td></tr>
+<tr><td>TYX</td><td>Fluorine</td><td>Soil anomaly up to 21.84% F defines drill target at Coola</td><td>Low-moderate (niche critical mineral)</td><td>Soil geochem only; no drill/assay-at-depth data</td></tr>
+<tr><td>PUR</td><td>Lithium</td><td>"Strong lithium grades achieved at DDH-4"</td><td>Not verified</td><td>Single drill-hole result; needs primary PDF for grade/width</td></tr>
+<tr><td>NMD</td><td>Gold</td><td>"Further high-grade gold at Halleys North"</td><td>Not verified</td><td>Headline only</td></tr>
+<tr><td>AAM (AuMEGA Metals)</td><td>Nickel/PGE-style (Window Glass Hill)</td><td>Mineralisation extension reported</td><td>Not verified</td><td>Headline only</td></tr>
+<tr><td>BTR</td><td>Gold</td><td>Mining approvals received for Yunndaga Mine, Menzies</td><td>Moderate (permitting/de-risking)</td><td>Permitting milestones can matter more than exploration hits for near-production names; scale not verified</td></tr>
+<tr><td>CPM</td><td>Copper</td><td>"Technical team &amp; acquisition progress at Colet Copper"</td><td>Not verified</td><td>Could be funding/JV or technical-studies update; primary text not read</td></tr>
+</tbody>
+</table>
+<p style="font-size:0.9rem;color:var(--muted);"><strong>Quality-control note:</strong> Further small-cap exploration headlines (OCT, BM8, AZY, VTA, WRX, LMS, TLM, ELK and others) were screened and judged, on headline evidence alone, to be routine-to-moderate field-program updates rather than assay-confirmed, materially re-rating news. None were independently verified against primary PDFs this scan; none are elevated to Section 1.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<table>
+<thead><tr><th>Factor</th><th>Reading (prior session, 2 Dec 2026)</th><th>Sector read-through</th></tr></thead>
+<tbody>
+<tr><td>Gold</td><td>US$3,660.69/oz, <strong>+1.47%</strong> on the day (−6.89% month, −12.91% YoY)</td><td><strong>SUPPORTED</strong> for gold producers/developers (NST, VAL, MHC) — a one-day bounce; medium-term trend down</td></tr>
+<tr><td>Iron ore</td><td>US$91.95/t, <strong>+0.73%</strong></td><td><strong>NEUTRAL</strong> — mild bounce after a reported multi-year-low period mid-November; not enough to call trend reversal</td></tr>
+<tr><td>Oil (crude)</td><td>US$87.44/bbl, <strong>+1.19%</strong> on the day (−~9% month, +~48% YoY)</td><td><strong>SUPPORTED</strong> (mild, near-term) for ASX energy developers/explorers (FDR, IVZ) — sharp monthly decline is the bigger medium-term signal</td></tr>
+<tr><td>AUD/USD</td><td>0.66398, <strong>+0.24%</strong> on the day (−~4.69% month)</td><td><strong>MIXED</strong> — firmer AUD a mild translation headwind for AUD-reporting, USD-revenue exporters; daily move small</td></tr>
+<tr><td>Wall Street overnight close</td><td><strong>Not verified</strong> — could not retrieve a dated close for 2 Dec 2026 this scan</td><td>N/A</td></tr>
+<tr><td>Non-ASX-native catalyst check</td><td><strong>No new ruling/filing identified this scan.</strong> Background: Dateline Resources (ASX: DTR, not on tracked list) remains subject to a US District Court (Central District of California) preliminary injunction (10 Aug 2026) halting Colosseum Gold-HREE operations; DOJ/DOI motions to suspend pending Ninth Circuit appeal reported rejected — injunction remains in force.</td><td>Relevant precedent for ASX critical-minerals names with US permitting exposure; no new action found for tracked tickers (STO, CBE, ZIP, AXL, MMA, DAL, MI6, KLR, LAC)</td></tr>
+</tbody>
+</table>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group hi">
+  <h3>🔥 High Priority</h3>
+  <ul>
+    <li><strong>NST</strong> — Live, large-scale takeover process; revised Gold Fields cash offer awaiting Northern Star's formal response.</li>
+    <li><strong>FDR</strong> — FID taken on KTJ; de-risking event, but EPC/financing not fully closed out yet.</li>
+    <li><strong>INA</strong> — Competing-bidder process nearing its 8 December binding-offer deadline.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group watch">
+  <h3>👀 Watch</h3>
+  <ul>
+    <li><strong>IVZ</strong> — Musuma-1 spudded; no results for weeks, but worth tracking for early operational updates.</li>
+    <li><strong>MHC, VAL, RCR, TYX</strong> — Exploration headlines with potential but unverified primary-document detail; watch for drill/assay follow-through.</li>
+    <li><strong>HMY</strong> — Incremental distribution-channel growth data point supporting FY27 guidance.</li>
+    <li><strong>AXL</strong> — Halt resolved via "fully committed" $3m ISR-trial raise; watch for raise terms/dilution detail.</li>
+    <li><strong>CQT</strong> — New trading halt; reason not yet verified.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group avoid">
+  <h3>⚠️ Avoid / Low Priority</h3>
+  <ul>
+    <li>Routine buy-back notices, director's-interest notices, distribution-rate mechanics (TA1, TCL), fund/NTA updates, and the large volume of unverified small-cap field-program updates (OCT, BM8, AZY, VTA, WRX, LMS, TLM, ELK) — low evidenced materiality on today's information.</li>
+    <li><strong>KLR</strong> and <strong>LAC</strong> — Carried forward from prior sweeps; still not independently verified against primary documents after two further scans — treat with caution until confirmed.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. NST — Northern Star Resources</h3>
+<div class="card">
+  <p><strong class="lbl">Why it made the list:</strong> Largest, most clearly price-sensitive, most liquid name on today's feed, mid-way through a live, multi-billion-dollar contested takeover.</p>
+  <p><strong class="lbl">What the market may be reacting to:</strong> Whether Gold Fields' increased cash sweetener (A$9.75 cash + 0.3125 GFI shares, ~9.2% implied premium) is enough to bring NST's board to the table, versus a second rejection.</p>
+  <p><strong class="lbl">What would confirm the thesis:</strong> NST opening engagement/due diligence, or a further-improved offer; a re-rating toward implied offer value.</p>
+  <p><strong class="lbl">What would invalidate it:</strong> A flat rejection reiterating "not in shareholders' interests" — likely unwinding any takeover premium.</p>
+  <p><strong class="lbl">Biggest risk:</strong> Deal-break risk on scrip-component/jurisdictional concerns already flagged by the board.</p>
+  <p><strong class="lbl">What to monitor:</strong> Primary ASX text of today's response; shareholder (e.g. Elliott) commentary; Gold Fields' own ASX/JSE statements.</p>
+</div>
+
+<h3>2. FDR — Finder Energy Holdings</h3>
+<div class="card">
+  <p><strong class="lbl">Why it made the list:</strong> A genuine structural step-change (FID) for a single-asset junior oil developer — a binary de-risking event that materially changes the investment case regardless of commodity-price noise.</p>
+  <p><strong class="lbl">What the market may be reacting to:</strong> Confirmation that funding/approvals risk has reduced; reserves-upgrade specifics; the SLB OneSubsea award signalling the project moving from paper to construction.</p>
+  <p><strong class="lbl">What would confirm the thesis:</strong> Full EPC contract execution; confirmed debt-financing close; no cost blow-outs vs. the ~US$574m sanctioned budget.</p>
+  <p><strong class="lbl">What would invalidate it:</strong> Financing falling through, a material capex increase, or a dilutive raise without commensurate re-rating.</p>
+  <p><strong class="lbl">Biggest risk:</strong> Execution risk on an offshore, emerging-market development with ~2 years to first oil.</p>
+  <p><strong class="lbl">What to monitor:</strong> Debt-financing announcements; EPC execution; capex-related capital raising.</p>
+</div>
+
+<h3>3. INA — Ingenia Communities Group</h3>
+<div class="card">
+  <p><strong class="lbl">Why it made the list:</strong> A live, two-horse competing-bidder process six days from its binding-offer deadline is one of the more time-bound, event-driven setups on today's feed.</p>
+  <p><strong class="lbl">What the market may be reacting to:</strong> Positioning ahead of the 8 December deadline; any signal of one bidder pulling ahead or walking.</p>
+  <p><strong class="lbl">What would confirm the thesis:</strong> A binding offer lodged by one or both parties at or above the recently reported A$5.55–5.60 range.</p>
+  <p><strong class="lbl">What would invalidate it:</strong> Either/both bidders walking away, or a further process extension without a binding offer.</p>
+  <p><strong class="lbl">Biggest risk:</strong> Ingenia's own disclosure that there is no certainty of a binding offer or completed transaction.</p>
+  <p><strong class="lbl">What to monitor:</strong> Any price/exclusivity change in today's update; news flow ahead of 8 December.</p>
+</div>
+
+<h2>Today's 3 most important catalysts</h2>
+<div class="top3">
+  <ol>
+    <li><strong>NST</strong> — Response to Gold Fields' revised (cash-sweetened) takeover proposal — <strong>Score 74</strong> — the largest, most market-moving, live decision point on the whole feed today.</li>
+    <li><strong>FDR</strong> — KTJ Final Investment Decision, reserves upgrade and early EPC award — <strong>Score 67</strong> — FID is a rare, structural de-risking event for a developer of this size.</li>
+    <li><strong>INA</strong> — Update on the Warburg Pincus/AVID competing-bidder process — <strong>Score 61</strong> — the 8 December binding-offer deadline makes this acutely time-bound.</li>
+  </ol>
+</div>
+
+<h2>Key market-wide risks today</h2>
+<div class="risk-bullets">
+  <ul>
+    <li><strong>Takeover-process risk cuts both ways</strong> for NST and INA — both non-binding/not-yet-binding; disappointment on either could unwind meaningful built-in takeover premium.</li>
+    <li><strong>Commodity direction remains mixed-to-soft on a monthly view</strong> despite today's one-day bounces in gold, iron ore and oil — don't read a single overnight bounce as a trend reversal.</li>
+    <li><strong>A high volume of unverified exploration headlines</strong> (MHC, VAL, RCR, TYX, PUR, NMD, AAM and others) means today's feed is exploration-headline-heavy; several Section-1-adjacent items carry explicit "Not verified" caveats pending primary-document confirmation.</li>
+    <li><strong>Carried-forward unresolved items (KLR, LAC, DAL)</strong> remain unconfirmed after three successive sweeps — a reminder that headline-level ASX feed data alone is not sufficient for materiality calls on these names.</li>
+    <li><strong>AUD strength and soft monthly commodity trend</strong> are a mild headwind for AUD-reporting resource exporters even where today's spot moves are modestly positive.</li>
+  </ul>
+</div>
+
+<footer>
+  Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> (direct feed check, ~9:35am) ·
+  <code>reports/2026-12-03/0815_sweep.md</code> and <code>reports/2026-12-02/1903_sweep.md</code> (this desk's prior reports) ·
+  <a href="https://tradingeconomics.com/commodity/gold">Trading Economics — Gold</a> ·
+  <a href="https://tradingeconomics.com/commodity/iron-ore">Trading Economics — Iron Ore</a> ·
+  <a href="https://tradingeconomics.com/commodity/crude-oil">Trading Economics — Crude Oil</a> ·
+  <a href="https://tradingeconomics.com/australia/currency">Trading Economics — AUD</a> ·
+  <a href="https://www.northernminer.com/news/gold-fields-adds-cash-to-northern-star-proposal/1003898537/">Northern Miner</a> ·
+  <a href="https://discoveryalert.com/asx-stock-news/energy/fdr-finder-energy-holdings-ktj-project-sanction-december-2026/">Discovery Alert</a> ·
+  <a href="https://stockwirex.com/asx-stock-news/real-estate-reits/ina-ingenia-communities-avid-matching-proposal-november-2026/">stockwirex</a> ·
+  <a href="https://drillingcontractor.org/invictus-locks-in-november-spud-for-musuma-1-in-zimbabwe-79289">drillingcontractor.org</a> ·
+  <a href="https://earthjustice.org/press/2026/court-rules-to-keep-block-on-destructive-mining-development-in-mojave-national-preserve">earthjustice.org</a>
+  <br><br>
+  Research/screening tool only — not financial advice.
+</footer>
+
+</div>
+</body>
+</html>
