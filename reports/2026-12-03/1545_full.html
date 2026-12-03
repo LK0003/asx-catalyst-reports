@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 3 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1c2430;
+    --muted: #5a6472;
+    --border: #dfe3e8;
+    --accent: #2457b0;
+    --green-bg: #eef9f0;
+    --green-border: #2f9e52;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff8e6;
+    --amber-border: #d99a1f;
+    --table-head: #eef1f5;
+    --table-stripe: #f6f8fa;
+    --code-bg: #f1f3f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181d;
+      --card-bg: #1b2027;
+      --text: #e4e7eb;
+      --muted: #9aa5b1;
+      --border: #30363f;
+      --accent: #6fa0e8;
+      --green-bg: #15291c;
+      --green-border: #3bb86a;
+      --red-bg: #2c1818;
+      --red-border: #e06464;
+      --amber-bg: #2b2412;
+      --amber-border: #e0ad3b;
+      --table-head: #232a33;
+      --table-stripe: #1f252d;
+      --code-bg: #232a33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181d;
+    --card-bg: #1b2027;
+    --text: #e4e7eb;
+    --muted: #9aa5b1;
+    --border: #30363f;
+    --accent: #6fa0e8;
+    --green-bg: #15291c;
+    --green-border: #3bb86a;
+    --red-bg: #2c1818;
+    --red-border: #e06464;
+    --amber-bg: #2b2412;
+    --amber-border: #e0ad3b;
+    --table-head: #232a33;
+    --table-stripe: #1f252d;
+    --code-bg: #232a33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page { max-width: 880px; margin: 0 auto; }
+  header.masthead {
+    padding: 32px 0 20px;
+    border-bottom: 3px solid var(--accent);
+    margin-bottom: 24px;
+  }
+  h1 { font-size: 1.7rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+  .meta {
+    font-size: 0.92rem;
+    color: var(--muted);
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 4px 10px;
+  }
+  .meta dt { font-weight: 600; color: var(--text); }
+  .meta dd { margin: 0; }
+  .disclaimer {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.88rem;
+    margin: 20px 0;
+  }
+  .methodology {
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.86rem;
+    margin: 16px 0 28px;
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+  h3 { font-size: 1.08rem; margin: 28px 0 6px; }
+  h4 { font-size: 0.95rem; margin: 20px 0 4px; color: var(--muted); }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 16px 0 24px;
+  }
+  .card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 14%); }
+  .card-title { font-size: 1.1rem; font-weight: 700; margin: 0 0 6px; }
+  .card-sub {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1px 8px;
+    color: var(--accent);
+  }
+  .card h5 { margin: 12px 0 2px; font-size: 0.88rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+  .card p { margin: 2px 0 8px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 24px;
+    font-size: 0.88rem;
+    border: 1px solid var(--border);
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 6px; color: var(--muted); }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--table-head); font-weight: 700; }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .src { font-size: 0.85rem; color: var(--muted); }
+  .src a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--green-bg); border-color: var(--green-border); }
+  .watchlist-group.watch { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watchlist-group.avoid { background: var(--red-bg); border-color: var(--red-border); }
+  .watchlist-group h4 { margin-top: 0; color: var(--text); font-size: 1rem; }
+  .final-box {
+    background: var(--card-bg);
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 28px 0;
+  }
+  .final-box h3 { margin-top: 0; color: var(--accent); }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="masthead">
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <dl class="meta">
+    <dt>Date</dt><dd>Thursday, 3 December 2026</dd>
+    <dt>Scan time</dt><dd>~3:45pm AEDT (Melbourne), ~15 minutes ahead of the 4:00pm close</dd>
+    <dt>Announcements reviewed</dt><dd>~381 ASX lodgements from market open (~7:30am) through 3:40pm; ~70 of those lodged since the 12:50pm sweep</dd>
+    <dt>Material found</dt><dd>67 price-sensitive-flagged items across the full day; 6 new afternoon items with genuine repricing relevance (2 of which — BHP, Downer — aren't ASX price-sensitive-flagged)</dd>
+    <dt>High priority</dt><dd>MVF, BHP, and NST (carried forward, still the day's largest unresolved story)</dd>
+  </dl>
+</header>
+
+<div class="disclaimer">
+  This is a research/screening tool, not financial advice. It presents evidenced research so the reader can form their own view — it does not tell anyone to buy, sell, enter, or exit any position.
+</div>
+
+<div class="methodology">
+  <strong>What's new vs carried over:</strong> Section 1 leads with genuinely new afternoon developments — Monash IVF's trading-halt reason, BHP's Vicuña FID, a cluster of NBN fibre-upgrade contract wins, two capital-raising-related halt confirmations, a weak rights-issue take-up, and a "nothing to see here" price-query response. <strong>NST, FDR, INA and IVZ</strong> — this morning's four headline catalysts — had no new ASX lodgement after the 10:16am sweep and are summarised only briefly at the end of Section 1; full detail remains in <code>0940_full.md</code> and <code>1016_sweep.md</code>.
+</div>
+
+<h2>Section 1 — Top Catalysts (ranked, new-since-9:40am first)</h2>
+
+<div class="card dir-red">
+  <div class="card-title">1. MVF — Monash IVF Group</div>
+  <div class="card-sub">
+    <span>Time: Halted 9:51am (pause) / 9:59am (halt)</span>
+    <span>Type: Trading Halt / cybersecurity-privacy incident</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🔴</span>
+    <span class="score">Score 65/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>The 10:16am sweep flagged MVF's halt only as "reason not yet disclosed." Reading the primary ASX document now confirms the company's own halt-request letter states Monash IVF sought the halt "to enable it to manage its continuous disclosure obligations in relation to <strong>a material unauthorised data access</strong> that Monash IVF has recently become aware of." This is a fertility-clinic operator holding highly sensitive patient/genetic data, with a troubled recent public record (2025 embryo-handling incidents) — a confirmed data-access incident compounds reputational and regulatory exposure (potential Notifiable Data Breach obligations to the OAIC) on top of that history.</p>
+  <h5>What changed</h5>
+  <p>Prior sweeps had this as an unexplained halt; the actual reason — a data-access/cybersecurity incident, not a routine capital-raising or corporate-transaction halt — is new information from this scan.</p>
+  <h5>Financial impact / expectation</h5>
+  <p>Not quantified by the company yet (halt notice gives no scope/scale). Comparable Australian health-sector breaches (e.g. Genea, 2025) have triggered regulatory notification costs, patient-relations costs and representative/class-action complaint risk — a plausible but unconfirmed read-through. A clear negative surprise — no prior guidance or market expectation of a data incident.</p>
+  <h5>Key risks</h5>
+  <p>Scope/scale of the data access is entirely unknown pending MVF's substantive announcement. Monash IVF's prior operational-governance track record raises the bar for how the market/regulators may react. The halt is scheduled to lift by the earlier of an announcement or Monday 7 December — a weekend without resolution would extend uncertainty.</p>
+  <h5>What to watch</h5>
+  <p>MVF's substantive announcement (due by Monday 7 December at the latest); any OAIC or regulator statement; reinstatement timing and the first post-halt price print.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · Monash IVF trading-halt request letters, 3 Dec 2026 (idsId 03174517, 03174530)</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-title">2. BHP — BHP Group</div>
+  <div class="card-sub">
+    <span>Time: 1:27pm</span>
+    <span>Type: Production/Project milestone (FID)</span>
+    <span>Price-sensitive: Not flagged PS (assessed on strategic materiality)</span>
+    <span>Direction: 🟢</span>
+    <span class="score">Score 57/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>BHP has taken Final Investment Decision and committed <strong>US$4.3bn for its 50% share</strong> of Stage 1 of the Vicuña copper-gold project in Argentina (JV with Lundin Mining, which has also approved FID for its half). Total Stage 1 estimate is <strong>US$8.7bn</strong>. Vicuña is one of the largest undeveloped copper districts globally (Josemaria + Filo del Sol: ~47Mt copper, ~97Moz gold, ~1.8Boz silver on a 100% basis, &gt;70-year potential mine life).</p>
+  <h5>What changed / financial impact</h5>
+  <p>Moves Vicuña Stage 1 from scoping study (Feb 2026, US$7.1bn preliminary capex) to a sanctioned, funded project; first production targeted H2 CY2030. Transformational for BHP's long-term copper pipeline, but the capex is modest relative to BHP's own balance sheet/market cap — a multi-year strategic story, not a near-term earnings catalyst. Largely anticipated; the final capex came in modestly above the February estimate, a mild cost-escalation negative.</p>
+  <h5>Market/sector context</h5>
+  <p>Supportive for the copper sector broadly (critical-minerals/electrification thesis); watch for any ASX-listed contractor/supplier read-through.</p>
+  <h5>Key risks</h5>
+  <p>Long construction timeline (first production not until H2 2030); capex already above the original estimate ahead of Stages 2/3; multi-year Argentina/Chile jurisdictional and execution risk.</p>
+  <h5>What to watch</h5>
+  <p>Copper-price action; any EPC/contractor announcements tied to the project; BHP share-price reaction (likely muted given its scale).</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · BHP exchange release, "BHP approves Vicuña Stage 1 copper project and investment," 3 Dec 2026 (idsId 03174616)</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-title">3. VNT / SSM / DOW — Ventia, Service Stream, Downer</div>
+  <div class="card-sub">
+    <span>Time: 1:28pm, 1:53pm, 2:25pm</span>
+    <span>Type: Contract</span>
+    <span>Price-sensitive: Y for VNT, SSM; not flagged for DOW</span>
+    <span>Direction: 🟢</span>
+    <span class="score">Score 56/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>Within a single hour, NBN Co awarded three separate multi-dwelling-unit (MDU) fibre-upgrade program contracts to three different ASX-listed infrastructure-services companies: <strong>Ventia</strong> (~A$220m over 5 years, NSW/Vic/Tas), <strong>Service Stream</strong> (up to ~A$270m over an initial 5-year term plus two 1-year extension options, Qld/NSW/WA) and <strong>Downer</strong> (~A$200m over an initial 5-year term plus a 2-year extension option, WA/SA/NT/Vic/Qld). Combined, that's <strong>~A$690m</strong> of new multi-year telecom-infrastructure work-in-hand disclosed in one afternoon — a synchronised sector theme (NBN's national MDU fibre rollout), not three unrelated events.</p>
+  <h5>What changed / financial impact</h5>
+  <p>New, incremental contract awards layered onto each company's existing nbn relationship, described as "new work" rather than renewals. Meaningful work-in-hand/revenue visibility, though infrastructure-services contracts typically carry thin (single-digit) EBITDA margins — incremental rather than transformational, proportionally more significant for Ventia/Service Stream than the much larger Downer.</p>
+  <h5>Key risks</h5>
+  <p>Low-margin service-contract work with execution/labour-cost risk over multi-year delivery; two of the three contracts include nbn-discretionary extension options rather than firm multi-year commitments; no reaction data available to confirm any of the three names actually re-rated.</p>
+  <h5>What to watch</h5>
+  <p>Price action in VNT/SSM/DOW; any further nbn MDU-program awards to other contractors.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · Ventia (idsId 03174617), Service Stream (03174629) and Downer (03174640) ASX/NZX releases, 3 Dec 2026</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-title">4. AMN &amp; CQT — Agrimin and Conneqt Health</div>
+  <div class="card-sub">
+    <span>Time: Halted ~9:31am (CQT), ~9:48am (AMN)</span>
+    <span>Type: Trading Halt / Capital raising (pending)</span>
+    <span>Price-sensitive: Y (both)</span>
+    <span>Direction: 🟡</span>
+    <span class="score">Score 37 (AMN) / 35 (CQT)</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>Both halts were flagged as unexplained in the 10:16am sweep. The primary halt-request letters now confirm: <strong>Agrimin (AMN)</strong> requested its halt "pending the release of an announcement to the market in relation to a proposed capital raising," and <strong>Conneqt Health (CQT)</strong> requested its halt "pending the completion of a material capital raising." Both expect resolution by the earlier of an announcement or Monday 7 December 2026.</p>
+  <h5>What changed / financial impact</h5>
+  <p>Reason for each halt is now known, though neither the raise size, price nor dilution terms have been disclosed in either company's own announcement yet. A capital-raising halt is a "routine" explanation relative to the alternative (adverse operational/regulatory news), so this is a mild relief rather than a surprise.</p>
+  <h5>Key risks</h5>
+  <p>Standard capital-raising risk: discount, dilution quantum and use-of-funds detail all remain unknown. Both stocks remain untradeable until Monday 7 December at the latest.</p>
+  <h5>What to watch</h5>
+  <p>Each company's substantive capital-raising announcement, expected before Monday 7 December.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · Agrimin (idsId 03174510) and Conneqt Health (03174479) trading-halt request letters, 3 Dec 2026</p>
+</div>
+
+<div class="card dir-red">
+  <div class="card-title">5. AGT — Arbitr Group</div>
+  <div class="card-sub">
+    <span>Time: 2:38pm</span>
+    <span>Type: Capital raising (completed)</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🔴</span>
+    <span class="score">Score 29/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>Arbitr's fully-underwritten 3-for-5 non-renounceable rights issue (A$0.10/share) has closed, raising A$3,860,357.90. The notable detail: <strong>eligible shareholders took up only ~24% of their entitlements</strong> (9.28m of 38.6m new shares, raising ~A$928k), with the <strong>76% shortfall (29.3m shares, ~A$2.93m) going to the underwriter, Taurus Capital Group, and its sub-underwriters.</strong> A shortfall this large on an existing-holder entitlement offer is a weak-demand signal from the people who should know the company best.</p>
+  <h5>Financial impact</h5>
+  <p>Small in absolute dollar terms; funds earmarked for AI-platform development, go-to-market activity and business-model restructuring — i.e. funding ongoing operations/strategy rather than a discrete growth project.</p>
+  <h5>Key risks</h5>
+  <p>New shares (issued 7 December) concentrate ~76% of the new issue with the underwriter/sub-underwriters — watch for on-market selling once those shares begin trading 8 December.</p>
+  <h5>What to watch</h5>
+  <p>Any underwriter/sub-underwriter substantial-holder notices; subsequent AGT trading volume from 8 December.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · Arbitr Group ASX announcement, 3 Dec 2026 (idsId 03174647)</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-title">6. VR8 — Vanadium Resources <small>(update — carried from <code>1250_sweep.md</code>)</small></div>
+  <div class="card-sub">
+    <span>Time: 3:10pm</span>
+    <span>Type: Other (regulatory query response)</span>
+    <span>Price-sensitive: Y</span>
+    <span>Direction: 🟡</span>
+    <span class="score">Score 26/100</span>
+  </div>
+  <h5>Why it matters</h5>
+  <p>The 12:50pm sweep flagged VR8 as +33.33% intraday with no ASX lodgement or dated news found to explain it ("UNEXPLAINED"). ASX issued a formal Price Query, and VR8's response confirms it is <strong>not aware of any undisclosed information</strong> that could explain the trading and confirms compliance with Listing Rule 3.1. In plain terms: the company says there is no news behind the move.</p>
+  <h5>Key risks</h5>
+  <p>A speculative run with no confirmed fundamental driver and an explicit company denial of undisclosed information is a textbook setup for a reversal; thin-liquidity microcap price action of this kind should be treated with elevated caution.</p>
+  <h5>What to watch</h5>
+  <p>Whether VR8's price action reverses into the close now that the "no undisclosed information" response is public.</p>
+  <p class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> · Vanadium Resources ASX Price Query response, 3 Dec 2026 (idsId 03174664) · <code>reports/2026-12-03/1250_sweep.md</code></p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-title">Carried forward, unchanged since the 10:16am sweep</div>
+  <div class="card-sub">
+    <span>No new primary-source development</span>
+  </div>
+  <p><strong>NST — Northern Star Resources:</strong> Still the single largest live story today (Gold Fields' revised A$9.75 cash + 0.3125 scrip proposal). No new ASX lodgement since the 8:35am response and the board's "no view yet" stance reported via secondary sources at 10:16am. Full detail: <code>0940_full.md</code> and <code>1016_sweep.md</code>.</p>
+  <p><strong>FDR — Finder Energy Holdings:</strong> KTJ FID/reserves-upgrade/EPC-award story from this morning. No confirming/disconfirming update found.</p>
+  <p><strong>INA — Ingenia Communities:</strong> Warburg Pincus/AVID competing-bidder process, 8 December binding-offer deadline. No further detail on today's 8:48am update found.</p>
+  <p><strong>IVZ — Invictus Energy:</strong> Musuma-1 spud. No drilling/logging update expected for weeks.</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status (3:40pm)</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>CQT</td><td>Conneqt Health</td><td>9:31am</td><td>Material capital raising (confirmed, see Section 1 #4)</td><td>Halted</td><td>Dilution pending; terms not yet disclosed</td></tr>
+<tr><td>AMN</td><td>Agrimin</td><td>9:48am</td><td>Proposed capital raising (confirmed, see Section 1 #4)</td><td>Halted</td><td>Dilution pending; terms not yet disclosed</td></tr>
+<tr><td>MVF</td><td>Monash IVF</td><td>9:51am / 9:59am</td><td>Material unauthorised data access (confirmed, see Section 1 #1)</td><td>Halted</td><td>Reputational/regulatory risk event; scope not yet disclosed</td></tr>
+<tr><td>MTH</td><td>Mithril Silver and Gold</td><td>9:48am / 10:16am</td><td>Material capital raising (per prior sweep)</td><td>Halted</td><td>Carried forward, unchanged</td></tr>
+<tr><td>LEG</td><td>—</td><td>9:05am</td><td>Continuation of Suspension from Quotation</td><td>Suspended (pre-existing)</td><td>Not a new event</td></tr>
+<tr><td>FDR</td><td>Finder Energy Holdings</td><td>9:28am</td><td>Reinstatement (post-FID halt)</td><td>Reinstated (resolved)</td><td>Corroborates Section 1 FID news (0940 report)</td></tr>
+<tr><td>ADX</td><td>(ADXOC security class)</td><td>12:14pm</td><td>Security Class Reinstatement to Quotation</td><td>Reinstated</td><td>Routine ASX Supervision administrative notice</td></tr>
+</tbody>
+</table>
+<p>All four currently-halted names (CQT, AMN, MVF, MTH) are scheduled to resolve by the earlier of a substantive announcement or the commencement of normal trading on <strong>Monday 7 December 2026</strong>.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>AGT</td><td>Rights issue closed, A$3.86m raised (see Section 1 #5)</td><td>None stated</td><td>Weak organic take-up (24%) is a mild negative signal</td><td>Low-moderate; underwriter/sub-underwriter now holds ~76% of the new issue</td></tr>
+<tr><td>HMY</td><td>Carried forward from the 9:40am report — new intermediary channel &gt;$10m in November</td><td>FY27 cash NPAT guidance "$16m-plus" (context only)</td><td>Not verified</td><td>Unchanged — no new information this scan</td></tr>
+</tbody>
+</table>
+<p>No standard half-year/full-year/quarterly earnings releases were identified as new in the afternoon window.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>AGT</td><td>A$3.86m (closed)</td><td>A$0.10/share</td><td>Not verified vs last close</td><td>38.6m new shares; ~76% (29.3m) to underwriter/sub-underwriters</td><td>AI-platform development, go-to-market, business-model restructuring</td><td>Weak organic take-up; underwriter-held stock may overhang the register from 8 Dec</td></tr>
+<tr><td>AMN</td><td>Not verified (halt pending)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Pre-revenue SOP-potash developer; further dilution risk typical of the sector</td></tr>
+<tr><td>CQT</td><td>Not verified (halt pending)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Thinly-traded microcap; terms unknown</td></tr>
+<tr><td>MTH</td><td>Not verified (halt pending, carried forward)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Carried forward from the 10:16am sweep</td></tr>
+<tr><td>AXL</td><td>~A$3m "fully committed" (carried forward from 9:40am report)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>ISR field-trial acceleration, Caladão/Woolrich REE project, Brazil</td><td>Pre-revenue rare-earths explorer; ISR unproven at commercial scale here</td></tr>
+<tr><td>GEN</td><td>A$2.56m placement (carried forward from 12:50pm sweep)</td><td>4.4% premium to VWAP</td><td>n/a (premium, not discount)</td><td>Not verified</td><td>Not verified</td><td>Placed to Renuka, an associate of existing 19.9% holder Mr Barot — recurring related-party funding pattern</td></tr>
+<tr><td>DAL</td><td>A$4.75m placement (carried forward from 12:50pm sweep)</td><td>A$0.082/share</td><td>Not verified</td><td>Not verified</td><td>~20,000m drilling programme, Bondoukou (following an 18m@7.31g/t Au discovery hole)</td><td>Firm placement; appears to resolve a multi-day halt flagged in prior sweeps</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>BHP (JV w/ Lundin Mining)</td><td>Copper/gold</td><td>Vicuña Stage 1 FID, US$4.3bn BHP share (see Section 1 #2)</td><td>High strategically, low near-term BHP share-price impact</td><td>~4-year lead to first production; sector read-through for copper thesis</td></tr>
+<tr><td>WAF (carried, 12:50pm sweep)</td><td>Gold</td><td>33m@5.9g/t incl. 8m@40.2g/t and 1m@300.8g/t below M5 South</td><td>Moderate-high — feeds Q1-2027 resource update</td><td>Incremental for an established producing mine, not a greenfield discovery</td></tr>
+<tr><td>AGE (carried, 12:50pm sweep)</td><td>Uranium</td><td>Mineralisation extends ~1.6km south of Blackbush at Samphire</td><td>Moderate</td><td>Incremental resource-growth data, feeds a future MRE</td></tr>
+<tr><td>WMG (carried, 12:50pm sweep)</td><td>Nickel</td><td>Sighter testwork produces 12%+ Ni concentrate (Mt Keith-style flowsheet)</td><td>Early-stage</td><td>Proof-of-concept only, not a resource/reserve event</td></tr>
+<tr><td>MHC, VAL, RCR, TYX, PUR, NMD, AAM, BTR, CPM</td><td>Gold/copper/lithium/fluorine/nickel</td><td>See <code>0940_full.md</code> Section 5 for full detail</td><td>Carried forward, unchanged</td><td>No new information on any of these this scan</td></tr>
+</tbody>
+</table>
+<p>No new exploration-assay or resource-upgrade releases were identified in the afternoon window beyond the carryovers above.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<table>
+<thead><tr><th>Factor</th><th>Reading</th><th>Sector read-through</th></tr></thead>
+<tbody>
+<tr><td>Gold</td><td>US$3,657.71/oz, essentially flat (−0.08%) intraday 3 Dec per Trading Economics (a second data point on the same page showed +0.06%, reflecting update-timing differences)</td><td><strong>NEUTRAL</strong> — yesterday's +1.47% bounce has not extended; no fresh trend signal for NST/VAL/MHC</td></tr>
+<tr><td>Oil (WTI)</td><td>~US$87.03–87.04/bbl, roughly flat (+0.05% to +0.06%)</td><td><strong>NEUTRAL</strong> — yesterday's firmer tone (+1.19%) has stalled; mild for FDR/IVZ</td></tr>
+<tr><td>Iron ore</td><td>US$91.95/t, +0.73% — this remains the 2 December reading; no updated 3 December print was retrievable this scan</td><td><strong>NEUTRAL</strong> — unchanged from the 9:40am report, flagged as stale</td></tr>
+<tr><td>AUD/USD</td><td>0.6619, −0.35% on the day (reversing yesterday's +0.24%)</td><td><strong>MIXED-SUPPORTED</strong> for AUD-reporting, USD-revenue exporters — a weaker AUD today is a mild tailwind for translated USD commodity earnings</td></tr>
+<tr><td>ASX 200 / how today's session actually traded</td><td><strong>Not verified</strong> — no reliable live or close-level figure for the 3 December 2026 session was obtainable via web search this scan</td><td>N/A — flagged rather than guessed at</td></tr>
+<tr><td>Wall Street overnight (2 Dec close)</td><td><strong>Not verified</strong> — search results returned only 2 December 2025 data (a year stale); no 2026 figure found</td><td>N/A</td></tr>
+<tr><td>Non-ASX-native catalyst check</td><td><strong>No new December 2026 ruling or filing identified this scan.</strong> Background, unchanged: Dateline Resources (ASX:DTR) remains subject to the Central District of California preliminary injunction at Colosseum; DOJ's motion to suspend it pending Ninth Circuit appeal was reported rejected in late September, no further outcome confirmed since. ioneer's Rhyolite Ridge federal permit was separately upheld by a US court (background, date not pinned down). No action found today for tracked names (STO, CBE, ZIP, AXL, MMA, DAL, MI6, KLR, LAC, USC).</td><td>Unchanged background risk/precedent for ASX-listed names with US permitting exposure</td></tr>
+</tbody>
+</table>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>MVF</strong> — Fresh, negative, company-specific trading halt (confirmed data-access incident); scope and market reaction both still unknown.</li>
+    <li><strong>NST</strong> — Still the day's largest live story; Gold Fields' revised offer remains unresolved, board stance still "no view yet."</li>
+    <li><strong>BHP</strong> — Not urgent for near-term price action, but the Vicuña FID is a genuinely significant strategic development worth tracking for sector read-through.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group watch">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>VNT, SSM, DOW</strong> — Synchronised NBN MDU fibre-upgrade contract wins (~A$690m combined); watch for further awards confirming a broader theme.</li>
+    <li><strong>AMN, CQT, MTH</strong> — Three names halted pending capital raisings, all due to resolve by Monday 7 December; terms unknown.</li>
+    <li><strong>AGT</strong> — Weak (24%) organic take-up on its rights issue; watch for underwriter-held stock selling once new shares trade from 8 December.</li>
+    <li><strong>FDR, INA, IVZ</strong> — This morning's other top catalysts; no new information, still live/unresolved situations.</li>
+    <li><strong>VR8</strong> — Company has denied any undisclosed information behind its prior speculative move; watch for a reversal.</li>
+  </ul>
+</div>
+
+<div class="watchlist-group avoid">
+  <h4>⚠️ Avoid / Low Priority</h4>
+  <ul>
+    <li>Routine director's-interest notices, substantial-holder notices, NTA/unit-movement disclosures, and distribution-rate mechanics (TCL/TA1 debt repayment notice, EIG, DJW) seen throughout the afternoon — low evidenced materiality.</li>
+    <li><strong>KLR, LAC, DAL (prior halt question)</strong> — Carried forward from prior sweeps/reports; still not independently re-verified against primary documents this scan.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>NST — Northern Star Resources</h3>
+<p><strong>Why it made the list:</strong> Unchanged from this morning — still the largest, most liquid, most clearly price-sensitive live situation on the ASX today, now into its third sweep without resolution.<br>
+<strong>What the market may be reacting to:</strong> Whether Gold Fields' cash-sweetened proposal (A$9.75 cash + 0.3125 GFI shares) is enough to bring Northern Star to the table, or whether the board's "no view yet" stance hardens into a second rejection, as some media chatter suggests is possible.<br>
+<strong>What would confirm/invalidate:</strong> Confirmation would be NST opening engagement/due diligence or Gold Fields raising further; invalidation would be an explicit rejection reiterating the proposal is not in shareholders' interests.<br>
+<strong>Biggest risk:</strong> Deal-break risk on the scrip component and South African jurisdictional concerns the board has already flagged.<br>
+<strong>What to monitor:</strong> Any board statement explicitly accepting/rejecting engagement; NST price action; Gold Fields' own statements.</p>
+
+<h3>MVF — Monash IVF Group</h3>
+<p><strong>Why it made the list:</strong> The single freshest, clearly negative, company-specific catalyst of the day — a confirmed data-access incident at a healthcare provider with an already-scrutinised governance record.<br>
+<strong>What the market may be reacting to:</strong> Uncertainty over the scope of the data accessed and the potential for regulatory (OAIC notification) and reputational/litigation consequences, layered on 2025's operational incidents.<br>
+<strong>What would confirm/invalidate:</strong> Confirmation of a serious, large-scale breach with regulatory notification would validate the negative read; a narrowly-scoped incident with no patient data exposed and a fast, clean resolution would invalidate it.<br>
+<strong>Biggest risk:</strong> Unknown scope — this is pure uncertainty risk until MVF's substantive announcement lands.<br>
+<strong>What to monitor:</strong> MVF's substantive ASX announcement (due by Monday 7 December at the latest); any regulator or patient-advocacy commentary; reinstatement timing and the first post-halt price print.</p>
+
+<h3>BHP — BHP Group (Vicuña Stage 1 FID)</h3>
+<p><strong>Why it made the list:</strong> The clearest big-picture strategic catalyst of the afternoon, with a well-defined, multi-year research thread (copper growth pipeline, sector read-through) even though near-term BHP share-price impact is likely to be muted given BHP's scale.<br>
+<strong>What the market may be reacting to:</strong> Confirmation that one of the world's largest undeveloped copper districts is now funded and under construction, reinforcing the structural copper-demand/critical-minerals thesis.<br>
+<strong>What would confirm/invalidate:</strong> Confirmation would be on-budget, on-schedule EPC execution and a later approval of Stages 2/3; invalidation would be a cost blow-out beyond the already-elevated US$8.7bn Stage 1 estimate or construction delays.<br>
+<strong>Biggest risk:</strong> Argentina/Chile cross-border jurisdictional and infrastructure execution risk over a multi-year, multi-billion-dollar build.<br>
+<strong>What to monitor:</strong> Copper price action; any ASX-listed contractor/supplier announcements tied to Vicuña; Lundin Mining's own disclosures (TSX-listed JV partner).</p>
+
+<div class="final-box">
+  <h3>Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>NST</strong> — Gold Fields revised takeover proposal, board "no view yet" — Score 74 (carried forward) — still the largest, most market-moving live decision point on the ASX today.</li>
+    <li><strong>MVF</strong> — Trading halt confirmed as a material unauthorised data access incident — Score 65 (new) — the freshest, clearly negative, company-specific catalyst of the afternoon, with real reputational/regulatory tail risk.</li>
+    <li><strong>BHP</strong> — Vicuña Stage 1 copper project FID, US$4.3bn — Score 57 (new) — a genuinely significant strategic de-risking event for one of the world's largest undeveloped copper districts, even if near-term BHP price impact is muted.</li>
+  </ol>
+</div>
+
+<h3>Key market-wide risks today</h3>
+<ul>
+  <li>A quiet afternoon news cycle — only 6 genuinely new items of repricing relevance were identified in the ~3-hour window since the 12:50pm sweep, against ~70 total lodgements; most of the day's real catalyst activity remains the morning's NST/FDR/INA/IVZ stories, all still unresolved.</li>
+  <li>Three names (AMN, CQT, MTH) remain halted into the close pending capital raisings with terms unknown — dilution risk is confirmed in direction but not yet in scale for any of them.</li>
+  <li>MVF's data-access incident is a scope-unknown risk — treat any assumption about materiality as speculative until the company's substantive announcement.</li>
+  <li>Commodity moves have stalled on a one-day view (gold and oil both roughly flat today after yesterday's bounces) — don't read today's flatness as a reversal of the medium-term softer trend any more than yesterday's bounce should have been read as a reversal higher.</li>
+  <li>No live ASX 200 index or Wall Street overnight read was obtainable this scan — today's overall market tone (risk-on/risk-off) could not be independently confirmed and is flagged rather than guessed at.</li>
+</ul>
+
+<footer>
+  Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements</a> (direct feed check, ~3:40pm) ·
+  this desk's own prior reports today (<code>0940_full.md</code>, <code>1016_sweep.md</code>, <code>1250_sweep.md</code>) ·
+  Primary ASX PDFs read directly: BHP (idsId 03174616), Ventia (03174617), Service Stream (03174629), Downer (03174640), Arbitr/AGT (03174647), Vanadium Resources/VR8 (03174664), Agrimin/AMN (03174510), Conneqt Health/CQT (03174479), Monash IVF/MVF (03174517, 03174530) ·
+  <a href="https://tradingeconomics.com/commodity/gold">Trading Economics — Gold</a> ·
+  <a href="https://tradingeconomics.com/commodity/crude-oil">Trading Economics — Crude Oil</a> ·
+  <a href="https://tradingeconomics.com/commodity/iron-ore">Trading Economics — Iron Ore</a> ·
+  <a href="https://tradingeconomics.com/australia/currency">Trading Economics — AUD</a> ·
+  <a href="https://www.morningstar.com/news/dow-jones/20260927667/northern-star-rejects-27-billion-takeover-proposal-from-gold-fields-update">Morningstar/Dow Jones — Northern Star rejects original Gold Fields proposal (background, Sept 2026)</a>
+</footer>
+
+</div>
+</body>
+</html>
