@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 4 Dec 2026, 15:51</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card-bg: #ffffff;
+    --text: #1d2127;
+    --text-muted: #5b6472;
+    --border: #e1e4e9;
+    --heading: #10151c;
+    --accent: #2457c5;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9e5b;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff6e5;
+    --amber-border: #d99a1b;
+    --hi-bg: #fff1ec;
+    --hi-border: #e2622f;
+    --watch-bg: #eef5fb;
+    --watch-border: #3a7fb5;
+    --avoid-bg: #f1f1f3;
+    --avoid-border: #8b8f98;
+    --table-head-bg: #eef0f3;
+    --table-row-alt: #fafbfc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c;
+      --card-bg: #1b1f26;
+      --text: #e6e8eb;
+      --text-muted: #9aa3b0;
+      --border: #30363f;
+      --heading: #f3f4f6;
+      --accent: #6d9bf5;
+      --green-bg: #16281d;
+      --green-border: #3fae6c;
+      --red-bg: #2c1818;
+      --red-border: #e06464;
+      --amber-bg: #2b2311;
+      --amber-border: #e0ad3a;
+      --hi-bg: #2e1d15;
+      --hi-border: #e2744a;
+      --watch-bg: #16232d;
+      --watch-border: #5a9bd0;
+      --avoid-bg: #202327;
+      --avoid-border: #7d828c;
+      --table-head-bg: #23272e;
+      --table-row-alt: #1f2329;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171c;
+    --card-bg: #1b1f26;
+    --text: #e6e8eb;
+    --text-muted: #9aa3b0;
+    --border: #30363f;
+    --heading: #f3f4f6;
+    --accent: #6d9bf5;
+    --green-bg: #16281d;
+    --green-border: #3fae6c;
+    --red-bg: #2c1818;
+    --red-border: #e06464;
+    --amber-bg: #2b2311;
+    --amber-border: #e0ad3a;
+    --hi-bg: #2e1d15;
+    --hi-border: #e2744a;
+    --watch-bg: #16232d;
+    --watch-border: #5a9bd0;
+    --avoid-bg: #202327;
+    --avoid-border: #7d828c;
+    --table-head-bg: #23272e;
+    --table-row-alt: #1f2329;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 16px 80px;
+  }
+  header.masthead {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    color: var(--heading);
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 6px 18px;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+  }
+  .meta-grid strong { color: var(--text); }
+  .meta-note {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .disclaimer {
+    margin-top: 14px;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--text-muted);
+    background: var(--table-head-bg);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  h2 {
+    font-size: 1.3rem;
+    color: var(--heading);
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.08rem;
+    color: var(--heading);
+    margin: 26px 0 8px;
+  }
+  h3 .score {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--accent);
+    margin-left: 6px;
+  }
+  p { margin: 0 0 10px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .catalyst-card {
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    background: var(--card-bg);
+  }
+  .catalyst-card.dir-green { border-left: 5px solid var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 10%); }
+  .catalyst-card.dir-red { border-left: 5px solid var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 10%); }
+  .catalyst-card.dir-amber { border-left: 5px solid var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 10%); }
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+  .ticker-badge {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.95rem;
+    background: var(--table-head-bg);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 2px 8px;
+    color: var(--heading);
+  }
+  .tagline { color: var(--text-muted); font-size: 0.88rem; }
+  .tag-new {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #fff;
+    background: var(--green-border);
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+  .tag-update {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #fff;
+    background: var(--watch-border);
+    border-radius: 4px;
+    padding: 1px 6px;
+  }
+  .field-label { font-weight: 600; color: var(--heading); }
+  .unverified {
+    font-style: italic;
+    color: var(--text-muted);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 22px;
+    font-size: 0.92rem;
+    background: var(--card-bg);
+  }
+  caption { text-align: left; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head-bg);
+    color: var(--heading);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-row-alt); }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--hi-bg); border-left: 5px solid var(--hi-border); }
+  .watchlist-group.watch { background: var(--watch-bg); border-left: 5px solid var(--watch-border); }
+  .watchlist-group.avoid { background: var(--avoid-bg); border-left: 5px solid var(--avoid-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .research-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    background: var(--card-bg);
+  }
+  .research-card dl { margin: 8px 0 0; }
+  .research-card dt { font-weight: 600; color: var(--heading); margin-top: 8px; }
+  .research-card dd { margin: 2px 0 0 0; }
+  .summary-box {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin: 18px 0;
+    background: var(--card-bg);
+  }
+  .summary-box ol, .summary-box ul { margin-bottom: 0; }
+  .minor-item { margin-bottom: 10px; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+  footer a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: var(--table-head-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <h1>ASX Afternoon Catalyst Report</h1>
+    <div class="meta-grid">
+      <div><strong>Date:</strong> Friday, 4 December 2026</div>
+      <div><strong>Scan time:</strong> ~3:51pm AEDT (Melbourne), ahead of the ~4:00pm close</div>
+      <div><strong>Announcements reviewed:</strong> ~620 (7:30am–3:51pm feed)</div>
+      <div><strong>Material announcements found:</strong> ~12</div>
+      <div><strong>High-priority candidates:</strong> 3 (SMI, WOW, MVF)</div>
+    </div>
+    <p class="meta-note"><strong>New this afternoon:</strong> WOW (cyber incident), SMI (halt pending Fast-Track consent decision), ZNC (resource update), XRG (auditor dispute), PMV (FY27 trading update, missed by the 9:35am report). <strong>Updated with newly-confirmed content:</strong> MVF, CWY, CUV, MMA (all carried from the 9:35am report, now with primary-source detail).</p>
+    <p class="disclaimer">This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security — evidence is presented for the reader's own judgment.</p>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst-card dir-amber">
+    <div class="card-head">
+      <span class="ticker-badge">SMI</span>
+      <span>Santana Minerals</span>
+      <span class="tag-new">New</span>
+      <span class="tagline">Trading halt pending Fast-Track consent decision — 3:23pm, PS: Y</span>
+    </div>
+    <h3>1. Trading Halt / Government-permit 🟡 <span class="score">Catalyst Score: 62/100</span></h3>
+    <p><span class="field-label">What changed:</span> Santana Minerals requested a second trading halt today (first at 10:00/10:10am, lifted, then re-paused at 3:13pm, formally re-halted 3:23pm), explicitly "pending an announcement on the expert panel's decision on the Company's consent application under the Fast-track Approvals Act" for its Bendigo-Ophir (Rise and Shine) gold project in Central Otago, New Zealand. Halt runs until the earlier of that announcement or trading resuming Tuesday 8 December 2026.</p>
+    <p><span class="field-label">Why it matters:</span> The single largest de-risking/re-risking event on Santana's development timeline. Bendigo-Ophir carries a combined resource of ~2.34Moz gold (2.1g/t) and a probable reserve of ~1.24Moz (2.58g/t), with ~A$180–185m net cash, against a market cap of roughly A$520–650m. Prior secondary-source schedules for the final consent decision conflicted (16 Dec 2026 vs. 20 Jan 2027) — today's halt is the first primary confirmation a decision is imminent.</p>
+    <p><span class="field-label">Financial impact:</span> Binary/high-variance — a positive consent materially advances the mining permit/construction pathway; rejection, deferral or onerous conditions would be a significant negative re-rate.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Partially anticipated (process running since late 2025), but exact timing was genuinely unclear — today's halt is itself new information.</p>
+    <p><span class="field-label">Market/sector context:</span> Gold sentiment broadly firm through 2026; NZ's Fast-track Approvals regime a live political talking point, with opposition groups arguing insufficient review time.</p>
+    <p><span class="field-label">Technical/price context:</span> <span class="unverified">Not verified — stock halted, no live price data.</span></p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Binary outcome; rejection or onerous conditions could materially impair project economics</li>
+      <li>Even a positive consent may draw judicial-review risk from opposition groups</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Content of the announcement when the halt lifts (by Tue 8 Dec); any conditions attached; opposition-group reaction.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary halt PDF, 3:23pm) · <a href="https://www.rnz.co.nz/news/national/577924/santana-minerals-secures-key-permit-for-gold-mine-in-central-otago">RNZ</a> · <a href="https://www.marketindex.com.au/asx/smi/announcements/decision-date-confirmed-for-fast-track-consenting-6A1310640">Market Index</a></p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-head">
+      <span class="ticker-badge">MMA</span>
+      <span>Maronan Metals</span>
+      <span class="tag-update">Update</span>
+      <span class="tagline">All-cash takeover now CONFIRMED — 9:28am/9:35am, PS: Y</span>
+    </div>
+    <h3>2. Takeover/M&amp;A 🟢 <span class="score">Catalyst Score: 58/100</span></h3>
+    <p><span class="field-label">What changed:</span> The 9:35am report flagged this as an unverified headline. Now confirmed: Kinterra (via Isa Resources) has made an unconditional all-cash offer of A$0.63/share, a 56% premium to the 1 December close, implying ~A$243m equity value. The Board recommends (subject to Independent Expert opinion), describing it as best-and-final absent a rival bid. Stock traded up 55.6% intraday on confirmed liquid volume (36.6x relative volume, A$5.91m traded) per this desk's midday sweep.</p>
+    <p><span class="field-label">Why it matters:</span> A confirmed, Board-recommended, unconditional cash takeover — one of the highest-materiality catalyst types, removing most valuation uncertainty for holders.</p>
+    <p><span class="field-label">Financial impact:</span> Defined — A$0.63 cash/share, ~A$243m implied equity value.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Resolves this morning's information gap; most of the +55.6% reaction had already occurred by the midday sweep, so largely priced by this scan.</p>
+    <p><span class="field-label">Market/sector context:</span> Small-cap resources M&amp;A; Kinterra has a pre-existing strategic relationship with Maronan, making this a logical consolidation.</p>
+    <p><span class="field-label">Technical/price context:</span> +55.6% intraday as of ~12:50pm; no later intraday data available.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>"Best-and-final absent rival bid" caps further upside unless a competing offer emerges</li>
+      <li>Independent Expert's opinion still pending, a formal condition of the Board recommendation holding</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Independent Expert's report; any rival approach; Takeovers Panel activity.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary Bidder's Statement/recommendation PDFs) · this desk's <code>1250_sweep.md</code></p>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <div class="card-head">
+      <span class="ticker-badge">WOW</span>
+      <span>Woolworths Group</span>
+      <span class="tag-new">New</span>
+      <span class="tagline">Investigating cyber security incident, ~14m customer records — 2:06pm</span>
+    </div>
+    <h3>3. Litigation/Regulatory risk (cyber/data breach) 🔴 <span class="score">Catalyst Score: 55/100</span></h3>
+    <p><span class="field-label">What changed:</span> Woolworths disclosed unauthorised access by cyber criminals to its customer database, affecting approximately <strong>14 million</strong> Australian member/customer records (Everyday Rewards). Credit card information, bank details and passwords were <strong>not</strong> affected; compromised data includes name, date of birth, address, email, phone number and rewards card number. Everyday Rewards app/website access restricted as a precaution; ACSC and OAIC notified. NZ customers unaffected. Distinct from Woolworths' 2022 MyDeal breach (2.2m customers) — not yet picked up by secondary news coverage as of this scan.</p>
+    <p><span class="field-label">Why it matters:</span> Woolworths is an ASX20 constituent and Australia's largest supermarket operator by revenue. A breach of this scale touches regulatory (OAIC), reputational and potential class-action exposure, echoing Optus/Medibank (2022) precedents where disclosures were followed by material, sustained share-price and cost impacts despite no immediate operational disruption.</p>
+    <p><span class="field-label">Financial impact:</span> Not quantified — no card/financial data compromised narrows immediate fraud-liability exposure vs. Optus/Medibank, but OAIC penalty risk, remediation and reputational costs are a real, unquantified tail.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Unexpected — fresh disclosure, no prior flagging in any prior sweep today.</p>
+    <p><span class="field-label">Market/sector context:</span> Lands the same session as PMV's negative trading update (below) — a coincidental but notable same-day cluster of consumer-facing negative news. Coles disclosed an unrelated cyber incident in Nov 2026 with no customer-data compromise found, so WOW's confirmed record count is materially larger.</p>
+    <p><span class="field-label">Technical/price context:</span> <span class="unverified">Not verified — no live intraday price data; stock not in a trading halt as of this scan.</span></p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>This scan's feed parsing did not register a price-sensitive flag for this announcement — unusual for a disclosure of this scale; treat as a data-extraction caveat, not evidence of immateriality, and verify directly via the ASX site</li>
+      <li>Scope of affected individuals and whether data has been published/sold remains unconfirmed</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Confirmation of data being published; OAIC/regulatory response; whether card/password data is later found affected contrary to today's assurance.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary PDF, 2:06pm) · <a href="https://www.raskmedia.com.au/2026/11/16/coles-asxcol-share-price-in-focus-after-cybersecurity-incident/">Raskmedia (Coles precedent)</a></p>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <div class="card-head">
+      <span class="ticker-badge">PMV</span>
+      <span>Premier Investments</span>
+      <span class="tag-new">New to coverage</span>
+      <span class="tagline">FY26 AGM reveals FY27 sales -7.5%, LFL -5.7% — 9:30am, PS: Y</span>
+    </div>
+    <h3>4. Earnings/Guidance (down), inside an AGM release 🔴 <span class="score">Catalyst Score: 55/100</span></h3>
+    <p><span class="field-label">What changed:</span> Premier's AGM Chair's Address reported a solid FY26 on its face — statutory NPAT $129.2m, underlying Premier Retail EBIT $175.9m (22.2% margin), Peter Alexander record sales (+3.2% to $565.3m) — but disclosed that <strong>total global retail sales for the first 18 weeks of 1H27 (including the Black Friday week to 28 Nov 2026) are down 7.5%, with like-for-like sales down 5.7%</strong> (constant currency). Management flagged "challenging discretionary retail conditions, which have seen many retailers fail" and a comprehensive cost/store-profitability review.</p>
+    <p><span class="field-label">Why it matters:</span> A textbook case of this desk's materiality test: a solid trailing FY26 headline can mask a negative forward-looking surprise. The live FY27 deterioration through Black Friday week is the genuinely new, negative information — missed by the 9:35am report because it was embedded in an AGM address rather than a standalone trading-update headline.</p>
+    <p><span class="field-label">Financial impact:</span> No formal FY27 guidance given, but a decline through the single biggest trading week of the half is a material drag on 1H27 if it persists through Christmas/Boxing Day/January sales (~50% of 1H27 sales per the company).</p>
+    <p><span class="field-label">Expectation/surprise:</span> Genuine negative surprise — FY26 figures were pre-flagged (24 Sept 2026); the depth of the FY27 decline is new.</p>
+    <p><span class="field-label">Market/sector context:</span> Negative read-through for ASX discretionary retail broadly, landing the same session as WOW's breach disclosure — worth watching whether the market treats this as company-specific or a broader consumer-spending signal into Christmas.</p>
+    <p><span class="field-label">Technical/price context:</span> <span class="unverified">Not verified this scan.</span></p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Cost-review language could read as proactive discipline (positive) or an admission the cost base is unsustainable at the new sales run-rate (negative)</li>
+      <li>Gross margin "largely in line" with PCP is a mitigating factor — no evidence yet of margin-destructive discounting</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Any formal 1H27 trading update; peer reads from other ASX discretionary retailers over Christmas; whether the cost review produces store closures.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary AGM Chair's Address, 9:30am) · this desk's <code>1250_sweep.md</code> (first flagged this item as missed)</p>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <div class="card-head">
+      <span class="ticker-badge">MVF</span>
+      <span>Monash IVF Group</span>
+      <span class="tag-update">Update</span>
+      <span class="tagline">Breach scope confirmed: health, Medicare, bank details — 8:57am, PS: Y</span>
+    </div>
+    <h3>5. Litigation/Regulatory risk (cyber/data breach) 🔴 <span class="score">Catalyst Score: 52/100</span></h3>
+    <p><span class="field-label">What changed:</span> This morning's report flagged this breach as "not verified." The primary release confirms unauthorised access via two pathways — a successful social-engineering attempt and a separate website vulnerability. Critically: "for some individuals, sensitive information including health and treatment information has been accessed and copied," and for some this may include government identifiers (including Medicare numbers) and bank account/financial details. Embryos/eggs/sperm in storage unaffected; clinics operating normally. No evidence yet that copied data has been published.</p>
+    <p><span class="field-label">Why it matters:</span> A worse-than-placeholder confirmation — the morning report could not establish whether patient/genetic data was exposed; it now is, for at least a subset of patients, alongside government ID and financial details. Compounds MVF's recent profit warning and prior embryo-mix-up incidents, in an already-fragile healthcare tape (CSL -8.39% on 3 Dec).</p>
+    <p><span class="field-label">Financial impact:</span> Not quantified (affected-individual count "being assessed"), but the data types raise regulatory/class-action stakes above a corporate-systems-only breach.</p>
+    <p><span class="field-label">Expectation/surprise:</span> A genuine negative resolution of this morning's uncertainty, not merely confirmation of an already-priced outcome.</p>
+    <p><span class="field-label">Market/sector context:</span> Unchanged — compounds existing healthcare-sector softness.</p>
+    <p><span class="field-label">Technical/price context:</span> <span class="unverified">Not verified — no confirmation whether/when the halt (requested 3 Dec) has lifted.</span></p>
+    <p><span class="field-label">Key risks:</span> Final scope of affected individuals and data could still move in either direction as the "early stage" forensic investigation progresses.</p>
+    <p><span class="field-label">What to watch:</span> Confirmation of trading resumption; OAIC outcome; class-action law-firm signalling (as followed the comparable Genea 2025 incident).</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary PDF read in full, 8:57am)</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-head">
+      <span class="ticker-badge">CUV</span>
+      <span>Clinuvel Pharmaceuticals</span>
+      <span class="tag-update">Update</span>
+      <span class="tagline">Firm scheme terms: 1-for-10 exchange, A$0.50 special dividend — 9:11am, PS: Y</span>
+    </div>
+    <h3>6. Strategic review / Corporate structure 🟢 <span class="score">Catalyst Score: 45/100</span></h3>
+    <p><span class="field-label">What changed:</span> This morning's report could only confirm Clinuvel had "formalised" its redomiciliation proposal, without terms. Now confirmed: a Scheme Implementation Deed to redomicile to the British Virgin Islands via a new HoldCo, listing directly on Nasdaq; eligible shareholders receive <strong>1 HoldCo share for every 10 CLINUVEL shares</strong>; Board proposes a <strong>fully franked special dividend of A$0.50/share</strong> (subject to the Scheme becoming effective); existing Nasdaq ADS (CUVL) and Frankfurt (UR9) listings terminate; vote expected <strong>2 April 2027</strong>, implementation <strong>20 April 2027</strong>.</p>
+    <p><span class="field-label">Why it matters:</span> The special dividend is new, concrete, near-term cash-return information — a genuine mild positive surprise on an otherwise-anticipated structural change. ASX delisting still forces index/mandate-driven selling ahead of implementation.</p>
+    <p><span class="field-label">Financial impact:</span> A$0.50/share fully franked special dividend is a real, quantifiable cash item; underlying business/earnings explicitly said not to change materially.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Structural change anticipated since August; the special dividend and firm dates are incremental positive detail.</p>
+    <p><span class="field-label">Technical/price context:</span> <span class="unverified">Not verified.</span></p>
+    <p><span class="field-label">Key risks:</span> Still conditional on shareholder vote, Court approval and regulatory sign-off over a ~4-month runway; special dividend itself conditional on the Scheme becoming effective.</p>
+    <p><span class="field-label">What to watch:</span> Scheme booklet; any index-provider guidance ahead of the April 2027 delisting.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary 91-page Scheme announcement, 9:11am)</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-head">
+      <span class="ticker-badge">CWY</span>
+      <span>Cleanaway Waste Management</span>
+      <span class="tag-update">Update</span>
+      <span class="tagline">Two EQT scheme conditions satisfied/waived — 8:27am, PS: Y</span>
+    </div>
+    <h3>7. Takeover/M&amp;A 🟢 <span class="score">Catalyst Score: 39/100</span></h3>
+    <p><span class="field-label">What changed:</span> This morning's report flagged this update as entirely unverified. Now confirmed: (1) the <strong>ACCC determined the Scheme does not require notification</strong>, satisfying that condition precedent; and (2) the Bidder (Sedum Group/EQT) <strong>waived</strong> the condition requiring change-of-control consents for material contracts by 14 December 2026. Scheme Booklet in preparation; Cleanaway expects to apply to the Federal Court on/about 17 December 2026 to convene the Scheme Meeting. Board continues to unanimously recommend, absent a Superior Proposal.</p>
+    <p><span class="field-label">Why it matters:</span> Removes two genuine completion-risk items from a ~A$9.3bn deal — a real, if incremental, de-risking event.</p>
+    <p><span class="field-label">Financial impact:</span> Stock already trades near the $3.095/share deal value; this reduces rather than creates valuation uncertainty.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Positive but largely expected procedural step; low surprise value.</p>
+    <p><span class="field-label">Key risks:</span> Remaining conditions (shareholder vote, Federal Court approval) still outstanding; large-holder (Cbus/Tanarra/reportedly Schroders) price opposition unaddressed by today's news.</p>
+    <p><span class="field-label">What to watch:</span> Scheme Booklet content/Independent Expert opinion; further large-holder commentary.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary release, 8:27am)</p>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="card-head">
+      <span class="ticker-badge">ZNC</span>
+      <span>Zenith Minerals</span>
+      <span class="tag-new">New</span>
+      <span class="tagline">Dulcie Gold Project resource update — headline ounces FELL vs. Feb 2026 — 1:30pm, PS: Y</span>
+    </div>
+    <h3>8. Resource upgrade (nominal) / methodology-driven reduction (substance) 🟡 <span class="score">Catalyst Score: 37/100</span></h3>
+    <p><span class="field-label">What changed:</span> Zenith reported an updated Consolidated Dulcie Inferred Mineral Resource of <strong>13.7Mt at 1.1g/t Au for 470,000oz</strong>, plus a maiden Dulcie Central resource of 1.5Mt at 1.0g/t for 50,000oz. Management framed this positively ("robust foundation," "significantly extended the resource base"). However, the <strong>February 2026 estimate for the same project was 675,000oz</strong> — today's 470,000oz headline is a reduction of roughly 30%, attributed to applying more conservative reporting constraints (restricted to granted Mining Lease boundaries, pit shell at A$6,000/oz gold vs. the ~A$9,000/oz implied basis of the Feb estimate) rather than a loss of mineralisation — drilling since Feb is said to have added 13% to the resource model before these constraints were applied.</p>
+    <p><span class="field-label">Why it matters:</span> Exactly the kind of release this desk's materiality test exists for: styled as an "update" with upbeat quotes, but a <strong>reduction</strong> on the primary ounces figure vs. the company's own prior disclosure. Grade did rise (1.0→1.1g/t) and Dulcie Central is incremental, but a reader relying on headline framing alone could misread this as unambiguously positive.</p>
+    <p><span class="field-label">Financial impact:</span> Pre-revenue exploration-stage; impact on NAV/resource-multiple valuation. Also against the backdrop of Forrestania Resources' recent acquisition of a controlling interest in Zenith, adding corporate-strategy uncertainty.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Likely negative for any holder anchored to the 675,000oz February figure, despite a methodologically defensible explanation.</p>
+    <p><span class="field-label">Key risks:</span> Inferred-category only (lowest JORC confidence); reduction explained by reporting-constraint changes rather than negative drilling, which investors may or may not accept at face value.</p>
+    <p><span class="field-label">What to watch:</span> Market reaction relative to headline ounces vs. explained methodology; Forrestania's stated intentions for the asset.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary 40-page resource announcement, 1:30pm, cross-referencing the company's own 19 Feb 2026 release)</p>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <div class="card-head">
+      <span class="ticker-badge">XRG</span>
+      <span>xReality Group</span>
+      <span class="tag-new">New</span>
+      <span class="tagline">Auditor removal sought, audit activity suspended — 3:21pm, PS: Y</span>
+    </div>
+    <h3>9. Litigation/Regulatory — governance/audit distress 🔴 <span class="score">Catalyst Score: 21/100</span></h3>
+    <p><span class="field-label">What changed:</span> xReality received a shareholder notice to remove its auditor (Accru Felsers) and nominate a replacement (TCG Audit Services), following "a substantial escalation in disputed audit fees, prolonged delays in completing the FY26 audit and the continued absence of an indicative audit completion timetable." The company has unilaterally suspended all audit activity and will seek further ASIC extensions.</p>
+    <p><span class="field-label">Why it matters:</span> A governance/audit-integrity red flag; the company explicitly states its priority is "the reinstatement of trading in its securities," implying shares are already suspended ahead of today's news.</p>
+    <p><span class="field-label">Key risks:</span> Low liquidity/tradability given the apparent pre-existing suspension; EGM and ASIC-extension outcomes uncertain.</p>
+    <p><span class="field-label">What to watch:</span> EGM notice/outcome; ASIC compliance action; eventual FY26 audit completion and trading reinstatement.</p>
+    <p><span class="field-label">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (primary release, 3:21pm)</p>
+  </div>
+
+  <div class="summary-box">
+    <p><strong>Other minor items noted, not scored (lower priority):</strong></p>
+    <div class="minor-item"><strong>EXL — Elixinol Wellness</strong> (1:32pm, PS: Y): Withdraws from the proposed Vitable acquisition flagged 24 Sept 2026 ("parties were unable to reach agreement... no funds or securities have been exchanged"). Low financial exposure either way.</div>
+    <div class="minor-item"><strong>MFD — Mayfield Childcare</strong> (3:41pm, PS: Y): CEO Daniel Stone to cease on 4 December 2026; Managing Director Chris Scott to continue day-to-day oversight. Routine management-change disclosure, no reason given.</div>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>SMI</td><td>Santana Minerals</td><td>Paused 3:13pm, halted 3:23pm (also briefly 10:00–10:10am)</td><td>Pending Fast-Track Approvals Act Expert Panel consent decision for Bendigo-Ophir gold project</td><td>In effect until earlier of announcement or Tue 8 Dec</td><td>High — Section 1 #1</td></tr>
+      <tr><td>MVF</td><td>Monash IVF Group</td><td>Requested ~3 Dec; breach scope confirmed 8:57am today</td><td>Material unauthorised data access (confirmed: health, Medicare, bank details for some patients)</td><td class="unverified">Not confirmed whether trading has resumed; originally pending to Mon 7 Dec</td><td>High — Section 1 #5</td></tr>
+      <tr><td>SGI</td><td>Stealth Group Holdings</td><td>Paused 10:00am, halted 10:10am today</td><td>Pending announcement of a proposed acquisition</td><td>In effect until earlier of announcement or Tue 8 Dec</td><td>Low-medium — small-cap M&amp;A, terms unknown</td></tr>
+      <tr><td>CQT</td><td class="unverified">Not verified (identity uncertain)</td><td>Carried from prior sweeps</td><td class="unverified">Not verified</td><td class="unverified">No update found through 3:51pm; could not be reconfirmed</td><td>Unknown — flag for review</td></tr>
+      <tr><td>AMN</td><td class="unverified">Not verified</td><td>Carried from prior sweeps</td><td class="unverified">Not verified</td><td class="unverified">No update found this scan</td><td>Unknown — as above</td></tr>
+      <tr><td>MTH</td><td class="unverified">Not verified</td><td>Carried from prior sweeps</td><td class="unverified">Not verified</td><td class="unverified">No update found this scan</td><td>Unknown — as above</td></tr>
+    </tbody>
+  </table>
+  <p><em>Note: XRG (Section 1 #9) appears to already be in a longer-term trading suspension predating today, rather than a fresh Listing Rule 17.1 halt — treated separately above.</em></p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr><td>PMV</td><td>FY26 statutory NPAT $129.2m; Retail underlying EBIT $175.9m (22.2% margin); Peter Alexander record sales +3.2%</td><td>No formal FY27 number, but FY27 first-18-weeks sales -7.5%, LFL -5.7% disclosed</td><td><strong>Negative</strong> — solid FY26 headline obscures weaker live FY27 trend; see Section 1 #4</td><td>Comprehensive cost/store review flagged; negative read-through for discretionary retail into Christmas</td></tr>
+      <tr><td>TPG</td><td class="unverified">Not verified further this scan</td><td>"Lower depreciation and amortisation outlook" (carried from this morning)</td><td class="unverified">Not verified</td><td>Unchanged from this morning's report</td></tr>
+      <tr><td>MMI</td><td class="unverified">Not verified further this scan</td><td>"November 2026 operational update" (carried)</td><td class="unverified">Not verified</td><td>Unchanged from this morning's report</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <p>No new raisings, placements, entitlement offers or rights issues were identified in the 12:50pm–3:51pm window. Carried forward from this morning without further verification this scan:</p>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>LIN</td><td>A$70m targeted syndicate placement (9:50am)</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td>Kangankunde rare-earths development funding</td><td>Successive institutional placements through 2026; cumulative dilution pattern</td></tr>
+      <tr><td>AXL</td><td>Non-renounceable rights issue, prospectus lodged (9:54am)</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td>Small-cap, terms unknown</td></tr>
+      <tr><td>JAT</td><td>Up to $3m funding framework agreement (9:28am)</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td>Small/early-stage</td></tr>
+      <tr><td>AR1</td><td>Capital consolidation + small share sale facility (not a raise)</td><td>N/A</td><td>N/A</td><td>Mechanical</td><td>Capital structure clean-up alongside copper drilling news</td><td>Mixed signal — see this morning's report</td></tr>
+      <tr><td>MEL</td><td>Update on proposed issue of securities (8:44am)</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td class="unverified">Not verified</td><td>Likely procedural follow-up to 3 Dec entitlement-offer extension</td><td class="unverified">Not verified</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>ZNC</td><td>Gold</td><td>Updated Consolidated Dulcie resource: 470,000oz (vs. 675,000oz Feb 2026); maiden Dulcie Central 50,000oz</td><td>Medium — Section 1 #8</td><td>Headline reduction explained by reporting-constraint changes, not confirmed loss of mineralisation; Forrestania Resources now controlling shareholder</td></tr>
+      <tr><td>SMI</td><td>Gold</td><td>Halted pending Fast-Track consent decision</td><td>High — Section 1 #1</td><td>Binary permitting outcome for a ~2.34Moz resource, ~1.24Moz reserve project</td></tr>
+      <tr><td>BGD</td><td>Silver/gold</td><td>Maiden Tolmer resource (8.2Moz Ag headline) — carried from this morning</td><td class="unverified">Not re-verified this scan</td><td>See this morning's report — primary PDF still not independently confirmed</td></tr>
+      <tr><td>AR1</td><td>Copper</td><td>Further intersections + capital consolidation — carried</td><td class="unverified">Not re-verified this scan</td><td>See this morning's report</td></tr>
+      <tr><td>M79</td><td>Gold/silver/copper</td><td>80% Excelsior Project interest confirmed — carried</td><td class="unverified">Not re-verified this scan</td><td>See this morning's report</td></tr>
+    </tbody>
+  </table>
+  <p>No new material exploration/resource announcements beyond ZNC were identified in the afternoon window.</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <table>
+    <thead><tr><th>Theme</th><th>Read</th><th>Assessment</th></tr></thead>
+    <tbody>
+      <tr><td>ASX 200 (today's session, 4 Dec)</td><td class="unverified">Not verified — report compiled ahead of the ~4:00pm close; no live/dated level for 4 Dec 2026 retrievable this scan</td><td>NOT VERIFIED — carried forward: ASX 200 closed +0.61% at 9,121.6 on 3 Dec, Materials/IT/Financials led, CSL -8.39% dragged healthcare</td></tr>
+      <tr><td>Today's consumer-discretionary/retail cluster</td><td>Two large consumer-facing negative stories landed this session: WOW's cyber incident and PMV's weak FY27 trading disclosure</td><td>CONTRADICTED for ASX consumer discretionary/staples sentiment today — coincidental cluster, watch for a combined sector effect into the close</td></tr>
+      <tr><td>Healthcare sector</td><td>MVF's confirmed breach scope compounds CSL's 3 Dec fall; no new sector-wide news found this scan</td><td>CONTRADICTED/fragile, unchanged in direction from this morning</td></tr>
+      <tr><td>Gold sector</td><td>SMI's binary permitting event and ZNC's nuanced resource update are company-specific rather than thematic; no new gold-price data point found</td><td>NEUTRAL — sector broadly firm through 2026, no new macro read this scan</td></tr>
+      <tr><td>Commodities (copper/iron ore) and AUD/USD</td><td class="unverified">Not verified — no dated 3–4 Dec 2026 levels retrievable; search returned stale figures only</td><td>NOT VERIFIED — unchanged gap from this morning's report</td></tr>
+      <tr><td>Non-ASX-native catalyst check (US court/DOJ/federal agency)</td><td>Re-searched explicitly this scan for new Dec 2026 US federal court/agency action affecting ASX-listed critical-minerals/rare-earths names. No new ruling found</td><td>NEUTRAL — status unchanged: Dateline Resources (DTR)/Colosseum matter and resolved ioneer/Resolution Copper matters remain most recent, none dated this week</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>SMI</strong> — Binary Fast-Track consent decision pending; halted, outcome could resolve either direction by Tuesday at the latest.</li>
+      <li><strong>WOW</strong> — Confirmed ~14m-record cyber breach at an ASX20 constituent; regulatory/reputational tail risk not yet quantified.</li>
+      <li><strong>MVF</strong> — Breach scope now confirmed as including health, Medicare and financial data for some patients; still unresolved whether/when trading has resumed.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group watch">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>MMA</strong> — Takeover now confirmed; most of the price reaction likely already played out by this scan, Independent Expert opinion still pending.</li>
+      <li><strong>PMV</strong> — Weak FY27 trading data buried in an otherwise-solid AGM address; worth tracking into Christmas trading.</li>
+      <li><strong>CUV</strong> — Firm scheme terms and a new A$0.50 special dividend; long (April 2027) runway to implementation.</li>
+      <li><strong>CWY</strong> — Two scheme conditions cleared; deal de-risked but large-holder price opposition unaddressed.</li>
+      <li><strong>ZNC</strong> — Headline resource figure fell vs. February 2026; watch whether the market reads through management's positive framing.</li>
+      <li><strong>SGI</strong> — Small-cap halt pending a proposed acquisition; terms unknown.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group avoid">
+    <h3>⚠️ Avoid/Low Priority (this scan)</h3>
+    <ul>
+      <li><strong>XRG</strong> — Distressed micro-cap audit/governance dispute; appears already suspended independent of today's news.</li>
+      <li><strong>EXL</strong> — Low-materiality withdrawal from a proposed acquisition; no funds exchanged.</li>
+      <li><strong>MFD</strong> — Routine CEO transition at a small-cap childcare operator.</li>
+      <li><strong>CQT / AMN / MTH</strong> — Halts carried forward from prior sweeps could not be reconfirmed this scan; treat with caution.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="research-card">
+    <h3>1. SMI — Santana Minerals</h3>
+    <dl>
+      <dt>Why it made the list</dt><dd>The highest-materiality, most time-boxed catalyst of the afternoon — a binary government-permitting decision for a ~A$520–650m gold developer, due by Tuesday 8 December at the latest.</dd>
+      <dt>What the market may be reacting to</dt><dd>Whether the Fast-Track Expert Panel grants consent for the Bendigo-Ophir mining permit, and on what conditions.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>The content of the announcement when the halt lifts; any conditions attached; opposition-group response and judicial-review risk.</dd>
+      <dt>Biggest risk</dt><dd>A conditional or deferred consent is a plausible middle outcome that would be harder for the market to price cleanly than an outright grant or rejection.</dd>
+      <dt>What to monitor</dt><dd>ASX/NZX feed for the lifting announcement; local NZ media (RNZ, ODT) for opposition-group reaction.</dd>
+    </dl>
+  </div>
+
+  <div class="research-card">
+    <h3>2. WOW — Woolworths Group</h3>
+    <dl>
+      <dt>Why it made the list</dt><dd>A confirmed, large-scale (~14m record) cyber breach at one of the ASX's largest companies, disclosed only hours before this scan and not yet reflected in secondary news coverage.</dd>
+      <dt>What the market may be reacting to</dt><dd>The scale of the breach relative to comparable precedents (Optus, Medibank, Woolworths' own 2022 MyDeal incident) and whether card/financial/password data is later found affected despite today's assurance.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>Any update on individuals confirmed impacted; evidence of data being published/sold; regulatory (OAIC/ACSC) response; whether the share price shows a discrete reaction once digested.</dd>
+      <dt>Biggest risk</dt><dd>Precedent breaches show meaningful share-price and cost impacts can take days to weeks to fully play out as scope is clarified — an immediate muted reaction would not necessarily mean the catalyst is spent.</dd>
+      <dt>What to monitor</dt><dd>Follow-up ASX releases from Woolworths; OAIC/ACSC statements; any class-action law-firm activity.</dd>
+    </dl>
+  </div>
+
+  <div class="research-card">
+    <h3>3. PMV — Premier Investments</h3>
+    <dl>
+      <dt>Why it made the list</dt><dd>A genuine negative-surprise trading disclosure hidden inside a routine-looking AGM release — exactly the kind of item this desk's screening process is designed to catch, and one the 9:35am report missed entirely.</dd>
+      <dt>What the market may be reacting to</dt><dd>Whether a 7.5%/5.7% LFL decline through the Black Friday week is company-specific (brand mix, promotional stance) or an early signal of broader Australian discretionary-retail softness into Christmas.</dd>
+      <dt>What would confirm/invalidate the thesis</dt><dd>Subsequent trading updates from Premier or sector peers over the Christmas/Boxing Day period; whether gross margin holds up ("largely in line" so far) or deteriorates as the company responds competitively.</dd>
+      <dt>Biggest risk</dt><dd>A single AGM disclosure without formal guidance leaves genuine uncertainty about magnitude — the market may already be partly pricing seasonal softness across the sector, muting the stock-specific reaction.</dd>
+      <dt>What to monitor</dt><dd>Premier's cost-review outcome (potential store closures); peer trading updates; any analyst note quantifying the earnings impact.</dd>
+    </dl>
+  </div>
+
+  <div class="summary-box">
+    <h2 style="margin-top:0; border-bottom:none;">Today's 3 most important catalysts</h2>
+    <ol>
+      <li><strong>SMI</strong> — Trading halt pending Fast-Track consent decision (score 62) — Binary, time-boxed, resolves by Tuesday at the latest.</li>
+      <li><strong>MMA</strong> — All-cash takeover confirmed (score 58) — Resolves this morning's unverified headline into a concrete, Board-recommended control-change event.</li>
+      <li><strong>WOW</strong> — Confirmed ~14m-record cyber breach (score 55) — Large-cap, fresh this afternoon, regulatory/reputational tail risk not yet priced or quantified.</li>
+    </ol>
+  </div>
+
+  <div class="summary-box">
+    <h2 style="margin-top:0; border-bottom:none;">Key market-wide risks today</h2>
+    <ul>
+      <li><strong>Verification gap on live price/index data:</strong> Compiled ahead of the ~4:00pm close; no live intraday ASX 200 level, individual stock reactions, or dated commodity/FX levels retrievable this scan — treat all directional calls as evidence-based but not price-confirmed.</li>
+      <li><strong>Same-day consumer-facing negative cluster:</strong> WOW's breach and PMV's weak trading update both landed today — a coincidental cluster, worth watching for a combined read-through on ASX consumer-discretionary/staples sentiment.</li>
+      <li><strong>Healthcare-sector overhang:</strong> MVF's now-confirmed breach scope compounds CSL's 3 December fall.</li>
+      <li><strong>Binary/event risk concentration:</strong> Two of today's top three catalysts (SMI, and to a lesser extent the still-halted MVF) are unresolved pending binary events that could move sharply in either direction once halts lift.</li>
+      <li><strong>Carried-forward halt uncertainty:</strong> CQT/AMN/MTH's halt status could not be reconfirmed this scan — a data gap carried over from prior sweeps rather than fresh information.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> (direct feed pull and primary-document review, ~3:51pm) · <code>reports/2026-12-04/0935_full.md</code>, <code>1015_sweep.md</code>, <code>1250_sweep.md</code> (this desk, prior reports) · <a href="https://www.rnz.co.nz/news/national/577924/santana-minerals-secures-key-permit-for-gold-mine-in-central-otago">RNZ: Santana Minerals secures key permit</a> · <a href="https://www.marketindex.com.au/asx/smi/announcements/decision-date-confirmed-for-fast-track-consenting-6A1310640">Market Index: SMI decision date confirmed</a> · <a href="https://www.raskmedia.com.au/2026/11/16/coles-asxcol-share-price-in-focus-after-cybersecurity-incident/">Raskmedia: Coles cybersecurity incident</a> · primary ASX PDFs for WOW, SMI, MVF, CWY, CUV, ZNC, XRG, EXL, MFD, SGI, PMV.</p>
+  </footer>
+
+</div>
+</body>
+</html>
