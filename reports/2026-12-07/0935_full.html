@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 7 Dec 2026, 9:35am</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card-bg: #ffffff;
+    --text: #1b1f24;
+    --muted: #5b6472;
+    --border: #d7dce2;
+    --accent: #1f4e8c;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9e4f;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff6e6;
+    --amber-border: #d99a2b;
+    --table-head: #eef1f5;
+    --table-alt: #f7f9fb;
+    --hi-bg: #fff1e8;
+    --hi-border: #e0702a;
+    --watch-bg: #eef5ff;
+    --watch-border: #3b7dd8;
+    --avoid-bg: #f2f2f2;
+    --avoid-border: #8a8f98;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c;
+      --card-bg: #1b1f26;
+      --text: #e7eaee;
+      --muted: #9aa4b2;
+      --border: #30363f;
+      --accent: #7aa7e8;
+      --green-bg: #15301f;
+      --green-border: #3bb964;
+      --red-bg: #351b1b;
+      --red-border: #e06464;
+      --amber-bg: #3a2f14;
+      --amber-border: #e0ab45;
+      --table-head: #242a33;
+      --table-alt: #20252d;
+      --hi-bg: #3a2416;
+      --hi-border: #e0813a;
+      --watch-bg: #16233a;
+      --watch-border: #5c93e0;
+      --avoid-bg: #23262b;
+      --avoid-border: #767c85;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171c;
+    --card-bg: #1b1f26;
+    --text: #e7eaee;
+    --muted: #9aa4b2;
+    --border: #30363f;
+    --accent: #7aa7e8;
+    --green-bg: #15301f;
+    --green-border: #3bb964;
+    --red-bg: #351b1b;
+    --red-border: #e06464;
+    --amber-bg: #3a2f14;
+    --amber-border: #e0ab45;
+    --table-head: #242a33;
+    --table-alt: #20252d;
+    --hi-bg: #3a2416;
+    --hi-border: #e0813a;
+    --watch-bg: #16233a;
+    --watch-border: #5c93e0;
+    --avoid-bg: #23262b;
+    --avoid-border: #767c85;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 32px 16px 80px;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 4px;
+    color: var(--accent);
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+  }
+  .disclaimer {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.88rem;
+    border-left: 3px solid var(--border);
+    padding-left: 12px;
+    margin: 18px 0 28px;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--accent);
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 26px 0 8px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+  }
+  .card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 14%); }
+  .card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 14%); }
+  .card h3 { margin-top: 0; }
+  .tagline {
+    font-size: 0.86rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .tagline b { color: var(--text); }
+  .card p { margin: 8px 0; }
+  .card ul { margin: 6px 0 6px 20px; padding: 0; }
+  .card li { margin-bottom: 4px; }
+  .label { font-weight: 600; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 26px;
+    font-size: 0.92rem;
+    background: var(--card-bg);
+  }
+  caption { display: none; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) td {
+    background: var(--table-alt);
+  }
+  .src {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  .src a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.hi { background: var(--hi-bg); border-color: var(--hi-border); }
+  .watchlist-group.watch { background: var(--watch-bg); border-color: var(--watch-border); }
+  .watchlist-group.avoid { background: var(--avoid-bg); border-color: var(--avoid-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 6px 0 0 20px; }
+  .bottom-line {
+    background: var(--table-head);
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-top: 30px;
+  }
+  .bottom-line h3 { margin-top: 0; }
+  footer {
+    margin-top: 40px;
+    font-size: 0.82rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+  }
+  .score { font-weight: 700; color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>ASX Pre-Market Catalyst Report</h1>
+<div class="meta"><b>Date:</b> Monday, 7 December 2026</div>
+<div class="meta"><b>Scan time:</b> ~9:35am AEDT (Melbourne) — the main pre-open sweep, ahead of the 10:00am open</div>
+<div class="meta"><b>Announcements reviewed:</b> ~160 lodgements on the ASX <code>todayAnns</code> feed between 7:30am and 9:36am AEDT, plus the Friday 4 Dec ~7:00pm baseline and this morning's 8:15am delta sweep</div>
+<div class="meta"><b>Material announcements found:</b> ~35 price-sensitive-flagged items</div>
+<div class="meta"><b>High-priority candidates:</b> 10 (Section 1)</div>
+<div class="disclaimer">This is a research/screening tool, not financial advice. Nothing below is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to evaluate.</div>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="card dir-amber">
+<h3>1. INA — Ingenia Communities Group</h3>
+<div class="tagline"><b>9:12am AEDT</b> · Takeover/Strategic review · Price-sensitive: Y · <span class="score">Score 78/100</span> · Direction: 🟡 contested-bid, genuinely uncertain</div>
+<p><span class="label">What happened:</span> Ingenia released an "Update on Warburg Pincus and AVID Non-Exclusive Proposals." Warburg Pincus has made a non-exclusive proposal (scheme of arrangement/trust schemes), conditional on Ingenia signing a non-exclusive process deed, subject to AVID's matching right. Multiple parties can review the business and lodge binding offers by <b>5:00pm, 8 December 2026</b>.</p>
+<p><span class="label">Why it matters:</span> An active, time-boxed bidding process for a listed A-REIT, running alongside Ingenia's own planned Peet Limited acquisition — a genuine near-term catalyst.</p>
+<p><span class="label">Financial impact:</span> Not verified — reports disagree between an earlier $5.25/security figure and a later $5.55 figure.</p>
+<p><span class="label">Expectation/surprise:</span> Partially expected; the non-exclusive pivot and tight deadline are fresh.</p>
+<ul>
+<li>Board has not determined either proposal is a "Bidder Superior Proposal" under the Peet deed — no certainty of a binding offer.</li>
+<li>Any scheme needs court/shareholder/regulatory approval.</li>
+<li>Headline consideration figures unconfirmed.</li>
+</ul>
+<p><span class="label">Watch for:</span> Binding offers due Tue 8 Dec 5pm; any board recommendation change.</p>
+<div class="src">Sources: <a href="https://www.marketindex.com.au/asx/ina/announcements/update-on-warburg-pincus-and-avid-non-exclusive-proposals-2A1714585">Market Index</a> · <a href="https://stockwirex.com/asx-stock-news/real-estate/ina-ingenia-communities-group-warburg-pincus-proposal-november-2026/">StockWireX</a> · <a href="https://kalkine.com.au/news/real-estate/ingenia-communities-asxina-faces-a-pivotal-choice-after-revised-takeover-proposal">Kalkine</a></div>
+</div>
+
+<div class="card dir-red">
+<h3>2. MVF — Monash IVF Group <small>(watch item, resolving today)</small></h3>
+<div class="tagline"><b>Halted since 3 Dec</b>, scheduled to lift at the open · Trading halt / Regulatory-cyber · Price-sensitive: Y · <span class="score">Score 68/100</span> · Direction: 🔴 (commentary expects sell-off, not verified)</div>
+<p><span class="label">What happened:</span> MVF halted since 3 Dec pending disclosure of a confirmed "material unauthorised data access" event — patient health, Medicare and bank details compromised for some patients. The halt lasts until the earlier of a further announcement or the start of normal trading today. As of 9:35am, no further MVF announcement had appeared — the halt is due to lift automatically at 10:00am unless MVF lodges something first.</p>
+<p><span class="label">Why it matters:</span> A binary, scheduled event landing almost exactly at market open. Cyber breach involving health/Medicare/banking data carries regulatory (OAIC, Privacy Act) and reputational/litigation tail risk, on top of MVF's pre-existing troubles (down ~19% in the month to early Dec, per prior reporting).</p>
+<p><span class="label">Financial impact:</span> Not verified — no liability estimate disclosed.</p>
+<ul>
+<li>Possible regulatory investigation / patient litigation.</li>
+<li>Possible further halt extension if MVF lodges a last-minute update (not verified).</li>
+</ul>
+<p><span class="label">Watch for:</span> Any pre-10am MVF announcement; opening trade reaction.</p>
+<div class="src">Sources: <a href="https://www.marketindex.com.au/asx/mvf/announcements/trading-halt-2A1714640">Market Index</a> · <a href="https://www.fool.com.au/2026/12/04/down-19-in-a-month-why-monash-ivfs-bad-month-just-got-worse/">Motley Fool AU</a> · <a href="https://www.health.vic.gov.au/site-4/media-releases/health-regulator-statement-on-monash-ivf-group-ltd">Victorian Health Dept</a></div>
+</div>
+
+<div class="card dir-amber">
+<h3>3. MTS — Metcash</h3>
+<div class="tagline"><b>8:33–8:37am AEDT</b> · Earnings · Price-sensitive: Y · <span class="score">Score 58/100</span> · Direction: 🟡 Not verified</div>
+<p><span class="label">What happened:</span> Metcash lodged its half-year (to ~31 Oct 2026) results package — Appendix 4D, financial report, results announcement, presentation and a dividend/distribution notice.</p>
+<p><span class="label">Why it matters:</span> Top-100 ASX staple/retail name (IGA, Mitre 10, Total Tools); a standard large-cap, market-moving event for the sector read-through.</p>
+<p><span class="label">What changed:</span> Actual figures <b>not verified this scan</b> — too fresh to be indexed. For reference, 1H FY26 (released 1 Dec 2025): revenue ~$8.5bn, EBITDA +2.0% to $367.2m, NPAT ~$142.2m, interim dividend 8.5cps fully franked (~74% payout).</p>
+<ul>
+<li>Tobacco/liquor volume declines flagged as a FY26 profit drag.</li>
+<li>Hardware cyclicality; cost-out execution risk ($25m annualised target).</li>
+</ul>
+<p><span class="label">Watch for:</span> Actual NPAT/dividend vs 1H FY26 comparative above.</p>
+<div class="src">Sources: <a href="https://www.metcash.com/wp-content/uploads/2025/11/FY26-Half-Year-Results-Announcement.pdf">Metcash FY26 HY Results PDF</a> · <a href="https://www.fool.com.au/2025/12/01/metcash-shares-on-watch-amid-142m-first-half-profit-and-flat-dividend">Fool.com.au</a></div>
+</div>
+
+<div class="card dir-red">
+<h3>4. CAY — Canyon Resources</h3>
+<div class="tagline"><b>8:49–9:13am AEDT</b> (sequence of 3 announcements) · Capital raising/Trading halt — distress signal · Price-sensitive: Y · <span class="score">Score 62/100</span> · Direction: 🔴</div>
+<p><span class="label">What happened:</span> <b>8:49am</b> "Withdrawal of entitlement offer" → <b>8:53am</b> "Cancellation of proposed issue of securities" → <b>9:13am</b> a <b>new trading halt</b>. Follows a ~A$70m renounceable entitlement offer to fund the Minim Martap bauxite project (Cameroon), alongside withdrawal of the project's DFS outcomes/Ore Reserves/production targets. Canyon is separately subject to an A$0.05/share cash takeover bid from A2MP Investments.</p>
+<p><span class="label">Why it matters:</span> Withdrawing a live raise then immediately re-halting signals the financing did not go to plan — materially negative for a balance-sheet-stressed developer, especially with a live low-ball bid in the background.</p>
+<p><span class="label">Financial impact:</span> Abandoned raise sized ~A$70m (not independently verified); failure to replace this funding raises going-concern-adjacent questions.</p>
+<p><span class="label">Expectation/surprise:</span> Negative surprise — withdrawal rather than completion (even at a discount) is not the base case.</p>
+<ul>
+<li>Formal halt reason not disclosed in headline — not verified.</li>
+<li>Could presage a revised raise, a scheme with the bidder, or a credit-only path — all not verified.</li>
+</ul>
+<p><span class="label">Watch for:</span> Content of the new halt announcement; A2MP's response.</p>
+<div class="src">Sources: <a href="https://www.marketindex.com.au/asx/cay/announcements/minim-martap-update-and-entitlement-offer-to-raise-70m-6A1357098">Market Index</a> · <a href="https://www.alcircle.com/news/canyon-resources-seeks-a70m-as-minim-martap-bauxite-project-faces-major-reset-122118">AlCircle</a> · <a href="https://kalkinemedia.com/au/news/announcements/a2mp-investments-initiates-a005-per-share-cash-takeover-bid-for-canyon-resources">Kalkine</a></div>
+</div>
+
+<div class="card dir-amber">
+<h3>5. FBU — Fletcher Building <small>(carried from 8:15am sweep)</small></h3>
+<div class="tagline"><b>7:30am AEDT</b> · Strategic review · Price-sensitive: Y · <span class="score">Score 55/100</span> · Direction: 🟡 Not verified</div>
+<p><span class="label">What happened:</span> FBU lodged a "Residential &amp; Development strategic review update." Content could <b>not be retrieved or verified</b> this scan, same as at 8:15am.</p>
+<p><span class="label">Why it matters:</span> FBU has reportedly run a sale process on this division since mid-2025, with unconfirmed estimates valuing the NZ land bank at ~NZD 1bn. Could be materially accretive (sale outcome) or a non-event procedural update — the gap matters enormously and is unresolved.</p>
+<p><span class="label">Watch for:</span> Read the actual announcement before the open — top item to resolve.</p>
+<div class="src">Sources: <a href="https://www.interest.co.nz/business/136209/sale-residential-operations-might-raise-excess-850-million-struggling-construction">interest.co.nz</a> · prior sweep <code>reports/2026-12-07/0815_sweep.md</code></div>
+</div>
+
+<div class="card dir-amber">
+<h3>6. BBN — Baby Bunting Group</h3>
+<div class="tagline"><b>8:52am AEDT</b> · Guidance/Trading update · Price-sensitive: Y · <span class="score">Score 48/100</span> · Direction: 🟡 Not verified</div>
+<p><span class="label">What happened:</span> "FY27 trading update" lodged this morning; specific figures <b>not verified this scan</b>. Prior (13 Oct AGM) update reaffirmed FY27 NPAT guidance of $19m–$21m on sales of $585m–$600m.</p>
+<p><span class="label">Why it matters:</span> BBN has had volatile guidance-linked moves this year (5–11% swings); any change to the NPAT range is what will move the stock today.</p>
+<p><span class="label">Watch for:</span> Reiteration vs upgrade vs downgrade of the $19–21m NPAT range.</p>
+<div class="src">Sources: <a href="https://www.raskmedia.com.au/2026/10/13/baby-bunting-asxbbn-share-price-jumps-11-on-solid-fy27-update/">Raskmedia</a> · <a href="https://grafa.com/en/news/australia/baby-bunting-reaffirms-fy27-profit-of-up-to-21m">Grafa</a></div>
+</div>
+
+<div class="card dir-red">
+<h3>7. DTR — Dateline Resources <small>(non-ASX-native catalyst)</small></h3>
+<div class="tagline"><b>Ongoing; reaction 4 Dec</b> · Litigation (US federal court) · Price-sensitive: Y (historically) · <span class="score">Score 52/100</span> · Direction: 🔴</div>
+<p><span class="label">What happened:</span> Dateline's Colosseum rare-earths/gold project (California) remains subject to a federal preliminary-injunction dispute. Following a decision the prior Friday in the US District Court (C.D. Cal.), both Dateline/CRM and the US Government filed motions to <b>stay the injunction pending appeal</b>. DTR fell 9.09% to A$0.10 on 4 Dec 2026. Ruling on the stay motions is <b>not verified</b>.</p>
+<p><span class="label">Why it matters:</span> A textbook non-ASX-native, US-court-driven catalyst — DTR has rallied +33% on supportive DOJ filings before, and sold off on adverse developments.</p>
+<ul>
+<li>No RE resource currently defined at Colosseum — value is contingent on litigation/mine-plan outcome.</li>
+<li>Binary litigation outcome; thin/speculative resource base.</li>
+</ul>
+<p><span class="label">Watch for:</span> Any ASX announcement or US court filing on the stay ruling.</p>
+<div class="src">Sources: <a href="https://kalkine.com.au/news/mining/why-has-dateline-resources-asxdtr-stock-tumbled-on-the-asx-this-friday">Kalkine</a> · <a href="https://www.streetinsider.com/Press+Releases/DOJ+Confirms+Datelines+Colosseum+Plan+Remains+in+Effect/26760100.html">StreetInsider</a></div>
+</div>
+
+<div class="card dir-green">
+<h3>8. WWG — Wiseway Group</h3>
+<div class="tagline"><b>~9:34am AEDT</b> · Guidance upgrade · Price-sensitive: Y · <span class="score">Score 44/100</span> · Direction: 🟢</div>
+<p><span class="label">What happened:</span> Feed listed a "1H27 guidance upgrade"-style item; exact quantum <b>not verified this scan</b>. Prior (May 2025) commentary described "strong revenue growth," with FY revenue variously reported at ~$185–187m.</p>
+<p><span class="label">Why it matters:</span> A genuine upgrade is a positive signal by definition, but materiality capped by size/liquidity of a small-cap freight forwarder.</p>
+<p><span class="label">Watch for:</span> Confirm actual upgrade quantum.</p>
+<div class="src">Sources: <a href="https://www.marketindex.com.au/asx/wwg/announcements/wiseway-group-delivers-strong-year-to-date-revenue-growth-2A1598279">Market Index</a></div>
+</div>
+
+<div class="card">
+<h3>9. GL1 / IGO — Global Lithium Resources / IGO Limited</h3>
+<div class="tagline"><b>9:16am (IGO) / 9:31am (GL1)</b> · M&amp;A completion · Price-sensitive: Y (GL1) / N (IGO) · <span class="score">Score 38/100</span> · Direction: 🟢 GL1 / 🟡 IGO</div>
+<p><span class="label">What happened:</span> GL1 completed its acquisition of IGO Nova Pty Ltd (Nova nickel operation, WA) from IGO; consideration reported ~A$7m (shares + deferred cash), to fast-track Manna lithium concentrate production using Nova's existing plant.</p>
+<p><span class="label">Expectation/surprise:</span> Low — deal announced July, cleared ACCC September; today is a completion confirmation, not new information.</p>
+<div class="src">Sources: <a href="https://www.hfw.com/about-us/news/hfw-advises-global-lithium-on-its-proposed-acquisition-of-the-nova-nickel-operation-in-western-australia/">HFW</a> · <a href="https://grafa.com/en/news/australia/global-lithium-clears-key-accc-hurdle-for-nova-asset-deal">Grafa</a></div>
+</div>
+
+<div class="card">
+<h3>10. SKC — SkyCity Entertainment <small>(carried from 8:15am sweep)</small></h3>
+<div class="tagline"><b>7:30am AEDT</b> · Regulatory settlement · Price-sensitive: Y · <span class="score">Score 30/100</span> · Direction: 🟡 expected/de-risking</div>
+<p><span class="label">What happened:</span> SKC converted its non-binding June 2026 heads-of-agreement with SA's Liquor and Gambling Commissioner into a binding tripartite deed resolving the Adelaide Independent Review (~A$21m fine, governance conditions).</p>
+<p><span class="label">Why it matters:</span> Removes a known overhang, but substance flagged ~6 months ago — confirmation/de-risking, not a fresh surprise.</p>
+<div class="src">Sources: <a href="https://www.nzx.com/announcements/474686">NZX</a> · <a href="https://cbs.sa.gov.au/news/skycity-to-be-fined-$21-million-for-contraventions">CBS SA</a></div>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>MVF</td><td>Monash IVF Group</td><td>Halted since 3 Dec; scheduled to lift today</td><td>Material unauthorised data access (cyber/privacy breach)</td><td>Due to lift ~10am unless updated first (not verified)</td><td>High — binary reopening reaction</td></tr>
+<tr><td>CAY</td><td>Canyon Resources</td><td>New halt 9:13am</td><td>Not disclosed (not verified); follows withdrawal of $70m entitlement offer minutes earlier</td><td>In effect</td><td>Moderate-high — financing distress signal</td></tr>
+<tr><td>STX</td><td>Unidentified this scan</td><td>Halt 8:53am; raise presentation lodged 9:32am</td><td>Capital raising (inferred)</td><td>Likely resolved by ~9:32am</td><td>Not verified — identity/terms unconfirmed</td></tr>
+<tr><td>IXR</td><td>Ionic Rare Earths (unconfirmed match)</td><td>Halt 8:49am</td><td>Not verified</td><td>In effect</td><td>Not verified — check ASX feed directly</td></tr>
+<tr><td>OLY</td><td>Olympio Metals (unconfirmed match)</td><td>Halt 8:38am</td><td>Not verified</td><td>In effect</td><td>Not verified</td></tr>
+</tbody>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>MTS (Metcash)</td><td>1H FY27 lodged 8:33–8:37am; figures not verified</td><td>N/A this scan</td><td>Not verified</td><td>Large-cap sector read-through</td></tr>
+<tr><td>BBN (Baby Bunting)</td><td>FY27 trading update 8:52am; figures not verified</td><td>Prior range: NPAT $19–21m, sales $585–600m</td><td>Not verified</td><td>Moderate; retail bellwether</td></tr>
+<tr><td>WWG (Wiseway Group)</td><td>1H FY27 guidance upgrade; quantum not verified</td><td>Upgrade implied by headline</td><td>Likely positive, magnitude unconfirmed</td><td>Small-cap, limited index impact</td></tr>
+<tr><td>STX (unidentified)</td><td>"Transition to significant cash flow generation" claim, 9:32am</td><td>Not verified</td><td>Not verified</td><td>Unknown pending identification</td></tr>
+</tbody>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>CAY</td><td>~A$70m — withdrawn today</td><td>Not verified</td><td>Not verified</td><td>N/A (cancelled)</td><td>Was to fund Minim Martap bauxite project</td><td>High — raise failed alongside a new halt</td></tr>
+<tr><td>STX</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>"Transition to significant cash flow generation"</td><td>Not verified</td></tr>
+<tr><td>AMN</td><td>Placement, size not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Advance West Musgraves exploration</td><td>Standard junior dilution risk</td></tr>
+<tr><td>W2V</td><td>Up to A$1.5m</td><td>Convertible notes</td><td>N/A</td><td>Potential conversion dilution</td><td>Not verified</td><td>Small; moderate dilution risk</td></tr>
+<tr><td>EAU</td><td>A$1.0m strategic commitment + proposed issue</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Pilot plant acquisition</td><td>Small-cap execution risk</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>ESR</td><td>Copper</td><td>Drilling intercepts copper ahead of priority targets</td><td>Not verified</td><td>Confirm assay detail</td></tr>
+<tr><td>CPN</td><td>Tin</td><td>New regional drill targets, Bygoo Tin Project</td><td>Low-moderate — targets, not results</td><td>Exploration-stage</td></tr>
+<tr><td>MM1</td><td>Copper-Silver</td><td>T-13 drilling delivers Cu-Ag results</td><td>Not verified</td><td>Watch for assay detail</td></tr>
+<tr><td>MRQ</td><td>Rare earths</td><td>Significant exploration program underway, Garies REE</td><td>Early-stage program start</td><td>Non-China REE supply-chain theme</td></tr>
+<tr><td>EMA</td><td>Rare earths</td><td>Campo Grande REE Project 2026 drilling completed</td><td>Drilling complete; assays pending</td><td>Binary catalyst still ahead</td></tr>
+<tr><td>SLB</td><td>Tungsten</td><td>Assays lift tungsten grade at Hill of Leaders</td><td>Not verified</td><td>US/allied critical-minerals focus commodity</td></tr>
+<tr><td>RML</td><td>Gold</td><td>Drill results expand gold zone at Golden Gate</td><td>Not verified</td><td>—</td></tr>
+<tr><td>WTM</td><td>Gold</td><td>"Record" gold grades at Consols</td><td>Not verified</td><td>Treat superlative claims cautiously</td></tr>
+<tr><td>NMD</td><td>Gold</td><td>High gold recovery from Halleys stockpile</td><td>Not verified</td><td>Metallurgical update, not resource upgrade</td></tr>
+<tr><td>OBT</td><td>Gold</td><td>96 gram-metre gold equivalent intercept, final assays</td><td>Moderate-high if confirmed</td><td>Verify intercept width/grade breakdown</td></tr>
+<tr><td>AUV</td><td>Gold (inferred)</td><td>Nuckulla Hill RC drilling complete</td><td>Low — assays pending</td><td>—</td></tr>
+<tr><td>DAL</td><td>Gold</td><td>EIS grant awarded, Goodbody West Gold Project</td><td>Low-moderate — non-dilutive funding</td><td>—</td></tr>
+<tr><td>BM8</td><td>Germanium/Gallium</td><td>Germanium strategy advanced with exclusive licence</td><td>Moderate — China-export-restricted mineral</td><td>Confirm new licence vs upgrade of existing one</td></tr>
+<tr><td>NMG/ODY</td><td>Gold</td><td>Acquisition of 100% Tuckanarra Gold Project</td><td>Moderate — M&amp;A/consolidation</td><td>Verify consideration and resource base</td></tr>
+<tr><td>MNO</td><td>Manganese</td><td>CSIRO core scans show up to 62.2% Mn at Area 42</td><td>Moderate if representative</td><td>Confirm representativeness</td></tr>
+</tbody>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<table>
+<thead><tr><th>Factor</th><th>Reading</th><th>Sector read-through</th></tr></thead>
+<tbody>
+<tr><td>ASX 200 (Fri 4 Dec close)</td><td>9,161.90, +0.44%, seventh straight gain; healthcare/utilities/consumer discretionary led</td><td><b>SUPPORTED</b> for broad momentum into today</td></tr>
+<tr><td>ASX 200 (3 Dec)</td><td>9,121.60, +0.61%; materials/tech/financials led</td><td><b>SUPPORTED</b> for miners</td></tr>
+<tr><td>US equities (late last week)</td><td>Unconfirmed exact Fri 5 Dec close; reports point to AI/chip-led rebound, S&amp;P 500 ~7,400 (+~0.8%)</td><td><b>SUPPORTED</b> — exact close not verified</td></tr>
+<tr><td>Oil (Brent)</td><td>Elevated on Iran-claimed Hormuz tanker-mine strikes (Brent &gt;$94–96 reported); CENTCOM disputes the claims</td><td><b>SUPPORTED</b> short-term for energy, but high headline-risk/volatility</td></tr>
+<tr><td>Gold</td><td>Recent months near record highs (&gt;US$5,000/oz, &gt;A$7,900/oz context in 2025/26); today's exact spot not verified</td><td><b>SUPPORTED</b> for gold miners</td></tr>
+<tr><td>Iron ore (62% Fe)</td><td>Last confirmed ~US$90.64/t (26 Nov), ~19% below 52-week high of $111.42</td><td><b>NEUTRAL-to-CONTRADICTED</b> for iron-ore majors</td></tr>
+<tr><td>AUD/USD</td><td>Not verified this scan</td><td>Not verified</td></tr>
+<tr><td>Rates (Fed/RBA)</td><td>No confirmed fresh data this scan</td><td>Not verified</td></tr>
+</tbody>
+</table>
+<p><b>Overall read:</b> Broad market momentum into today's open looks constructive (seven straight ASX 200 gains, firm US risk appetite), but commodity signals are mixed — energy/gold supported, iron ore soft — and the Hormuz/Iran headline risk is a genuine two-sided wildcard that could reverse quickly if CENTCOM's "no mines confirmed" position is validated.</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group hi">
+<h3>🔥 High Priority</h3>
+<ul>
+<li><b>INA</b> — binding-offer deadline Tuesday 8 Dec; genuine two-bidder tension</li>
+<li><b>MVF</b> — halt scheduled to lift at/around the open; confirmed cyber breach, unresolved market reaction</li>
+<li><b>CAY</b> — withdrawn raise + fresh halt; financing distress signal alongside a live hostile bid</li>
+</ul>
+</div>
+
+<div class="watchlist-group watch">
+<h3>👀 Watch</h3>
+<ul>
+<li><b>FBU</b> — strategic-review content still unverified; could be the real story of the day if it's a sale outcome</li>
+<li><b>MTS</b> — large-cap half-year result, content unverified; check actual numbers vs FY26 comparative before the open</li>
+<li><b>BBN</b> — FY27 trading update; check for guidance change vs reiteration</li>
+<li><b>DTR</b> — US court stay-motion ruling outcome unknown; binary litigation risk</li>
+<li><b>OBT / MNO / BM8</b> — headline exploration/strategy numbers that look striking but need primary-source verification</li>
+</ul>
+</div>
+
+<div class="watchlist-group avoid">
+<h3>⚠️ Avoid / Low Priority</h3>
+<ul>
+<li><b>SKC</b> — binding deed on previously flagged, already-priced Adelaide settlement</li>
+<li><b>GL1/IGO</b> — Nova completion confirms a deal signed in July, not new information</li>
+<li><b>PEB</b> — mechanical index-inclusion flow event, not a fundamental catalyst</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<div class="card dir-amber">
+<h3>1. INA (Ingenia Communities)</h3>
+<p><span class="label">Why it made the list:</span> Live, two-sided takeover process with a hard 48-hour binding-offer deadline — the clearest near-term, information-rich catalyst in this scan.</p>
+<p><span class="label">What the market may be reacting to:</span> The shift from exclusive to non-exclusive process — could read as Warburg Pincus weakening, or as value-maximising for Ingenia holders.</p>
+<p><span class="label">Confirm/invalidate:</span> A binding offer lodged above $5.25 by 8 Dec confirms upside; a lapse with no binding offer invalidates it.</p>
+<p><span class="label">Biggest risk:</span> No binding offer materialises and the stock reverts to standalone fundamentals.</p>
+<p><span class="label">Monitor:</span> ASX announcements through Tue 8 Dec 5pm deadline; any "Superior Proposal" determination.</p>
+</div>
+
+<div class="card dir-red">
+<h3>2. CAY (Canyon Resources)</h3>
+<p><span class="label">Why it made the list:</span> The withdrawal-then-halt sequence is an unusual, fast-moving distress signal on a company already subject to a hostile low-price bid.</p>
+<p><span class="label">What the market may be reacting to:</span> Likely concern Canyon cannot fund Minim Martap on acceptable terms, potentially strengthening the A2MP $0.05 bid.</p>
+<p><span class="label">Confirm/invalidate:</span> Content of the new halt — a revised/discounted raise confirms funding stress; a routine/unrelated reason invalidates it.</p>
+<p><span class="label">Biggest risk:</span> Over-reading an unconfirmed halt reason.</p>
+<p><span class="label">Monitor:</span> Halt-lifting announcement; any A2MP update.</p>
+</div>
+
+<div class="card dir-red">
+<h3>3. MVF (Monash IVF Group)</h3>
+<p><span class="label">Why it made the list:</span> A scheduled, binary halt-resolution deadline landing right at market open on a confirmed cyber/privacy breach — a rare, clean event-driven setup.</p>
+<p><span class="label">What the market may be reacting to:</span> Uncertainty over regulatory/legal exposure (OAIC, potential class action) from health/Medicare/banking data compromise.</p>
+<p><span class="label">Confirm/invalidate:</span> A pre-10am remediation/liability update reframes the open; silence plus auto-lift leaves the market to price the breach with minimal guidance.</p>
+<p><span class="label">Biggest risk:</span> Reaction may already be anticipated after 4+ days halted.</p>
+<p><span class="label">Monitor:</span> Any pre-10am MVF announcement; opening trade volume/price.</p>
+</div>
+
+<div class="bottom-line">
+<h3>Today's 3 most important catalysts</h3>
+<ol>
+<li><b>INA</b> — Competing Warburg Pincus/AVID non-exclusive takeover proposals, binding offers due 8 Dec — Score 78 — highest-materiality, time-boxed, genuinely uncertain outcome.</li>
+<li><b>MVF</b> — Trading halt on a confirmed data breach scheduled to lift at the open — Score 68 — binary event landing exactly at market open.</li>
+<li><b>CAY</b> — Entitlement offer withdrawn, new trading halt, against a backdrop of a live hostile bid — Score 62 — financing-distress signal with asymmetric downside risk.</li>
+</ol>
+
+<h3>Key market-wide risks today</h3>
+<ul>
+<li>Unverified Iran/Hormuz tanker-mine claims could reverse sharply if CENTCOM's "no mines confirmed" position holds, swinging energy and broader risk sentiment either way.</li>
+<li>Iron ore price softness (~19% below its 2026 high) is a headwind for the heavyweight miners even as the broader ASX 200 has rallied seven sessions straight.</li>
+<li>Two large-cap earnings releases today (MTS, BBN) with content not yet independently verified — meaningful headline risk either direction once figures are confirmed.</li>
+<li>FBU's strategic-review update content remains unverified — if it is a sale outcome rather than a process update, it is likely under-priced by the market at this scan time.</li>
+<li>General data-freshness risk: several items (STX identity, IXR/OLY halt reasons, exact commodity prices, Friday's precise US/ASX closing levels) could not be independently verified before this 9:35am deadline.</li>
+</ul>
+</div>
+
+<footer>
+Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a> ·
+<a href="https://www.marketindex.com.au/">Market Index</a> ·
+<a href="https://kalkinemedia.com/au">Kalkine Media</a> ·
+<a href="https://www.fool.com.au/">Motley Fool Australia</a> ·
+<a href="https://stockwirex.com/">StockWireX</a> ·
+<a href="https://www.hfw.com/about-us/news/hfw-advises-global-lithium-on-its-proposed-acquisition-of-the-nova-nickel-operation-in-western-australia/">HFW</a> ·
+<a href="https://www.streetinsider.com/Press+Releases/DOJ+Confirms+Datelines+Colosseum+Plan+Remains+in+Effect/26760100.html">StreetInsider</a> ·
+<a href="https://www.alcircle.com/news/canyon-resources-seeks-a70m-as-minim-martap-bauxite-project-faces-major-reset-122118">AlCircle</a> ·
+<a href="https://grafa.com/en/news/australia/">Grafa</a> ·
+prior sweeps: <code>reports/2026-12-07/0815_sweep.md</code>, <code>reports/2026-12-04/1903_sweep.md</code>
+</footer>
+
+</div>
+</body>
+</html>
