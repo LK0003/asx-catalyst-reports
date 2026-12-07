@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 7 Dec 2026, 3:53pm</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1b1f27;
+    --muted: #5b6472;
+    --border: #e1e5ea;
+    --accent: #2457c5;
+    --green-bg: #eafaf1;
+    --green-border: #22a560;
+    --red-bg: #fdecec;
+    --red-border: #e0402c;
+    --amber-bg: #fff8e6;
+    --amber-border: #d99a1b;
+    --table-head: #eef1f6;
+    --table-alt: #f6f8fb;
+    --hi-bg: #fdecec;
+    --hi-border: #e0402c;
+    --watch-bg: #fff8e6;
+    --watch-border: #d99a1b;
+    --avoid-bg: #eef1f3;
+    --avoid-border: #8a97a6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #11141a;
+      --card-bg: #181c24;
+      --text: #e7eaf0;
+      --muted: #9aa5b3;
+      --border: #2a2f3a;
+      --accent: #6d9bff;
+      --green-bg: #0f2a1d;
+      --green-border: #2fa968;
+      --red-bg: #2c1515;
+      --red-border: #e2574a;
+      --amber-bg: #2b2310;
+      --amber-border: #d9a53a;
+      --table-head: #1f2430;
+      --table-alt: #1b1f29;
+      --hi-bg: #2c1515;
+      --hi-border: #e2574a;
+      --watch-bg: #2b2310;
+      --watch-border: #d9a53a;
+      --avoid-bg: #1d2128;
+      --avoid-border: #5c6676;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #11141a;
+    --card-bg: #181c24;
+    --text: #e7eaf0;
+    --muted: #9aa5b3;
+    --border: #2a2f3a;
+    --accent: #6d9bff;
+    --green-bg: #0f2a1d;
+    --green-border: #2fa968;
+    --red-bg: #2c1515;
+    --red-border: #e2574a;
+    --amber-bg: #2b2310;
+    --amber-border: #d9a53a;
+    --table-head: #1f2430;
+    --table-alt: #1b1f29;
+    --hi-bg: #2c1515;
+    --hi-border: #e2574a;
+    --watch-bg: #2b2310;
+    --watch-border: #d9a53a;
+    --avoid-bg: #1d2128;
+    --avoid-border: #5c6676;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    padding: 16px;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px clamp(16px, 4vw, 44px) 48px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.2em 0 0.8em;
+    padding-bottom: 0.3em;
+    border-bottom: 2px solid var(--accent);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 1.6em 0 0.4em;
+  }
+  h4 { font-size: 0.95rem; margin: 1.2em 0 0.3em; }
+  p { margin: 0.5em 0; }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.2em;
+  }
+  .meta div { margin: 2px 0; }
+  .disclaimer {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.88rem;
+    border-left: 3px solid var(--border);
+    padding-left: 10px;
+    margin: 1em 0 1.6em;
+  }
+  .carryover {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    margin: 1em 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8em 0 1.4em;
+    font-size: 0.88rem;
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--table-head); font-weight: 600; }
+  tr:nth-child(even) td { background: var(--table-alt); }
+  ul, ol { padding-left: 1.4em; margin: 0.5em 0; }
+  li { margin: 0.25em 0; }
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 1em 0 1.6em;
+  }
+  .catalyst.green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg), var(--card-bg) 140px); }
+  .catalyst.red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg), var(--card-bg) 140px); }
+  .catalyst.amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg), var(--card-bg) 140px); }
+  .catalyst h3 { margin-top: 0; }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.3em 0 0.8em;
+  }
+  .badge-row b { color: var(--text); }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+  }
+  .score.green { background: var(--green-bg); color: var(--green-border); border: 1px solid var(--green-border); }
+  .score.red { background: var(--red-bg); color: var(--red-border); border: 1px solid var(--red-border); }
+  .score.amber { background: var(--amber-bg); color: var(--amber-border); border: 1px solid var(--amber-border); }
+  .dir { font-size: 1.1em; }
+  .sources {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-top: 0.8em;
+    word-break: break-word;
+  }
+  .sources a { color: var(--accent); }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 0.8em 0;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.hi { background: var(--hi-bg); border-color: var(--hi-border); }
+  .watchlist-group.watch { background: var(--watch-bg); border-color: var(--watch-border); }
+  .watchlist-group.avoid { background: var(--avoid-bg); border-color: var(--avoid-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .top3 {
+    background: var(--table-head);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 1em 0;
+  }
+  .footer-sources {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2em;
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    word-break: break-word;
+  }
+  .footer-sources a { color: var(--accent); }
+  strong { color: var(--text); }
+  code { background: var(--table-head); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <div class="meta">
+    <div><strong>Date:</strong> Monday, 7 December 2026</div>
+    <div><strong>Scan time:</strong> ~3:53pm AEDT (Melbourne) — ahead of the ~4:00pm close</div>
+    <div><strong>Announcements reviewed:</strong> 472 ASX lodgements today (7:30am–3:39pm), 92 price-sensitive-flagged; cross-checked against <code>0935_full.md</code>, <code>0815_sweep.md</code>, <code>1016_sweep.md</code> and <code>1249_sweep.md</code></div>
+    <div><strong>Material announcements found:</strong> ~18</div>
+    <div><strong>High-priority candidates:</strong> 10 (Section 1)</div>
+  </div>
+
+  <div class="carryover">
+    <strong>Carryover note:</strong> Four of this morning's five "high-priority" items (INA, BBN, MTS, FBU) have now been <strong>resolved with hard figures and a confirmed price reaction</strong> this afternoon — they are reported fresh below, not repeated from the 9:35am version. CAY and STX remain unresolved (still halted). SMI/ODY/AR9/RGL (from the 12:49pm sweep) are condensed to one line each since nothing new has emerged on them since midday.
+  </div>
+
+  <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing below is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to evaluate.</div>
+
+  <h2>Section 1 — Top Catalysts (ranked, prioritising what's new since 9:35am)</h2>
+
+  <div class="catalyst red">
+    <h3>1. INA — Ingenia Communities Group</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 9:12am; reaction confirmed ~3:50pm</span>
+      <span><b>Type:</b> Takeover/M&amp;A</span>
+      <span><b>Price-sensitive:</b> Y</span>
+      <span class="score red">Score 77/100</span>
+      <span class="dir">🔴</span>
+    </div>
+    <p><strong>Why it matters:</strong> This morning's #1 catalyst has resolved negatively. Warburg Pincus (and its consortium, Discovery Parks Holdings and LDR Capital) notified Ingenia this morning that it has <strong>decided to no longer progress its A$5.60/security proposal and is withdrawing with immediate effect</strong>, and will not present a binding offer on terms as good or better. AVID Property Group's non-exclusive process deed is unaffected — AVID retains due-diligence access and may submit a binding offer by 5:00pm Sydney time on <strong>9 December 2026</strong> (one day later than the 8 December deadline flagged this morning — AVID's own deadline, confirmed in this announcement). Ingenia's board has still not determined either proposal (now just the single AVID proposal) to be a "Bidder Superior Proposal" under its Peet scheme implementation deed, and explicitly states there is <strong>no certainty a binding offer will even eventuate</strong>.</p>
+    <p><strong>What changed:</strong> A genuine two-bidder contest has collapsed to a single remaining (non-binding) proposal. Ingenia also no longer has to reimburse Warburg Pincus's up-to-$3m due diligence costs.</p>
+    <p><strong>Financial impact:</strong> Confirmed — INA last traded <strong>$4.38, down 16.9% intraday</strong> (market cap ~$2.15bn). The market has priced out most of the takeover-premium optionality that the Warburg/AVID bidding tension had built in.</p>
+    <p><strong>Expectation/surprise:</strong> Clear negative surprise. The market had been pricing meaningful probability of a resolved bidding war between two credible sponsors; losing one leaves a single, still-non-binding proposal and a real chance the stock reverts toward standalone fundamentals.</p>
+    <p><strong>Market/sector context:</strong> A-REIT/lifestyle-communities sector; Ingenia's own Peet Limited scheme acquisition (see #5) continues unaffected and is now a step closer to completion.</p>
+    <p><strong>Technical context:</strong> Sharp single-day breakdown, heaviest volume of the INA situation so far (6.4m shares).</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>AVID may not submit a binding offer by 9 December, or may submit one the board still doesn't treat as superior.</li>
+      <li>No floor price is established now that Warburg Pincus has exited.</li>
+      <li>INA is simultaneously absorbing the capital/dilution implications of completing the Peet acquisition.</li>
+    </ul>
+    <p><strong>What to watch:</strong> AVID binding offer (or non-offer) by 5pm 9 December; any Ingenia board statement on whether AVID's proposal becomes a "Bidder Superior Proposal."</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=INA">ASX announcement, 7 Dec</a> · <a href="https://www.gurufocus.com/news/9241536/ingenia-communities-ina-shares-fall-13-as-rival-bidder-withdraws">Gurufocus</a> · <a href="https://finimize.com/content/warburg-pincus-walks-away-from-ingenia-takeover-bid">Finimize</a> · <a href="https://stockwirex.com/asx-stock-news/real-estate-reits/ina-ingenia-communities-warburg-pincus-withdrawal-december-2026/">StockWireX</a> · live price via ASX market-data header</div>
+  </div>
+
+  <div class="catalyst red">
+    <h3>2. BBN — Baby Bunting Group</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 8:52am</span>
+      <span><b>Type:</b> Guidance down</span>
+      <span><b>Price-sensitive:</b> Y</span>
+      <span class="score red">Score 78/100</span>
+      <span class="dir">🔴</span>
+    </div>
+    <p><strong>Why it matters:</strong> This morning's figures were unverified; they are now confirmed and unambiguously negative. Baby Bunting has <strong>cut FY27 pro forma NPAT guidance to $14m–$17m from $19m–$21m</strong> (a ~22% cut at the midpoint), cut total sales guidance to $567m–$578m (from $585m–$600m), and cut comparable-store-sales growth guidance to 0%–2% (from 3%–5%). Management attributes this to two further rate rises and elevated fuel costs weighing on consumer confidence in Q2 (a key first-half trading period). The company is responding with a cost-reduction program ($5m–$6m annualised savings), deferred store investment into FY28, fewer new store openings (two vs. three planned) and reduced capex ($30m–$34m vs. $33m–$37m).</p>
+    <p><strong>What changed:</strong> A clear, quantified guidance downgrade after two prior reaffirmations of the $19m–$21m range (13 October AGM, and earlier) — the market's working assumption had been reiteration, not a cut.</p>
+    <p><strong>Financial impact:</strong> Confirmed — BBN last traded <strong>$0.9025, down 22.2% intraday</strong> on elevated volume (2.4m shares), against a ~$159m market cap. One of the largest single-day moves in today's session.</p>
+    <p><strong>Expectation/surprise:</strong> Clear negative surprise — the magnitude of the cut materially exceeds what a "soft trading update" framing might suggest.</p>
+    <p><strong>Market/sector context:</strong> Consumer discretionary/retail; a direct read-through for household spending sensitivity to rate rises and fuel costs into Christmas trading.</p>
+    <p><strong>Technical context:</strong> Sharp breakdown; comparable-scale moves (5–11%) on prior BBN guidance updates this year were smaller than today's reaction.</p>
+    <p><strong>Key risks:</strong> Further deterioration in Q2 trading could pressure the low end of the new range; management actions (cost-out, capex deferral) are mitigants but unproven.</p>
+    <p><strong>What to watch:</strong> 1H FY27 result against the new $14m–$17m range; any further revision before period-end.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=BBN">ASX announcement, 7 Dec</a> · live price via ASX market-data header · <a href="https://www.raskmedia.com.au/2026/10/13/baby-bunting-asxbbn-share-price-jumps-11-on-solid-fy27-update/">Raskmedia — prior guidance history</a></div>
+  </div>
+
+  <div class="catalyst red">
+    <h3>3. MTS — Metcash Limited</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 8:33am–8:37am</span>
+      <span><b>Type:</b> Earnings</span>
+      <span><b>Price-sensitive:</b> Y</span>
+      <span class="score red">Score 75/100</span>
+      <span class="dir">🔴</span>
+    </div>
+    <p><strong>Why it matters:</strong> This morning's figures were unverified; now confirmed, and the result is a genuine mixed-to-negative surprise despite a headline revenue increase — a reminder that a rising top line can still be a negative surprise if profit misses the trend. For the half-year to 31 October 2026: revenue (incl. charge-through sales) <strong>+4.5% to $10.0bn</strong>; gross profit +4.5% to $1.2bn; EBITDA <strong>+1.4% to $372.2m</strong> (slower growth than 1H26's +2.0%); underlying EBIT <strong>−1.1% to $237.6m</strong>; underlying NPAT <strong>−4.7% to $120.7m</strong> (down from $142.2m in 1H26); <strong>reported profit after tax −24.6% to $107.2m</strong>; interim dividend <strong>cut to 8.0cps fully franked</strong> (from 8.5cps). Hardware &amp; Tools returned to earnings growth and Food/Liquor held share, but persistent cost inflation (particularly labour) and rising D&amp;A outpaced revenue growth.</p>
+    <p><strong>What changed:</strong> Confirms this morning's "not verified" flag with a genuine profit decline and a dividend cut — not merely in-line or soft-but-flat, as some pre-result commentary implied.</p>
+    <p><strong>Financial impact:</strong> Confirmed — MTS last traded <strong>$2.92, down 9.6% intraday</strong> on heavy volume (19.2m shares), against a ~$3.55bn market cap — a large dollar-value reaction for an ASX top-100 staple.</p>
+    <p><strong>Expectation/surprise:</strong> Negative surprise — EBITDA growth decelerated versus 1H26, underlying and reported profit both fell, and the dividend was cut.</p>
+    <p><strong>Market/sector context:</strong> IGA/hardware (Mitre 10, Total Tools)/liquor retail bellwether; cost-of-living backdrop remains a genuine two-way swing factor.</p>
+    <p><strong>Technical context:</strong> Sharp single-day decline on the heaviest volume of today's large-cap reactions.</p>
+    <p><strong>Key risks:</strong> Continued cost inflation above product inflation could keep pressuring margins into 2H; Hardware recovery durability unproven beyond one half.</p>
+    <p><strong>What to watch:</strong> Management commentary on 2H cost outlook and the "Program Horizon" deployment phase.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=MTS">ASX announcement, 7 Dec</a> · live price via ASX market-data header</div>
+  </div>
+
+  <div class="catalyst red">
+    <h3>4. FBU — Fletcher Building Limited</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 7:30am</span>
+      <span><b>Type:</b> Strategic review (resolved)</span>
+      <span><b>Price-sensitive:</b> Y</span>
+      <span class="score amber">Score 60/100</span>
+      <span class="dir">🔴</span>
+    </div>
+    <p><strong>Why it matters:</strong> This was this morning's single highest-uncertainty item, unresolved through three sweeps. It is now resolved — in the less valuable direction. Fletcher Building states that, while a number of offers were received for its Residential &amp; Development division, <strong>challenging New Zealand residential-market conditions weighed on those bids, and the board has concluded they "would not deliver appropriate value to shareholders."</strong> The board now considers a <strong>full sale unlikely at this time</strong>. Instead, the division will be reset to a lower-capital operating model: <strong>~NZ$20m of one-off restructuring costs in FY27</strong>, with a proposed restructure affecting <strong>up to 60 roles</strong>. Residential &amp; Development CEO Steve Evans is <strong>stepping down</strong>; Group CFO Will Wright takes interim responsibility.</p>
+    <p><strong>What changed:</strong> Market commentary had pointed to a sale at a reported NZD ~850m–1bn valuation; the board has instead chosen capital discipline over monetisation.</p>
+    <p><strong>Financial impact:</strong> Confirmed — FBU/ASX last traded <strong>A$2.98, down 2.9% intraday</strong> on modest volume (662k shares) — a muted reaction relative to the apparent materiality, suggesting partial pricing-in (dual NZX/ASX listing — primary reaction may differ on NZX, not verified this scan).</p>
+    <p><strong>Expectation/surprise:</strong> Net negative surprise against the market's "eventual divestment" narrative, tempered by the modest price reaction.</p>
+    <p><strong>Market/sector context:</strong> NZ residential construction/property development remains structurally soft — the same conditions cited as the reason bids fell short.</p>
+    <p><strong>Key risks:</strong> $20m of one-off costs and restructure execution risk; land portfolio realisation "over time" lacks a disclosed timeline.</p>
+    <p><strong>What to watch:</strong> NZX price reaction; FY27 guidance update incorporating the $20m cost and restructure.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=FBU">ASX announcement, 7 Dec</a> · live price via ASX market-data header · <code>reports/2026-12-07/0935_full.md</code></div>
+  </div>
+
+  <div class="catalyst green">
+    <h3>5. PPC — Peet Limited (Ingenia acquisition target)</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 2:50pm</span>
+      <span><b>Type:</b> M&amp;A (scheme approval)</span>
+      <span><b>Price-sensitive:</b> N (flagged "?")</span>
+      <span class="score amber">Score 40/100</span>
+      <span class="dir">🟢</span>
+    </div>
+    <p><strong>Why it matters:</strong> Directly entangled with today's #1 catalyst (INA). Peet shareholders approved, by <strong>99.67% of votes cast on the poll</strong>, the scheme under which Ingenia will acquire 100% of Peet. The matter now proceeds to a <strong>Second Court Hearing at 10:15am (Perth time) on Tuesday, 15 December 2026</strong>; if approved, the scheme becomes effective 16 December 2026, with implementation expected <strong>4 January 2027</strong>.</p>
+    <p><strong>What changed:</strong> Removes shareholder-approval risk from the Ingenia–Peet transaction on the same day Ingenia's own takeover contest narrowed to one bidder.</p>
+    <p><strong>Financial impact:</strong> Confirmed — PPC last traded <strong>$1.595, up 6.3% intraday</strong> on strong volume (5.5m shares), against a ~$706m market cap.</p>
+    <p><strong>Expectation/surprise:</strong> Low surprise — an overwhelming vote was the base case — but the price move confirms execution risk wasn't fully priced out yet.</p>
+    <p><strong>Key risks:</strong> Federal Court approval at the Second Court Hearing (15 December) not yet obtained.</p>
+    <p><strong>What to watch:</strong> Second Court Hearing outcome, 15 December.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=PPC">ASX announcement, 7 Dec</a> · live price via ASX market-data header</div>
+  </div>
+
+  <div class="catalyst amber">
+    <h3>6. RWC — Reliance Worldwide Corporation</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 2:32pm</span>
+      <span><b>Type:</b> Takeover/M&amp;A completion</span>
+      <span><b>Price-sensitive:</b> N (flagged "?")</span>
+      <span class="score amber">Score 38/100</span>
+      <span class="dir">🟡</span>
+    </div>
+    <p><strong>Why it matters:</strong> Reliance Worldwide confirms it has lodged Federal Court orders approving Brookfield Capital Partners LLC's scheme to acquire 100% of RWC. The scheme is <strong>now legally effective</strong>, and RWC shares are <strong>expected to be suspended from trading from the close of trading today</strong>. Consideration is <strong>US$3.38 cash per share</strong>, payable on implementation (expected 18 December 2026). This completes a deal first disclosed in September 2026 (~US$2.9bn enterprise value, a reported ~43% premium to RWC's 6-month VWAP).</p>
+    <p><strong>What changed:</strong> Moves from "approved by shareholders, awaiting court sign-off" to "legally effective, suspension imminent."</p>
+    <p><strong>Financial impact:</strong> Confirmed — RWC last traded <strong>$5.12, essentially flat (+0.2%) intraday</strong> on large volume (12.9m shares), against a ~$3.82bn market cap.</p>
+    <p><strong>Expectation/surprise:</strong> No surprise — a scheduled formality; the muted price action confirms this.</p>
+    <p><strong>Key risks:</strong> None material remaining.</p>
+    <p><strong>What to watch:</strong> Confirmation of trading suspension at today's close; payment around 18 December.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=RWC">ASX announcement, 7 Dec</a> · <a href="https://www.fool.com.au/2026/09/16/brookfield-moves-to-acquire-reliance-worldwide-corporation-at-a-43-premium/">Fool.com.au</a> · <a href="https://bam.brookfield.com/press-releases/brookfield-agrees-acquire-reliance-worldwide-corporation">Brookfield</a> · live price via ASX market-data header</div>
+  </div>
+
+  <div class="catalyst amber">
+    <h3>7. STX — Strike Energy Limited</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 12:32pm &amp; 1:48pm; halted since 8:53am, still halted</span>
+      <span><b>Type:</b> Capital raising (terms confirmed)</span>
+      <span><b>Price-sensitive:</b> Y (underlying)</span>
+      <span class="score amber">Score 50/100 (capped while halted)</span>
+      <span class="dir">🟡</span>
+    </div>
+    <p><strong>Why it matters:</strong> This morning's "not verified" financial-impact flag is now resolved on terms, though <strong>the stock remains in trading halt with zero volume at this scan</strong> (halt may run until the earlier of a further announcement or normal trading on <strong>Wednesday, 9 December 2026</strong>). The raise: (1) an institutional placement of up to <strong>421,052,631 shares at A$0.095/share</strong> (~A$40m), fully underwritten, of which <strong>263,157,893 shares (~A$25m) go to Marketwest Investments Pty Ltd, a related body corporate of Hancock Energy Pty Ltd</strong> (Gina Rinehart's Hancock entity, an existing Strike financing partner); and (2) a securities purchase plan of up to <strong>52,631,578 shares</strong> at the same price (~A$5m). Total raise up to ~A$45m.</p>
+    <p><strong>What changed:</strong> The raise price and the Hancock-related cornerstone participation are new, verified detail.</p>
+    <p><strong>Financial impact:</strong> A$0.095/share vs. a reference price of ~A$0.11 as of 1 December 2026 (not independently verified for the specific pre-halt close on 4 December) — an approximate 14% discount, consistent with a standard institutional discount. No post-halt trading data exists yet.</p>
+    <p><strong>Expectation/surprise:</strong> Partially positive new information offset by the raise still being unpriced by the market.</p>
+    <p><strong>Market/sector context:</strong> Perth Basin domestic gas; Hancock Energy is an existing funding partner for Strike's West Erregulla development.</p>
+    <p><strong>Key risks:</strong> No trading since the halt — the first print on resumption is the real test.</p>
+    <p><strong>What to watch:</strong> Halt-lifting announcement and first trade; updated FY27 cash-flow guidance.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=STX">ASX Appendix 3B, 7 Dec</a> · live price/volume via ASX market-data header (volume: 0) · <a href="https://www.proactiveinvestors.com.au/companies/news/1097838/strike-energy-shares-jump-on-30-million-hancock-funding-deal-for-west-erregulla-1097838.html">Proactive Investors</a></div>
+  </div>
+
+  <div class="catalyst green">
+    <h3>8. SMI — Santana Minerals (carried from midday, condensed)</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 10:17am; no new content this run</span>
+      <span><b>Type:</b> Resource/regulatory</span>
+      <span><b>Price-sensitive:</b> Y</span>
+      <span class="score amber">Score 45/100 (unchanged)</span>
+      <span class="dir">🟢</span>
+    </div>
+    <p><strong>Why it matters (condensed):</strong> SMI's 10:17am investor presentation elaborated on the NZ Fast-Track Expert Panel's cost-benefit case for the Bendigo-Ophir project (NZ$1,707m total benefit cited, 814 jobs). The underlying Fast-Track draft approval is from 4 December — today's move is interpretation/elaboration, not a new regulatory event. See <code>1249_sweep.md</code> for full detail.</p>
+    <p><strong>Financial impact:</strong> Confirmed — SMI last traded <strong>$0.755, up ~23.8% intraday</strong> on heavy volume (12.2m shares), against a ~$604m market cap.</p>
+    <p><strong>Key risks (unchanged):</strong> Final consent not due until 20 January 2027; a ~A$277m financing requirement remains.</p>
+    <div class="sources"><strong>Sources:</strong> <code>reports/2026-12-07/1249_sweep.md</code> · live price via ASX market-data header</div>
+  </div>
+
+  <div class="catalyst red">
+    <h3>9. DTR — Dateline Resources (non-ASX-native, carried and updated)</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> Ongoing US litigation</span>
+      <span><b>Type:</b> Litigation (US federal court)</span>
+      <span><b>Price-sensitive:</b> Y (historically)</span>
+      <span class="score amber">Score 40/100</span>
+      <span class="dir">🔴</span>
+    </div>
+    <p><strong>Why it matters:</strong> Carried as the standing non-ASX-native, US-court-driven catalyst. Dateline's Colosseum project remains subject to the federal preliminary-injunction dispute; both Dateline/CRM and the US Government have motions pending before the Ninth Circuit to stay the injunction. <strong>No ruling found as of this scan</strong> — the most recent confirmed development remains the 4 November 2026 stay-motion filings.</p>
+    <p><strong>Financial impact:</strong> Confirmed — DTR last traded <strong>$0.095, down 5.0% intraday</strong>, extending Friday's 9.09% fall; volume elevated (5.8m shares).</p>
+    <p><strong>Key risks:</strong> Binary litigation outcome; no defined resource to fall back on.</p>
+    <p><strong>What to watch:</strong> Ninth Circuit ruling on the stay motions.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.businessnews.com.au/article/Dateline-US-Govt-fight-to-unlock-billion-dollar-gold-REE-mine">Business News Australia</a> · <a href="https://www.valuethemarkets.com/news/press-releases/us-court-reserves-decision-on-colosseum-injunction-stay">ValueTheMarkets</a> · live price via ASX market-data header</div>
+  </div>
+
+  <div class="catalyst amber">
+    <h3>10. BPH / BUY — PEP11 Update (appeal date set)</h3>
+    <div class="badge-row">
+      <span><b>Time:</b> 2:46pm</span>
+      <span><b>Type:</b> Litigation</span>
+      <span><b>Price-sensitive:</b> Y</span>
+      <span class="score amber">Score 24/100</span>
+      <span class="dir">🟡</span>
+    </div>
+    <p><strong>Why it matters:</strong> BPH Energy (via its 35.81% investee Advent Energy) and Bounty Oil &amp; Gas (BUY) hold exposure to the long-running PEP11 offshore-gas-permit litigation. Today's announcement is purely procedural: the Full Court of the Federal Court of Australia has <strong>listed the appeal for a two-day hearing commencing 16 March 2027</strong>. Not a ruling — a date-setting notice.</p>
+    <p><strong>Financial impact:</strong> Not independently verified this scan.</p>
+    <p><strong>Key risks:</strong> Binary, multi-month-away litigation outcome; BPH/BUY are minority/indirect holders in the permit.</p>
+    <div class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=BPH">ASX announcement, 7 Dec</a> · <a href="https://grafa.com/en/news/australia/bph-energy-investee-appeals-35-81-stake-ruling">Grafa</a></div>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status (~3:53pm)</th><th>Potential significance</th></tr>
+    <tr><td>STX</td><td>Strike Energy</td><td>Halted 8:53am</td><td>Capital raising (now confirmed: ~A$45m placement+SPP at A$0.095, Hancock-related cornerstone)</td><td><strong>Still halted</strong> — volume 0; may run until Wed 9 Dec</td><td>High — terms known, no reaction data yet</td></tr>
+    <tr><td>CAY</td><td>Canyon Resources</td><td>New halt 9:13am</td><td>Reassessing a "revised" raise after withdrawing the original $70m offer</td><td><strong>Still halted</strong> — volume 0, until Wed 9 Dec or an announcement</td><td>High — financing distress persists, unresolved</td></tr>
+    <tr><td>MTH</td><td>Mithril Silver &amp; Gold</td><td>Suspended 10:03am</td><td>Suspension from Quotation (reason undisclosed)</td><td>Presumed still suspended</td><td>Medium — compliance-type suspension</td></tr>
+    <tr><td>G11</td><td>G11 Resources</td><td>Halted 9:42am</td><td>Not disclosed</td><td>Presumed still halted</td><td>Medium — unresolved</td></tr>
+    <tr><td>IXR</td><td>Ionic Rare Earths (unconfirmed match)</td><td>Halted 8:49am</td><td>Not disclosed</td><td>Presumed still halted</td><td>Medium — rare earths sector</td></tr>
+    <tr><td>OLY</td><td>Olympio Metals (unconfirmed match)</td><td>Halted 8:38am</td><td>Not disclosed</td><td>Presumed still halted</td><td>Medium — US critical-minerals exposure</td></tr>
+    <tr><td>MVF</td><td>Monash IVF Group</td><td>Halted since 3 Dec</td><td>Confirmed cyber/privacy breach</td><td><strong>Resumed at today's open</strong> — no update lodged all day</td><td>Resolved — see Section 3</td></tr>
+  </table>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Confirmed price reaction</th></tr>
+    <tr><td>BBN</td><td>FY27 trading update</td><td>NPAT cut to $14m–$17m from $19m–$21m; sales cut to $567m–$578m</td><td>Clear negative</td><td><strong>−22.2%</strong></td></tr>
+    <tr><td>MTS</td><td>1H FY27: revenue +4.5% to $10.0bn, underlying NPAT −4.7% to $120.7m, reported PAT −24.6%, dividend cut to 8.0cps</td><td>N/A (actual)</td><td>Negative (profit/dividend miss despite revenue growth)</td><td><strong>−9.6%</strong></td></tr>
+    <tr><td>FBU</td><td>Strategic review resolved: no sale, division reset, ~NZ$20m one-off costs, CEO departure</td><td>N/A</td><td>Negative vs. ~NZD850m–1bn sale expectation</td><td><strong>−2.9%</strong> (muted)</td></tr>
+    <tr><td>MVF</td><td>Halt lifted; no new disclosure</td><td>N/A</td><td>N/A</td><td><strong>−1.7%</strong></td></tr>
+    <tr><td>STX</td><td>Raise terms confirmed (A$0.095/share, Hancock-related cornerstone)</td><td>Prior: "significant cash generation from 2027 onwards"</td><td>Not yet testable</td><td>Not available — still halted</td></tr>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+    <tr><td>STX</td><td>Up to ~A$45m (A$40m placement + A$5m SPP)</td><td>A$0.095/share, fully underwritten</td><td>~14% vs. ~A$0.11 ref. (1 Dec; not confirmed for pre-halt close)</td><td>473.7m shares max</td><td>Not fully disclosed; context: Perth Basin development/cash-flow transition</td><td>Medium — <strong>263.2m placement shares (~A$25m) go to Marketwest Investments, a Hancock Energy-related party</strong> — concentration/related-party consideration</td></tr>
+    <tr><td>CAY</td><td>~A$70m offer withdrawn; "revised" raise pending</td><td>Not yet disclosed</td><td>Not verified</td><td>Not verified</td><td>Minim Martap bauxite project completion</td><td>High — unresolved, second halt into a second trading day</td></tr>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <p>No new, materially fresh mining/exploration catalysts were identified in the afternoon window (12:49pm–3:53pm) beyond the carryovers already captured in <code>1249_sweep.md</code> (SMI, ODY/NMG Tuckanarra, and the morning's exploration-update batch from <code>0935_full.md</code>). One small-cap production milestone outside pure mining/exploration is noted for completeness:</p>
+  <table>
+    <tr><th>Ticker</th><th>Sector</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+    <tr><td>DEL (Delorean Corporation)</td><td>Bioenergy/waste-to-energy</td><td>SA1 Salisbury Bioenergy Facility commenced liquid organic waste receival — a planned operational milestone</td><td>Low-moderate — incremental, expected ramp-up step</td><td>Price flat ($0.06, low volume ~20k shares) — consistent with a routine, already-expected milestone</td></tr>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <table>
+    <tr><th>Factor</th><th>Reading</th><th>Sector read-through</th></tr>
+    <tr><td>ASX 200 (today, ~3:53pm AEDT)</td><td><strong>9,167.5, +5.6pts (+0.06%)</strong> — essentially flat into the close</td><td><strong>NEUTRAL</strong> — a quiet index-level session masking sharp single-stock moves (INA −16.9%, BBN −22.2%, MTS −9.6%, SMI +23.8%)</td></tr>
+    <tr><td>ASX 200 (Friday 4 Dec close, carried)</td><td>9,161.90, +0.44% — seventh straight gain</td><td>Context only; today's flat session breaks that momentum streak at the index level</td></tr>
+    <tr><td>US equities / Iran-Hormuz / gold / copper / iron ore (carried from 9:35am)</td><td>Unchanged this scan — Brent reportedly elevated on Iran-claimed Hormuz incidents (disputed by CENTCOM), gold directionally firm, iron ore soft, copper near record highs</td><td><strong>Not re-verified this scan</strong> — treat as directional carryover only</td></tr>
+    <tr><td>ASX SPI 200 futures / Fed/RBA</td><td><strong>Not verified this scan</strong></td><td>Not verified</td></tr>
+  </table>
+  <p><strong>How today actually traded:</strong> A flat index close conceals a genuinely volatile single-stock session. The REIT/real-estate space saw the day's two largest-magnitude confirmed moves in opposite directions within the same corporate story (INA −16.9% / PPC +6.3%); consumer discretionary (BBN −22.2%) and consumer staples (MTS −9.6%) both had confirmed earnings/guidance-driven breakdowns; small-cap gold/critical-minerals names (SMI +23.8%, ODY +18.2%, RGL +16.7%) continued to run on exploration/approval news; and large-cap M&amp;A completions (RWC) traded essentially flat into an expected suspension.</p>
+  <p><strong>Non-ASX-native catalyst check (US court/DOJ/FDA/export-control sweep, per standing instruction):</strong></p>
+  <ul>
+    <li><strong>Dateline Resources (DTR)</strong> — see Section 1, item 9: no Ninth Circuit ruling found on the Colosseum stay motions; stock continued sliding (−5.0% today).</li>
+    <li><strong>PEP11 (BPH/BUY)</strong> — a domestic (Australian Federal Court), not US, litigation catalyst; included for completeness given its long-running nature, but doesn't meet the "non-ASX-native" US-specific definition.</li>
+    <li>No new US federal court, DOJ, Department of War, FDA, or export-control development tied to an ASX-listed company was found beyond the DTR status quo.</li>
+  </ul>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group hi">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>INA</strong> — Warburg Pincus withdrawal; AVID now the sole bidder with a binding-offer deadline of 9 December; confirmed −16.9% reaction</li>
+      <li><strong>BBN</strong> — Confirmed, material FY27 guidance downgrade; confirmed −22.2% reaction</li>
+      <li><strong>MTS</strong> — Confirmed 1H27 profit decline and dividend cut despite revenue growth; confirmed −9.6% reaction</li>
+      <li><strong>STX / CAY</strong> — Both still halted into the close with unresolved market reactions</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group watch">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>FBU</strong> — Strategic review resolved negatively vs. expectations, but price reaction so far is muted (−2.9%); NZX reaction not verified</li>
+      <li><strong>PPC</strong> — Scheme passed 99.67%; now a Second Court Hearing (15 Dec) away from completion</li>
+      <li><strong>RWC</strong> — Scheme effective; expect suspension from today's close</li>
+      <li><strong>SMI / ODY / AR9 / RGL</strong> — Large confirmed moves carried from the midday sweep; no new information this run</li>
+      <li><strong>DTR</strong> — Continuing slide pending the Ninth Circuit's stay-motion ruling</li>
+      <li><strong>G11 / IXR / OLY / MTH</strong> — Halts/suspensions from this morning remain unresolved into the close</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group avoid">
+    <h3>⚠️ Avoid/Low Priority</h3>
+    <ul>
+      <li><strong>BPH / BUY (PEP11)</strong> — Procedural appeal-date notice only; next substantive event is ~3 months away</li>
+      <li><strong>DXN</strong> — Contract-termination finalisation at a value already flagged 30 October; no change to backlog or guidance</li>
+      <li><strong>SHJ</strong> — Orderly CFO transition (6-month handover); routine management change</li>
+      <li><strong>DEL</strong> — Expected, already-flagged operational milestone; flat price reaction confirms low materiality today</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. INA (Ingenia Communities)</h3>
+  <p><strong>Why it made the list:</strong> The clearest, most consequential reversal of the day — a two-bidder contest collapsed to one non-binding proposal, with a confirmed, large price reaction.<br>
+  <strong>What the market may be reacting to:</strong> Reduced probability of any transaction completing at a premium to standalone value, now that competitive tension from Warburg Pincus is gone.<br>
+  <strong>What would confirm/invalidate the thesis:</strong> A binding AVID offer by 9 December confirms the deal is still alive; silence or a further withdrawal confirms the market's negative read.<br>
+  <strong>Biggest risk:</strong> No binding offer materialises at all, and INA reverts fully to standalone fundamentals plus the capital/earnings impact of completing the Peet acquisition.<br>
+  <strong>What to monitor:</strong> AVID announcement (or lack of one) by 5pm, 9 December 2026.</p>
+
+  <h3>2. BBN (Baby Bunting)</h3>
+  <p><strong>Why it made the list:</strong> The single largest, most clearly quantified negative surprise today — a double-digit guidance cut after two prior reaffirmations, with a confirmed −22% reaction.<br>
+  <strong>What the market may be reacting to:</strong> Concern that consumer discretionary spending is deteriorating faster than previously guided, and that management's own offsets may not be enough.<br>
+  <strong>What would confirm/invalidate the thesis:</strong> The actual 1H FY27 result against the new $14m–$17m range.<br>
+  <strong>Biggest risk:</strong> A further rate rise or continued soft discretionary spending into the critical Q2 period could pressure even the new, lower range.<br>
+  <strong>What to monitor:</strong> Monthly/quarterly trading commentary; FY27 half-year result.</p>
+
+  <h3>3. STX (Strike Energy)</h3>
+  <p><strong>Why it made the list:</strong> The one major story today where the facts are mostly known (raise size, price, a credible strategic cornerstone backer) but the market verdict is completely untested — the stock has not traded since Friday.<br>
+  <strong>What the market may be reacting to:</strong> Nothing yet — that is precisely the point; the first print on resumption is a genuinely open, two-sided event.<br>
+  <strong>What would confirm/invalidate the thesis:</strong> A resumption price at or above $0.095 suggests the market reads the Hancock-related cornerstone as a vote of confidence; a reopening meaningfully below suggests dilutive distress.<br>
+  <strong>Biggest risk:</strong> The halt could extend to Wednesday 9 December with no interim information.<br>
+  <strong>What to monitor:</strong> Halt-lifting announcement; first-trade price and volume on resumption.</p>
+
+  <div class="top3">
+    <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>BBN</strong> — FY27 NPAT guidance cut to $14m–$17m from $19m–$21m — Score 78 — the largest, most clearly quantified negative surprise of the day, confirmed by a −22.2% price reaction.</li>
+      <li><strong>INA</strong> — Warburg Pincus withdraws its takeover proposal entirely, leaving AVID as the sole (still non-binding) bidder — Score 77 — the day's biggest reversal of a morning top-catalyst, confirmed by a −16.9% price reaction.</li>
+      <li><strong>MTS</strong> — 1H FY27 result: revenue up but underlying/reported profit down and the dividend cut — Score 75 — a reminder that a rising headline number can still be a negative surprise, confirmed by a −9.6% price reaction.</li>
+    </ol>
+  </div>
+
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li>The ASX 200's flat (+0.06%) close conceals extreme single-stock dispersion today (moves from −22% to +24% in liquid, confirmed names) — index-level calm should not be read as a quiet session underneath.</li>
+    <li>Two large-cap, high-profile capital-markets events (STX, CAY) remain unresolved into the close with trading halted — both carry real two-way risk on resumption, by Wednesday 9 December at the latest.</li>
+    <li>INA's takeover situation now hinges entirely on a single bidder (AVID) meeting a hard deadline (9 December, 5pm) with no guarantee of a binding offer — genuine binary risk into this week.</li>
+    <li>Commodity/macro inputs (AUD/USD, Brent, gold, copper, iron ore, SPI 200 futures) could not be independently re-verified this scan — Section 6's intraday-level commentary beyond the confirmed ASX 200 figure should be treated as directional carryover only.</li>
+    <li>General data-freshness risk: several halted/suspended names (G11, IXR, OLY, MTH) remain unresolved with no reason disclosed, carrying open-ended reinstatement risk into tomorrow.</li>
+  </ul>
+
+  <div class="footer-sources">
+    <strong>Sources (general):</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX company announcements feed</a> · per-ticker ASX announcement pages (asx.com.au/asx/v2/statistics/announcements.do) · live ASX market-data header (asx.api.markitdigital.com) for confirmed intraday prices/volumes · <a href="https://www.gurufocus.com/">Gurufocus</a> · <a href="https://finimize.com/">Finimize</a> · <a href="https://stockwirex.com/">StockWireX</a> · <a href="https://grafa.com/en/news/australia/">Grafa</a> · <a href="https://www.fool.com.au/">Fool.com.au</a> · <a href="https://bam.brookfield.com/">Brookfield</a> · <code>reports/2026-12-07/0935_full.md</code>, <code>0815_sweep.md</code>, <code>1016_sweep.md</code>, <code>1249_sweep.md</code> (this desk, prior reports today)
+  </div>
+
+</div>
+</body>
+</html>
