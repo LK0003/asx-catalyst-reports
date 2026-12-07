@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 8 Dec 2026, 09:35</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card-bg: #ffffff;
+    --text: #1d2329;
+    --muted: #5b6672;
+    --border: #e1e5ea;
+    --accent: #2457c5;
+    --green-bg: #eafaf0;
+    --green-border: #2fae60;
+    --red-bg: #fdecec;
+    --red-border: #e0433f;
+    --amber-bg: #fff6e0;
+    --amber-border: #e0a92d;
+    --table-stripe: #f2f4f7;
+    --code-bg: #eef1f5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px clamp(20px, 5vw, 56px);
+  }
+  h1 {
+    font-size: 1.65rem;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin: 2.2em 0 0.8em;
+    padding-bottom: 0.4em;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 1.02rem;
+    margin: 1.6em 0 0.5em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.4em;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 1.6em;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1em 0 1.4em;
+    font-size: 0.9rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef1f6;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: var(--table-stripe); }
+  ul { margin: 0.4em 0 0.8em; padding-left: 1.3em; }
+  li { margin-bottom: 0.3em; }
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--muted);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 1em 0 1.6em;
+    background: #fafbfc;
+  }
+  .catalyst.green { border-left-color: var(--green-border); background: var(--green-bg); }
+  .catalyst.red { border-left-color: var(--red-border); background: var(--red-bg); }
+  .catalyst.amber { border-left-color: var(--amber-border); background: var(--amber-bg); }
+  .catalyst h3 { margin-top: 0; }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    margin: 0.4em 0 0.8em;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .badge {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 2px 10px;
+    white-space: nowrap;
+  }
+  .score {
+    font-weight: 700;
+    color: var(--text);
+  }
+  .dir { font-size: 1.1rem; }
+  .field-label {
+    font-weight: 600;
+    display: block;
+    margin-top: 0.7em;
+  }
+  .watch-group {
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 1em;
+  }
+  .watch-group.hot { background: var(--green-bg); border: 1px solid var(--green-border); }
+  .watch-group.warm { background: var(--amber-bg); border: 1px solid var(--amber-border); }
+  .watch-group.cold { background: #f1f2f4; border: 1px solid var(--border); }
+  .watch-group h3 { margin-top: 0; }
+  .sources {
+    font-size: 0.82rem;
+    color: var(--muted);
+    word-wrap: break-word;
+  }
+  .sources a { color: var(--accent); text-decoration: none; }
+  .sources a:hover { text-decoration: underline; }
+  code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-size: 0.88em; }
+  footer {
+    margin-top: 2.5em;
+    padding-top: 1em;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --card-bg: #1b1f24;
+      --text: #e7eaee;
+      --muted: #9aa5b1;
+      --border: #30363d;
+      --accent: #6b9bff;
+      --green-bg: #113322;
+      --green-border: #35b56a;
+      --red-bg: #3a1616;
+      --red-border: #e0574f;
+      --amber-bg: #3a2f10;
+      --amber-border: #e0b23d;
+      --table-stripe: #22262c;
+      --code-bg: #262b31;
+    }
+    th { background: #23282f; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ASX PRE-MARKET CATALYST REPORT</h1>
+  <p class="meta">
+    <strong>Date:</strong> Tuesday, 8 December 2026 &nbsp;·&nbsp;
+    <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) &nbsp;·&nbsp;
+    <strong>Announcements reviewed:</strong> ~190 (7:10am–9:32am) &nbsp;·&nbsp;
+    <strong>Material items found:</strong> ~20 &nbsp;·&nbsp;
+    <strong>High-priority candidates:</strong> 3
+  </p>
+  <p class="disclaimer">This is a research/screening tool, not financial advice. Nothing below is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to evaluate.</p>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst amber">
+    <h3>1. NST — Northern Star Resources — Board rejects Gold Fields' revised takeover proposal</h3>
+    <div class="badge-row">
+      <span class="badge">~8:16am</span>
+      <span class="badge">Takeover / M&amp;A</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 80/100</span>
+      <span class="badge dir">🟡 Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> Second rejection of a Gold Fields approach for Australia's largest gold producer. September 2026 bid (~A$38.7bn / A$27.00) rejected; sweetened early-December proposal (A$9.75 cash + 0.3125 GFI shares, implying ~A$27.62/share, ~A$39.33bn total) now also rejected. The board again declined to grant due-diligence access, judging terms "not sufficiently compelling."</p>
+    <span class="field-label">What changed</span> Board unanimously rejected the revised proposal; no confidential information will be provided to Gold Fields — the deal is effectively dead unless Gold Fields returns with materially better terms.
+    <span class="field-label">Financial impact</span> A tie-up would have created one of the world's largest gold producers; its collapse removes a re-rating catalyst but also removes integration/FX (ZAR) risk a scrip component would add.
+    <span class="field-label">Expectation / surprise</span> Partially expected — NST reportedly rose ~6% on the first rejection while Gold Fields fell ~12–15%, so the market has already shown it reads board discipline favourably. Today's specific reaction is <strong>Not verified</strong> (pre-open).
+    <span class="field-label">Key risks</span>
+    <ul>
+      <li>Gold Fields could return with an improved bid, reopening the catalyst</li>
+      <li>A permanent "no deal" outcome removes upside optionality some holders may have priced in</li>
+      <li>Cross-border regulatory conditions (Australia, South Africa, US) added complexity to the now-lapsed proposal</li>
+    </ul>
+    <span class="field-label">What to watch</span> NST / Gold Fields opening prices; any Gold Fields follow-up statement; commentary on a possible third approach.
+    <p class="sources">Sources: <a href="https://mining.com.au/northern-star-rejects-revised-39-33-billion-gold-fields-takeover-bid/">Mining.com.au</a> · <a href="https://mlq.ai/news/northern-star-board-unanimously-rejects-sweetened-gold-fields-takeover-bid/">mlq.ai</a> · <a href="https://australianresourcesandinvestment.com.au/gold-fields-revised-bid-falls-well-short-northern-star">Australian Resources &amp; Investment</a> · <a href="https://www.morningstar.com/news/dow-jones/20260927667/northern-star-rejects-27-billion-takeover-proposal-from-gold-fields-update">Morningstar/Dow Jones (Sept rejection, baseline)</a></p>
+  </div>
+
+  <div class="catalyst red">
+    <h3>2. CKF — Collins Foods — HY27: record revenue, profit growth collapses</h3>
+    <div class="badge-row">
+      <span class="badge">8:14–8:15am</span>
+      <span class="badge">Earnings</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 64/100</span>
+      <span class="badge dir">🔴 Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> Record half-year revenue of <strong>$764.9m (+5.3%)</strong>, but <strong>profit from continuing operations rose just 0.2% to $31.6m</strong> — a dramatic deceleration from HY26 (revenue +6.6% to $750.3m, underlying NPAT +29.5%), against management's own prior "mid-to-high teens" FY profit-growth guidance. A positive-sounding revenue headline masking a near-zero profit-growth number is exactly the kind of result that can be misread as bullish.</p>
+    <span class="field-label">What changed</span> Revenue growth decelerated (6.6%→5.3%); profit growth collapsed (29.5%→0.2%); Germany flagged as a drag. Interim dividend still lifted to 14.0 cents fully franked — a capital-return signal that sits oddly against near-flat profit growth.
+    <span class="field-label">Expectation / surprise</span> Likely negative versus the company's own guidance language; <strong>not verified against an analyst consensus figure</strong> (none sourced this scan).
+    <span class="field-label">Market/sector context</span> Read-through for other ASX consumer/QSR franchise names on cost-of-living and input-cost pressure.
+    <span class="field-label">Key risks</span>
+    <ul>
+      <li>Initial market reaction may fixate on the revenue/dividend headline before digesting the profit-growth figure</li>
+      <li>Figures sourced from one secondary outlet — primary ASX PDF not independently read this scan</li>
+    </ul>
+    <span class="field-label">What to watch</span> Opening price reaction; whether FY guidance is reaffirmed or downgraded; segment detail on Germany.
+    <p class="sources">Sources: <a href="https://stockwirex.com/asx-stock-news/consumer-discretionary/ckf-collins-foods-hy27-results-december-2026-2/">stockwirex.com — CKF HY27</a> · <a href="https://www.raskmedia.com.au/2025/12/02/collins-foods-asxckf-share-price-in-focus-on-30-growth-in-hy26-result/">Raskmedia — HY26 comparison</a> · ASX feed 8:14–8:15am</p>
+  </div>
+
+  <div class="catalyst green">
+    <h3>3. LIN — Lindian Resources — First monazite concentrate produced at Kangankunde (Malawi)</h3>
+    <div class="badge-row">
+      <span class="badge">Production milestone</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 58/100</span>
+      <span class="badge dir">🟢 Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> First production is a genuine de-risking milestone, moving Kangankunde from construction to commissioning, on the schedule Lindian had itself guided to ("week starting 7 December 2026"). First export shipment targeted January 2027 from Nacala Port; nameplate 20,000tpa target by end of March 2027 quarter.</p>
+    <span class="field-label">Financial impact</span> Triggers the start of cash generation under already-signed binding offtake agreements (reported 30,000dmt binding offtake; separate term sheet covering 10,000tpa Stage 1 / 20,000tpa Stage 2).
+    <span class="field-label">Expectation / surprise</span> Largely expected/pre-guided — confirmation of a flagged date, not a surprise, but still the binary "did they hit it" milestone.
+    <span class="field-label">Key risks</span>
+    <ul>
+      <li>Ramp-up to nameplate capacity is the next, harder test</li>
+      <li>Single-asset, single-country (Malawi) operational and sovereign-risk concentration</li>
+      <li>Realised monazite concentrate pricing not yet confirmed</li>
+    </ul>
+    <span class="field-label">What to watch</span> Confirmation of first-concentrate grade/quality; any update on the January 2027 export timeline.
+    <p class="sources">Sources: <a href="https://www.miningweekly.com/article/lindian-expects-first-rare-earths-rich-monazite-concentrate-by-december-2026-10-16">Mining Weekly</a> · <a href="https://smallcaps.com.au/article/lindian-resources-sets-december-start-for-kangankunde-rare-earths-production">smallcaps.com.au</a> · ASX feed 8:41am</p>
+  </div>
+
+  <div class="catalyst green">
+    <h3>4. SX2 — Southern Cross Gold — Deepest hole yet (1.6km) intersects gold at Rising Sun</h3>
+    <div class="badge-row">
+      <span class="badge">8:52am</span>
+      <span class="badge">Exploration</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 52/100</span>
+      <span class="badge dir">🟢 Direction</span>
+    </div>
+    <p>Depth-extension drilling confirming mineralisation 1.6km below surface is positive for overall system scale, though a single deep intercept is an early data point, not a resource upgrade. <strong>Grade/width figures not verified</strong> — primary announcement PDF not independently read this scan; treat headline as unconfirmed pending full text.</p>
+    <span class="field-label">What to watch</span> Follow-up assay detail; whether the company frames this as extending the known resource envelope.
+    <p class="sources">Source: ASX feed 8:52am (SX2)</p>
+  </div>
+
+  <div class="catalyst green">
+    <h3>5. DPM — Dundee Precious Metals — High-grade resource update at Chelopech (Block 250)</h3>
+    <div class="badge-row">
+      <span class="badge">8:19am</span>
+      <span class="badge">Resource upgrade</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 50/100</span>
+      <span class="badge dir">🟢 Direction</span>
+    </div>
+    <p>Chelopech (Bulgaria) is DPM's flagship gold-copper mine; an updated Block 250 MRE plus a broader Chelopech-wide update speaks to mine-life extension. <strong>Specific tonnage/grade changes not verified this scan</strong> — DPM's last confirmed public update (2023) extended mine life to 2032 with ~1.2Moz Au M&amp;I (excl. reserves) and ~1.6Moz Au in reserves; today's figures should be checked against that base.</p>
+    <span class="field-label">What to watch</span> Primary ASX/TSX release for tonnage, grade, and mine-life change versus the 2023 baseline.
+    <p class="sources">Sources: ASX feed 8:19am (DPM) · <a href="https://www.dundeeprecious.com:443/site/assets/files/16079/dundee-precious-metals-extends-life-of-mine-plan-to-2032-for-the-chelopech-mine-in-bulgaria-provides-mineral-reserve-and-min.pdf">DPM 2023 Chelopech update (baseline)</a></p>
+  </div>
+
+  <div class="catalyst green">
+    <h3>6. SFX — Sheffield Resources — Monazite now included in Thunderbird resource</h3>
+    <div class="badge-row">
+      <span class="badge">8:17am</span>
+      <span class="badge">Resource upgrade</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 48/100</span>
+      <span class="badge dir">🟢 Direction</span>
+    </div>
+    <p>Formally including the rare-earths-bearing monazite by-product stream in the Thunderbird mineral-sands resource adds credible REE optionality to an existing zircon/titanium development. Tonnage/grade of the monazite component <strong>not verified this scan</strong>; monetisation depends on a separate, unconfirmed processing/offtake pathway.</p>
+    <p class="sources">Source: ASX feed 8:17am (SFX)</p>
+  </div>
+
+  <div class="catalyst amber">
+    <h3>7. CRN — Coronado Global Resources — Market update on ratings action</h3>
+    <div class="badge-row">
+      <span class="badge">8:34am</span>
+      <span class="badge">Debt / Other</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 45/100</span>
+      <span class="badge dir">🔴 Presumptive</span>
+    </div>
+    <p>Coronado has a well-documented 2025 run of multi-notch downgrades (S&amp;P to CCC+, Fitch to CCC-, Moody's to Caa2) tied to weak metallurgical coal prices and going-concern language. Today's update's direction is <strong>not verified this scan</strong> — no 2026 rating action could be sourced. Treat this as a binary unknown; do not assume direction from history alone.</p>
+    <span class="field-label">What to watch</span> Which agency, new rating level, and management's framing (refinancing progress vs. further distress signal).
+    <p class="sources">Sources: ASX feed 8:34am (CRN) · <a href="https://ng.investing.com/news/stock-market-news/sp-global-ratings-downgrades-coronado-global-resources-to-ccc-93CH-1988068">Prior CRN rating history (context only)</a></p>
+  </div>
+
+  <div class="catalyst red">
+    <h3>8. SGI — Suspension from quotation (following 4 Dec trading halt)</h3>
+    <div class="badge-row">
+      <span class="badge">9:14am</span>
+      <span class="badge">Halt / Suspension</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 40/100</span>
+      <span class="badge dir">🔴 Direction</span>
+    </div>
+    <p>SGI (Stealth Group Holdings) was halted 4 December pending a proposed-acquisition announcement, due to expire at today's open. Instead it has moved to a formal <strong>suspension from quotation</strong> — typically a negative continuous-disclosure signal, though it can also simply reflect deal complexity. No resumption timeline confirmed.</p>
+    <p class="sources">Sources: ASX feed 9:14am (SGI) · <a href="https://investorpa.com/announcement/381209/">investorpa.com — 4 Dec halt notice</a> · <code>reports/2026-12-08/0815_sweep.md</code></p>
+  </div>
+
+  <div class="catalyst green">
+    <h3>9. BTR — Brightstar Resources — Goldfields development update, fleet mobilised</h3>
+    <div class="badge-row">
+      <span class="badge">8:25am</span>
+      <span class="badge">Production</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 42/100</span>
+      <span class="badge dir">🟢 Direction</span>
+    </div>
+    <p>Continues build-out toward a targeted June 2027 first-gold date at the Laverton/Goldfields hub. Incremental fleet mobilisation is an expected step, not a new catalyst, but keeps the de-risking narrative intact.</p>
+    <p class="sources">Sources: ASX feed 8:25am (BTR) · <a href="https://kalkine.com.au/news/mining/brightstar-resources-asxbtr-nears-key-construction-milestone-at-goldfields-project">Kalkine — prior milestone coverage</a></p>
+  </div>
+
+  <div class="catalyst amber">
+    <h3>10. STP — Step One Clothing — 1H27 trading update</h3>
+    <div class="badge-row">
+      <span class="badge">8:27am</span>
+      <span class="badge">Guidance</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 44/100</span>
+      <span class="badge dir">🟡 Direction</span>
+    </div>
+    <p>Context is negative — FY26 sales fell 26.7% to $63.7m and 1H26 printed an $8.5m loss on an inventory write-down — but today's actual 1H27 figures are <strong>not verified this scan</strong>; primary release not independently read. Could show stabilisation against a very low base, or further deterioration.</p>
+    <p class="sources">Source: ASX feed 8:27am (STP)</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+    <tr><td>BKT</td><td>Black Rock Mining (Mahenge graphite, Tanzania)</td><td>9:18am</td><td>Not stated in feed — not verified</td><td>Halted</td><td>Unknown pending primary release</td></tr>
+    <tr><td>SGI</td><td>Stealth Group Holdings</td><td>9:14am</td><td>Formal suspension, following 4 Dec halt (proposed acquisition)</td><td>Suspended from quotation</td><td>See Section 1 #8 — negative continuous-disclosure signal unless clarified</td></tr>
+  </table>
+  <p>No other new halts identified since last night's ~7:03pm cutoff.</p>
+
+  <h2>Section 3 — Results / Guidance</h2>
+  <table>
+    <tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr>
+    <tr><td>CKF</td><td>HY27: rev $764.9m (+5.3%), profit $31.6m (+0.2%), interim div 14.0c (up)</td><td>Prior: "mid-to-high teens" profit growth</td><td>Likely negative — not verified vs. consensus</td><td>Material; FY guidance at risk</td></tr>
+    <tr><td>STP</td><td>1H27 trading update — not verified</td><td>FY guidance previously withdrawn</td><td>Not verified</td><td>Small-cap distress-recovery watch</td></tr>
+  </table>
+
+  <h2>Section 4 — Capital Raisings / Dilution</h2>
+  <table>
+    <tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+    <tr><td>BRL</td><td colspan="5">Non-renounceable rights issue — not verified</td><td>Dilutes non-participating holders; terms need primary confirmation</td></tr>
+    <tr><td>1TT</td><td colspan="5">Capital raise completed (9:07am) — amount/price not verified</td><td>Completion suggests raise was covered; quantum unconfirmed</td></tr>
+  </table>
+
+  <h2>Section 5 — Mining / Exploration</h2>
+  <table>
+    <tr><th>Ticker</th><th>Commodity</th><th>Result (headline)</th><th>Materiality</th><th>Key consideration</th></tr>
+    <tr><td>SX2</td><td>Gold</td><td>Deepest hole (1.6km) intersects gold, Rising Sun</td><td>Medium</td><td>Depth extension, grade/width not verified</td></tr>
+    <tr><td>DPM</td><td>Gold/Copper</td><td>High-grade MRE update, Block 250, Chelopech</td><td>Medium</td><td>Established mine resource update</td></tr>
+    <tr><td>SFX</td><td>Mineral sands/REE</td><td>Monazite now included in Thunderbird MRE</td><td>Medium</td><td>Adds REE optionality</td></tr>
+    <tr><td>LIN</td><td>Rare earths</td><td>First monazite concentrate at Kangankunde</td><td>High</td><td>Production milestone — see Section 1</td></tr>
+    <tr><td>MLX</td><td>Tin</td><td>Renison ore reserve update</td><td>Low–Medium</td><td>Established producer; figures not verified</td></tr>
+    <tr><td>IMA</td><td>Gold</td><td>Gold project resource estimate update</td><td>Not verified</td><td>Headline only</td></tr>
+    <tr><td>SUH</td><td>Copper</td><td>Copper intersected at New Hermosa prospect</td><td>Not verified</td><td>Early-stage, single intercept</td></tr>
+    <tr><td>CAZ</td><td>Copper</td><td>Namibian copper exploration/expansion update</td><td>Not verified</td><td>Non-ASX-domestic asset</td></tr>
+    <tr><td>BHL</td><td>Gold</td><td>Visible gold in second hole, Mt Egerton</td><td>Low</td><td>Visible gold is qualitative, not an assay</td></tr>
+    <tr><td>CZN / DYM</td><td>Gold</td><td>Chalice-district tenure consolidation completed + related divestment</td><td>Low–Medium</td><td>Corazon Mining / Dynamic Metals tenure swap, WA</td></tr>
+  </table>
+  <p><strong>Observation:</strong> The volume of gold-exploration announcements this morning (SX2, BHL, OR3, EDO, DRE, KCC, CMO, 10X, M96, XPD, SLS and others) is unusually high even for a pre-open sweep — consistent with a hot sector news/funding cycle running on elevated gold prices through 2026. No single name clears the Section 1 threshold on available information, but the pattern is a sector signal for gold-junior watchers.</p>
+
+  <h2>Section 6 — Overnight / Sector Catalysts</h2>
+  <table>
+    <tr><th>Driver</th><th>Reading</th><th>Sector read-through</th></tr>
+    <tr><td>Wall Street, Mon 7 Dec close: Dow −0.7% to 50,371; S&amp;P 500 −1.2% to 7,208 — second negative session, AI/chip-led, after Friday's sharper selloff (S&amp;P −1.5%, Nasdaq −2.4%) on OpenAI revenue-shortfall reporting and weak payrolls</td><td>Negative overnight lead</td><td><strong>CONTRADICTED</strong> for ASX tech/AI-capex-linked names</td></tr>
+    <tr><td>ASX 200 futures: ~+0.3% to ~9,187 pre-open (~7:15am AEDT)</td><td>Modest gain flagged — 8th straight winning session if it holds</td><td><strong>SUPPORTED</strong> — domestic resilience; gap vs. US weakness worth watching</td></tr>
+    <tr><td>AUD/USD: ~65.86 US cents (single source)</td><td>Not corroborated against a second source</td><td><strong>NEUTRAL</strong></td></tr>
+    <tr><td>RBA cash rate decision due today; hold expected</td><td>4.85% cash rate cited by one source — not independently corroborated</td><td><strong>NEUTRAL-TO-SUPPORTED</strong> for rate-sensitive sectors if hold confirmed</td></tr>
+    <tr><td>Gold price — no same-day figure sourced; 2026 has seen repeated record highs (last confirmed ~US$4,590/oz, Jan 2026)</td><td>Not verified for today</td><td>Consistent with elevated gold-exploration newsflow (Section 5); check live spot pre-open</td></tr>
+    <tr><td>Iron ore, copper — today's levels</td><td>Not verified</td><td>Check a live terminal before the open</td></tr>
+    <tr><td>Data-centre/AI-capex scrutiny — ABC headline flags a report on build-out "lacking in safeguards," alongside the AI/chip selloff</td><td>Negative-leaning</td><td><strong>CONTRADICTED</strong> for data-centre/AI-infrastructure-exposed ASX names</td></tr>
+  </table>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watch-group hot">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>NST</strong> — Second rejection of Gold Fields' revised takeover proposal; binary M&amp;A catalyst</li>
+      <li><strong>CKF</strong> — Record revenue headline masks near-stalled profit growth vs. own FY guidance</li>
+      <li><strong>LIN</strong> — First rare-earths production at Kangankunde; producer-transition milestone</li>
+    </ul>
+  </div>
+
+  <div class="watch-group warm">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>SX2</strong> — Deep gold intercept at Rising Sun, assay detail pending</li>
+      <li><strong>DPM</strong> — Chelopech/Block 250 resource update, figures pending</li>
+      <li><strong>SFX</strong> — Monazite added to Thunderbird resource, quantum pending</li>
+      <li><strong>CRN</strong> — Rating-action update; direction unknown given distressed history</li>
+      <li><strong>SGI</strong> — Moved from halt to formal suspension; resumption terms unclear</li>
+      <li><strong>BTR</strong> — Incremental Goldfields construction progress</li>
+      <li><strong>STP</strong> — 1H27 trading update against a very weak FY26 base</li>
+      <li><strong>BKT</strong> — Fresh trading halt, reason not yet stated</li>
+    </ul>
+  </div>
+
+  <div class="watch-group cold">
+    <h3>⚠️ Avoid / Low Priority</h3>
+    <ul>
+      <li>The large majority of today's ~190 lodgements: routine buy-back updates (WHC, S32, CSL, BOQ, XRO and dozens more), weekly/monthly NTA and fund updates, director-interest changes, cessation-of-securities/quotation-application notices, and standard Form 603/604 substantial-holder filings — none individually screened as a swing-trading catalyst this morning</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. NST (Northern Star Resources)</h3>
+  <p><strong>Why it made the list:</strong> Largest-scale, most binary catalyst of the morning — a ~A$39bn takeover proposal rejected for the second time.<br>
+  <strong>What the market may be reacting to:</strong> Whether continued rejection signals genuine undervaluation (bullish precedent from September) or closes off upside optionality.<br>
+  <strong>What would confirm/invalidate:</strong> NST/Gold Fields opening moves; any Gold Fields follow-up statement; analyst commentary on a possible further bid.<br>
+  <strong>Biggest risk:</strong> Market reaction to a second rejection could differ from the first (deal fatigue vs. relief).<br>
+  <strong>What to monitor:</strong> ASX releases from both parties over 24–48 hours; South African press commentary (Gold Fields is JSE-primary-listed).</p>
+
+  <h3>2. CKF (Collins Foods)</h3>
+  <p><strong>Why it made the list:</strong> A textbook test of this desk's "positive headline, negative underlying surprise" framework.<br>
+  <strong>What the market may be reacting to:</strong> Revenue/dividend headline (bullish) vs. profit-growth collapse and Germany commentary (bearish on closer reading).<br>
+  <strong>What would confirm/invalidate:</strong> Full Appendix 4D segment detail, management's FY guidance language on today's briefing, broker notes on a possible guidance downgrade.<br>
+  <strong>Biggest risk:</strong> Figures sourced from one secondary outlet only — primary ASX PDF not independently read this scan.<br>
+  <strong>What to monitor:</strong> Analyst reaction; whether "mid-to-high teens" FY guidance is reaffirmed or withdrawn.</p>
+
+  <h3>3. LIN (Lindian Resources)</h3>
+  <p><strong>Why it made the list:</strong> A genuine production-start milestone, not another drilling update, in a hot critical-minerals theme.<br>
+  <strong>What the market may be reacting to:</strong> Confirmation the company hit its own guided start date, removing a major execution-risk item before cash flow begins.<br>
+  <strong>What would confirm/invalidate:</strong> Grade/quality data on the first concentrate batch; confirmation the January 2027 export timeline is intact; offtake pricing updates.<br>
+  <strong>Biggest risk:</strong> Single-asset, single-country (Malawi) concentration; ramp-up to nameplate capacity is a harder test than first production.<br>
+  <strong>What to monitor:</strong> Follow-up releases on concentrate quality/grade and the first export shipment.</p>
+
+  <h2>Today's 3 Most Important Catalysts</h2>
+  <ul>
+    <li><strong>NST</strong> — Second rejection of Gold Fields' ~A$39bn takeover proposal — Score 80 — Binary M&amp;A outcome for Australia's largest gold producer; prior rejection moved both stocks sharply</li>
+    <li><strong>CKF</strong> — HY27 result: record revenue, near-zero profit growth — Score 64 — Negative underlying surprise disguised by a positive headline; FY guidance now at risk</li>
+    <li><strong>LIN</strong> — First monazite concentrate produced at Kangankunde — Score 58 — De-risking production milestone in the rare-earths/critical-minerals theme</li>
+  </ul>
+
+  <h2>Key Market-Wide Risks Today</h2>
+  <ul>
+    <li><strong>AI/chip-stock weakness on Wall Street</strong> has run two sessions; the ASX's apparent resilience (futures +0.3%, an 8th straight winning session) creates a growing gap between US tech sentiment and local index strength that could close abruptly if it widens further</li>
+    <li><strong>RBA cash rate decision</strong> due today — a hold is the base case, but the exact current rate level (one source: 4.85%) is not independently corroborated and should be checked against the RBA's own release</li>
+    <li><strong>Gold-sector concentration risk</strong> — an unusually high volume of gold-exploration announcements this morning raises the question of crowded gold-junior positioning; no single name's results were material enough to confirm or deny this today</li>
+    <li><strong>Commodity price gaps</strong> — iron ore, copper and today's exact gold spot level could not be verified from available sources; don't rely on this report for those figures ahead of the open</li>
+    <li><strong>Distressed-credit names (CRN)</strong> — Coronado's rating-action direction is unknown; given its going-concern history this is a binary risk item for coal-sector holders, with possible coal-sector sentiment spillover</li>
+  </ul>
+
+  <footer>
+    Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX company announcements feed</a> (live fetch, ~190 items 7:10am–9:32am) ·
+    <a href="https://mining.com.au/northern-star-rejects-revised-39-33-billion-gold-fields-takeover-bid/">Mining.com.au</a> ·
+    <a href="https://mlq.ai/news/northern-star-board-unanimously-rejects-sweetened-gold-fields-takeover-bid/">mlq.ai</a> ·
+    <a href="https://stockwirex.com/asx-stock-news/consumer-discretionary/ckf-collins-foods-hy27-results-december-2026-2/">stockwirex.com</a> ·
+    <a href="https://www.raskmedia.com.au/2025/12/02/collins-foods-asxckf-share-price-in-focus-on-30-growth-in-hy26-result/">Raskmedia</a> ·
+    <a href="https://www.miningweekly.com/article/lindian-expects-first-rare-earths-rich-monazite-concentrate-by-december-2026-10-16">Mining Weekly</a> ·
+    <a href="https://smallcaps.com.au/article/lindian-resources-sets-december-start-for-kangankunde-rare-earths-production">smallcaps.com.au</a> ·
+    <a href="https://www.dundeeprecious.com:443/site/assets/files/16079/dundee-precious-metals-extends-life-of-mine-plan-to-2032-for-the-chelopech-mine-in-bulgaria-provides-mineral-reserve-and-min.pdf">DPM 2023 baseline</a> ·
+    <a href="https://investorpa.com/announcement/381209/">investorpa.com (SGI)</a> ·
+    <a href="https://abc.net.au/news/2026-12-08/asx-markets-business-live-news-december-8-2026/107469304">ABC News live blog, 8 Dec</a> ·
+    <a href="https://abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882">ABC News live blog, 7 Dec</a> ·
+    <a href="https://ng.investing.com/news/stock-market-news/sp-global-ratings-downgrades-coronado-global-resources-to-ccc-93CH-1988068">Coronado rating history (context)</a> ·
+    <a href="https://stockanalysis.com/quote/asx/BKT/company">Black Rock Mining identity</a> ·
+    <code>reports/2026-12-08/0815_sweep.md</code> and <code>reports/2026-12-07/1903_sweep.md</code> (this desk, prior reports)
+  </footer>
+
+</div>
+</body>
+</html>
