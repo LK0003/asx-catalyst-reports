@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 9 December 2026</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#1c2230; --muted:#5b6472; --border:#e1e4ea;
+    --accent:#2454ff; --green:#1a8f4c; --green-bg:#eafaf0; --red:#c62d2d; --red-bg:#fdecec;
+    --amber:#b4790a; --amber-bg:#fff6e5; --head-bg:#10192f; --head-text:#eef1f8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:32px 16px 80px;}
+  header.masthead{
+    background:var(--head-bg); color:var(--head-text); border-radius:12px;
+    padding:28px 28px 22px; margin-bottom:28px;
+  }
+  header.masthead h1{margin:0 0 8px; font-size:1.6rem; letter-spacing:.01em;}
+  header.masthead .meta{font-size:.92rem; color:#c7cee0; line-height:1.7;}
+  header.masthead .meta b{color:var(--head-text);}
+  .disclaimer{
+    font-size:.85rem; color:#aab2c7; margin-top:14px; border-top:1px solid #2a3552; padding-top:12px;
+  }
+  h2{
+    font-size:1.25rem; margin:40px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--accent);
+    color:var(--text);
+  }
+  h3{font-size:1.05rem; margin:28px 0 6px; color:var(--text);}
+  h3 .rank{color:var(--accent); font-weight:800;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin-bottom:16px;
+  }
+  .badge-row{display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 12px;}
+  .badge{
+    display:inline-block; font-size:.78rem; font-weight:700; padding:3px 10px; border-radius:999px;
+    border:1px solid var(--border); color:var(--muted); background:#f1f2f5;
+  }
+  .badge.score{color:#fff; background:var(--accent); border-color:var(--accent);}
+  .dir-green{border-left:5px solid var(--green); background:var(--green-bg);}
+  .dir-red{border-left:5px solid var(--red); background:var(--red-bg);}
+  .dir-amber{border-left:5px solid var(--amber); background:var(--amber-bg);}
+  .dir-icon{font-size:1.1rem; margin-right:4px;}
+  table{width:100%; border-collapse:collapse; margin:10px 0 24px; font-size:.92rem;}
+  caption{caption-side:top; text-align:left; font-weight:700; margin-bottom:6px;}
+  th,td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top;}
+  th{background:#eef0f4; font-size:.82rem; text-transform:uppercase; letter-spacing:.03em; color:var(--muted);}
+  tbody tr:nth-child(even){background:#fafbfc;}
+  tr.row-green td:first-child{border-left:4px solid var(--green);}
+  tr.row-red td:first-child{border-left:4px solid var(--red);}
+  tr.row-amber td:first-child{border-left:4px solid var(--amber);}
+  ul,ol{padding-left:22px;}
+  li{margin-bottom:4px;}
+  .watchlist-group{border-radius:10px; padding:16px 20px; margin-bottom:14px;}
+  .watchlist-group.high{background:var(--green-bg); border:1px solid #bfe8cf;}
+  .watchlist-group.mid{background:var(--amber-bg); border:1px solid #f0dca8;}
+  .watchlist-group.low{background:var(--red-bg); border:1px solid #f3c9c9;}
+  .watchlist-group h3{margin-top:0;}
+  .sources{font-size:.85rem; color:var(--muted); margin-top:10px;}
+  .sources a{color:var(--accent);}
+  .label{font-weight:700; color:var(--text);}
+  .closing{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:20px 22px; margin-top:34px;
+  }
+  .closing h2{margin-top:0;}
+  footer{margin-top:40px; font-size:.82rem; color:var(--muted); text-align:center;}
+  a{color:var(--accent);}
+  code{background:#eef0f4; padding:1px 5px; border-radius:4px; font-size:.88em;}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+      --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+      --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+    }
+    th{background:#222837;}
+    tbody tr:nth-child(even){background:#161b24;}
+  }
+  :root[data-theme="dark"]{
+    --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+    --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+    --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <h1>ASX Pre-Market Catalyst Report</h1>
+    <div class="meta">
+      <div><b>Date:</b> Wednesday, 9 December 2026</div>
+      <div><b>Scan time:</b> ~9:35–9:50am AEDT (Melbourne), ahead of the 10:00am open</div>
+      <div><b>Announcements reviewed:</b> ~160 lodged 7:30am–9:40am, plus prior sweep baselines; primary-source PDFs opened for 18</div>
+      <div><b>Material announcements found:</b> ~15 &nbsp;·&nbsp; <b>High-priority candidates:</b> 10</div>
+    </div>
+    <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing here is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to weigh.</div>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="card dir-green">
+    <h3><span class="rank">1.</span> BTR — Brightstar Resources — Sandstone PFS + Mineral Resource upgrade</h3>
+    <div class="badge-row">
+      <span class="badge">8:43 / 8:48 / 8:52am</span>
+      <span class="badge">Resource upgrade / Production study</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 80/100</span>
+      <span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Updated Sandstone MRE to 94Mt @ 1.4g/t Au for 4.3Moz (+21% since Sep-26), lifting the Brightstar Group MRE to 125Mt @ 1.5g/t Au for 5.9Moz; plus a PFS confirming a maiden Sandstone Probable Ore Reserve of 36.5Mt @ 1.2g/t Au for 1.4Moz.</p>
+    <p><span class="label">Why it matters:</span> A complete economic study, not just a resource tweak. Base case (A$5,500/oz gold): ~180,000oz p.a. average production over 10 years, pre-tax NPV₅ A$2.4bn, pre-tax IRR 40%, 2-year payback, A$3.6bn pre-tax free cash flow, AISC A$2,775/oz (~50% margin). Pre-production capex A$801m for a 5.0Mtpa plant (expandable to 7.5Mtpa).</p>
+    <p><span class="label">Financial impact:</span> Large NPV/IRR relative to a sub-$1bn capex program — re-rates Sandstone from resource play to funded development pathway.</p>
+    <p><span class="label">Expectation/surprise:</span> A PFS was flagged for H2 2026; the scale of the reserve and strength of the economics appear at the strong end of what prior updates implied (not independently benchmarked against consensus).</p>
+    <p><span class="label">Market/sector context:</span> Gold last confirmed near US$3,600–3,660/oz (early Dec 2026) — supportive backdrop.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>Base case uses A$5,500/oz gold; IRR falls to 22% at A$4,500/oz.</li>
+      <li>Still PFS-stage, not a final investment decision (DFS next).</li>
+      <li>518koz of Two Mile Hill inferred material sits below current design, excluded from Production Target.</li>
+    </ul>
+    <p><span class="label">What to watch:</span> Opening reaction and broker response; DFS/construction-decision timeline; continued Shirvington Zone depth drilling (3 rigs active).</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176718">BTR — Sandstone Mineral Resource Grows to 4.3Moz</a> · <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176729">BTR — Sandstone PFS Delivers Significant, Long-Life Gold Project</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">2.</span> CBE — Cobre — Maiden JORC Resource, Cobre Atacama (Chile)</h3>
+    <div class="badge-row">
+      <span class="badge">8:45am</span><span class="badge">Resource upgrade</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 68/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Maiden JORC (2012) MRE for the Cobre Atacama Copper Project (Antofagasta, Chile) — an <b>operating</b> underground mine and SX-EW plant: 112.7Mt @ 0.61% Cu for 688,000t contained copper (55.5Mt @ 0.64% Cu Indicated / 57.2Mt @ 0.59% Cu Inferred). A further Exploration Target of 100–150Mt at 0.5–0.7% Cu sits outside the Resource.</p>
+    <p><span class="label">Why it matters:</span> Converts a historical foreign estimate into a JORC-compliant resource underpinning a cash-flow-generating asset (78% recoveries from oxide ore last quarter) — de-risking, not greenfield speculation. ~84% of contained copper sits within optimised open-pit shells.</p>
+    <p><span class="label">Financial impact:</span> Underpins the producer's resource base and open-pit expansion case; excludes the ongoing 40,000m drilling programme, leaving built-in growth scope for a March 2027 update.</p>
+    <p><span class="label">Expectation/surprise:</span> Formalises a previously flagged historical estimate; the scale (688kt) is a concrete de-risking event.</p>
+    <p><span class="label">Market/sector context:</span> Structurally supported copper demand; lower execution risk than a pre-development story.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> Exploration Target tonnage/grade is conceptual, not a Resource. MRE update pending March 2027.</p>
+    <p><span class="label">What to watch:</span> Broker coverage initiation; 40,000m programme progress; open-pit transition study.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176722">CBE — Maiden JORC Resource Delivers 688,000 Tonne Contained Copper</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">3.</span> AVM — Advance Metals — Maiden JORC Resource, Gavilanes Silver Project (Mexico)</h3>
+    <div class="badge-row">
+      <span class="badge">9:14am</span><span class="badge">Resource upgrade</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 65/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Maiden JORC MRE of 33.4Moz AgEq at the 100%-owned Gavilanes Project, Durango, Mexico: 7.8Mt @ 110g/t Ag, 0.10g/t Au, 0.28% Zn, 0.30% Pb, 0.07% Cu (133g/t AgEq) — 27.6Moz Ag + 26koz Au. 52% Indicated; 82% within 200m of surface; open in all directions across 136km².</p>
+    <p><span class="label">Why it matters:</span> High-grade, shallow, low-cost (~US$0.08/oz AgEq total discovery cost) maiden resource delivered ~7 months after drilling began. Lifts Advance Metals' total Mexican endowment to 127Moz AgEq.</p>
+    <p><span class="label">Financial impact:</span> Meaningful de-risking/re-rating event for a company of this scale, with most of the project area still untested.</p>
+    <p><span class="label">Expectation/surprise:</span> Maiden MRE was flagged; scale/grade vs analyst expectations not independently verified.</p>
+    <p><span class="label">Market/sector context:</span> Silver firm alongside gold through 2026.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> Early-stage — no reserve/study yet; metal-equivalent formula relies on assumed recoveries/prices; two drill-hole assays still pending.</p>
+    <p><span class="label">What to watch:</span> Investor webinar 11 Dec 2026, 11:00am AEDT; follow-up extension drilling.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176771">AVM — Advance Delivers 33.4Moz Silver Equivalent JORC Resource at Gavilanes</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">4.</span> MP1 — Megaport — Cyber security incident update; trading halt lifted</h3>
+    <div class="badge-row">
+      <span class="badge">9:40am</span><span class="badge">Halt resolution / Cyber incident</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 60/100</span><span class="badge">🟡 Mixed</span>
+    </div>
+    <p><span class="label">What changed:</span> The single most-anticipated resolution flagged by our last two sweeps. Megaport confirmed a cyber incident in its Latitude.sh compute environment (halted 8 Dec ~1:26pm, after shares fell as much as ~15.6%). Company says: no anticipated material impact on operations/financials; core Megaport Network unaffected; of ~13,000 of 16,000+ customer servers analysed, 20 accessed and 5 compromised; a back-office database with "limited customer information" appears accessed; affected VMs represent ~0.3% of Compute revenue. ACSC notified. Lifts the trading halt.</p>
+    <p><span class="label">Why it matters:</span> Removes a 24h+ uncertainty overhang on a well-followed tech stock. Company's own framing is low financial materiality, but confirmed customer-data access at a recently-acquired subsidiary carries reputational/regulatory/churn risk not fully captured by the "0.3% of revenue" line — forensic work is incomplete (3,000+ servers still to check).</p>
+    <p><span class="label">Expectation/surprise:</span> Genuinely two-sided — relief rally on halt-lift vs lingering data-breach fallout risk.</p>
+    <p><span class="label">Financial impact:</span> Company-stated immaterial; not independently verifiable.</p>
+    <p><span class="label">Market/sector context:</span> Read-through risk for other neocloud/data-centre names (see CNI below) on sector cyber-resilience sentiment.</p>
+    <p><span class="label">Technical context:</span> Not verified — first print at reopen.</p>
+    <p><span class="label">Key risks:</span> Incomplete forensic analysis; any later disclosure of broader compromise would reverse the "non-material" framing; customer SLA exposure unquantified.</p>
+    <p><span class="label">What to watch:</span> Opening price/volume; customer statements; follow-up ASX releases as forensics complete.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176805">MP1 — Cyber Security Incident</a> · this desk's prior reports (<code>reports/2026-12-08/1637_sweep.md</code>, <code>reports/2026-12-09/0815_sweep.md</code>)</p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">5.</span> CNI — Centuria Capital Group — ResetData secures &gt;A$200m AI/GPU contract</h3>
+    <div class="badge-row">
+      <span class="badge">8:51am</span><span class="badge">Contract / Partnership</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 58/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> ResetData (~65%-owned by Centuria) signed a circa 3-year, &gt;A$200m (US$135m) take-or-pay contract with an investment-grade South Korean multinational for dedicated NVIDIA GPU capacity at AIF6 (initial ~2MW NVIDIA B300, operational Feb-2027). Innovation Victoria joins as a foundation partner of a related AI Growth Program (up to A$50m, 3-year). Centuria injects a further A$80m, lifting ownership from 50% to ~65%.</p>
+    <p><span class="label">Why it matters:</span> A concrete, revenue-visible (take-or-pay) commercial contract evidencing real customer demand in the sovereign-AI-infrastructure theme. For a ~A$22.2bn AUM diversified manager with other active verticals (property funds, Centuria Bass Credit, also updated today), proportionate group impact is more moderate than the headline suggests.</p>
+    <p><span class="label">Financial impact:</span> US$135m converted at AUD/USD 0.66 — an FX-sensitive headline figure. FY27 guidance reiterated (~40–45% 1H / 55–60% 2H).</p>
+    <p><span class="label">Expectation/surprise:</span> Builds on a known ResetData growth strategy; the specific contract/counterparty is new information.</p>
+    <p><span class="label">Market/sector context:</span> Sits inside the active 2026 AI-data-centre/sovereign-compute tailwind.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> Single-contract customer concentration; ongoing capital intensity; cyber/data-centre operational risk read-through from the MP1 incident same morning; office-fund equity commitment "subject to final documentation."</p>
+    <p><span class="label">What to watch:</span> AIF1 Phase 2 (NVIDIA H200) progress into Q3 FY27; further customer announcements.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176734">CNI — ResetData secures over A$200 million customer contract; Centuria business update</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">6.</span> RIO — Rio Tinto — $2.75bn silver streaming agreement with Franco-Nevada</h3>
+    <div class="badge-row">
+      <span class="badge">9:30am</span><span class="badge">Capital management / Streaming deal</span>
+      <span class="badge">Price-sensitive: not flagged on feed</span><span class="badge score">Score 55/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Rio Tinto receives a US$2.75bn upfront payment from Franco-Nevada for silver streaming rights against Kennecott (Bingham Canyon, Utah) copper-operation production. Rio keeps full ownership/operational control and full copper/gold/moly exposure; Franco-Nevada gains no interest in the operating entity. Stream: 95% of silver in concentrate at 90% payability, reducing to 63.3% after 95Moz delivered; Rio also gets production payments equal to 15% of trailing 30-day LBMA silver price per ounce delivered. Economic effective date 1 Jan 2027; completion expected this month, no regulatory approval required.</p>
+    <p><span class="label">Why it matters:</span> Monetises a byproduct metal stream without diluting core metal exposure or control — directly supports Rio's flagged US$5–10bn capital release ambition.</p>
+    <p><span class="label">Financial impact:</span> US$2.75bn upfront is meaningful in absolute terms but modest relative to Rio Tinto's scale — more about capital-allocation optionality than an earnings surprise.</p>
+    <p><span class="label">Expectation/surprise:</span> Streaming monetisation was a known lever; this specific deal/counterparty is new.</p>
+    <p><span class="label">Market/sector context:</span> Positive read-through for Franco-Nevada; a model other diversified miners (e.g. BHP/Wheaton at Antamina) have also used.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> None of substance disclosed — accretive to cash with no operational giveback; low share-price sensitivity for RIO given its scale.</p>
+    <p><span class="label">What to watch:</span> Completion confirmation (Dec-2026); whether similar streaming deals follow group-wide.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176797">RIO — Rio Tinto announces $2.75 billion streaming agreement with Franco-Nevada</a></p>
+  </div>
+
+  <div class="card dir-red">
+    <h3><span class="rank">7.</span> CAY — Canyon Resources — Voluntary suspension following withdrawn entitlement offer</h3>
+    <div class="badge-row">
+      <span class="badge">9:00am</span><span class="badge">Halt/Suspension — funding distress</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 52/100</span><span class="badge">🔴 Negative</span>
+    </div>
+    <p><span class="label">What changed:</span> Canyon requested voluntary suspension (LR 17.2), following a trading halt granted 7 Dec 2026, "to allow the Company time to assess its funding options and the implications of the withdrawal of its renounceable entitlement offer announced on 26 November 2026." Expected to last to the earlier of market open 11 Dec or a further funding announcement.</p>
+    <p><span class="label">Why it matters:</span> A negative signal chain — a previously announced capital raising has been withdrawn, and the company now needs further time to work out "funding options," language consistent with genuine funding difficulty. Follows a Takeovers Panel "Declaration of Unacceptable Circumstances" against Canyon in late Oct/Nov 2026 (context not re-verified this scan).</p>
+    <p><span class="label">Financial impact:</span> Unquantified pending announcement; risk of a heavily discounted/dilutive rescue raise, asset sale, or worse.</p>
+    <p><span class="label">Expectation/surprise:</span> Negative — withdrawing an entitlement offer after launch is uncommon and signals execution difficulty.</p>
+    <p><span class="label">Market/sector context:</span> A caution flag for other small-cap resource companies currently raising capital in a tight financing market.</p>
+    <p><span class="label">Technical context:</span> Not verified — stock suspended.</p>
+    <p><span class="label">Key risks:</span> Heavily dilutive raise, asset-level funding solution, or administration risk if options are exhausted.</p>
+    <p><span class="label">What to watch:</span> Funding announcement expected on or before 11 December 2026.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176748">CAY — Suspension from Quotation</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">8.</span> AUC — Ausgold — Final outcome of OceanaGold scheme consideration</h3>
+    <div class="badge-row">
+      <span class="badge">8:46am</span><span class="badge">M&A / Takeover completion</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 40/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Final allocation under the OceanaGold scheme: cash elections totalled ~A$482.8m against a max cash pool of only A$194m — ~2.5x oversubscribed. Cash-electors get 40.18% cash / 59.82% OceanaGold scrip (or Share Sale Facility for small parcels/ineligible foreign holders). Scheme Implementation expected 11 Dec 2026.</p>
+    <p><span class="label">Why it matters:</span> Mechanical conclusion of an already-priced takeover, but the 2.5x cash-pool oversubscription is itself informative — signals strong preference for cash certainty over OceanaGold scrip.</p>
+    <p><span class="label">Financial impact:</span> No new valuation information for Ausgold — processing only.</p>
+    <p><span class="label">Expectation/surprise:</span> Scheme was known; the cash/scrip split ratio is the new, calculable number.</p>
+    <p><span class="label">Market/sector context:</span> Standard gold-sector consolidation; oversubscription for cash consistent with elevated gold prices.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> None for Ausgold holders going forward; residual administrative/timing risk only (DRS statement timing, Share Sale Facility proceeds).</p>
+    <p><span class="label">What to watch:</span> Scheme Implementation (11 Dec 2026); OceanaGold TSX/NYSE trading around settlement.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176724">AUC — Final Outcome for Allocation of Scheme Consideration</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">9.</span> SAU — Sigma Lithium — "Prevails" in LG arbitration — but explicitly immaterial, and a new Brazil court risk surfaces</h3>
+    <div class="badge-row">
+      <span class="badge">8:58am</span><span class="badge">Litigation / Regulatory</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 38/100</span><span class="badge">🟡 Materiality-test flag</span>
+    </div>
+    <p><span class="label">What changed:</span> Sigma Lithium concluded, on confidential/amicable terms, the 2024 ICDR arbitration brought by LG Energy Solution over a 2021 offtake Term-Sheet dispute. The company's own release states <b>"the financial impact is not material to the Company (US$215,000) and no lithium volumes are committed under the resolution."</b> 100% of production remains available for offtake. Separately, Sigma is <b>appealing a 7 Dec 2026 first-instance Brazilian civil-court decision</b> (Minas Gerais, Araçuaí) that reinstated a potential ~US$10m financial guarantee — no payment currently due pending appeal.</p>
+    <p><span class="label">Why it matters — a textbook materiality-test case:</span> the headline ("Prevails...100% of Production Available for Offtake") reads unambiguously bullish, but the company itself confirms zero financial/volume consequence. The item genuinely worth tracking is in paragraph two: a fresh adverse first-instance Brazilian ruling, under appeal, which the company expects to overturn (as it did a similar claim on 9 June 2026) — a real, currently low-cost, litigation thread.</p>
+    <p><span class="label">Financial impact:</span> US$215,000 (arbitration) — immaterial; US$10m guarantee (Brazil appeal) — not currently payable, no guidance change, but a multi-year court process to monitor.</p>
+    <p><span class="label">Expectation/surprise:</span> Positive on its face; in substance a no-op resolution plus a new legal-risk disclosure.</p>
+    <p><span class="label">Market/sector context:</span> Idiosyncratic to Sigma, not sector-wide.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> Recurring community/regulatory friction in Minas Gerais (second similar claim in 2026); escalation beyond ~US$10m or an eventual adverse final judgment remains a tail risk.</p>
+    <p><span class="label">What to watch:</span> Any market over-reaction treating "prevails" as a bullish financial catalyst; TJMG appeal progress.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176746">SAU — Sigma Lithium Prevails, Concludes 2024 Arbitration with LG Energy Solution</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">10.</span> MIN — Mineral Resources — Supreme Court loses Channel Charge case, ~$14.4m — but no guidance change</h3>
+    <div class="badge-row">
+      <span class="badge">8 Dec, 4:07pm (carried forward)</span><span class="badge">Litigation</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 25/100</span><span class="badge">🟡 Mixed</span>
+    </div>
+    <p><span class="label">What changed:</span> The WA Supreme Court ruled against MinRes/Onslow Infraco/MinRes Marine in both Pilbara Ports Authority "Channel Charge" proceedings (combined judgment ~$14.4m plus interest, not cumulative). MinRes has <b>already accrued</b> its full share since 1 July 2024 within reported FOB costs, and the <b>judgment does not change FY27 FOB cost guidance</b>.</p>
+    <p><span class="label">Why it matters:</span> Resolves a known legal overhang with an outcome that is financially immaterial because the cost was already provisioned — a court "loss" that is not a negative earnings surprise.</p>
+    <p><span class="label">Financial impact:</span> ~$14.4m total (MinRes bears 57% as JV participant) — already accrued; no guidance change confirmed.</p>
+    <p><span class="label">Expectation/surprise:</span> Neutral-to-mildly-negative at most.</p>
+    <p><span class="label">Market/sector context:</span> Part of a broader Pilbara port-access dispute pattern; MinRes "reviewing the judgment and considering its options."</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> Possible appeal costs/timeline; relationship with Pilbara Ports Authority on other matters.</p>
+    <p><span class="label">What to watch:</span> Any appeal lodgement.</p>
+    <p class="sources">Source: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176424">MIN — Supreme Court decision on channel charge</a> (8 Dec 2026, carried forward from "open thread, not verified")</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <caption>Trading halts and suspensions active or resolved this morning</caption>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>MP1</td><td>Megaport</td><td>Halted 8 Dec 1:26pm; lifted 9 Dec 9:40am</td><td>Cyber security incident (Latitude.sh)</td><td><b>Resolved</b> — trading resumes</td><td>Company says immaterial; forensic work incomplete — see Section 1 #4</td></tr>
+      <tr class="row-amber"><td>OSL</td><td>OncoSil Medical</td><td>9:30am</td><td>Pending material announcement re: German G-BA reimbursement trial</td><td>Halted to 11 Dec</td><td>Binary/high if positive German reimbursement decision — unconfirmed</td></tr>
+      <tr class="row-amber"><td>MKR</td><td>Manuka Resources</td><td>9:17am</td><td>Pending announcement of a proposed <b>material capital raising</b> (bookbuild)</td><td>Halted to 11 Dec</td><td>Dilution risk; terms not yet disclosed</td></tr>
+      <tr class="row-amber"><td>ZEU</td><td>Zeus Resources</td><td>9:07am</td><td>Pending preliminary drilling results, Diaguili Cu-Au Project, Mauritania</td><td>Halted to 11 Dec</td><td>Binary — could be positive or negative</td></tr>
+      <tr class="row-amber"><td>ADR</td><td>Adherium</td><td>9:05am</td><td>Pending announcement of a <b>potential capital raising</b></td><td>Halted to 11 Dec</td><td>Dilution risk; terms not yet disclosed</td></tr>
+      <tr class="row-amber"><td>SLB</td><td>Stelar Metals</td><td>8:53am</td><td>Pending announcement of a <b>capital raising</b></td><td>Halted to 11 Dec</td><td>Dilution risk; terms not yet disclosed</td></tr>
+      <tr class="row-amber"><td>HZR</td><td>Hazer Group</td><td>8:37am</td><td>Pending announcement of a <b>proposed capital raising</b></td><td>Halted to 11 Dec</td><td>Dilution risk; terms not yet disclosed</td></tr>
+      <tr class="row-red"><td>CAY</td><td>Canyon Resources</td><td>9:00am</td><td>Voluntary suspension — funding options review after withdrawn entitlement offer</td><td>Suspended to 11 Dec</td><td>See Section 1 #7 — distress signal</td></tr>
+    </tbody>
+  </table>
+  <p><b>Note:</b> Four separate companies (MKR, ADR, SLB, HZR) are simultaneously in halt pending capital-raising announcements this morning — worth tracking sector-wide for small-cap financing conditions. None of the raise terms (size, price, discount) are yet public — all flagged <b>Not verified</b> pending release, due by Friday 11 December 2026 at the latest.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <caption>Results and guidance items identified this scan</caption>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr><td>PIL (Peppermint Innovation)</td><td>November income to Peppermint Bizmoto Inc A$543,119 (+68% MoM); A$1.15bn processed (double Oct); processing fees +80% to A$4.14m</td><td>Reiterates forecast of positive operating cash flow for Dec-26 quarter</td><td>"Record" framing with large % growth, but on a very small absolute dollar base</td><td>Confirms growth trajectory toward cash-flow-positive target; not a conventional earnings result</td></tr>
+      <tr><td>MIN (Mineral Resources)</td><td>Supreme Court judgment ~$14.4m against Onslow Iron JV (MinRes 57%)</td><td>No change to FY27 FOB cost guidance — explicitly confirmed</td><td>Neutral — already-accrued cost</td><td>Low; see Section 1 #10</td></tr>
+      <tr><td>CNI (Centuria Capital)</td><td>FY27 operating earnings reaffirmed second-half weighted (~40–45% 1H / 55–60% 2H)</td><td>Unchanged</td><td>Restated, not new</td><td>Confirms no deterioration alongside ResetData news</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings / Dilution</h2>
+  <table>
+    <caption>Raisings pending or disclosed this morning</caption>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>MKR</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Material capital raising via bookbuild</td><td>Pending announcement</td></tr>
+      <tr><td>ADR</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Potential capital raising</td><td>Pending announcement</td></tr>
+      <tr><td>SLB</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Capital raising</td><td>Pending announcement</td></tr>
+      <tr><td>HZR</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Not yet disclosed</td><td>Proposed capital raising, commercialisation strategy</td><td>Pending announcement</td></tr>
+      <tr class="row-red"><td>CAY</td><td>Unknown — prior entitlement offer withdrawn</td><td>N/A</td><td>N/A</td><td>Could be severe if a discounted rescue raise follows</td><td>Funding options review</td><td>High — distress signal; see Section 1 #7</td></tr>
+      <tr><td>G11</td><td>A$3.0m raised (per feed headline)</td><td>Not verified</td><td>Not verified</td><td>Small-scale</td><td>Advance copper projects</td><td>Routine; not independently verified beyond headline</td></tr>
+      <tr><td>OLY</td><td>Placement and SPP (per feed headline)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Advance Jacknife and Bousquet projects</td><td>Routine; not independently verified beyond headline</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <caption>Exploration and resource-stage news this scan</caption>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>BTR</td><td>Gold</td><td>Sandstone MRE to 4.3Moz, Group MRE to 5.9Moz; maiden Ore Reserve 1.4Moz; PFS complete</td><td>High</td><td>See Section 1 #1</td></tr>
+      <tr class="row-green"><td>CBE</td><td>Copper</td><td>Maiden JORC MRE 688,000t contained Cu at an operating mine</td><td>High</td><td>See Section 1 #2</td></tr>
+      <tr class="row-green"><td>AVM</td><td>Silver (+Au/Zn/Pb/Cu)</td><td>Maiden JORC MRE 33.4Moz AgEq, high-grade, shallow</td><td>High</td><td>See Section 1 #3</td></tr>
+      <tr><td>NC1</td><td>Nickel-Cobalt</td><td>2nd batch infill RC assays at Wingellina (49 of 94 holes); confirms continuity of existing 2024 MRE (187.3Mt @ 0.91% Ni, 0.06% Co, 1.7Mt Ni)</td><td>Moderate</td><td>Confirmatory infill drilling, not a new/upgraded resource</td></tr>
+      <tr class="row-amber"><td>ANT</td><td>Antimony</td><td>First antimony concentrate sale (50 wet tonnes) to Trafigura Mexico from third-party feed at Tecomatlán</td><td>Low</td><td>Company states it does not expect this sale's revenue to be material, despite the "first sale to Trafigura" headline</td></tr>
+      <tr class="row-amber"><td>ZEU</td><td>Copper-Gold</td><td>Trading halt pending preliminary drilling results, Diaguili Project, Mauritania</td><td>Unknown — binary</td><td>No result yet; watch for release before/at open</td></tr>
+      <tr><td>LRV, OSM, AAJ, DAL, EMA, TNC, WC1, RIM, GED, TXR, MBK, NES, VTA, LSR, AQD, MML</td><td>Various (gold, scandium, copper, REE, antimony)</td><td>Multiple exploration-stage drilling/targeting updates on the feed this morning</td><td>Low-moderate, mostly early-stage</td><td>High volume typical of the pre-open filing window; not independently verified beyond headlines</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <ul>
+    <li><b>FOMC decision — SUPPORTED watch, not yet resolved:</b> Meeting runs 8–9 Dec 2026 (US), with the rate decision/press conference due 9 Dec 2:00pm/2:30pm ET — ~6:00am AEDT on 10 December, after today's ASX close and before tomorrow's open. Commentary found this scan is split between a hold (reported range inconsistently as 3.50–3.75% or 3.75–4.00% — <b>not verified</b>) and a possible 25bp hike flagged by at least one Fed governor. Dominant macro risk into tomorrow rather than today, but may affect positioning into today's close.</li>
+    <li><b>Gold price:</b> Last independently confirmed near US$3,600–3,664/oz (early Dec 2026) — supportive for gold developers/producers including BTR. Today's exact spot level <b>not verified</b>.</li>
+    <li><b>US/offshore litigation check (mandatory sweep category):</b> Explicit searches run for US federal court/DOJ/agency action against ASX-linked critical-minerals/rare-earths names. <b>No new dated December 2026 ruling or agency action found this scan</b> — existing threads (ioneer Rhyolite Ridge, Dateline Resources Colosseum DOJ filing) unchanged. Flagged not verified / nothing new found, not confirmation nothing is happening.</li>
+    <li><b>Overnight Wall Street / ASX 200 futures / AUD:</b> Could not be independently confirmed this scan (same-day/overnight data lag) — a genuine data gap, consistent with the 8:15am sweep. <b>Not verified.</b></li>
+    <li><b>AI/data-centre infrastructure theme — SUPPORTED:</b> Reinforced by CNI/ResetData's &gt;A$200m contract win, set against the same-morning MP1 cyber-incident disclosure at a different data-centre-adjacent operator. Demand for sovereign AI compute remains strong; sector cyber-resilience is under simultaneous scrutiny.</li>
+    <li><b>Gold-sector M&A — SUPPORTED:</b> AUC/OceanaGold's 2.5x oversubscribed cash pool suggests holders prefer cash certainty over acquirer scrip in the current gold price environment.</li>
+  </ul>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><b>BTR</b> — Sandstone PFS/MRE: strongest verified fundamentals of the day; watch opening reaction and broker response.</li>
+      <li><b>CBE</b> — Maiden copper resource at an operating mine; de-risking event, watch for follow-through.</li>
+      <li><b>AVM</b> — Maiden high-grade silver resource; investor webinar 11 Dec.</li>
+      <li><b>MP1</b> — Halt lifted on cyber incident; two-sided reaction likely, watch opening print closely.</li>
+      <li><b>CNI</b> — AI/GPU contract; watch for sector read-through (positive) vs cyber-risk sentiment (negative) from MP1 same morning.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><b>CAY</b> — Suspended, funding distress; outcome could be severely dilutive or worse.</li>
+      <li><b>MKR / ADR / SLB / HZR</b> — Four capital-raising halts converging this morning; terms due by Friday.</li>
+      <li><b>ZEU</b> — Halted pending Mauritania drill results; binary outcome.</li>
+      <li><b>OSL</b> — Halted pending German G-BA reimbursement-trial announcement; binary, potentially high-impact if positive.</li>
+      <li><b>AUC/OceanaGold</b> — Scheme implementation 11 Dec; mechanical but worth confirming completes cleanly.</li>
+      <li><b>FOMC (tomorrow, ~6am AEDT)</b> — positioning risk into today's close for rate-sensitive/gold names.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group low">
+    <h3>⚠️ Avoid / Low Priority <span style="font-weight:400;">(headline sounds bullish, substance is thin)</span></h3>
+    <ul>
+      <li><b>SAU</b> — "Prevails in Arbitration" headline; company itself confirms financial impact is immaterial (US$215k) — the real item to track is the smaller-print Brazilian court appeal.</li>
+      <li><b>ANT</b> — "First Antimony Sale to Trafigura" headline; company itself states it does not expect this sale's revenue to be material.</li>
+      <li><b>PIL</b> — "Record November" percentage-growth framing sits on a very small absolute revenue base.</li>
+      <li><b>MIN</b> — Court loss confirmed, but explicitly no guidance change — already priced into FOB costs.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="card">
+    <h3>1. BTR (Brightstar Resources)</h3>
+    <p><span class="label">Why it made the list:</span> The only announcement today with a complete, verifiable economic study (NPV, IRR, capex, AISC, production profile) — most other resource stories today are MRE-only.</p>
+    <p><span class="label">What the market may be reacting to:</span> Confirmation Sandstone is a fundable, reserve-backed gold development, not just a resource story, with gold prices elevated.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirming — broker upgrades, clean path to DFS/construction funding, gold holding above ~A$5,000/oz. Invalidating — a sharp gold pullback (IRR falls from 40% to 22% at A$4,500/oz), or DFS-stage delays/cost blowouts.</p>
+    <p><span class="label">Biggest risk:</span> Financing an A$801m pre-production capex program at Brightstar's scale; converting a large inferred component (2.6–3.2Moz group-wide) to higher confidence.</p>
+    <p><span class="label">What to monitor:</span> DFS timeline; further Shirvington Zone depth-extension drilling (3 rigs active).</p>
+  </div>
+
+  <div class="card">
+    <h3>2. CBE (Cobre)</h3>
+    <p><span class="label">Why it made the list:</span> Converts an operating, cash-flow-generating copper mine's historical resource into a formal JORC estimate — lower execution risk than a pure explorer, in a structurally supported commodity.</p>
+    <p><span class="label">What the market may be reacting to:</span> De-risking of the asset base underpinning a stated open-pit expansion strategy.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirming — the March 2027 updated MRE showing further growth, progress on an open-pit transition study. Invalidating — the Exploration Target failing to convert, or disappointing sulphide-system drilling.</p>
+    <p><span class="label">Biggest risk:</span> The 100–150Mt Exploration Target is explicitly conceptual — treating it as near-term resource growth would be speculative.</p>
+    <p><span class="label">What to monitor:</span> March 2027 MRE update; operational updates on cathode production/recoveries.</p>
+  </div>
+
+  <div class="card">
+    <h3>3. AVM (Advance Metals)</h3>
+    <p><span class="label">Why it made the list:</span> Highest-grade, shallowest, lowest-unit-cost maiden resource of the three verified resource stories today, in a company building a multi-asset Mexican silver portfolio (127Moz AgEq group endowment).</p>
+    <p><span class="label">What the market may be reacting to:</span> Rapid (seven-month) conversion from drilling start to a high-grade maiden resource in a well-regarded silver jurisdiction.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirming — strike/depth extension drilling growing the resource further; silver staying firm. Invalidating — metallurgical testwork showing lower-than-assumed recoveries, or infill drilling diluting reported high grades.</p>
+    <p><span class="label">Biggest risk:</span> Early-stage — no reserve/study/metallurgical flowsheet yet; metal-equivalent calc sensitive to assumed price/recovery inputs.</p>
+    <p><span class="label">What to monitor:</span> Investor webinar 11 Dec 2026; final two pending diamond-hole assays; maiden study/scoping timeline.</p>
+  </div>
+
+  <div class="closing">
+    <h2>Today's 3 most important catalysts</h2>
+    <ol>
+      <li><b>BTR</b> — Sandstone PFS/MRE — Score 80 — the only fully-quantified, re-rating-grade economic study released today.</li>
+      <li><b>CBE</b> — Maiden copper resource — Score 68 — de-risks an operating copper mine's resource base.</li>
+      <li><b>AVM</b> — Maiden silver resource — Score 65 — highest-grade, lowest-cost maiden discovery of the day.</li>
+    </ol>
+    <p><i>Honourable mention: MP1's cyber-incident resolution is the highest-attention item of the morning given the overhang it clears, but scores lower on fundamentals because the company itself frames it as immaterial and forensic work is incomplete.</i></p>
+
+    <h2>Key market-wide risks today</h2>
+    <ul>
+      <li><b>FOMC rate decision lands ~6:00am AEDT tomorrow (10 Dec)</b> — after today's ASX close, but positioning risk into the close given genuine market disagreement on hold/cut/hike.</li>
+      <li><b>Four simultaneous small-cap capital-raising trading halts</b> (MKR, ADR, SLB, HZR) plus a distressed suspension (CAY) — suggests a tightening financing window for small-cap resources/healthcare names; dilution risk sector-wide until terms are known.</li>
+      <li><b>Gold price sits near multi-month highs</b> — supportive for today's top gold stories (BTR) but creates two-sided risk if the FOMC outcome is hawkish and rates/USD move against bullion.</li>
+      <li><b>Cyber/operational risk at infrastructure operators</b> — MP1's disclosure lands the same morning as CNI's AI-infrastructure contract win; sector sentiment on data-centre cyber-resilience could cut either way.</li>
+      <li><b>Data gaps this scan:</b> overnight Wall Street close, ASX 200 futures level and AUD were not independently verifiable via available tools this morning — treat any pre-open commentary on "how the market is set to open" with caution until confirmed at/after 10:00am.</li>
+    </ul>
+  </div>
+
+  <footer>
+    ASX Pre-Market Catalyst Report · research/screening tool, not financial advice · Generated 9 December 2026, ~9:35–9:50am AEDT
+  </footer>
+
+</div>
+</body>
+</html>
