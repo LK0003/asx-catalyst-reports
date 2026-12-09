@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 10 December 2026</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#1c2230; --muted:#5b6472; --border:#e1e4ea;
+    --accent:#2454ff; --green:#1a8f4c; --green-bg:#eafaf0; --red:#c62d2d; --red-bg:#fdecec;
+    --amber:#b4790a; --amber-bg:#fff6e5; --head-bg:#10192f; --head-text:#eef1f8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:32px 16px 80px;}
+  header.masthead{
+    background:var(--head-bg); color:var(--head-text); border-radius:12px;
+    padding:28px 28px 22px; margin-bottom:28px;
+  }
+  header.masthead h1{margin:0 0 8px; font-size:1.6rem; letter-spacing:.01em;}
+  header.masthead .meta{font-size:.92rem; color:#c7cee0; line-height:1.7;}
+  header.masthead .meta b{color:var(--head-text);}
+  .disclaimer{
+    font-size:.85rem; color:#aab2c7; margin-top:14px; border-top:1px solid #2a3552; padding-top:12px;
+  }
+  h2{
+    font-size:1.25rem; margin:40px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--accent);
+    color:var(--text);
+  }
+  h3{font-size:1.05rem; margin:28px 0 6px; color:var(--text);}
+  h3 .rank{color:var(--accent); font-weight:800;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin-bottom:16px;
+  }
+  .badge-row{display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 12px;}
+  .badge{
+    display:inline-block; font-size:.78rem; font-weight:700; padding:3px 10px; border-radius:999px;
+    border:1px solid var(--border); color:var(--muted); background:#f1f2f5;
+  }
+  .badge.score{color:#fff; background:var(--accent); border-color:var(--accent);}
+  .dir-green{border-left:5px solid var(--green); background:var(--green-bg);}
+  .dir-red{border-left:5px solid var(--red); background:var(--red-bg);}
+  .dir-amber{border-left:5px solid var(--amber); background:var(--amber-bg);}
+  .dir-icon{font-size:1.1rem; margin-right:4px;}
+  table{width:100%; border-collapse:collapse; margin:10px 0 24px; font-size:.92rem;}
+  caption{caption-side:top; text-align:left; font-weight:700; margin-bottom:6px;}
+  th,td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top;}
+  th{background:#eef0f4; font-size:.82rem; text-transform:uppercase; letter-spacing:.03em; color:var(--muted);}
+  tbody tr:nth-child(even){background:#fafbfc;}
+  tr.row-green td:first-child{border-left:4px solid var(--green);}
+  tr.row-red td:first-child{border-left:4px solid var(--red);}
+  tr.row-amber td:first-child{border-left:4px solid var(--amber);}
+  ul,ol{padding-left:22px;}
+  li{margin-bottom:4px;}
+  .watchlist-group{border-radius:10px; padding:16px 20px; margin-bottom:14px;}
+  .watchlist-group.high{background:var(--green-bg); border:1px solid #bfe8cf;}
+  .watchlist-group.mid{background:var(--amber-bg); border:1px solid #f0dca8;}
+  .watchlist-group.low{background:var(--red-bg); border:1px solid #f3c9c9;}
+  .watchlist-group h3{margin-top:0;}
+  .sources{font-size:.85rem; color:var(--muted); margin-top:10px;}
+  .sources a{color:var(--accent);}
+  .label{font-weight:700; color:var(--text);}
+  .closing{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:20px 22px; margin-top:34px;
+  }
+  .closing h2{margin-top:0;}
+  footer{margin-top:40px; font-size:.82rem; color:var(--muted); text-align:center;}
+  a{color:var(--accent);}
+  code{background:#eef0f4; padding:1px 5px; border-radius:4px; font-size:.88em;}
+  .nv{color:var(--muted); font-style:italic;}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+      --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+      --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+    }
+    th{background:#222837;}
+    tbody tr:nth-child(even){background:#161b24;}
+  }
+  :root[data-theme="dark"]{
+    --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+    --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+    --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <h1>ASX Pre-Market Catalyst Report</h1>
+    <div class="meta">
+      <div><b>Date:</b> Thursday, 10 December 2026</div>
+      <div><b>Scan time:</b> ~9:35am AEDT (Melbourne), ahead of the 10:00am open</div>
+      <div><b>Window covered:</b> ~7:00pm AEDT 9 Dec through ~9:35am AEDT 10 Dec</div>
+      <div><b>Announcements reviewed:</b> ~163 on ASX's "today" feed as of 9:35am, plus the 9 Dec evening window</div>
+      <div><b>Material announcements found:</b> ~15–20 &nbsp;·&nbsp; <b>High-priority candidates:</b> 3</div>
+    </div>
+    <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing here is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to weigh.</div>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="card dir-green">
+    <h3><span class="rank">1.</span> TAM / MGX — Tanami Gold / MGX Resources — Non-binding indicative merger proposal</h3>
+    <div class="badge-row">
+      <span class="badge">8:18am</span>
+      <span class="badge">Acquisition / Takeover (indicative)</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 68/100</span>
+      <span class="badge">🟢 Positive for TAM</span>
+    </div>
+    <p><span class="label">What changed:</span> TAM lodged "Receipt of Non-Binding Indicative Proposal"; MGX lodged "Non-Binding Indicative Proposal to Tanami Gold NL" simultaneously. Both price sensitive. Exact terms (price, scrip/cash mix, premium) <span class="nv">not verified</span>.</p>
+    <p><span class="label">Why it matters:</span> MGX and TAM already co-own the Central Tanami gold JV 50/50 (MGX bought in from Northern Star for A$50m, completed Feb 2026), and both share a major common shareholder (Hong Kong-listed APAC Resources). Market commentary through 2026 had floated a full MGX–TAM combination as "logically compelling" given the JV overlap — today's NBIO is the first formal step toward that thesis, not a bolt-from-the-blue approach.</p>
+    <p><span class="label">Financial impact:</span> Not verified — terms undisclosed at this report's cutoff.</p>
+    <p><span class="label">Expectation/surprise:</span> Partially anticipated by market commentary (shared-shareholder, JV-combination logic already discussed in 2026), but the formal NBIO itself is new.</p>
+    <p><span class="label">Market/sector context:</span> Gold M&A consolidation has been an active 2026 theme across ASX small/mid-cap gold names.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>Non-binding — no certainty of a binding deal; indicative proposals often lapse or are withdrawn.</li>
+      <li>Shared major shareholder (APAC Resources) raises potential related-party/voting-restriction complications for any scheme of arrangement.</li>
+      <li>Terms unverified — reaction hinges entirely on detail not yet confirmed.</li>
+    </ul>
+    <p><span class="label">What to watch:</span> TAM/MGX price action at open; any same-day clarifying announcement; scheme/independent-expert timetable signals.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=TAM&timeframe=D&period=M">ASX TAM announcements</a> · <a href="https://discoveryalert.com/analysis/mount-gibson-iron-gold-pivot-september-2026/">Mount Gibson Iron's Gold Pivot: The $50M Tanami Bet</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">2.</span> NXL — Nuix — Update in relation to Haveli indicative proposal</h3>
+    <div class="badge-row">
+      <span class="badge">8:21am</span>
+      <span class="badge">Acquisition / Takeover (process update)</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 58/100</span>
+      <span class="badge">🟡 Two-sided</span>
+    </div>
+    <p><span class="label">What changed:</span> Content <span class="nv">not verified</span> — could be confirmation a Scheme Implementation Deed has been signed (bullish), a routine progress/exclusivity update, or news the proposal has lapsed (bearish).</p>
+    <p><span class="label">Why it matters:</span> Nuix is already subject to a live, price-sensitive indicative proposal from Haveli Investments Software Fund I at A$2.75/share cash via scheme of arrangement (73% premium to the 17 Nov close), under a Process Deed signed 18 Nov 2026 with ~5-week exclusivity targeting a Scheme Implementation Deed — a window landing right around now. This is the biggest "high-stakes unknown" in today's feed.</p>
+    <p><span class="label">Financial impact:</span> At stake is the gap between Nuix's last confirmed trading level and the indicative A$2.75/share — a binding deal would likely see the stock trade close to it; a lapsed deal could see a sharp reversal.</p>
+    <p><span class="label">Expectation/surprise:</span> Cannot be assessed without the content.</p>
+    <p><span class="label">Market/sector context:</span> Active 2026 theme of US private-equity interest in ASX-listed software/forensic-tech names.</p>
+    <p><span class="label">Technical context:</span> Not verified.</p>
+    <p><span class="label">Key risks:</span> No break fee payable by Nuix if the Process Deed terminates — no contractual downside cushion. Independent expert and no-superior-proposal conditions remain outstanding even if a SID is signed.</p>
+    <p><span class="label">What to watch:</span> Any trading halt request; NXL price reaction; ASX query.</p>
+    <p class="sources">Sources: <a href="https://www.tipranks.com/news/company-announcements/nuix-signs-process-deed-with-haveli-over-conditional-a2-75-proposal">Nuix Signs Process Deed With Haveli</a> · <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=NXL&timeframe=D&period=M">ASX NXL announcements</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">3.</span> IXC / AR9 / PM1 / NHE — Four simultaneous trading halts</h3>
+    <div class="badge-row">
+      <span class="badge">9:04–9:21am</span>
+      <span class="badge">Trading Halt</span>
+      <span class="badge">Price-sensitive: Y (all four)</span>
+      <span class="badge score">Score 40/100</span>
+      <span class="badge">🟡 Unknown</span>
+    </div>
+    <p><span class="label">Companies:</span> Invex Therapeutics (IXC, 9:21am), archTIS (AR9, 9:15am), Palisade Metals (PM1, 9:15am), Noble Helium (NHE, 9:04am).</p>
+    <p><span class="label">Why it matters:</span> Four unrelated small/mid-cap halts inside a 20-minute window this close to the open is a meaningfully above-average cluster; by ASX rule, halts precede a price-sensitive announcement within 1–2 trading days.</p>
+    <p><span class="label">What changed:</span> IXC's own prior halt history (Oct 2026) was for "a material acquisition and capital raising," which is plausible but <span class="nv">not confirmed</span> for today. Reasons for AR9, PM1 and NHE are <span class="nv">not verified</span> in available sources.</p>
+    <p><span class="label">Financial impact:</span> Not verified — depends entirely on each underlying announcement.</p>
+    <p><span class="label">Key risks:</span> Halts can resolve positively (funded growth catalyst) or negatively (dilutive raise, failed trial, adverse ruling) — treat all four as genuinely two-sided.</p>
+    <p><span class="label">What to watch:</span> Each company's halt-release announcement, expected within 1–2 trading days.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&asxCode=IXC&timeframe=D&period=M">ASX IXC announcements</a> · <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a></p>
+  </div>
+
+  <div class="card dir-red">
+    <h3><span class="rank">4.</span> GQG — GQG Partners — Funds Under Management, November 2026</h3>
+    <div class="badge-row">
+      <span class="badge">8:23am</span>
+      <span class="badge">Guidance (monthly AUM)</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 55/100</span>
+      <span class="badge">🔴 Negative trend</span>
+    </div>
+    <p><span class="label">What changed:</span> Today's release gives the November FUM figure — not independently retrieved by this report's cutoff — but the standing multi-month decline is confirmed: US$167bn a year ago → US$149.2bn at 30 Sept 2026 → US$131.6bn at 31 Oct 2026, driven by both net outflows (–US$6.7bn in October alone) and investment losses (–US$11.0bn in October).</p>
+    <p><span class="label">Why it matters:</span> This is a direct hit to the fee base of an ASX-listed, AUM-geared asset manager. Unlike headline-looks-good-but-isn't cases, here the headline number itself — if the decline continues — is the bad news.</p>
+    <p><span class="label">Financial impact:</span> Every ~US$1bn of FUM decline translates fairly directly into lower management-fee revenue; a continuation of October's pace would be a fresh, material negative.</p>
+    <p><span class="label">Expectation/surprise:</span> The market has been pricing in ongoing outflows, but the specific November number could surprise either way (stabilisation vs. further acceleration).</p>
+    <p><span class="label">Key risks:</span> A single month's print is noisy; performance-driven (market) swings can dominate flow-driven ones.</p>
+    <p><span class="label">What to watch:</span> The actual November FUM figure and net flow breakdown vs. October; management commentary, if any.</p>
+    <p class="sources">Sources: <a href="https://stockwirex.com/asx-stock-news/financials/gqg-gqg-partners-funds-under-management-november-2026/">GQG Partners FUM Falls to US$131.6B</a> · <a href="https://www.moneymanagement.com.au/news/funds-management/gqg-outflows-persist-firm-backs-ai-stance">GQG outflows persist as firm backs AI stance</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">5.</span> MYR — Myer — AGM, Executive Chair's Address and Trading Update</h3>
+    <div class="badge-row">
+      <span class="badge">8:39 / 8:44am</span>
+      <span class="badge">Guidance / Trading update</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 50/100</span>
+      <span class="badge">🟡 Unknown</span>
+    </div>
+    <p><span class="label">What changed:</span> Content of today's address/trading update <span class="nv">not verified</span> — specific commentary or comparable-sales figures disclosed this morning could not be retrieved.</p>
+    <p><span class="label">Why it matters:</span> This is exactly the seasonal pattern that moved the stock materially last year: Myer's December 2025 AGM trading update (first ~19 weeks of FY26) sent shares up almost 10% on an "encouraging start" from Executive Chair Olivia Wirth. Today's FY27 equivalent, covering early Christmas-period trading, carries similar potential.</p>
+    <p><span class="label">Financial impact:</span> Direct read on like-for-like sales momentum into Myer's most important trading period; FY26 full-year comparable sales growth was a modest +0.7% against a "challenging and volatile" backdrop, so the bar for a positive surprise is not high.</p>
+    <p><span class="label">Key risks:</span> AGM trading updates are typically qualitative/early-period and can diverge from full-period outcomes reported later.</p>
+    <p><span class="label">What to watch:</span> MYR price reaction; specific comparable-sales percentage disclosed; read-through to other ASX retailers.</p>
+    <p class="sources">Sources: <a href="https://www.fool.com.au/2025/12/11/why-is-the-myer-share-price-rocketing-10-on-thursday">Why is the Myer share price rocketing 10%?</a> (prior-year precedent) · <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">6.</span> NXT — NEXTDC — Response to Share Raid by Goodman Group and Digital Realty</h3>
+    <div class="badge-row">
+      <span class="badge">8:23 / 8:54am</span>
+      <span class="badge">Other / Takeover-adjacent</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 46/100</span>
+      <span class="badge">🟡 Stale story</span>
+    </div>
+    <p><span class="label">What changed:</span> Procedural update only — no confirmed new takeover proposal, bid, or change in Goodman/Digital Realty's stated intentions.</p>
+    <p><span class="label">Why it matters:</span> <b>Not a fresh catalyst.</b> Goodman Group and Digital Realty's aftermarket-bookbuild raid on NEXTDC (targeting up to 9.9% via the Ackland Investments vehicle at A$9.50/share, a ~45% premium) happened on 5 November 2026 — over a month ago. NXT's board already called it "opportunistic" and appointed Barrenjoey/UBS as advisers. Today's filings (a further response plus a substantial-holding change) are follow-up/formalisation, not a new approach.</p>
+    <p><span class="label">Financial impact:</span> Large in absolute dollar terms given NXT's size (A$7.4bn implied valuation at the raid price), but today's filing's incremental informational content is low unless it discloses something new.</p>
+    <p><span class="label">Key risks:</span> Any actual move from "raid" to formal control proposal would be a much higher-materiality event than today's filing.</p>
+    <p><span class="label">What to watch:</span> Whether today's substantial-holder filing shows the stake moving materially beyond ~9.9% — that would be the genuinely new signal.</p>
+    <p class="sources">Sources: <a href="https://www.marketindex.com.au/news/nextdc-shares-surge-42-as-goodman-and-digital-realty-raid-the-register">NEXTDC shares surge 42% as Goodman and Digital Realty raid the register</a> · <a href="https://realassets.ipe.com/news/nextdc-labels-goodman-and-digital-realty-share-raid-opportunistic/10139234.article">NEXTDC labels share raid "opportunistic"</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">7.</span> HAR — Haranga Resources — Lincoln Resource increases 66% to 667koz at 5.3g/t gold</h3>
+    <div class="badge-row">
+      <span class="badge">8:19am</span>
+      <span class="badge">Resource upgrade</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 54/100</span>
+      <span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> A material resource increase, consistent with an October 2026-flagged plan to upgrade the maiden 25 May 2026 estimate (402koz @ 5.1g/t, 2.46Mt) during late Q4 CY2026.</p>
+    <p><span class="label">Why it matters:</span> A genuine, large percentage increase in contained ounces at a maintained/slightly improved grade — a strong outcome for a junior explorer-developer; 77% of the prior estimate was Inferred, so conversion and/or new drilling likely drove the increase.</p>
+    <p><span class="label">Financial impact:</span> Large in percentage terms for re-rating a microcap; absolute dollar impact not independently verified.</p>
+    <p><span class="label">Expectation/surprise:</span> Broadly anticipated in direction, but the magnitude (+66%) is a positive surprise vs. a "modest top-up" base case.</p>
+    <p><span class="label">Key risks:</span> Classification mix (Measured/Indicated vs. Inferred) not verified from the headline; no PFS/DFS economics yet confirmed.</p>
+    <p><span class="label">What to watch:</span> Price reaction magnitude; resource classification breakdown once the full announcement is read.</p>
+    <p class="sources">Sources: <a href="https://smallcaps.com.au/article/haranga-resources-delivers-246mt-jorc-compliant-estimate-for-lincoln-gold-project">Haranga Resources Delivers 2.46Mt JORC-Compliant Estimate</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">8.</span> FRS — Forrestania Resources — British Hill MRE exceeds 300,000oz Au</h3>
+    <div class="badge-row">
+      <span class="badge">8:21am</span>
+      <span class="badge">Resource upgrade</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 52/100</span>
+      <span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Another resource increase, continuing a rapid 2026 upgrade cadence: ~126koz (5 Aug, +131%) → ~175koz (24 Aug) → 212koz (~a month later, +21%) → now >300,000oz (a further ~40%+ step-up, if confirmed at face value).</p>
+    <p><span class="label">Why it matters:</span> Keeps British Hill on one of the steepest resource-growth trajectories on the ASX gold-junior board this year; crossing 300koz is a notable round-number milestone.</p>
+    <p><span class="label">Financial impact:</span> Meaningful re-rating potential for a microcap with this growth cadence; absolute dollar impact not independently sized.</p>
+    <p><span class="label">Key risks:</span> Rapid, repeated upgrades over a short period warrant a check on resource classification and cut-off grade consistency before extrapolating the growth rate forward.</p>
+    <p><span class="label">What to watch:</span> Price reaction; resource classification detail.</p>
+    <p class="sources">Sources: <a href="https://www.engineeringnews.co.za/article/forrestania-expands-british-hill-mineral-resource-by-131-2026-08-05">Forrestania expands British Hill mineral resource by 131%</a> · <a href="https://www.businessnews.com.au/article/MRE-increase-for-Forrestania-at-British-Hill">MRE increase for Forrestania at British Hill</a></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">9.</span> LRV — Larvotto Resources — Hillgrove Mine awarded Major Project Status</h3>
+    <div class="badge-row">
+      <span class="badge">8:30am</span>
+      <span class="badge">Government-permit / Regulatory</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 49/100</span>
+      <span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> New government-level project designation for Hillgrove, not previously confirmed in this exact form by available sources.</p>
+    <p><span class="label">Why it matters:</span> Hillgrove is Australia's largest antimony-gold mine, already shipping its first antimony concentrate (68t, October 2026) to offtake partner Wogen Resources, with first gold concentrate shipments also in preparation. Antimony is a globally scarce, defence- and munitions-relevant critical mineral with concentrated (largely China-linked) supply — "Major Project Status" typically eases permitting/approvals friction and can support future government financing, directly relevant to the current wave of Western critical-minerals policy support.</p>
+    <p><span class="label">Financial impact:</span> Supportive for development timeline/cost certainty rather than an immediate earnings event.</p>
+    <p><span class="label">Market/sector context:</span> Fits the "non-ASX-native, critical-minerals" catalyst category, though this is a domestic Australian government action rather than a US one.</p>
+    <p><span class="label">Key risks:</span> Major Project Status is typically a process/approvals accelerant, not a guarantee of funding or economics; execution risk remains at a recently commissioned operation.</p>
+    <p class="sources">Sources: <a href="https://finance.yahoo.com/news/larvotto-progresses-hillgrove-antimony-gold-095421876.html">Larvotto progresses Hillgrove antimony-gold mine DFS</a> · <a href="https://www.miningweekly.com/article/hillgrove-antimonygold-mine-australia-update-2026-10-23">Hillgrove antimony/gold mine update, 23 Oct 2026</a></p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time (AEDT)</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>IXC</td><td>Invex Therapeutics</td><td>9:21am</td><td class="nv">Not disclosed; prior Oct 2026 halt pattern was "material acquisition and capital raising" (not confirmed as today's driver)</td><td>Halted, price sensitive</td><td>Moderate — small-cap biotech, speculative</td></tr>
+      <tr class="row-amber"><td>AR9</td><td>archTIS</td><td>9:15am</td><td class="nv">Not verified</td><td>Halted, price sensitive</td><td>Moderate — cybersecurity/data-governance microcap</td></tr>
+      <tr class="row-amber"><td>PM1</td><td>Palisade Metals</td><td>9:15am</td><td class="nv">Not verified</td><td>Halted, price sensitive</td><td>Moderate — exploration microcap</td></tr>
+      <tr class="row-amber"><td>NHE</td><td>Noble Helium</td><td>9:04am</td><td class="nv">Not verified</td><td>Halted, price sensitive</td><td>Moderate — helium explorer, thin liquidity</td></tr>
+    </tbody>
+  </table>
+  <p class="sources">Note: ASX's dedicated halts page returned a 404 on direct fetch; this list is drawn from "Trading Halt" headlines on today's announcements feed and is not independently cross-checked against ASX's halts register.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>MYR (Myer)</td><td>AGM Executive Chair's Address &amp; Trading Update, 8:39/8:44am</td><td>Early FY27 trading commentary into Christmas; content not verified</td><td class="nv">Not verified — prior-year equivalent drove a ~10% share-price move</td><td>Moderate-high if commentary clearly beats/misses the FY26 +0.7% comp-sales trend</td></tr>
+      <tr class="row-red"><td>GQG (GQG Partners)</td><td>FUM as at 30 Nov 2026, 8:23am</td><td>N/A — monthly disclosure</td><td class="nv">Trend negative 2+ months (–US$17.6bn FUM Sept→Oct); Nov figure not verified</td><td>Moderate — direct fee-revenue read-through</td></tr>
+      <tr><td>NAB</td><td>2026 AGM — Chair and CEO Address and Proxy Summary, 9:30am</td><td>Routine AGM address</td><td class="nv">Not verified</td><td>Low unless commentary deviates from expectations</td></tr>
+      <tr><td>YAL (Yancoal)</td><td>2026 EGM Address and Presentation, 8:59am</td><td>Routine EGM materials</td><td class="nv">Not verified</td><td>Low — procedural</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>BKT (Black Rock Mining)</td><td>A$1.1m placement (completed)</td><td class="nv">Not verified</td><td class="nv">Not verified</td><td>Low in absolute $ given small raise size</td><td class="nv">Not verified</td><td>Low-moderate — small raise</td></tr>
+      <tr><td>SGA (identity not independently confirmed)</td><td colspan="5" class="nv">"Results of Entitlement Offer," 9:02am — company identity and outcome (full take-up vs. shortfall) not verified in available sources; flagged for completeness only</td></tr>
+    </tbody>
+  </table>
+  <p class="sources">Note: IXC's trading halt (Section 2) may also presage a capital raising per that stock's own recent halt history, but this is not confirmed for today's specific halt.</p>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result (headline)</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>HAR</td><td>Gold</td><td>Lincoln Resource +66% to 667koz @ 5.3g/t</td><td>High for a microcap</td><td>Classification mix not verified — see Section 1 #7</td></tr>
+      <tr class="row-green"><td>FRS</td><td>Gold</td><td>British Hill MRE exceeds 300,000oz Au</td><td>High for a microcap</td><td>Rapid upgrade cadence warrants scrutiny — see Section 1 #8</td></tr>
+      <tr><td>MI6 (Minerals 260)</td><td>Gold</td><td>Drilling confirms 3.3km strike extension at Bullabulling</td><td>Moderate-high</td><td>Strike extension can materially expand resource potential; grade/width not independently verified</td></tr>
+      <tr><td>UM1</td><td>Gold</td><td>62.6m @ 1.1g/t extends O'Phlay discovery</td><td>Moderate</td><td>Wide but relatively low-grade intercept; extension of an existing discovery</td></tr>
+      <tr><td>RR1</td><td>Gold</td><td>Step-out drilling confirms high-grade gold outside resource</td><td>Moderate</td><td>Suggests potential resource growth; specific grades/widths not verified</td></tr>
+      <tr><td>KFM / BHM</td><td>Copper</td><td>Drilling extends sulphide mineralisation at Copper Blow</td><td>Moderate</td><td>Jointly reported across two tickers with shared exposure</td></tr>
+      <tr><td>WCN</td><td>Copper</td><td>18.58m @ 1.65% Cu intersected outside Danvers 1 resource</td><td>Moderate</td><td>Reasonable grade×width; outside existing resource envelope</td></tr>
+      <tr><td>CPN</td><td>Tin</td><td>High-grade tin in depth extensions at Kelpie deposit</td><td>Moderate</td><td>Less commonly covered ASX commodity; depth extension suggests resource-life potential</td></tr>
+      <tr><td>KSN</td><td>Gold/Copper</td><td>High-grade gold and copper mineralisation at Mineral Hill</td><td>Moderate</td><td>Polymetallic target; headline grade not independently verified</td></tr>
+      <tr><td>AAR</td><td>Gold</td><td>Theia Deeps infill delivers broad zones of gold</td><td>Moderate</td><td>Infill (resource-definition) rather than discovery-stage</td></tr>
+      <tr><td>RCR</td><td>Copper</td><td>More high-grade copper intersected at Telfer South</td><td>Moderate</td><td>Established WA gold-copper district; continuation of an existing program</td></tr>
+      <tr><td>MM8, FMR, DKM, CBY, ILT, ENV, SKY, EDO, G50, DRX, ODY, IMI, WLC, KAU</td><td>Various</td><td>Multiple drilling/exploration updates</td><td>Low-moderate individually</td><td>High volume of simultaneous microcap exploration news is itself a feature of today's pre-open wave; none individually verified beyond headline</td></tr>
+      <tr><td>AUZ</td><td>Scandium (Sconi)</td><td>"ERM appointed to advance Sconi scandium resource"</td><td>Low-moderate</td><td>Advisory-type news; scope/timeline not verified</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <p><b>Caveat:</b> live, same-day (9 Dec close / 10 Dec pre-open) figures for Wall Street, ASX SPI futures, AUD and commodities could not be confirmed via available search tools — repeated queries returned stale, undated, or mismatched-date results. This mirrors the gap flagged in the 8:16am sweep.</p>
+  <table>
+    <thead><tr><th>Sector/theme</th><th>Read</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr><td>US equities / ASX futures</td><td class="nv">NOT VERIFIED</td><td>No dated 9/10 Dec close or SPI read found</td></tr>
+      <tr><td>Gold price</td><td class="nv">NOT VERIFIED</td><td>Most recent dated figure was ~$3,733/oz (3 Dec) — stale</td></tr>
+      <tr><td>Iron ore</td><td class="nv">NOT VERIFIED</td><td>No current dated figure found; relevant for FMG/MGX read-through</td></tr>
+      <tr><td>AUD</td><td class="nv">NOT VERIFIED</td><td>No current dated figure found</td></tr>
+      <tr><td>Active-manager sector (GQG specifically)</td><td><b>CONTRADICTED</b></td><td>GQG's FUM decline (Sept→Oct: –US$17.6bn) is a sector-specific headwind distinct from broad market direction</td></tr>
+      <tr><td>ASX gold-junior exploration sentiment</td><td><b>SUPPORTED</b> (qualitative)</td><td>Unusually high volume of positive-sounding gold drilling/resource headlines in a single morning (HAR, FRS, MI6, RR1, UM1, KSN, AAR among others)</td></tr>
+    </tbody>
+  </table>
+  <p class="sources">Follow-up recommendation (repeated from 8:16am sweep): source a dated, same-day market-wrap rather than relying on open web search, which keeps surfacing older snapshots.</p>
+
+  <h3>Mandatory offshore-litigation / non-ASX-native catalyst check</h3>
+  <p>Ran explicit searches for US federal court/DOJ/agency action against ASX-linked critical-minerals names dated to December 2026. <b>No new dated hit.</b> The standing Dateline Resources (ASX:DTR)/Colosseum thread (DOJ brief backing the project's plan of operations in the Mojave National Preserve; DTR +24% on the news) remains from July 2026. Ioneer's (ASX:INR) Rhyolite Ridge litigation win was in the Nevada district court in March 2026 — also old news. Today's closest analogue is domestic rather than offshore: <b>LRV's Hillgrove "Major Project Status"</b> (Section 1, #9) is an Australian government critical-minerals-adjacent action, not a US one.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><b>TAM / MGX</b> — fresh, price-sensitive non-binding merger proposal; terms not yet verified, highest-conviction fresh catalyst of the morning.</li>
+      <li><b>NXL</b> — live take-private process update; binary-ish outcome (progress vs. lapse) with meaningful content not yet verified.</li>
+      <li><b>GQG</b> — continuing severe FUM decline; November figure is the key unconfirmed data point.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><b>MYR</b> — AGM trading update; seasonal precedent for a large stock move, content not verified.</li>
+      <li><b>IXC, AR9, PM1, NHE</b> — four simultaneous trading halts; reasons unknown pending release.</li>
+      <li><b>HAR, FRS</b> — gold resource upgrades at microcaps with strong headline percentages; classification detail not verified.</li>
+      <li><b>LRV</b> — Hillgrove Major Project Status; supportive but not an immediate earnings event.</li>
+      <li><b>NXT</b> — not fresh, but any sign the Goodman/Digital Realty stake has moved materially beyond ~9.9% would upgrade this immediately.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group low">
+    <h3>⚠️ Avoid / Low Priority</h3>
+    <ul>
+      <li><b>FAU / JAV</b> — takeover offer-period extension; procedural, acceptance threshold already cleared (~61%) per prior reporting.</li>
+      <li><b>MGX's Koolan Island divestment completion</b> — already-known, already-priced transaction reaching completion; confirmatory, not surprising.</li>
+      <li>Routine buy-back notifications, NTA/NAV updates, substantial-holder and director's-interest notices across dozens of tickers — none individually cleared the materiality bar.</li>
+      <li><b>OEQ, QUE</b> — ASX delisting notices; procedural, not a trading catalyst for most readers.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="card">
+    <h3>1. TAM / MGX (Tanami Gold / MGX Resources)</h3>
+    <p><span class="label">Why it made the list:</span> The only genuinely fresh, formal M&amp;A proposal in today's feed, with clear strategic logic (existing 50/50 JV, shared major shareholder) already discussed by the market before today.</p>
+    <p><span class="label">What the market may be reacting to:</span> The realisation of a long-flagged consolidation thesis for the Central Tanami gold project.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirmation of indicative price/terms; any statement from APAC Resources (the shared major shareholder) on voting intentions; whether the proposal is accepted for due diligence or rejected as opportunistic.</p>
+    <p><span class="label">Biggest risk:</span> Related-party/shared-shareholder voting mechanics could complicate or block a scheme of arrangement even if boards are willing.</p>
+    <p><span class="label">What to monitor:</span> Follow-up ASX announcements from both companies in the next 24–72 hours; any independent expert engagement.</p>
+  </div>
+
+  <div class="card">
+    <h3>2. NXL (Nuix)</h3>
+    <p><span class="label">Why it made the list:</span> Sits inside a live, highly time-sensitive private-equity take-private process with a specific, dollar-quantified indicative price (A$2.75/share, 73% premium) and a process-deed timetable landing right around now.</p>
+    <p><span class="label">What the market may be reacting to:</span> Either forward progress toward a binding Scheme Implementation Deed, or a stall/breakdown in talks — this report could not distinguish between the two from the headline alone.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> The actual text of today's update; a subsequent binding SID announcement (bullish) vs. a statement that exclusivity has lapsed without a deal (bearish, likely sharp downside given no break fee).</p>
+    <p><span class="label">Biggest risk:</span> No break fee is payable by Nuix if the deal falls over — no contractual cushion if Haveli walks.</p>
+    <p><span class="label">What to monitor:</span> NXL announcements over the next 24 hours; any trading halt request; independent expert report once a SID is signed.</p>
+  </div>
+
+  <div class="card">
+    <h3>3. GQG (GQG Partners)</h3>
+    <p><span class="label">Why it made the list:</span> A large, liquid, ASX-listed financial stock in a confirmed multi-month negative AUM trend, with today's release being the next scheduled, price-sensitive data point in that trend.</p>
+    <p><span class="label">What the market may be reacting to:</span> Whether November's flows/performance show stabilisation or further acceleration of the Sept-Oct decline (–US$17.6bn across those two months alone).</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> The actual November FUM number and its net-flow vs. investment-performance split; any accompanying management commentary on client sentiment or strategy.</p>
+    <p><span class="label">Biggest risk:</span> A single month's number is noisy and can be swamped by market-driven (not flow-driven) swings; over-reacting to one data point in a longer series is a risk in itself.</p>
+    <p><span class="label">What to monitor:</span> The specific November FUM figure once retrievable; subsequent monthly releases (~10 Jan, ~10 Feb per standing cadence) to assess trend persistence.</p>
+  </div>
+
+  <div class="closing">
+    <h2>Today's 3 most important catalysts</h2>
+    <ol>
+      <li><b>TAM / MGX</b> — Non-binding merger proposal — Score 68 — the morning's only fresh, formal M&amp;A development with clear underlying strategic logic.</li>
+      <li><b>NXL</b> — Haveli proposal update — Score 58 — highest-stakes unresolved item; sits at the pointy end of a dollar-quantified take-private timetable.</li>
+      <li><b>GQG</b> — November FUM — Score 55 — continuation of a serious, multi-month AUM decline at a large, liquid financial stock; direct fee-revenue read-through.</li>
+    </ol>
+
+    <h2>Key market-wide risks today</h2>
+    <ul>
+      <li><b>Verification gap on overnight macro/commodities:</b> this report could not confirm live Wall Street, ASX SPI futures, AUD or commodity levels for the 9/10 December session — don't assume any particular overnight tone without checking a live source first.</li>
+      <li><b>Unresolved trading halts (IXC, AR9, PM1, NHE):</b> four simultaneous halts with undisclosed reasons create binary, event-driven risk around their respective lifting announcements.</li>
+      <li><b>Headline-only resource upgrades (HAR, FRS):</b> strong percentage increases reported without independently verified classification (Measured/Indicated vs. Inferred) mix — treat magnitude with some caution until full announcements are read.</li>
+      <li><b>M&amp;A/takeover-process binaries (TAM/MGX, NXL):</b> both carry genuine two-sided outcome risk (deal progresses vs. deal lapses) that available sources could not resolve as of 9:35am.</li>
+      <li><b>Volume of low-materiality noise:</b> ~163 announcements this morning, the vast majority routine (buy-backs, NTAs, substantial-holder/director notices) — signal-to-noise this close to the open is low, raising the risk of over-reacting to a headline that doesn't clear a genuine materiality bar.</li>
+    </ul>
+  </div>
+
+  <footer>
+    ASX Pre-Market Catalyst Report · research/screening tool, not financial advice · Generated 10 December 2026, ~9:35am AEDT
+  </footer>
+
+</div>
+</body>
+</html>
