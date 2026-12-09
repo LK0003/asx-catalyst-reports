@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 9 December 2026</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#1c2230; --muted:#5b6472; --border:#e1e4ea;
+    --accent:#2454ff; --green:#1a8f4c; --green-bg:#eafaf0; --red:#c62d2d; --red-bg:#fdecec;
+    --amber:#b4790a; --amber-bg:#fff6e5; --head-bg:#10192f; --head-text:#eef1f8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:32px 16px 80px;}
+  header.masthead{
+    background:var(--head-bg); color:var(--head-text); border-radius:12px;
+    padding:28px 28px 22px; margin-bottom:28px;
+  }
+  header.masthead h1{margin:0 0 8px; font-size:1.6rem; letter-spacing:.01em;}
+  header.masthead .meta{font-size:.92rem; color:#c7cee0; line-height:1.7;}
+  header.masthead .meta b{color:var(--head-text);}
+  .disclaimer{
+    font-size:.85rem; color:#aab2c7; margin-top:14px; border-top:1px solid #2a3552; padding-top:12px;
+  }
+  h2{
+    font-size:1.25rem; margin:40px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--accent);
+    color:var(--text);
+  }
+  h3{font-size:1.05rem; margin:28px 0 6px; color:var(--text);}
+  h3 .rank{color:var(--accent); font-weight:800;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin-bottom:16px;
+  }
+  .badge-row{display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 12px;}
+  .badge{
+    display:inline-block; font-size:.78rem; font-weight:700; padding:3px 10px; border-radius:999px;
+    border:1px solid var(--border); color:var(--muted); background:#f1f2f5;
+  }
+  .badge.score{color:#fff; background:var(--accent); border-color:var(--accent);}
+  .dir-green{border-left:5px solid var(--green); background:var(--green-bg);}
+  .dir-red{border-left:5px solid var(--red); background:var(--red-bg);}
+  .dir-amber{border-left:5px solid var(--amber); background:var(--amber-bg);}
+  .dir-icon{font-size:1.1rem; margin-right:4px;}
+  table{width:100%; border-collapse:collapse; margin:10px 0 24px; font-size:.92rem;}
+  caption{caption-side:top; text-align:left; font-weight:700; margin-bottom:6px;}
+  th,td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top;}
+  th{background:#eef0f4; font-size:.82rem; text-transform:uppercase; letter-spacing:.03em; color:var(--muted);}
+  tbody tr:nth-child(even){background:#fafbfc;}
+  tr.row-green td:first-child{border-left:4px solid var(--green);}
+  tr.row-red td:first-child{border-left:4px solid var(--red);}
+  tr.row-amber td:first-child{border-left:4px solid var(--amber);}
+  ul,ol{padding-left:22px;}
+  li{margin-bottom:4px;}
+  .watchlist-group{border-radius:10px; padding:16px 20px; margin-bottom:14px;}
+  .watchlist-group.high{background:var(--green-bg); border:1px solid #bfe8cf;}
+  .watchlist-group.mid{background:var(--amber-bg); border:1px solid #f0dca8;}
+  .watchlist-group.low{background:var(--red-bg); border:1px solid #f3c9c9;}
+  .watchlist-group h3{margin-top:0;}
+  .sources{font-size:.85rem; color:var(--muted); margin-top:10px;}
+  .sources a{color:var(--accent);}
+  .label{font-weight:700; color:var(--text);}
+  .closing{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:20px 22px; margin-top:34px;
+  }
+  .closing h2{margin-top:0;}
+  footer{margin-top:40px; font-size:.82rem; color:var(--muted); text-align:center;}
+  a{color:var(--accent);}
+  code{background:#eef0f4; padding:1px 5px; border-radius:4px; font-size:.88em;}
+  .callout{
+    background:#eef2ff; border:1px solid #c9d4f7; border-radius:10px; padding:14px 18px; margin:0 0 28px;
+    font-size:.92rem;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+      --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+      --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+    }
+    th{background:#222837;}
+    tbody tr:nth-child(even){background:#161b24;}
+    .callout{background:#17203a; border-color:#2d3c66;}
+  }
+  :root[data-theme="dark"]{
+    --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+    --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+    --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <h1>ASX Afternoon Catalyst Report</h1>
+    <div class="meta">
+      <div><b>Date:</b> Wednesday, 9 December 2026</div>
+      <div><b>Scan time:</b> ~3:45–3:55pm AEDT (Melbourne), ahead of the ~4:00pm close</div>
+      <div><b>Announcements reviewed:</b> Full day's listing re-pulled (359 rows, 7:30am–3:35pm); ~61 rows lodged 12:42pm–3:35pm reviewed in detail, 5 opened as primary-source PDFs; live price/volume data cross-checked for 37 tickers plus 4 sector/market indices (near-close snapshot, ~3:48–3:50pm)</div>
+      <div><b>Material announcements found:</b> 2 genuinely new since 9:35am &nbsp;·&nbsp; <b>High-priority candidates:</b> 9</div>
+    </div>
+    <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing here is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to weigh.</div>
+  </header>
+
+  <div class="callout">
+    <b>What's carried vs new:</b> This report does <b>not</b> re-report BTR, CBE, AVM (maiden resource), MP1, CNI, CAY, AUC, SAU or MIN in full — see <code>reports/2026-12-09/0935_full.md</code> for the original write-ups. It <b>does</b> add newly-verified, previously-unconfirmed <b>price-reaction data</b> for those names (a first for today's report series now that live quotes are accessible), which materially changes how two of this morning's top-scored stories should be read. Genuinely new catalysts since 9:35am (EGR, MX1, IXR, AR9/AEM, PME) are written up in full below.
+  </div>
+
+  <h2>Section 1 — Top Catalysts (ranked, prioritizing what's new since 9:35am)</h2>
+
+  <div class="card dir-green">
+    <h3><span class="rank">1.</span> EGR — EcoGraf — EU Commission formally grants Epanko Strategic Project status</h3>
+    <div class="badge-row">
+      <span class="badge">9:50am</span><span class="badge">Government-permit / Regulatory approval</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 62/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> The European Commission formally selected EcoGraf's Epanko graphite project (Tanzania) as one of only <b>19 non-EU projects chosen from 68 applications</b> for Strategic Project status under the EU Critical Raw Materials Act. New to the full-report series — postdates the 9:35am report and was only "not verified" in the interim sweep.</p>
+    <p><span class="label">Why it matters:</span> A concrete, binding EU designation (not an MOU) that typically unlocks streamlined permitting, priority EU-funding access and offtake/financing support eligibility. Going from "application pending" (since February 2026) to "selected" is a real de-risking step.</p>
+    <p><span class="label">Financial impact:</span> No direct cash injection disclosed yet — benefit is permitting/financing optionality; specific terms not accessible this scan.</p>
+    <p><span class="label">Expectation/surprise:</span> Application was known; being 1 of 19 selected from 68 is a genuine positive surprise on selection odds.</p>
+    <p><span class="label">Market/sector context:</span> Sits inside the broader EU critical-minerals-derisking push (CRMA), a consistent 2026 policy tailwind for non-China graphite/battery-materials developers.</p>
+    <p><span class="label">Technical/price-reaction context (verified this run):</span> <b>EGR +21.2%</b> to $0.20 on elevated volume (~500k shares) — the rally flagged in the 12:50pm sweep has <b>held through to the close</b>, not faded. The strongest, most durable price confirmation of any story in today's report set.</p>
+    <p><span class="label">Key risks:</span> A designation, not a funding commitment — actual EU financing/offtake support still needs negotiating; Tanzania country/execution risk unaffected.</p>
+    <p><span class="label">What to watch:</span> Follow-up disclosure on specific EU funding instruments (EIB, Critical Raw Materials Facility); broker re-rating.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176819">EGR — EU Grants Strategic Project Status to Epanko</a> · <code>reports/2026-12-09/1015_sweep.md</code>, <code>reports/2026-12-09/1250_sweep.md</code></p>
+  </div>
+
+  <div class="card dir-red">
+    <h3><span class="rank">2.</span> BTR &amp; CBE — This morning's two highest-scored fundamentals stories both sell off hard into the close — a live materiality-test case study</h3>
+    <div class="badge-row">
+      <span class="badge">Price action through ~3:48pm</span><span class="badge">Other (price reaction / sector rotation)</span>
+      <span class="badge">Price-sensitive: N/A</span><span class="badge score">Score 55/100</span><span class="badge">🔴 Negative reaction</span>
+    </div>
+    <p><span class="label">What changed — new information, not in the 9:35am report (which flagged technical context "Not verified"):</span> Live quotes confirm <b>BTR −4.6%</b> to $0.62 and <b>CBE −11.5%</b> to $0.23 into the close, despite this morning's PFS/maiden-reserve beat (BTR) and maiden JORC copper resource (CBE) — the two highest Catalyst Scores (80 and 68) in today's 9:35am report.</p>
+    <p><span class="label">Why it matters:</span> Exactly the kind of divergence the materiality test exists to catch, run in reverse — strong, well-evidenced fundamental news does not guarantee a positive reaction, especially into a broad sector sell-off. The driver is not stock-specific: the <b>S&amp;P/ASX All Ordinaries Gold Index (XGD) is down 2.9%</b> and <b>Materials sector (XMJ) is down 1.4%</b> today, against a broader market (XJO) down a more modest 0.44%. Peer gold names are also down (<b>NST −8.8%, EVN −1.6%, RRL −2.1%, RMS −1.2%, NEM(ASX) −2.3%</b>), confirming BTR's move is largely sector beta. CBE's −11.5% is harder to explain by sector alone: ASX copper peers are mixed-to-positive today (<b>SFR −1.2%, AIS +6.9%, 29M +2.8%</b>), so CBE's drop looks like a <b>genuine company-specific "sell the news"</b> reaction rather than pure copper-sector weakness.</p>
+    <p><span class="label">Financial impact:</span> No change to the underlying fundamental case — a market-reaction/positioning observation only.</p>
+    <p><span class="label">Expectation/surprise:</span> The negative reaction is the surprise, not the announcements — a reminder that a high Catalyst Score does not by itself predict same-day price direction, which also depends on positioning, macro timing (FOMC tomorrow — see Section 6) and sector flows.</p>
+    <p><span class="label">Market/sector context:</span> Gold-sector-wide de-risking into the FOMC decision is the dominant explanatory factor for BTR; CBE's underperformance versus copper peers is the more genuinely idiosyncratic signal.</p>
+    <p><span class="label">Key risks:</span> Reading too much into one day's price action either way — BTR's PFS economics and CBE's resource conversion are unchanged; tomorrow's FOMC outcome could reverse or extend today's move.</p>
+    <p><span class="label">What to watch:</span> Whether BTR/CBE recover with the broader gold/materials complex post-FOMC, or whether CBE's underperformance against copper peers persists.</p>
+    <p class="sources">Sources: ASX markitdigital live quote feed (pulled ~3:48pm AEDT) · <code>reports/2026-12-09/0935_full.md</code> (original BTR/CBE write-ups)</p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">3.</span> MP1 — Megaport — Cyber-incident relief rally confirmed through the close</h3>
+    <div class="badge-row">
+      <span class="badge">Price action following 9:40am halt-lift</span><span class="badge">Other (price reaction)</span>
+      <span class="badge">Price-sensitive: N/A</span><span class="badge score">Score 50/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> MP1 is <b>+14.4%</b> to $13.835 into the close — the "relief rally" scenario flagged as one of two plausible outcomes in the 9:35am report has materialised, with no signs of fading through the afternoon.</p>
+    <p><span class="label">Why it matters:</span> Confirms the market has, for now, accepted management's "non-material financial impact" framing of the Latitude.sh cyber incident over the more cautious reading. A real, verified data point closing a loop the morning report explicitly left open.</p>
+    <p><span class="label">Financial impact:</span> No new financial disclosure since the 9:40am release — pure sentiment/positioning confirmation.</p>
+    <p><span class="label">Expectation/surprise:</span> A +14% single-day move is a large, decisive reaction for a stock of MP1's size (~A$2.9bn market cap).</p>
+    <p><span class="label">Market/sector context:</span> No negative read-through observed for other data-centre-adjacent names today (CNI continues to hold its own gains — see below).</p>
+    <p><span class="label">Key risks:</span> Unchanged from this morning — forensic analysis was still incomplete as of the 9:40am release; any later disclosure of broader compromise would reverse today's rally.</p>
+    <p><span class="label">What to watch:</span> Any follow-up ASX announcement as forensic work completes; whether the rally holds into tomorrow.</p>
+    <p class="sources">Sources: ASX markitdigital live quote feed · <code>reports/2026-12-09/0935_full.md</code></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">4.</span> MX1 — Micro-X — Lost ARPA-H next-phase funding, but stock rallies anyway — a second materiality-test divergence</h3>
+    <div class="badge-row">
+      <span class="badge">9:15am</span><span class="badge">Government-permit/Regulatory (US federal funding)</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 38/100</span><span class="badge">🟡 Divergence</span>
+    </div>
+    <p><span class="label">What changed:</span> Micro-X received its final ARPA-H Phase One payment (~US$923,000) for the PARADIGM program but <b>was not selected</b> to continue into the next funding phase. The company frames this as low-impact — retains full IP, redeploying engineers to Head CT/FDA 510(k) work and RoverX (24 Rover units ordered since July).</p>
+    <p><span class="label">Why it matters — materiality test:</span> A negative on its face (losing a US federal R&amp;D funding stream), yet the market reaction is strongly positive: <b>MX1 +13.0%</b> into the close. Either the market is weighting the RoverX order book and retained IP more heavily, or this is small-cap momentum/thin-liquidity noise (market cap only ~A$17m). The inverse of the SAU pattern flagged this morning (positive-sounding headline, immaterial substance) — here substance is mixed/negative, yet the reaction is unambiguously positive.</p>
+    <p><span class="label">Financial impact:</span> Loss of ARPA-H next-phase funding is real but was one of several streams; RoverX momentum is the more durable driver if real.</p>
+    <p><span class="label">Expectation/surprise:</span> Negative on the funding decision; the price reaction suggests the market is reacting to something else not fully captured this scan.</p>
+    <p><span class="label">Key risks:</span> At a ~$17m market cap, treat any single-day move cautiously — low liquidity exaggerates percentage swings.</p>
+    <p><span class="label">What to watch:</span> Confirmation of RoverX order book/FDA 510(k) progress as the "real" driver if the rally persists past today.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176774">MX1 — Micro-X to advance Full-Body CT after PARADIGM Phase One</a> · ASX markitdigital live quote feed · <code>reports/2026-12-09/1250_sweep.md</code></p>
+  </div>
+
+  <div class="card dir-red">
+    <h3><span class="rank">5.</span> IXR — Ionic Rare Earths — $8.4m placement completed, but stock sells off hard</h3>
+    <div class="badge-row">
+      <span class="badge">9:55am</span><span class="badge">Capital raising / Dilution</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 32/100</span><span class="badge">🔴 Negative</span>
+    </div>
+    <p><span class="label">What changed:</span> Ionic Rare Earths completed an $8.4m placement at $0.27/share, including a $3.0m strategic stake from Argentem Creek Partners and $0.4m of director participation, funding Belfast Commercial Demonstration Plant, Makuutu and the Viridion JV.</p>
+    <p><span class="label">Why it matters:</span> A completed raise with a strategic investor is often framed positively, but the market has reacted negatively: <b>IXR −14.5%</b> to $0.265 — below the $0.27 placement price itself, meaning placement participants are underwater intraday.</p>
+    <p><span class="label">Financial impact:</span> $8.4m raised against a ~$80.5m pre-raise market cap — meaningful dilution (~10%+ of market cap).</p>
+    <p><span class="label">Expectation/surprise:</span> Negative — a "closed" raise with strategic participation selling off below issue price signals dilution dominates the story today.</p>
+    <p><span class="label">Key risks:</span> Further dilution if Belfast/Makuutu/Viridion require additional capital before cash-flow positive.</p>
+    <p><span class="label">What to watch:</span> Whether IXR stabilises above or below the $0.27 placement price over coming sessions.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176831">IXR — $8.4 Million Placement</a> · ASX markitdigital live quote feed · <code>reports/2026-12-09/1250_sweep.md</code></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">6.</span> AR9 &amp; AEM — Two unexplained rallies persist through the close with no company-specific news found</h3>
+    <div class="badge-row">
+      <span class="badge">Intraday, no filing identified</span><span class="badge">Other</span>
+      <span class="badge">Price-sensitive: Unknown</span><span class="badge score">Score 30/100</span><span class="badge">🟡 Unresolved</span>
+    </div>
+    <p><span class="label">What changed:</span> Both names, first flagged "unexplained" in the 12:50pm sweep, remain unexplained at the close: <b>AR9 (archTIS) +11.1%</b> to $0.10 and <b>AEM (Advanced Engineered Materials) +26.5%</b> to $0.31 (market cap ~$144m — large enough that a quarter-move deserves a real explanation). A fresh check this run found nothing dated to today for either name.</p>
+    <p><span class="label">Why it matters:</span> A persistent, large, unexplained move into the close — rather than an intraday spike that fades — more likely reflects either (a) a catalyst this scan's tools cannot see (broker note, closed-door briefing, overseas-peer read-through) or (b) pure momentum/thin-float price action. AEM's size and magnitude make it the more notable of the two.</p>
+    <p><span class="label">Financial impact:</span> Not verified — no disclosed fundamental driver.</p>
+    <p><span class="label">Market/sector context:</span> AR9 sits in the ASX cyber-security theme (plausible, unconfirmed read-through); AEM sits in the high-purity-alumina/semiconductor-materials theme (plausible, unconfirmed read-through from its own 2 December update).</p>
+    <p><span class="label">Key risks:</span> Treating either move as catalyst-driven without a filing to point to.</p>
+    <p><span class="label">What to watch:</span> Any ASX "aware letter"/price query response; any delayed announcement after the close.</p>
+    <p class="sources">Sources: ASX markitdigital live quote feed · WebSearch (no dated hits found) · <code>reports/2026-12-09/1250_sweep.md</code></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">7.</span> AVM — Advance Metals — Still halted at the close; morning's maiden resource momentum remains interrupted</h3>
+    <div class="badge-row">
+      <span class="badge">Halted since 9:45am</span><span class="badge">Trading halt</span>
+      <span class="badge">Price-sensitive: Y (implied)</span><span class="badge score">Score 28/100</span><span class="badge">🟡 Unresolved</span>
+    </div>
+    <p><span class="label">What changed:</span> No update since the 10:15am sweep first flagged this halt. AVM remains halted through the 3:35pm close of today's announcement window, with 0 trading volume confirmed via the live quote feed. The halt reason remains undisclosed.</p>
+    <p><span class="label">Why it matters:</span> A multi-hour gap with no resolution — worth flagging again rather than assuming it has quietly resolved. A release is expected within 2 trading days (by Friday 11 December).</p>
+    <p><span class="label">Key risks:</span> If the halt resolves into a capital raise, it would cap the clean read-through of this morning's 33.4Moz AgEq maiden resource; a correction/query would be a more negative signal.</p>
+    <p><span class="label">What to watch:</span> The resolving announcement, expected by 11 December.</p>
+    <p class="sources">Sources: ASX markitdigital live quote feed (0% change, 0 volume) · <code>reports/2026-12-09/1015_sweep.md</code></p>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">8.</span> PME — Pro Medicus — Visage subsidiary signs 5-year, A$83m deal with Sutter Health</h3>
+    <div class="badge-row">
+      <span class="badge">10:54am</span><span class="badge">Contract</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 25/100</span><span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">What changed:</span> Visage Imaging (PME's US subsidiary) signed a 5-year, A$83m Visage 7 | Open Archive deal with Sutter Health, adding to an existing Visage 7 Viewer implementation, with "potential upside" on transaction-based pricing.</p>
+    <p><span class="label">Why it matters:</span> A genuine, revenue-visible new contract — but PME is a ~A$22bn market-cap company, so an A$83m/5-year deal (~A$16.6m/year average) is correctly sized as modest rather than transformative.</p>
+    <p><span class="label">Financial impact:</span> Modest relative to group scale; <b>PME +1.1%</b> to $216.19 confirms the market treated this as incremental.</p>
+    <p><span class="label">Expectation/surprise:</span> Consistent with PME's ongoing US healthcare-imaging contract-win pattern.</p>
+    <p><span class="label">Key risks:</span> None of substance disclosed.</p>
+    <p><span class="label">What to watch:</span> Further contract announcements in PME's typical cadence.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176872">PME ASX announcement</a> · ASX markitdigital live quote feed · <code>reports/2026-12-09/1250_sweep.md</code></p>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">9.</span> PIL — Peppermint Innovation — "Record November" headline rewarded heavily despite a tiny absolute base</h3>
+    <div class="badge-row">
+      <span class="badge">8:19am (carried); reaction new</span><span class="badge">Earnings/Guidance</span>
+      <span class="badge">Price-sensitive: Y</span><span class="badge score">Score 22/100</span><span class="badge">🟡 Materiality-test flag</span>
+    </div>
+    <p><span class="label">What changed:</span> No new disclosure since this morning. What's new is the verified price reaction: <b>PIL +33.3%</b> to $0.008 on very high volume (~60.9m shares) — confirming the market is pricing the growth-rate headline heavily, exactly the risk the 9:35am report flagged.</p>
+    <p><span class="label">Why it matters — materiality test:</span> Useful real-world confirmation that a stock can rally sharply on a genuinely small absolute-dollar result when the percentage-growth framing is strong on a micro-cap (sub-1-cent) stock — consistent with retail momentum rather than a re-rating grounded in materially changed earnings power.</p>
+    <p><span class="label">Key risks:</span> A 33% one-day move on a sub-cent stock is high-volatility, high-reversal-risk by nature.</p>
+    <p><span class="label">What to watch:</span> Whether the move holds or reverses once the percentage-vs-base-size framing is more widely understood.</p>
+    <p class="sources">Sources: ASX markitdigital live quote feed · <code>reports/2026-12-09/0935_full.md</code>, <code>reports/2026-12-09/1250_sweep.md</code></p>
+  </div>
+
+  <div class="card">
+    <h3>No new material catalysts: 12:42pm–3:35pm window reviewed in full</h3>
+    <p>Five announcements in this window were opened as primary documents to check for materiality: <b>CTO</b> (Renaissance US LLC lodged a marked-up, non-substantive correction to its Citigold bidder's statement — no new offer terms), <b>MEL/Metgasco</b> (received a Bridgeport pre-emption sale notice under a JV agreement — nominal A$1 cash consideration plus a 3% royalty, low financial materiality), <b>TML</b> (EGM resolution to acquire a 40% stake in Cash Horse (M) Sdn Bhd passed 99.85% — mechanical approval of an already-announced deal), <b>EME/Energy Metals</b> (Ngalia regional exploration update — explicitly <b>did not</b> yield significant uranium intercepts from aircore drill-testing, a negative result despite identifying a new potential host unit), and <b>PCG/Pengana</b> (routine compliance response to an ASX query about late director's-interest-notice lodgement). None cleared the materiality bar for Section 1. Flagged explicitly rather than silently omitted, per the no-invented-catalysts rule.</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <caption>Trading halts and suspensions status at ~3:50pm close</caption>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status at close</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>AVM</td><td>Advance Metals</td><td>Halted 9:45am</td><td>Undisclosed — follows maiden silver resource</td><td><b>Still halted</b> (0% change, 0 volume)</td><td>See Section 1 #7 — unresolved</td></tr>
+      <tr class="row-amber"><td>OSL</td><td>OncoSil Medical</td><td>Halted 9:30am</td><td>Pending German G-BA reimbursement trial announcement</td><td><b>Still halted</b> (0% change, 0 volume)</td><td>Binary — unresolved</td></tr>
+      <tr class="row-amber"><td>MKR</td><td>Manuka Resources</td><td>Halted 9:17am</td><td>Pending material capital raising (bookbuild)</td><td><b>Still halted</b> (0% change, 0 volume)</td><td>Terms still not disclosed</td></tr>
+      <tr class="row-amber"><td>ZEU</td><td>Zeus Resources</td><td>Halted 9:07am</td><td>Pending preliminary drilling results, Mauritania</td><td><b>Still halted</b> (0% change, 0 volume)</td><td>Binary — unresolved</td></tr>
+      <tr class="row-amber"><td>ADR</td><td>Adherium</td><td>Halted 9:05am; terms announced 10:02am</td><td>Capital raising ($6.0m Placement + AREO)</td><td>Trading not yet resumed — status "RE," 0 volume</td><td>Terms known, reinstatement pending</td></tr>
+      <tr class="row-amber"><td>SLB</td><td>Stelar Metals</td><td>Halted 8:53am</td><td>Pending capital raising</td><td><b>Still halted</b> (0% change, 0 volume)</td><td>Terms still not disclosed</td></tr>
+      <tr class="row-amber"><td>HZR</td><td>Hazer Group</td><td>Halted 8:37am; partial update 9:59am</td><td>Capital raising (M Resources strategic investment)</td><td><b>Still halted</b> (0% change, 0 volume)</td><td>Strategic framing known, trading not yet resumed</td></tr>
+      <tr class="row-red"><td>CAY</td><td>Canyon Resources</td><td>Suspended 9:00am (LR 17.2)</td><td>Funding options review</td><td><b>Still suspended</b> (0% change, 0 volume)</td><td>Distress signal persists — no funding announcement yet</td></tr>
+    </tbody>
+  </table>
+  <p><b>Note:</b> None of the morning's four capital-raising halts (MKR, ADR, SLB, HZR), the two binary-outcome halts (ZEU, OSL), or the CAY suspension have resumed trading by the close, despite ADR and HZR having announced their respective terms. All remain pending full resolution (expected by 11 December at the latest).</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <caption>Results and guidance items, with newly-verified price reactions</caption>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Price reaction (verified)</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>PIL (Peppermint Innovation)</td><td>"Record November" — income +68% MoM, A$1.15bn processed</td><td>Reiterated: positive op. cash flow targeted Dec-26 quarter</td><td>% growth framing on a tiny absolute base</td><td><b>+33.3%</b></td><td>Market rewarded the headline heavily — see Section 1 #9</td></tr>
+      <tr class="row-green"><td>MP1 (Megaport)</td><td>Cyber incident framed as non-material; halt lifted</td><td>N/A</td><td>Relief-rally scenario materialised</td><td><b>+14.4%</b></td><td>See Section 1 #3</td></tr>
+      <tr class="row-amber"><td>MX1 (Micro-X)</td><td>Final ARPA-H Phase One payment received; <b>not selected</b> for next phase</td><td>N/A</td><td>Negative funding decision</td><td><b>+13.0%</b></td><td>Divergence — see Section 1 #4</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings / Dilution</h2>
+  <table>
+    <caption>Raisings disclosed or resolving today, with price reactions where tradeable</caption>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Dilution</th><th>Use of funds</th><th>Price reaction</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr class="row-red"><td>IXR</td><td>$8.4m placement</td><td>$0.27/share</td><td>~10%+ of pre-raise market cap</td><td>Belfast Demo Plant, Makuutu, Viridion JV</td><td><b>−14.5%</b> (below issue price)</td><td>Dilution dominates — see Section 1 #5</td></tr>
+      <tr class="row-green"><td>MTH (Mithril)</td><td>$8.05m placement closed (57.5m shares @ $0.14)</td><td>$0.14/share</td><td>Moderate</td><td>General/exploration funding; reinstated 10:42am</td><td><b>+13.8%</b></td><td>Positive reaction — raise priced acceptably</td></tr>
+      <tr class="row-red"><td>OLY (Olympio Metals)</td><td>$820k placement + up to $1.5m SPP</td><td>$0.013/share</td><td>Significant for a ~$5m market cap company</td><td>Jacknife (Idaho), Bousquet (Quebec)</td><td><b>−33.3%</b></td><td>Confirms heavy dilution reaction flagged this morning</td></tr>
+      <tr><td>ADR (Adherium)</td><td>Up to $6.0m (Placement + AREO)</td><td>Not fully verified</td><td>Moderate for a micro-cap</td><td>General corporate</td><td>Not resumed trading</td><td>Terms known, outcome pending reinstatement</td></tr>
+      <tr><td>HZR (Hazer)</td><td>Not fully disclosed; M Resources strategic stake</td><td>Not verified</td><td>Not verified</td><td>Whyalla clean-steel bid, graphite collaboration</td><td>Not resumed trading</td><td>Strategic framing may be less dilutive than a generic raise</td></tr>
+      <tr><td>MKR, SLB</td><td>Not yet disclosed</td><td>—</td><td>—</td><td>—</td><td>Not resumed trading</td><td>Still pending by the close</td></tr>
+      <tr class="row-red"><td>CAY</td><td>Entitlement offer withdrawn; no replacement yet</td><td>—</td><td>Potentially severe if a rescue raise follows</td><td>Funding options under review</td><td>Suspended — no reaction observable</td><td>High — distress signal persists</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <caption>Exploration/resource updates reviewed this scan</caption>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr class="row-red"><td>EME (Energy Metals)</td><td>Uranium</td><td>Ngalia regional exploration update — aircore drill-testing of palaeochannel targets (54 holes, 6,837m) <b>did not yield significant uranium intercepts</b>; a new potential host unit identified in basement rock</td><td>Low-to-moderate, net negative on the headline target</td><td>Company's own highlights lead with a new "potential host" framing, but the stated target result was a miss — read past the highlights</td></tr>
+      <tr class="row-green"><td>RNU (Renascor)</td><td>Graphite</td><td>Produced battery-grade purified spherical graphite (PSG) from Siviour ore — proof-of-concept</td><td>Low-moderate, pre-revenue-material</td><td><b>+5.4%</b> price reaction — modest, proportionate to a proof-of-concept milestone</td></tr>
+      <tr><td>BTR, CBE, AVM</td><td>Gold / Copper / Silver</td><td>No new fundamental developments since 9:35am</td><td>—</td><td>See Section 1 #2 and #7 for new price-reaction/halt-status information; see <code>0935_full.md</code> for original write-ups</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <ul>
+    <li><b>FOMC decision — SUPPORTED, resolves ~6:00am AEDT tomorrow (10 Dec):</b> Due Wednesday 2:00pm ET, after today's ASX close. A CME-derived estimate dated 4 December put the probability of a <b>25bp hike</b> at ~94.6% — a shift from the more genuinely split picture described this morning. Multiple Fed-preview sources agree a hike is the base case; 2027 dot-plot guidance is the open question. <b>Not independently verified beyond secondary sourcing</b> — treat the 94.6% figure as a reported headline, not a confirmed probability.</li>
+    <li><b>Overnight Wall Street (Monday 7 Dec close, most recent dated session found):</b> <b>S&amp;P 500 −1.02%</b> to 7,222.54, <b>Nasdaq Composite</b> to 23,826.04, <b>Dow −0.7%</b>, <b>VIX +9.1%</b> to 23.64 — risk-off, driven by the Tesla–SpaceX merger-talk collapse, Nvidia delaying its quarterly filing, and caution ahead of the Fed decision. <b>No clean Tuesday (8 Dec) close was found this scan</b> — a genuine data gap, consistent with prior reports. This pre-FOMC risk-off tone is the most plausible macro explanation for today's gold/materials-sector weakness on the ASX — <b>SUPPORTED</b> as a read-through, magnitude not independently confirmed for the 8 Dec session specifically.</li>
+    <li><b>ASX 200 and sector performance TODAY — verified, a first for this report series:</b> <b>S&amp;P/ASX 200 (XJO) −0.44%</b> to 9,095.6; <b>S&amp;P/ASX 200 Materials (XMJ) −1.4%</b>; <b>S&amp;P/ASX All Ordinaries Gold Index (XGD) −2.9%</b>; <b>S&amp;P/ASX 200 Industrials (XNJ) +0.33%</b> — a clear risk-off, resources-led session with defensives/industrials outperforming, consistent with pre-FOMC de-risking in gold and broader materials. Directly explains the BTR/gold-sector weakness in Section 1 #2 despite strong company-specific news.</li>
+    <li><b>Gold price:</b> Most recent independently-dated figure found is <b>Monday 7 December close, US$3,781.02/oz</b> (down $13.97, −0.37% on the day) and an intraday AUD quote of A$5,723.01/oz at 2:53pm AEDT the same day. <b>No same-day (9 Dec) spot confirmed this scan</b> — but today's −2.9% move in the ASX Gold Index is consistent with (not proof of) a further spot pullback today, ahead of the Fed decision.</li>
+    <li><b>US/offshore litigation check (mandatory sweep category) — repeated this scan, no new hit:</b> No development dated to 9 December 2026 was found for US federal court/DOJ/agency action against ASX-linked critical-minerals/rare-earths names. The standing Dateline Resources (DTR)/Colosseum thread remains unchanged from prior reports. <b>Not verified / nothing new found</b> — absence of a hit is not proof nothing happened.</li>
+    <li><b>Commodity data gap:</b> Iron ore and lithium spot prices could not be independently verified for today — most recent dated figures found are from June 2026 (iron ore) and stale 2025 snapshots (lithium). <b>Not verified</b> — a standing gap in available tooling, not invented.</li>
+    <li><b>Critical-minerals/EU policy theme — SUPPORTED:</b> Reinforced today by EGR's confirmed, durable +21% reaction to EU Strategic Project status (Section 1 #1).</li>
+    <li><b>AI/data-centre infrastructure theme — SUPPORTED:</b> CNI continues to hold its ResetData-contract gains (+3.8% as of this afternoon, consistent with the 9:35am figure), and MP1's cyber-incident relief rally (+14.4%) suggests no broader sector cyber-sentiment contagion materialised today.</li>
+  </ul>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><b>EGR</b> — Confirmed, durable EU Strategic Project status reaction (+21.2%); genuinely new, policy-driven catalyst.</li>
+      <li><b>CBE</b> — Sharp, apparently company-specific underperformance (−11.5%) against a positive fundamental catalyst and mixed-to-positive copper peers — a real research question, not just sector beta.</li>
+      <li><b>MP1</b> — Relief rally (+14.4%) holding through the close; watch for any late forensic-analysis follow-up.</li>
+      <li><b>AEM</b> — Large (+26.5%), persistent, unexplained move on a ~$144m market cap name — worth digging into before tomorrow's open.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><b>BTR</b> — Weak day (−4.6%) but largely explained by broad gold-sector risk-off (XGD −2.9%), not stock-specific rejection — distinguish from CBE.</li>
+      <li><b>AVM, MKR, SLB, HZR, ZEU, OSL, CAY</b> — Seven names still halted/suspended at the close; resolutions still due by 11 December.</li>
+      <li><b>MX1</b> — Mixed fundamental news (lost ARPA-H continuation) but rallied +13% — a divergence worth re-checking once more information is available.</li>
+      <li><b>AR9</b> — Smaller unexplained mover (+11.1%), same caveats as AEM.</li>
+      <li><b>FOMC (tomorrow, ~6am AEDT)</b> — the dominant macro event into tomorrow's open; today's gold/materials weakness is explicitly pre-positioning for this.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group low">
+    <h3>⚠️ Avoid / Low Priority <span style="font-weight:400;">(headline sounds notable, substance or reaction is misleading)</span></h3>
+    <ul>
+      <li><b>IXR</b> — "Placement completed with strategic investor" headline; market reaction (−14.5%, below issue price) says dilution dominates the story.</li>
+      <li><b>PIL</b> — Confirmed +33.3% reaction to a percentage-growth headline on a very small absolute revenue base — discount the magnitude of the price move, not just the announcement.</li>
+      <li><b>EME</b> — "Regional Exploration Update" headline; the stated drill target was explicitly not hit.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="card">
+    <h3>1. CBE (Cobre)</h3>
+    <p><span class="label">Why it made the list:</span> Today's most puzzling divergence — a well-evidenced, de-risking maiden JORC resource at an operating copper mine, met with an 11.5% sell-off that cannot be fully explained by sector beta (ASX copper peers were mixed-to-positive today).</p>
+    <p><span class="label">What the market may be reacting to:</span> Possible profit-taking after a well-flagged resource delivery ("sell the news"), a read that the conversion from historical estimate to JORC was already priced in, or information not captured in this scan.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirming — a stabilisation or recovery over the next few sessions with no negative follow-up news. Invalidating — a negative follow-up disclosure (funding need, operational issue) the market may be anticipating.</p>
+    <p><span class="label">Biggest risk:</span> Treating a single day's price action as informative without further confirmation; CBE's fundamentals are unchanged from this morning.</p>
+    <p><span class="label">What to monitor:</span> Price action over the next 2–3 sessions relative to copper peers; any company statement responding to today's move.</p>
+  </div>
+
+  <div class="card">
+    <h3>2. EGR (EcoGraf)</h3>
+    <p><span class="label">Why it made the list:</span> The only genuinely new, policy-driven catalyst of the day with a durable (not faded) price reaction, in a structurally supported EU critical-minerals-derisking theme.</p>
+    <p><span class="label">What the market may be reacting to:</span> Confirmation that Epanko has moved from "application pending" to one of 19 EU-selected non-EU Strategic Projects — a real, binding de-risking step.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirming — a follow-up disclosure quantifying specific EU funding access or offtake progress. Invalidating — the designation carrying less practical financing benefit than the market is pricing.</p>
+    <p><span class="label">Biggest risk:</span> The designation is not a funding commitment; Tanzania country/execution risk is unaffected.</p>
+    <p><span class="label">What to monitor:</span> Any EIB/Critical Raw Materials Facility-specific announcement; broker coverage initiations.</p>
+  </div>
+
+  <div class="card">
+    <h3>3. AEM (Advanced Engineered Materials)</h3>
+    <p><span class="label">Why it made the list:</span> The largest unexplained single-day move in today's report (+26.5%, ~$144m market cap) with no company-specific news found in two separate research passes — a genuine, not-yet-closed research gap rather than a confirmed catalyst.</p>
+    <p><span class="label">What the market may be reacting to:</span> Possibly a delayed market repricing of its 2 December semiconductor-demand/milling-capacity update, a sector-wide HPA/semiconductor-materials move, or a catalyst outside this scan's visibility.</p>
+    <p><span class="label">What would confirm/invalidate the thesis:</span> Confirming — a delayed ASX announcement or price-query response surfaces a concrete driver. Invalidating — the move fades without explanation, consistent with thin-liquidity momentum.</p>
+    <p><span class="label">Biggest risk:</span> Acting on an unexplained move without a confirmed catalyst; explicitly a "watch and verify" item, not a thesis yet.</p>
+    <p><span class="label">What to monitor:</span> Any ASX aware-letter/price-query response; tomorrow's open for continuation or reversal.</p>
+  </div>
+
+  <div class="closing">
+    <h2>Today's 3 most important catalysts</h2>
+    <ol>
+      <li><b>EGR</b> — EU Strategic Project status confirmed, durable +21.2% reaction — Score 62 — the cleanest new, policy-driven catalyst of the day.</li>
+      <li><b>BTR/CBE</b> — Gold &amp; copper sector risk-off overwhelms two of the morning's strongest fundamental stories — Score 55 — the day's most important materiality-test lesson: a high Catalyst Score does not guarantee a positive same-day reaction, and CBE's underperformance against copper peers specifically deserves follow-up.</li>
+      <li><b>MP1</b> — Cyber-incident relief rally confirmed, +14.4% — Score 50 — closes the loop the morning report explicitly left open.</li>
+    </ol>
+    <p><i>Honourable mention: AEM's unexplained +26.5% move is the single most attention-worthy anomaly of the day, but is excluded from the top 3 pending an actual catalyst.</i></p>
+
+    <h2>Key market-wide risks today</h2>
+    <ul>
+      <li><b>FOMC rate decision lands ~6:00am AEDT tomorrow (10 Dec)</b>, with a hike now the reported base case (~94.6% per a 4 Dec CME-derived estimate) — today's gold-sector and materials-sector weakness on the ASX (XGD −2.9%, XMJ −1.4%) looks like pre-positioning for this.</li>
+      <li><b>Weak Wall Street session (Monday 7 Dec: S&amp;P −1.02%, VIX +9.1%)</b> ahead of the Fed decision, plus idiosyncratic names (Tesla/SpaceX, Nvidia filing delay) — a risk-off tone that has plausibly carried into today's ASX session, though Tuesday 8 Dec's own close could not be independently confirmed.</li>
+      <li><b>Seven names remain halted/suspended at the close</b> (AVM, MKR, SLB, HZR, ZEU, OSL, CAY) — all pending resolution by 11 December; a cluster of unresolved capital-raising and binary-outcome situations carrying over into tomorrow.</li>
+      <li><b>Two large unexplained price moves (AR9 +11.1%, AEM +26.5%)</b> persisting through the close with no company-specific news found — a standing research gap, not a confirmed catalyst either way.</li>
+      <li><b>Data gaps this scan:</b> Tuesday 8 December's Wall Street close, today's exact spot gold price, and current iron ore/lithium prices were not independently verifiable via available tools — treat any commentary assuming these with appropriate caution.</li>
+    </ul>
+  </div>
+
+  <footer>
+    ASX Afternoon Catalyst Report · research/screening tool, not financial advice · Generated 9 December 2026, ~3:45–3:55pm AEDT
+  </footer>
+
+</div>
+</body>
+</html>
