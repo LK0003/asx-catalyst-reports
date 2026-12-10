@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 11 Dec 2026, 9:35am</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1d2129;
+    --muted: #5b6472;
+    --border: #e1e4e9;
+    --accent: #2b5fb0;
+    --green-bg: #eafaf0;
+    --green-border: #2e9e5b;
+    --red-bg: #fdecea;
+    --red-border: #d64545;
+    --amber-bg: #fff6e0;
+    --amber-border: #d9a516;
+    --hi-bg: #fdecea;
+    --watch-bg: #fff6e0;
+    --low-bg: #eef1f4;
+    --table-stripe: #f3f5f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15181c;
+      --card-bg: #1d2127;
+      --text: #e6e8eb;
+      --muted: #9aa3ad;
+      --border: #30353c;
+      --accent: #7aa7e8;
+      --green-bg: #15301f;
+      --green-border: #3ebc6f;
+      --red-bg: #371a1a;
+      --red-border: #e06464;
+      --amber-bg: #3a2f0f;
+      --amber-border: #e6ba33;
+      --hi-bg: #371a1a;
+      --watch-bg: #3a2f0f;
+      --low-bg: #23262b;
+      --table-stripe: #23262b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15181c;
+    --card-bg: #1d2127;
+    --text: #e6e8eb;
+    --muted: #9aa3ad;
+    --border: #30353c;
+    --accent: #7aa7e8;
+    --green-bg: #15301f;
+    --green-border: #3ebc6f;
+    --red-bg: #371a1a;
+    --red-border: #e06464;
+    --amber-bg: #3a2f0f;
+    --amber-border: #e6ba33;
+    --hi-bg: #371a1a;
+    --watch-bg: #3a2f0f;
+    --low-bg: #23262b;
+    --table-stripe: #23262b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 16px 64px;
+  }
+  header.report-header {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    background: var(--low-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 16px;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 24px 0 8px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 14px 0;
+  }
+  .card.dir-up { border-left: 5px solid var(--green-border); background: linear-gradient(to right, var(--green-bg), var(--card-bg) 12%); }
+  .card.dir-down { border-left: 5px solid var(--red-border); background: linear-gradient(to right, var(--red-bg), var(--card-bg) 12%); }
+  .card.dir-mixed { border-left: 5px solid var(--amber-border); background: linear-gradient(to right, var(--amber-bg), var(--card-bg) 12%); }
+  .card-title { font-weight: 600; font-size: 1.02rem; margin-bottom: 4px; }
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin-left: 6px;
+    background: var(--low-bg);
+    color: var(--muted);
+    vertical-align: middle;
+  }
+  .score { font-weight: 700; color: var(--accent); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 0.88rem;
+  }
+  caption { text-align: left; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--low-bg);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  tr.row-up { border-left: 4px solid var(--green-border); }
+  tr.row-down { border-left: 4px solid var(--red-border); }
+  tr.row-mixed { border-left: 4px solid var(--amber-border); }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .sources { font-size: 0.82rem; color: var(--muted); }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-group {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border: 1px solid var(--border);
+  }
+  .wl-high { background: var(--hi-bg); border-color: var(--red-border); }
+  .wl-watch { background: var(--watch-bg); border-color: var(--amber-border); }
+  .wl-low { background: var(--low-bg); }
+  .wl-title { font-weight: 700; margin-bottom: 8px; }
+  .closing-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-top: 20px;
+  }
+  .note { font-size: 0.85rem; color: var(--muted); font-style: italic; }
+  .caveat { font-size: 0.85rem; color: var(--muted); }
+  code { background: var(--low-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="report-header">
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Friday, 11 December 2026 &nbsp;·&nbsp;
+    <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) &nbsp;·&nbsp;
+    <strong>Window:</strong> since ~7:00pm AEDT 10 Dec<br>
+    <strong>Announcements reviewed:</strong> ~80+ &nbsp;·&nbsp;
+    <strong>Material items found:</strong> ~15 company-specific + 1 broad macro catalyst &nbsp;·&nbsp;
+    <strong>High-priority candidates:</strong> 4 (WOW, BSA, GL1, BM8)
+  </div>
+  <div class="disclaimer">
+    This is a research/screening tool, not financial advice. Nothing here is a recommendation to buy, sell, enter or short — it is evidenced research for the reader's own judgment. Fact, interpretation and speculation are kept visibly separate; anything unconfirmed is marked <strong>"Not verified."</strong>
+  </div>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="card dir-down">
+  <div class="card-title">1. WOW — Woolworths Group <span class="badge">🔴 Other / Cyber incident</span></div>
+  <p><strong>Time:</strong> Ongoing (second incident disclosed 8 Dec; broker note 11 Dec) &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 55/100</span></p>
+  <p><strong>Announcement:</strong> Two separate cyber incidents — 4 Dec: unauthorised access to the customer database (reportedly ~14m records affected, loyalty data reportedly offered on dark-web forums); 8 Dec: a second, broader incident forcing Woolworths to shut down online shopping, Everyday Rewards, Big W and Milkrun across Australia/NZ (physical stores stayed open; working with ASD/National Office of Cyber Security).</p>
+  <p><strong>Score breakdown:</strong> Materiality 18/25, Surprise 8/20, Financial impact 12/20, Sector support 5/10 (contradicted), Liquidity 10/10, Technical 0/10 (not verified), Freshness 2/5</p>
+  <p><strong>Why it matters:</strong> A second breach layered on the first escalated this from a data-privacy incident into a multi-platform digital shutdown. Ord Minnett reiterated a "lighten" rating and $37.00 target, citing an estimated ~$29m/day in lost online sales.</p>
+  <p><strong>Financial impact:</strong> The ~$29m/day figure is an <strong>Ord Minnett broker estimate</strong>, not company-confirmed — directional only.</p>
+  <p><strong>Expectation/surprise:</strong> Largely already priced in (WOW fell 1.27% to $40.28 on 8 Dec); today's note reiterates an existing view rather than adding new facts, but the overhang remains live and unresolved.</p>
+  <p><strong>Key risks:</strong></p>
+  <ul>
+    <li>Unknown duration of the digital-channel shutdown</li>
+    <li>Regulatory/class-action exposure from the data breach itself</li>
+    <li>The daily revenue-loss estimate is unconfirmed and could move either way</li>
+  </ul>
+  <p><strong>What to watch:</strong> Any ASX update on service restoration; confirmation/correction of the revenue estimate; Coles' (COL) commentary at today's AGM for sector read-through.</p>
+  <p class="sources">Sources: <a href="https://www.itnews.com.au/news/woolworths-shuts-off-web-properties-system-access-as-second-cyber-incident-detected-630975">itnews.com.au</a> · <a href="https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html">Woolworths Group newsroom</a> · <a href="https://kalkinemedia.com/au/news/market-updates/will-the-asx-200-hold-its-rally-after-wall-streets-sharp-ai-led-selloff">Kalkine Media</a></p>
+</div>
+
+<div class="card dir-up">
+  <div class="card-title">2. BSA — BSA Limited <span class="badge">🟢 Acquisition</span></div>
+  <p><strong>Time:</strong> 9:24am &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 55/100</span></p>
+  <p><strong>Announcement:</strong> Completion of the acquisition of Eonetics (tethered-drone/aerial infrastructure business).</p>
+  <p><strong>Score breakdown:</strong> Materiality 18/25 (deal ~A$17.5m vs BSA's own market cap of only ~A$25m), Surprise 10/20, Financial impact 15/20, Sector support 5/10, Liquidity 3/10 (microcap), Technical 0/10, Freshness 4/5</p>
+  <p><strong>Why it matters:</strong> A deal this large relative to BSA's size materially changes its earnings base and risk profile — closer to transformational than a bolt-on.</p>
+  <p><strong>What changed:</strong> Binding SPA (signed 21 Oct 2026) has now completed.</p>
+  <p><strong>Key risks:</strong> Integration risk given deal size; microcap liquidity can exaggerate price moves.</p>
+  <p><strong>What to watch:</strong> Any updated earnings guidance reflecting the enlarged business.</p>
+  <p class="sources">Sources: ASX announcements feed · <a href="https://smallcaps.com.au">smallcaps.com.au</a> · <a href="https://businessnewsaustralia.com">businessnewsaustralia.com</a> (October signing coverage)</p>
+</div>
+
+<div class="card dir-up">
+  <div class="card-title">3. GL1 — Global Lithium Resources <span class="badge">🟢 Takeover</span></div>
+  <p><strong>Time:</strong> 8:27am &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 45/100</span></p>
+  <p><strong>Announcement:</strong> FIRB approval received for the Titan Scheme.</p>
+  <p><strong>Score breakdown:</strong> Materiality 15/25 (de-risking, not new value), Surprise 5/20, Financial impact 10/20 (price fixed at A$1.15/sh), Sector support 5/10, Liquidity 6/10, Technical 0/10, Freshness 4/5</p>
+  <p><strong>Why it matters:</strong> Clears a key condition on the binding scheme with Titan Australia Mining — a cash offer reported around A$1.15/share (~73% premium to pre-bid price; total deal value reported inconsistently, roughly A$237–333m, not fully reconciled).</p>
+  <p><strong>What changed:</strong> Regulatory approval received; shareholder vote expected late Dec 2026, implementation targeted mid-Jan 2027.</p>
+  <p><strong>Key risks:</strong> Residual shareholder-vote risk; lithium-sector sentiment shifts before implementation.</p>
+  <p><strong>What to watch:</strong> Scheme meeting date/outcome.</p>
+  <p class="sources">Sources: <a href="https://mining.com.au">mining.com.au</a> · ASX announcements feed</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">4. BM8 — Battery Age Minerals <span class="badge">🟡 Trading halt / Other</span></div>
+  <p><strong>Time:</strong> Escalated to voluntary suspension (LR 17.2) at 9:09am today &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; Catalyst Score: not meaningfully scorable — subject matter unknown</p>
+  <p><strong>Announcement:</strong> Suspension pending an announcement on "recent media speculation," running until the earlier of that announcement or the start of trade Tuesday 15 Dec.</p>
+  <p><strong>Why it matters:</strong> Escalation from a standard halt (lodged 9 Dec) to a formal LR 17.2 suspension is an unusual step that typically signals the company needs more time to respond to something substantive. The multi-day window is also unusually long.</p>
+  <p><strong>Key risks:</strong> Complete information vacuum — the "media speculation" has not been identified in sources checked this scan.</p>
+  <p><strong>What to watch:</strong> The resolving announcement, due by Tuesday 15 December at the latest.</p>
+  <p class="sources">Source: ASX announcements PDF (full text verified)</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">5. AMX — Aerometrex Limited <span class="badge">🟡 Management change</span></div>
+  <p><strong>Time:</strong> 9:33am &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: ~32/100</span></p>
+  <p><strong>Announcement:</strong> Appointment of a new CEO.</p>
+  <p><strong>Why it matters:</strong> Aerometrex engaged advisers for a strategic options review in Nov 2026; a CEO change this soon after may be connected to that review's outcome — <strong>this link is not verified</strong>.</p>
+  <p><strong>What to watch:</strong> Any accompanying strategic-review update; new CEO's background/mandate.</p>
+  <p class="sources">Source: ASX announcements feed</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">6. New, unexplained halts: AMU, AD1, AS1, LRD <span class="badge">🟡 Trading halt</span></div>
+  <p><strong>Time:</strong> 8:50am–9:13am &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y (all four)</p>
+  <p><strong>Why it matters:</strong> Four unrelated small caps (American Uranium, Adneo, Asara Resources, Lord Resources) halting within a 25-minute window is a flag, not a catalyst in itself — reasons not yet disclosed beyond the generic halt headline.</p>
+  <p><strong>What to watch:</strong> Resolving announcements likely at/after the open.</p>
+  <p class="sources">Source: ASX announcements feed</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">7. SNX — Sierra Nevada Gold <span class="badge">🟡 Exploration</span></div>
+  <p><strong>Time:</strong> 8:26am &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y</p>
+  <p><strong>Announcement:</strong> "High-grade copper discovery" at the As Safra project, Saudi Arabia.</p>
+  <p><strong>Why it matters:</strong> The company already holds a known high-grade system (historic rock chips to 15.8% Cu/5.83g/t Au; prior intercepts including 5.0m@4.07% Cu). Without today's specific figures (<strong>not verified</strong>), this can't be distinguished from an incremental step-out versus a genuinely new zone.</p>
+  <p><strong>What to watch:</strong> The primary ASX PDF for actual assay figures.</p>
+  <p class="sources">Source: <a href="https://www.marketindex.com.au/asx/snx">marketindex.com.au/asx/snx</a></p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">8. RDN / ANX — Raiden Resources / Anax Metals <span class="badge">🟡 Other</span></div>
+  <p><strong>Time:</strong> 8:24am &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y</p>
+  <p><strong>Announcement:</strong> Raiden enters an option to sell the Mt Sholl (WA) Ni-Cu-PGE project to Anax Metals.</p>
+  <p><strong>Why it matters:</strong> Portfolio restructuring for two microcaps; a prior Mt Sholl option (June 2026) was struck with a different counterparty (Forgent PLC) — whether today's deal supersedes or runs alongside that is <strong>not verified</strong>.</p>
+  <p class="sources">Source: <a href="https://www.marketindex.com.au/asx/rdn">marketindex.com.au/asx/rdn</a></p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<caption>Status of halts as of 9:35am AEDT, 11 Dec 2026</caption>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr class="row-mixed"><td>BM8</td><td>Battery Age Minerals</td><td>9 Dec (escalated 9:09am today)</td><td>Media speculation</td><td>Voluntary suspension (LR 17.2), resolve by Tue 15 Dec</td><td>High — unusual escalation, unknown subject</td></tr>
+<tr><td>MKR</td><td>Manuka Resources</td><td>9 Dec 9:17am</td><td>Capital raising</td><td>Still halted</td><td>Moderate — raising outcome pending</td></tr>
+<tr><td>ZEU</td><td>Zeus Resources</td><td>9 Dec 9:08am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>AEM</td><td>Advanced Engineered Materials</td><td>10 Dec 1:00pm</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>IXC</td><td>Invex Therapeutics</td><td>10 Dec 9:22am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>HMD</td><td>HeraMED</td><td>10 Dec 9:41am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>AR9</td><td>archTIS</td><td>10 Dec 9:16am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>BC8</td><td>Black Cat Syndicate</td><td>10 Dec 10:12am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+<tr class="row-mixed"><td>AMU</td><td>American Uranium</td><td>Today 9:13am</td><td>Not yet disclosed</td><td>New, unresolved</td><td>Unknown</td></tr>
+<tr class="row-mixed"><td>AD1</td><td>Adneo</td><td>Today 9:13am</td><td>Not yet disclosed</td><td>New, unresolved</td><td>Unknown</td></tr>
+<tr class="row-mixed"><td>AS1</td><td>Asara Resources</td><td>Today 9:05am</td><td>Not yet disclosed</td><td>New, unresolved</td><td>Unknown</td></tr>
+<tr class="row-mixed"><td>LRD</td><td>Lord Resources</td><td>Today 8:50am</td><td>Not yet disclosed</td><td>New, unresolved</td><td>Unknown</td></tr>
+<tr class="row-up"><td>AVM</td><td>Advance Metals</td><td>9 Dec</td><td>Capital raising</td><td>Resolved 9:16am today</td><td>Raised up to $4.5m (placement + SPP)</td></tr>
+<tr class="row-up"><td>ORT</td><td>Ortus Minerals</td><td>9 Dec</td><td>Pending approval</td><td>Resolved 9:19am today</td><td>Arrowsmith North environmental amendments approved</td></tr>
+<tr class="row-up"><td>HZR</td><td>Hazer Group</td><td>9 Dec</td><td>Correction: resolved 9 Dec 9:59am</td><td>Resolved (not pending, as earlier sweep assumed)</td><td>M Resources investment/collaboration expansion</td></tr>
+<tr class="row-up"><td>TAT</td><td>Tartana Minerals</td><td>9 Dec</td><td>Drilling results</td><td>Resolved 10 Dec</td><td>73.4m @ 0.89% Cu</td></tr>
+<tr class="row-up"><td>OSL</td><td>OncoSil Medical</td><td>9 Dec</td><td>Clinical update</td><td>Resolved 10 Dec</td><td>G-BA study-partner appointment, German trial</td></tr>
+</tbody>
+</table>
+<p class="caveat"><em>Note: AEM/IXC/HMD/AR9/BC8 were actually initiated 10 December, not 9 December as assumed in the 8:15am sweep — flagging the correction rather than guessing reasons.</em></p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No Appendix 4E, 4D, 4C or 5B filings were found in this window — expected, since December-quarter 4C/5B reports aren't due until late January 2027. Only routine LIC monthly NTA/portfolio updates (FIR, S3G, FSM, ALI, NCC, NAC, LSF, NSC) were lodged; these move with the broader market and are not earnings events. <strong>No guidance upgrades or downgrades identified.</strong></p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>CAY (Canyon Resources)</td><td>Revised offer, up to A$61.9m</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Minim Martap bauxite project (Cameroon) completion funding</td><td>Prior offer (26 Nov, up to A$70m at $0.034/sh) reportedly saw ~A$48m shortfall — today's smaller figure consistent with a downsized/underwritten raise after weak take-up</td></tr>
+<tr><td>AVM (Advance Metals)</td><td>Up to $4.5m, placement + SPP</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Repeated small raises in recent months ($1.5m, $2.55m, $13m) — ongoing cash-burn pattern</td></tr>
+<tr><td>CPN (Caspin Resources)</td><td>"Strategic Placement," amount not confirmed</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>"Strategic" framing noted only in headline, not independently verified</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>GL1</td><td>Lithium</td><td>FIRB approval, Titan Scheme</td><td>De-risking, not new value (price fixed)</td><td>Covered in Section 1</td></tr>
+<tr><td>SNX</td><td>Copper/gold</td><td>"High-grade copper discovery," As Safra</td><td>Figures not verified</td><td>Likely extension of known system, not confirmed new zone</td></tr>
+<tr><td>STK</td><td>Gold</td><td>Gradina exploration target growth potential</td><td>Low-moderate</td><td>Exploration target only, not a JORC resource; likely partly priced in</td></tr>
+<tr><td>ORE</td><td>Gold</td><td>High-grade mineralisation, Casa Berardi</td><td>Moderate pending verification</td><td>Operating mine; likely supports mine life rather than new discovery</td></tr>
+<tr><td>EM2</td><td>Copper</td><td>Oracle Ridge drilling update</td><td>Likely incremental</td><td>Continuation of disclosed JV-funded program</td></tr>
+<tr><td>EL8</td><td>Uranium</td><td>Pilot plant upgrade update, Marenica</td><td>Moderate if confirmed</td><td>Final beneficiation stage uplift not yet demonstrated; "update" wording suggests operational, not a new milestone</td></tr>
+<tr><td>VUL</td><td>Lithium</td><td>Chemical plant construction "ahead of schedule"</td><td>Moderately positive if accurate</td><td>Prior company language said "on time," not "ahead" — acceleration claim not independently verified</td></tr>
+<tr><td>MML</td><td>Zircon</td><td>Barossa Zircon acquisition update</td><td>Not verified</td><td>Update only, no new figures confirmed</td></tr>
+</tbody>
+</table>
+<p class="caveat"><strong>Commodity price summary</strong> (directional only — figures could not be pinned to a single reliable same-day source): Gold elevated (recent range US$3,700–4,300/oz) but fell ~2.1% overnight to ~US$3,719.5/oz on rising-rate expectations — a headwind for gold producers. Copper near record levels (LME three-month ~US$14,000+/t) on a concentrate shortage — supportive for SNX, EM2. Uranium (U3O8 spot) firmed to ~US$89–90/lb from ~US$82/lb — supportive for EL8. Iron ore reported inconsistently ("firmer" vs "rangebound ~US$96–98/t") — precise level not verified. Lithium carbonate/spodumene data is stale (early-Sept figures, softening) — a soft-to-flat backdrop for GL1/VUL news. WTI/Brent not updated with fresher same-day figures this pass.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><strong>Macro snapshot</strong> (updated, more severe than the 8:15am estimate): Wall Street's Thursday session (10 Dec US date) closed sharply lower — Dow Jones <strong>-3.13%</strong> to 49,148.59, S&amp;P 500 <strong>-2.91%</strong> to 7,046.57, Nasdaq Composite <strong>-3.03%</strong> to 23,334.34 (CNBC, 24/7 Wall St). Confirmed trigger: <strong>Nscale</strong>, a Nvidia-backed UK neocloud building the Monarch data-centre campus in West Virginia tied to Anthropic's ~US$44.6bn compute deal, paused construction pending fresh financing (targeting Q1 2027 close). This compounded this week's Fed decision: a 25bp hike to 4.00–4.25%, with guidance toward two more 2027 hikes against sticky US CPI (+3.7% y/y). Nvidia fell ~4–5%; Caterpillar -7–8%; CoreWeave/Nebius -5–9%; the KBW regional bank index -2% (-21% from its recent high).</p>
+<p><strong>ASX 200 SPI futures</strong> have deteriorated through the morning: an early read had futures down ~120pts/1.3%, a later read showed <strong>futures down 138pts/1.51% to 8,982</strong> (ASX200 closed Thu +0.15% to 9,096.5). <strong>AUD/USD</strong> fell roughly 1.4% toward US$0.64 (single-source, not cross-verified). Australian 10-year bond yield move: <strong>not verified</strong>. Domestically, the RBA held at 4.85% this week; Treasurer Chalmers' MYEFO (reportedly ~$13.2bn in savings measures) is a secondary domestic catalyst — <strong>not confirmed as released</strong>.</p>
+<table>
+<thead><tr><th>Sector</th><th>Verdict</th><th>Reasoning</th></tr></thead>
+<tbody>
+<tr class="row-down"><td>Tech/data-centre (NXT, MP1, WTC)</td><td>🔴 CONTRADICTED</td><td>Nscale's funding-driven pause is a direct negative read-through for the AI-buildout thesis</td></tr>
+<tr class="row-mixed"><td>Banks (CBA, NAB, WBC, ANZ)</td><td>🟡 NEUTRAL</td><td>Not AI-exposed; higher-for-longer Fed stance is mixed for net interest margins</td></tr>
+<tr class="row-down"><td>Gold producers (NEM, EVN, NST)</td><td>🔴 CONTRADICTED</td><td>Gold futures -2.1% overnight on rising-rate expectations pressures equities despite long-term bullish setup</td></tr>
+<tr class="row-mixed"><td>Iron ore majors (BHP, RIO, FMG)</td><td>🟡 NEUTRAL/mildly supported</td><td>Largely insulated from the AI-financing shock; iron ore reported firming into Friday</td></tr>
+<tr class="row-mixed"><td>Energy (STO, WDS)</td><td>🟡 NEUTRAL</td><td>Oil mixed overnight; no AI/Fed-specific catalyst for energy</td></tr>
+<tr class="row-down"><td>Consumer discretionary/retail</td><td>🔴 CONTRADICTED</td><td>WOW cyber overhang plus risk-off tone; Coles AGM today adds sector scrutiny</td></tr>
+<tr class="row-down"><td>Lithium</td><td>🔴 CONTRADICTED (inferred)</td><td>High-beta battery-metals names typically sell off hardest in risk-off shocks; existing glut compounds this — reasoned inference, not same-day confirmed</td></tr>
+<tr class="row-mixed"><td>Uranium</td><td>🟡 NEUTRAL</td><td>No overnight catalyst either way; underlying commodity firming (see Section 5)</td></tr>
+<tr class="row-down"><td>US-exposed industrials</td><td>🔴 CONTRADICTED</td><td>Direct sympathy risk from the scale of the US indices' fall</td></tr>
+</tbody>
+</table>
+<p class="sources">Sources: <a href="https://www.fool.com.au/2026/12/11/5-things-to-watch-on-the-asx-200-on-friday-11-december-2026/">Motley Fool AU</a> · <a href="https://www.finnewsnetwork.com.au/archives/finance_news_network6343400.html">Finance News Network</a> · <a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html">CNBC</a> · <a href="https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/">24/7 Wall St</a> · <a href="https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953">Reuters/Investing.com</a> · <a href="https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/">DataCenterDynamics</a> · <a href="https://kalkinemedia.com/au/news/market-updates/will-the-asx-200-hold-its-rally-after-wall-streets-sharp-ai-led-selloff">Kalkine Media</a></p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group wl-high">
+  <div class="wl-title">🔥 High Priority</div>
+  <ul>
+    <li><strong>WOW</strong> — second cyber incident forcing multi-platform shutdown; ongoing, quantifiable (if unconfirmed) revenue drag</li>
+    <li><strong>BSA</strong> — Eonetics acquisition completed, deal size &gt;50% of own market cap</li>
+    <li><strong>GL1</strong> — FIRB approval de-risks binding $1.15/share cash takeover ahead of shareholder vote</li>
+    <li><strong>BM8</strong> — escalated to formal suspension over unidentified "media speculation," resolving by Tue 15 Dec at latest</li>
+  </ul>
+</div>
+
+<div class="watchlist-group wl-watch">
+  <div class="wl-title">👀 Watch</div>
+  <ul>
+    <li><strong>AMX</strong> — new CEO appointment, possible (unconfirmed) link to Nov strategic review</li>
+    <li><strong>AMU, AD1, AS1, LRD</strong> — new, unexplained halts this morning</li>
+    <li><strong>MKR, ZEU, AEM, IXC, HMD, AR9, BC8</strong> — still-unresolved halts from 9–10 Dec, could drop news at/after open</li>
+    <li><strong>SNX, STK, ORE, EM2, EL8, VUL</strong> — exploration/operational headlines needing primary-source verification before being treated as material</li>
+    <li><strong>RDN/ANX</strong> — Mt Sholl option deal; watch for clarity on prior Forgent PLC option status</li>
+    <li><strong>DTR</strong> (Dateline Resources) — Ninth Circuit stay-motion decision pending on the Colosseum Gold-HREE injunction; binary and could land any day</li>
+  </ul>
+</div>
+
+<div class="watchlist-group wl-low">
+  <div class="wl-title">⚠️ Avoid / Low Priority</div>
+  <ul>
+    <li>Routine LIC monthly NTA/portfolio updates (FIR, S3G, FSM, ALI, NCC, NAC, LSF, NSC)</li>
+    <li>Routine substantial-holder and director's-interest notices</li>
+    <li>Routine on-market buy-back notices (~30 tickers)</li>
+    <li>FPR (FleetPartners) — procedural update on scheme conditions precedent, not a new catalyst</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>WOW — Woolworths Group</h3>
+<p><strong>Why it made the list:</strong> A live, escalating operational crisis (two breaches, multi-platform shutdown) at a top-20 ASX name, with a broker already attaching a dollar figure to the damage.</p>
+<p><strong>What the market may be reacting to:</strong> Duration/scale of the outage and whether the ~$29m/day estimate proves conservative or overstated.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> A company-issued update quantifying revenue impact or confirming a restoration timeline would confirm; a swift, clean restoration with no quantified hit would invalidate the "material drag" framing.</p>
+<p><strong>Biggest risk:</strong> The financial figure in circulation is a broker estimate, not company-confirmed.</p>
+<p><strong>What to monitor:</strong> ASX announcements for a restoration update; Coles' commentary at today's AGM; any regulatory response (ASD/National Office of Cyber Security).</p>
+
+<h3>GL1 — Global Lithium Resources</h3>
+<p><strong>Why it made the list:</strong> A binding, already-priced cash takeover that just cleared a major regulatory hurdle (FIRB) — a clean scheme-completion setup rather than a speculative story.</p>
+<p><strong>What the market may be reacting to:</strong> Reduced deal-break risk ahead of the shareholder vote.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> A clean shareholder vote in late December and on-schedule mid-January implementation would confirm; a delay, revised terms, or a competing bid would invalidate it.</p>
+<p><strong>Biggest risk:</strong> Residual shareholder-vote risk and lithium-sector sentiment shifts before implementation.</p>
+<p><strong>What to monitor:</strong> Scheme meeting notice/date; any amendment to deal terms.</p>
+
+<h3>DTR — Dateline Resources</h3>
+<p><strong>Why it made the list:</strong> A genuinely binary, pending US federal court outcome (Ninth Circuit stay motion on the Colosseum Gold-HREE preliminary injunction) that could move the stock sharply with no notice, and that a standard ASX-announcements-only scan would miss entirely.</p>
+<p><strong>What the market may be reacting to:</strong> Nothing new today — this is a "watch for the ruling" pick. DTR fell 9.09% to A$0.10 on 4 Dec 2026 for reasons not specified in sources checked.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> A ruling staying the injunction would be positive for project continuation; a ruling upholding it would be negative and could reinforce recent weakness.</p>
+<p><strong>Biggest risk:</strong> Court timing is unpredictable and could take weeks or months — a medium-term watch item, not an imminent one.</p>
+<p><strong>What to monitor:</strong> Ninth Circuit Court of Appeals docket; any DTR ASX announcement referencing the appeal.</p>
+
+<div class="closing-box">
+  <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>WOW</strong> — second cyber incident / multi-platform shutdown — Score 55 — Live, escalating crisis at a major retailer with a broker-estimated ~$29m/day revenue hit; unresolved going into the open.</li>
+    <li><strong>BSA</strong> — Eonetics acquisition completed — Score 55 — Deal value exceeds half of BSA's own market cap, materially changing its earnings base.</li>
+    <li><strong>GL1</strong> — FIRB approval for Titan Scheme — Score 45 — Clears a key condition on a binding $1.15/share cash takeover ahead of the shareholder vote.</li>
+  </ol>
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li>Wall Street's AI-infrastructure financing scare (Nscale's Monarch campus pause) risks continued weakness and sympathy selling in AI/data-centre-exposed ASX names (NXT, MP1, WTC).</li>
+    <li>The Fed's hawkish signal (two more hikes flagged for 2027 against sticky US CPI) supports a higher-for-longer rate backdrop — a headwind for gold miners and other rate-sensitive sectors.</li>
+    <li>AUD weakness (~-1.4% toward US$0.64, single-source) raises imported-inflation risk and adds cross-currents for AUD-reporting importers/exporters.</li>
+    <li>The WOW cyber crisis adds a retail-sector overhang on the same day as the Coles AGM, risking broader sentiment spillover into consumer discretionary names.</li>
+    <li>A cluster of unresolved trading halts (MKR, ZEU, AEM, IXC, HMD, AR9, BC8, plus today's new AMU, AD1, AS1, LRD) could drop material, market-moving news with little warning at or shortly after the open.</li>
+  </ul>
+</div>
+
+<p class="note">Research/screening report. Prepared ~9:35am AEDT, 11 December 2026. Not financial advice.</p>
+
+</div>
+</body>
+</html>
