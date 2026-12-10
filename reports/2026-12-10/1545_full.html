@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 10 December 2026</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#1c2230; --muted:#5b6472; --border:#e1e4ea;
+    --accent:#2454ff; --green:#1a8f4c; --green-bg:#eafaf0; --red:#c62d2d; --red-bg:#fdecec;
+    --amber:#b4790a; --amber-bg:#fff6e5; --head-bg:#10192f; --head-text:#eef1f8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:32px 16px 80px;}
+  header.masthead{
+    background:var(--head-bg); color:var(--head-text); border-radius:12px;
+    padding:28px 28px 22px; margin-bottom:28px;
+  }
+  header.masthead h1{margin:0 0 8px; font-size:1.6rem; letter-spacing:.01em;}
+  header.masthead .meta{font-size:.92rem; color:#c7cee0; line-height:1.7;}
+  header.masthead .meta b{color:var(--head-text);}
+  .disclaimer{
+    font-size:.85rem; color:#aab2c7; margin-top:14px; border-top:1px solid #2a3552; padding-top:12px;
+  }
+  h2{
+    font-size:1.25rem; margin:40px 0 14px; padding-bottom:8px; border-bottom:2px solid var(--accent);
+    color:var(--text);
+  }
+  h3{font-size:1.05rem; margin:28px 0 6px; color:var(--text);}
+  h3 .rank{color:var(--accent); font-weight:800;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:18px 20px; margin-bottom:16px;
+  }
+  .badge-row{display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 12px;}
+  .badge{
+    display:inline-block; font-size:.78rem; font-weight:700; padding:3px 10px; border-radius:999px;
+    border:1px solid var(--border); color:var(--muted); background:#f1f2f5;
+  }
+  .badge.score{color:#fff; background:var(--accent); border-color:var(--accent);}
+  .dir-green{border-left:5px solid var(--green); background:var(--green-bg);}
+  .dir-red{border-left:5px solid var(--red); background:var(--red-bg);}
+  .dir-amber{border-left:5px solid var(--amber); background:var(--amber-bg);}
+  .dir-icon{font-size:1.1rem; margin-right:4px;}
+  table{width:100%; border-collapse:collapse; margin:10px 0 24px; font-size:.92rem;}
+  caption{caption-side:top; text-align:left; font-weight:700; margin-bottom:6px;}
+  th,td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top;}
+  th{background:#eef0f4; font-size:.82rem; text-transform:uppercase; letter-spacing:.03em; color:var(--muted);}
+  tbody tr:nth-child(even){background:#fafbfc;}
+  tr.row-green td:first-child{border-left:4px solid var(--green);}
+  tr.row-red td:first-child{border-left:4px solid var(--red);}
+  tr.row-amber td:first-child{border-left:4px solid var(--amber);}
+  ul,ol{padding-left:22px;}
+  li{margin-bottom:4px;}
+  .watchlist-group{border-radius:10px; padding:16px 20px; margin-bottom:14px;}
+  .watchlist-group.high{background:var(--green-bg); border:1px solid #bfe8cf;}
+  .watchlist-group.mid{background:var(--amber-bg); border:1px solid #f0dca8;}
+  .watchlist-group.low{background:var(--red-bg); border:1px solid #f3c9c9;}
+  .watchlist-group h3{margin-top:0;}
+  .sources{font-size:.85rem; color:var(--muted); margin-top:10px;}
+  .sources a{color:var(--accent);}
+  .label{font-weight:700; color:var(--text);}
+  .closing{
+    background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:20px 22px; margin-top:34px;
+  }
+  .closing h2{margin-top:0;}
+  footer{margin-top:40px; font-size:.82rem; color:var(--muted); text-align:center;}
+  a{color:var(--accent);}
+  code{background:#eef0f4; padding:1px 5px; border-radius:4px; font-size:.88em;}
+  .nv{color:var(--muted); font-style:italic;}
+  .carry{font-size:.82rem; color:var(--muted); font-style:italic; margin:0 0 10px;}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+      --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+      --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+    }
+    th{background:#222837;}
+    tbody tr:nth-child(even){background:#161b24;}
+  }
+  :root[data-theme="dark"]{
+    --bg:#11151c; --card:#1a1f29; --text:#e7e9ee; --muted:#9aa3b2; --border:#2b3140;
+    --accent:#6e93ff; --green:#36c37a; --green-bg:#0f2a1c; --red:#ff6b6b; --red-bg:#2b1414;
+    --amber:#e3ad4e; --amber-bg:#2c2111; --head-bg:#070b14; --head-text:#eef1f8;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <h1>ASX Afternoon Catalyst Report</h1>
+    <div class="meta">
+      <div><b>Date:</b> Thursday, 10 December 2026</div>
+      <div><b>Scan time:</b> ~3:45pm AEDT (Melbourne), ahead of the ~4:00pm close</div>
+      <div><b>Window covered:</b> Full trading day, with primary focus on ~12:45pm–3:45pm AEDT since the 12:50pm sweep</div>
+      <div><b>Announcements reviewed:</b> ~358 on ASX's "today" feed as of 3:45pm (86 lodged after the 12:50pm cutoff)</div>
+      <div><b>Material announcements found:</b> ~12 new this afternoon, plus confirmed follow-through on 4 morning stories &nbsp;·&nbsp; <b>High-priority candidates:</b> 3</div>
+      <div><b>New vs carried over:</b> Items 1–8 in Section 1 are genuinely new content first disclosed this afternoon. Items 9–10 are confirmed follow-through/price updates on stories already reported at 9:35am/12:50pm — not re-reported in full.</div>
+    </div>
+    <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing here is a recommendation to buy, sell, enter or short anything — it is evidenced research for the reader to weigh.</div>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="card dir-red">
+    <h3><span class="rank">1.</span> ATA — Atturra — FY27 Trading Update and Withdrawal of Guidance</h3>
+    <div class="badge-row">
+      <span class="badge">2:15pm</span>
+      <span class="badge">Guidance down / Withdrawal</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 75/100</span>
+      <span class="badge">🔴 Negative</span>
+    </div>
+    <p><span class="label">Why it matters:</span> Atturra is withdrawing the FY27 guidance it issued on 26 August 2026, in which it had forecast <i>record</i> full-year EBIT and underlying EBITDA. It now expects revenue growth "approximately in line with CPI" instead of its normal 10–20% target, a first-half <b>loss</b>, and profit only in 2H FY27.</p>
+    <p><span class="label">What changed:</span> A full guidance reversal — from "record year" to a forecast first-half loss — inside roughly 3.5 months, driven by higher-than-anticipated 1H investment costs and softer trading conditions.</p>
+    <p><span class="label">Expectation/surprise:</span> Large negative surprise — no guidance pointed to a 1H loss three months after an upgraded "record year" framing.</p>
+    <p><span class="label">Technical/price-reaction:</span> <b>Confirmed.</b> ATA last traded $0.23–0.24, down <b>~17.9%</b> on the day (ASX header feed), on volume of ~112,500 shares — a clean, high-conviction match to the announcement.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>No quantitative guidance stands at all now — forecasting risk is elevated into FY27 reporting.</li>
+      <li>Execution risk on the $1.5m Q3 FY27 operational-improvement spend; benefits not expected until February 2027.</li>
+    </ul>
+    <p><span class="label">What to watch:</span> Broker note revisions; whether the stock stabilises or keeps falling into the close.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=ATA&amp;timeframe=D&amp;period=M">ASX ATA announcements</a></div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">2.</span> MYR — Myer — AGM Trading Update: comp sales down, shares rally</h3>
+    <div class="badge-row">
+      <span class="badge">8:39am (content); 3:02pm (AGM results)</span>
+      <span class="badge">Guidance down (fundamentals)</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 72/100</span>
+      <span class="badge">🟡 Fundamentals negative, price positive</span>
+    </div>
+    <p><span class="label">Why it matters:</span> For the first 19 weeks of FY27, Myer Group <b>comparable sales were 2.8% lower and actual sales 5.3% lower</b> (Myer Retail: comp −1.5%, actual −4.5%; Myer Apparel Brands: comp −8.7%, actual −8.8%). The Executive Chair said conditions "have continued to deteriorate into FY27" and flagged a "more subdued Black Friday" — the opposite seasonal pattern to December 2025's "encouraging start," which drove the stock up almost 10%.</p>
+    <p><span class="label">What changed:</span> Confirmed negative like-for-like sales print, replacing the morning report's "not verified" flag.</p>
+    <p><span class="label">Expectation/surprise:</span> Genuine negative surprise on fundamentals — FY26 full-year comp sales were +0.7%, so −2.8% in the first 19 weeks of FY27 is a deterioration.</p>
+    <p><span class="label">Technical/price-reaction — the interesting part:</span> <b>Confirmed:</b> MYR last traded $0.215, <b>up ~7.5%</b> on heavy volume (~18.4m shares) — rising despite a clearly negative sales print. Plausible (not verified) explanations: the market may have braced for worse given trends flagged since September; Solomon Lew's election to the board (99.5%+ support) may read as a governance/strategic positive given his Premier Investments ties; or a "sell the rumour, buy the fact" dynamic. <b>This divergence is flagged as a genuine, unresolved surprise</b>, not assumed bullish.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>Management's own language signals a deteriorating trend, with peak trading explicitly called "critical."</li>
+      <li>Myer Apparel Brands' comp sales (−8.7%) are meaningfully worse than Myer Retail's (−1.5%).</li>
+    </ul>
+    <p><span class="label">What to watch:</span> Whether the +7.5% move holds into the close; any analyst commentary explaining the divergence.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=MYR&amp;timeframe=D&amp;period=M">ASX MYR announcements</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">3.</span> NXT — NEXTDC — Ackland completes stake build to 19.9%; stock surges to fresh highs</h3>
+    <div class="badge-row">
+      <span class="badge">2:48pm</span>
+      <span class="badge">Takeover-adjacent (continuation)</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 70/100</span>
+      <span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">Why it matters:</span> Digital Realty (NYSE:DLR) and Goodman Group (ASX:GMG), via their 50:50 Ackland Investments vehicle, confirmed completion of the stake increase to <b>19.9%</b> at an <b>average price of $10.74/share</b>, making Ackland NXT's largest shareholder. No present intention of a control proposal, but the right is reserved.</p>
+    <p><span class="label">What changed:</span> Formal completion of the stake-build (previously partial, pending FIRB) — today discloses the average acquisition price for the first time.</p>
+    <p><span class="label">Technical/price-reaction — notable:</span> <b>Confirmed:</b> NXT last traded <b>$11.94, up ~15.1%</b> on very heavy volume (~47.8m shares) — a fresh high sitting <b>above both</b> the original raid price ($9.50) <b>and</b> Ackland's own average cost ($10.74). The market is pricing in something beyond a simple repeat of the known stake-build.</p>
+    <p><span class="label">Key risks:</span> No binding control proposal exists; NXT's board says it is "engaging with other parties," and Ackland's own statement references NXT's "current challenges."</p>
+    <p><span class="label">What to watch:</span> Whether NXT holds above $11.94 into the close; any NXT board response.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=NXT&amp;timeframe=D&amp;period=M">ASX NXT announcements</a></div>
+  </div>
+
+  <div class="card dir-red">
+    <h3><span class="rank">4.</span> GQG — GQG Partners — November FUM falls to US$114.7bn; decline accelerates</h3>
+    <div class="badge-row">
+      <span class="badge">Content verified this scan</span>
+      <span class="badge">Guidance (monthly AUM)</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 67/100</span>
+      <span class="badge">🔴 Fundamentals; 🟢 mild price reaction</span>
+    </div>
+    <p><span class="label">Why it matters:</span> GQG's total FUM fell from <b>US$131.6bn (30 Oct) to US$114.7bn (30 Nov)</b> — a further ~US$16.9bn, or ~12.8%, in a single month. Net outflows were <b>−US$7.7bn</b> (worse than October's −US$6.7bn) and investment-performance losses were <b>−US$9.1bn</b>. The decline is accelerating, not stabilising.</p>
+    <p><span class="label">What changed:</span> The specific November figure, now confirmed — unavailable at 9:35am.</p>
+    <p><span class="label">Technical/price-reaction:</span> GQG last traded $0.485, <b>up ~2.1%</b> — a mild positive reaction despite the worse outflow figure, possibly reflecting a market that had already priced in a weak number. Flagged as an unresolved divergence.</p>
+    <p><span class="label">Key risks:</span> A continuation of this pace would represent serious, multi-quarter fee-base erosion; single-month prints are noisy.</p>
+    <p><span class="label">What to watch:</span> Whether GQG holds its gain into the close; next FUM release 13 Jan 2027.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=GQG&amp;timeframe=D&amp;period=M">ASX GQG announcements</a></div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">5.</span> AEM — Advanced Engineered Materials — Trading halt: equipment failure at Canadian HPA plant</h3>
+    <div class="badge-row">
+      <span class="badge">12:48pm pause → 1:00pm halt</span>
+      <span class="badge">Trading Halt / Production</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 56/100</span>
+      <span class="badge">🟡 Two-sided</span>
+    </div>
+    <p><span class="label">Why it matters:</span> AEM requested the halt "pending review and analysis of an equipment failure at the Company's High Purity Alumina (HPA) plant in Canada" — a genuine production-risk event, unlike the morning's capital-raising halts.</p>
+    <p><span class="label">Technical/price-reaction:</span> AEM last traded $0.325, shown up ~6.6% on the feed — but this reflects price action <b>before</b> the 1:00pm halt request; the equipment-failure news itself remains unpriced.</p>
+    <p><span class="label">Key risks:</span> Severity/downtime entirely unknown pending the follow-up announcement; halt lapses by 10:00am Monday 14 December if no release sooner.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=AEM&amp;timeframe=D&amp;period=M">ASX AEM announcements</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">6.</span> NXL — Nuix — Haveli confirms intention to proceed at A$2.75/share</h3>
+    <div class="badge-row">
+      <span class="badge">Content verified this scan</span>
+      <span class="badge">Acquisition / Takeover</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 55/100</span>
+      <span class="badge">🟢 Mildly positive resolution</span>
+    </div>
+    <p><span class="label">Why it matters:</span> Resolves the morning's top verification priority. Haveli confirmed, as at 9 December, it does <b>not</b> intend to withdraw, cease progressing, or reduce the A$2.75 cash/share Indicative Proposal — subject only to finalising due diligence/financing and negotiating a binding SID. Exclusivity continues to 23 December 2026.</p>
+    <p><span class="label">Technical/price-reaction:</span> NXL last traded $2.29, up ~1.3% — a muted reaction leaving the stock ~17% below the A$2.75 indicative price, i.e. the market still prices meaningful completion risk.</p>
+    <p><span class="label">Key risks:</span> No break fee payable by Nuix if the deal falls over; independent-expert and no-superior-proposal conditions remain outstanding.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=NXL&amp;timeframe=D&amp;period=M">ASX NXL announcements</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">7.</span> BMC — BMC Minerals — Signs zinc concentrate sales agreement with Teck</h3>
+    <div class="badge-row">
+      <span class="badge">1:08pm</span>
+      <span class="badge">Contract / Partnership (offtake)</span>
+      <span class="badge">Price-sensitive: N</span>
+      <span class="badge score">Score 47/100</span>
+      <span class="badge">🟢 Positive</span>
+    </div>
+    <p><span class="label">Why it matters:</span> Covers the remaining uncommitted portion of KZK's annual zinc-concentrate output for the first five years — BMC now has <b>all</b> first-five-year production across copper, high-precious-metals and zinc committed to Teck, Glencore, Trafigura, MRI and Korea Zinc.</p>
+    <p><span class="label">Technical/price-reaction:</span> BMC last traded $2.72, up ~1.5% on light volume (~13,200 shares) — modest, in-line reaction.</p>
+    <p><span class="label">Key risks:</span> Pre-construction/pre-FID; pricing is index-linked (LME/LBMA) with standard treatment-charge terms.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=BMC&amp;timeframe=D&amp;period=M">ASX BMC announcements</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">8.</span> VLS — Vita Life Sciences — FY2026 guidance: modest sales and profit growth</h3>
+    <div class="badge-row">
+      <span class="badge">3:07pm</span>
+      <span class="badge">Guidance up</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score 38/100</span>
+      <span class="badge">🟢 Modest</span>
+    </div>
+    <p><span class="label">Why it matters:</span> Guided FY2026 sales of <b>$98.5m–$100.0m</b> (vs FY2025's $93.3m, +5.6–7.2%) and pre-tax profit of <b>$15.5m–$16.0m</b> (vs $14.4m, +7.6–11.1%). Malaysia growth "has moderated from the levels experienced" previously.</p>
+    <p><span class="label">Technical/price-reaction:</span> VLS last traded $2.73, up ~1.9% on very light volume (~6,200 shares) — thin liquidity, read cautiously.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=VLS&amp;timeframe=D&amp;period=M">ASX VLS announcements</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3><span class="rank">9.</span> TAM / MGX — Terms confirmed, TAM extends gains to +35%</h3>
+    <p class="carry">Carried forward from the 9:35am and 12:50pm reports — not re-reported in full. Only the update below is new.</p>
+    <p><span class="label">What's new:</span> Terms confirmed by the 12:50pm sweep: <b>A$0.08 cash OR 1 MGX share per 3.5 TAM shares</b> for 100% of TAM by scheme, subject to DD, independent board committee review, FIRB and MGX shareholder approval (APAC Resources is a related party on both sides).</p>
+    <p><span class="label">Technical/price-reaction:</span> <b>Confirmed and extending:</b> TAM last traded $0.077, up ~35.1% (vs +33% at 12:50pm) on heavy volume — the move has continued to build. MGX remains essentially flat (~0%) at $0.285.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/announcements.do?by=asxCode&amp;asxCode=TAM&amp;timeframe=D&amp;period=M">ASX TAM announcements</a></div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3><span class="rank">10.</span> IXC, PM1, NHE — Trading-halt cluster now confirmed as capital-raising halts</h3>
+    <p class="carry">Carried forward from the 9:35am report — not re-reported in full.</p>
+    <p><span class="label">What's new:</span> All three halt requests now read in full: IXC, PM1 and NHE each explicitly cite a pending capital-raising announcement, resolving the morning's "reason not verified" flag. (AR9's capital raise was already confirmed at 12:50pm.)</p>
+    <p><span class="label">Status:</span> All four (IXC, AR9, PM1, NHE) remain halted with no lifting announcement as of 3:45pm; due to resume by 10:00am Monday 14 December at the latest.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a></div>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time (AEDT)</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>IXC</td><td>Invex Therapeutics</td><td>9:21am</td><td><b>Confirmed:</b> pending a capital raising announcement</td><td>Halted</td><td>Moderate — small-cap biotech dilution event pending</td></tr>
+      <tr class="row-amber"><td>AR9</td><td>archTIS</td><td>9:15am</td><td><b>Confirmed</b> (12:50pm sweep): pending a capital raising announcement</td><td>Halted</td><td>Moderate — cybersecurity/data-governance microcap</td></tr>
+      <tr class="row-amber"><td>PM1</td><td>Palisade Metals</td><td>9:15am</td><td><b>Confirmed:</b> pending a capital raising announcement</td><td>Halted</td><td>Moderate — exploration microcap</td></tr>
+      <tr class="row-amber"><td>NHE</td><td>Noble Helium</td><td>9:04am</td><td><b>Confirmed:</b> pending a proposed capital raising announcement</td><td>Halted</td><td>Moderate — helium explorer, thin liquidity</td></tr>
+      <tr class="row-amber"><td>AEM</td><td>Advanced Engineered Materials</td><td>12:48pm → 1:00pm</td><td>Equipment failure at Canadian HPA plant, pending review/analysis</td><td>Halted</td><td>Moderate-high — operational production risk, not financing</td></tr>
+    </tbody>
+  </table>
+  <p class="nv">All five halts remain unresolved as of 3:45pm; each must lift by 10:00am Monday 14 December at the latest absent an earlier announcement.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr class="row-red"><td>ATA</td><td>FY27 guidance <b>withdrawn</b>; H1 FY27 loss expected</td><td>Revenue growth ~CPI (vs prior 10-20%)</td><td><b>Large negative</b> — reversal from "record year" (Aug 2026)</td><td>High — confirmed ~17.9% share-price fall</td></tr>
+      <tr class="row-amber"><td>MYR</td><td>First-19-weeks FY27: comp sales −2.8%, actual −5.3%</td><td>N/A (qualitative)</td><td>Negative vs FY26's +0.7% and vs prior year's "encouraging start"</td><td>High — but price reaction <b>positive</b> (+7.5%), unresolved divergence</td></tr>
+      <tr class="row-red"><td>GQG</td><td>Nov FUM: US$114.7bn (from US$131.6bn Oct)</td><td>N/A (monthly)</td><td>Outflow pace worse than Oct; decline accelerating</td><td>Moderate-high; price reaction mildly positive (+2.1%)</td></tr>
+      <tr class="row-green"><td>VLS</td><td>FY2026 guidance: sales $98.5-100.0m, pre-tax profit $15.5-16.0m</td><td>vs FY2025 $93.3m / $14.4m</td><td>In line — modest, as-expected growth</td><td>Low-moderate; thin liquidity</td></tr>
+      <tr><td>NAB</td><td>2026 AGM Results (3:19pm) — resolutions carried</td><td>Routine</td><td>Not verified</td><td>Low — standard AGM disclosure</td></tr>
+      <tr><td>MYR</td><td>AGM Results of Meeting (3:02pm) — all carried, incl. Solomon Lew's election (99.5%+)</td><td>Routine</td><td>Not a surprise</td><td>Low-moderate — governance point worth monitoring</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>IXC, AR9, PM1, NHE</td><td colspan="5" class="nv">Not yet disclosed — all four halted pending raise announcements</td><td>Two-sided until terms/pricing released</td></tr>
+    </tbody>
+  </table>
+  <p class="nv">No new capital-raising-specific terms were disclosed this afternoon; the four halts above remain the only live signals, all unresolved into the close.</p>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <p>No new drilling/resource-upgrade announcements were identified in the 12:45pm–3:45pm window. See the 9:35am and 12:50pm reports for the day's exploration news (HAR, FRS, MI6, UM1, RR1, TAT, ALR and others).</p>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Update</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>TAT</td><td>Copper</td><td>Continuing strength after this morning's drilling result; last +50.0%</td><td>High for a sub-$5m-cap microcap</td><td>Momentum extended through the afternoon on heavy volume (~36.1m shares); extreme liquidity/volatility risk</td></tr>
+      <tr class="row-red"><td>ALR</td><td>Gold</td><td>Continuing weakness after a broad-but-low-grade drilling result; last −12.9%</td><td>Moderate</td><td>Partial recovery from the morning's low, but still a confirmed negative reaction</td></tr>
+    </tbody>
+  </table>
+  <p><b>Sector note:</b> Spot gold fell ~0.86% today (to ~US$3,799/oz) — the gold-exploration micro-caps that rallied today (TAM on M&amp;A, HAR/FRS on resource upgrades this morning) did so against a <i>softer</i>, not supportive, commodity tape, reinforcing that today's moves are company-specific, not sector-wide.</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <table>
+    <thead><tr><th>Sector/theme</th><th>Read</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr class="row-green"><td>ASX 200 (today's session)</td><td><b>SUPPORTED (mild)</b> — ~9,117.70, +0.37%</td><td>Trading Economics CFD-tracked feed, dated 10 Dec 2026 (may differ from official ASX close)</td></tr>
+      <tr class="row-red"><td>Gold price</td><td><b>CONTRADICTED</b> for sector-wide thesis — ~US$3,799/oz, −0.86%</td><td>Trading Economics, dated 10 Dec 2026; gold micro-caps rallied on company-specific news regardless</td></tr>
+      <tr><td>Iron ore</td><td>NEUTRAL/mildly SUPPORTED — ~US$91.46/t, +0.61%</td><td>Trading Economics, dated 9 Dec 2026 (CFD feed, updated 10 Dec) — not same-day confirmed</td></tr>
+      <tr><td>AUD/USD</td><td>Mild headwind — 0.659, −0.20%</td><td>Trading Economics, dated 10 Dec 2026</td></tr>
+      <tr class="row-green"><td>Data-centre/digital-infrastructure</td><td><b>SUPPORTED</b></td><td>NXT's +15.1% move on confirmed large strategic stake-building</td></tr>
+      <tr class="row-red"><td>Active-manager/asset-management</td><td><b>CONTRADICTED (fundamentals)</b> for GQG</td><td>Nov FUM decline accelerated (−12.8% MoM); price diverged (+2.1%)</td></tr>
+      <tr class="row-amber"><td>Discretionary retail</td><td>MIXED/CONTRADICTED on fundamentals</td><td>MYR's confirmed comp-sales miss is a genuine negative data point even though MYR's own price rose</td></tr>
+      <tr class="row-red"><td>Small-cap IT services</td><td>CONTRADICTED for ATA specifically</td><td>Guidance withdrawal + confirmed 1H loss is stock-specific, not a broad-market signal</td></tr>
+    </tbody>
+  </table>
+  <p class="nv"><b>US futures / Wall Street overnight close:</b> Not independently verified this scan — repeated searches return stale or mismatched-date results, the same gap flagged in the 8:16am, 9:35am and 12:50pm reports. The ASX 200's own +0.37% intraday move is the best same-day proxy available.</p>
+
+  <h3>Mandatory offshore-litigation/non-ASX-native catalyst check</h3>
+  <p>Ran explicit searches for US federal court/DOJ/agency action against ASX-linked critical-minerals names dated to December 2026. <b>No new dated ruling found.</b> The standing Dateline Resources (ASX:DTR) Colosseum Gold-HREE litigation remains open: the District Court (Central District of California) has denied stay applications from both Dateline and the US Government on the preliminary injunction halting operations, and both parties have appealed to the Ninth Circuit — but no final ruling has been reported as of this scan. Unchanged from the standing July–August 2026 narrative. No other offshore litigation/regulatory catalyst affecting an ASX-listed name was identified this scan.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><b>ATA</b> — confirmed, high-conviction negative reaction (−17.9%) to a full guidance reversal; cleanest catalyst/price-match of the day.</li>
+      <li><b>MYR</b> — confirmed negative comp-sales print but a +7.5% price rally; the divergence itself is the story.</li>
+      <li><b>NXT</b> — confirmed completion of a 19.9% strategic stake at disclosed pricing, trading above all relevant reference prices.</li>
+    </ul>
+  </div>
+  <div class="watchlist-group mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><b>GQG</b> — accelerating FUM decline (confirmed −12.8% MoM) despite a positive share-price reaction; next data point 13 Jan 2027.</li>
+      <li><b>AEM</b> — operational halt for an equipment failure; severity unknown pending Monday's (or earlier) follow-up.</li>
+      <li><b>NXL</b> — process confirmed "live," but ~17% discount to A$2.75 shows real completion risk still priced in; next key dates 16/23 Dec.</li>
+      <li><b>IXC, AR9, PM1, NHE</b> — four capital-raising halts, cause confirmed but terms unknown; dilution/pricing risk pending.</li>
+      <li><b>TAM/MGX, TAT, ALR</b> — continuing moves on morning catalysts; TAM and TAT momentum extended rather than faded.</li>
+      <li><b>BMC, VLS</b> — modest positive catalysts with in-line, low-magnitude price reactions.</li>
+    </ul>
+  </div>
+  <div class="watchlist-group low">
+    <h3>⚠️ Avoid/Low Priority</h3>
+    <ul>
+      <li><b>OML</b> — scheme implementation completed, delisting imminent; stock already suspended since 19 Nov.</li>
+      <li><b>MPP</b> — NZ-domiciled takeover offer declared unconditional; procedural, economics already known.</li>
+      <li><b>ESK</b> — existing partner Icom lifts stake to ~6% via note conversion; modest signal, low materiality.</li>
+      <li>Routine substantial-holder/director's-interest notices, NTA/NAV updates and AGM proxy-result filings across dozens of tickers — none individually cleared the materiality bar this afternoon.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="card">
+    <h3>1. MYR (Myer Holdings)</h3>
+    <p><span class="label">Why it made the list:</span> The day's clearest fundamentals-vs-price divergence — a confirmed negative comp-sales print (−2.8%) paired with a +7.5% share-price rally.</p>
+    <p><span class="label">What the market may be reacting to:</span> The market may have already priced in worse given trends flagged since September; Solomon Lew's board election (99.5%+ support) may read as a strategic/governance signal given his Premier Investments ties; or positioning/short-covering around an AGM expected to disappoint.</p>
+    <p><span class="label">What would confirm/invalidate:</span> Whether the price gain holds beyond today's close once analysts digest the comp-sales miss; any commentary linking the Lew element to price action; the actual Christmas-trading outcome.</p>
+    <p><span class="label">Biggest risk:</span> Taking today's price action as confirmation the business is fine would be premature — management's own language is explicitly cautious ("continued to deteriorate," "the period ahead will be critical").</p>
+    <p><span class="label">What to monitor:</span> Broker notes after today's close; MYR's actual Christmas-period trading outcome when next disclosed.</p>
+  </div>
+
+  <div class="card">
+    <h3>2. ATA (Atturra)</h3>
+    <p><span class="label">Why it made the list:</span> The cleanest, most unambiguous negative catalyst of the afternoon — a full guidance reversal with a confirmed, high-conviction −17.9% price match.</p>
+    <p><span class="label">What the market may be reacting to:</span> The scale of the reversal and what it signals about cost discipline and forecasting reliability at a small-cap AI-investment-heavy integrator.</p>
+    <p><span class="label">What would confirm/invalidate:</span> Whether the stock stabilises (re-based expectations) or keeps falling (further de-rating); any analyst downgrades after today's announcement.</p>
+    <p><span class="label">Biggest risk:</span> With no quantitative guidance now on offer, the market is trading on qualitative commentary alone until the half-year result.</p>
+    <p><span class="label">What to monitor:</span> Half-year results; progress of the $1.5m Q3 FY27 operational-improvement program and its Feb-2027 payback timeline.</p>
+  </div>
+
+  <div class="card">
+    <h3>3. NXT (NEXTDC)</h3>
+    <p><span class="label">Why it made the list:</span> A large, liquid stock with a confirmed, substantial strategic stake fully built (19.9%, ~$1.57bn at disclosed pricing) by two sophisticated infrastructure investors — and a price now above both the original raid price and the stake-builders' own average cost.</p>
+    <p><span class="label">What the market may be reacting to:</span> Possible anticipation of further corporate activity beyond the stated "no present intention" of a control proposal, or confidence that two well-capitalised strategic holders are now engaged with the board.</p>
+    <p><span class="label">What would confirm/invalidate:</span> Any NXT board response; whether the stake moves beyond 19.9%; operational updates addressing the "current challenges" referenced in today's own release.</p>
+    <p><span class="label">Biggest risk:</span> No binding offer exists; a sharp reversal is possible if anticipation of further activity proves unfounded.</p>
+    <p><span class="label">What to monitor:</span> Follow-up substantial-holder notices; NXT's public response; data-centre sector read-through to peers.</p>
+  </div>
+
+  <div class="closing">
+    <h2>Today's 3 most important catalysts</h2>
+    <ol>
+      <li><b>ATA — FY27 guidance withdrawal — Score 75</b> — the day's cleanest, highest-conviction negative catalyst, confirmed by a matching −17.9% price move.</li>
+      <li><b>MYR — Comp sales miss, but shares up +7.5% — Score 72</b> — the day's most interesting unresolved divergence between fundamentals and price action.</li>
+      <li><b>NXT — Ackland completes 19.9% stake at $10.74 avg, stock +15.1% to a fresh high — Score 70</b> — the largest-dollar situation of the day, trading above every relevant reference price.</li>
+    </ol>
+    <h2>Key market-wide risks today</h2>
+    <ul>
+      <li><b>Fundamentals-vs-price divergences (MYR, GQG):</b> two of today's largest confirmed negative fundamental data points were both accompanied by positive share-price reactions — treat "bad news = falling price" as unsafe today; reasons are not fully explained.</li>
+      <li><b>Unresolved trading-halt cluster (IXC, AR9, PM1, NHE, AEM):</b> five live halts into the close — four confirmed capital-raising (dilution risk pending) and one (AEM) an unquantified operational equipment failure.</li>
+      <li><b>Gold-sector commodity/equity divergence:</b> spot gold fell ~0.86% while several ASX gold micro-caps rallied hard on company-specific news — today's gold-stock strength is event-driven, not a read on the gold price.</li>
+      <li><b>Verification gap on Wall Street/US futures:</b> could not independently confirm last night's US close or current ASX SPI positioning; the ASX 200's own +0.37% intraday move is the best same-day proxy, sourced from a CFD tracker rather than the official ASX print.</li>
+      <li><b>Deteriorating discretionary-retail backdrop:</b> Myer's own language is a genuine, confirmed negative data point for the broader sector heading into Christmas trading, independent of how MYR's own stock traded today.</li>
+    </ul>
+  </div>
+
+  <footer>ASX Afternoon Catalyst Report · 10 December 2026 · Research/screening tool, not financial advice.</footer>
+
+</div>
+</body>
+</html>
