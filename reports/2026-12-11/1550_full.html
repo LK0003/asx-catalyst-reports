@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 11 Dec 2026, 3:50pm</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1d2129;
+    --muted: #5b6472;
+    --border: #e1e4e9;
+    --accent: #2b5fb0;
+    --green-bg: #eafaf0;
+    --green-border: #2e9e5b;
+    --red-bg: #fdecea;
+    --red-border: #d64545;
+    --amber-bg: #fff6e0;
+    --amber-border: #d9a516;
+    --hi-bg: #fdecea;
+    --watch-bg: #fff6e0;
+    --low-bg: #eef1f4;
+    --table-stripe: #f3f5f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15181c;
+      --card-bg: #1d2127;
+      --text: #e6e8eb;
+      --muted: #9aa3ad;
+      --border: #30353c;
+      --accent: #7aa7e8;
+      --green-bg: #15301f;
+      --green-border: #3ebc6f;
+      --red-bg: #371a1a;
+      --red-border: #e06464;
+      --amber-bg: #3a2f0f;
+      --amber-border: #e6ba33;
+      --hi-bg: #371a1a;
+      --watch-bg: #3a2f0f;
+      --low-bg: #23262b;
+      --table-stripe: #23262b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15181c;
+    --card-bg: #1d2127;
+    --text: #e6e8eb;
+    --muted: #9aa3ad;
+    --border: #30353c;
+    --accent: #7aa7e8;
+    --green-bg: #15301f;
+    --green-border: #3ebc6f;
+    --red-bg: #371a1a;
+    --red-border: #e06464;
+    --amber-bg: #3a2f0f;
+    --amber-border: #e6ba33;
+    --hi-bg: #371a1a;
+    --watch-bg: #3a2f0f;
+    --low-bg: #23262b;
+    --table-stripe: #23262b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 16px 64px;
+  }
+  header.report-header {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    background: var(--low-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 16px;
+  }
+  .carryover-note {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    margin-top: 12px;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 24px 0 8px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 14px 0;
+  }
+  .card.dir-up { border-left: 5px solid var(--green-border); background: linear-gradient(to right, var(--green-bg), var(--card-bg) 12%); }
+  .card.dir-down { border-left: 5px solid var(--red-border); background: linear-gradient(to right, var(--red-bg), var(--card-bg) 12%); }
+  .card.dir-mixed { border-left: 5px solid var(--amber-border); background: linear-gradient(to right, var(--amber-bg), var(--card-bg) 12%); }
+  .card-title { font-weight: 600; font-size: 1.02rem; margin-bottom: 4px; }
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 12px;
+    margin-left: 6px;
+    background: var(--low-bg);
+    color: var(--muted);
+    vertical-align: middle;
+  }
+  .score { font-weight: 700; color: var(--accent); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 0.88rem;
+  }
+  caption { text-align: left; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--low-bg);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  tr.row-up { border-left: 4px solid var(--green-border); }
+  tr.row-down { border-left: 4px solid var(--red-border); }
+  tr.row-mixed { border-left: 4px solid var(--amber-border); }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 4px; }
+  .sources { font-size: 0.82rem; color: var(--muted); }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-group {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    border: 1px solid var(--border);
+  }
+  .wl-high { background: var(--hi-bg); border-color: var(--red-border); }
+  .wl-watch { background: var(--watch-bg); border-color: var(--amber-border); }
+  .wl-low { background: var(--low-bg); }
+  .wl-title { font-weight: 700; margin-bottom: 8px; }
+  .closing-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-top: 20px;
+  }
+  .note { font-size: 0.85rem; color: var(--muted); font-style: italic; }
+  .caveat { font-size: 0.85rem; color: var(--muted); }
+  code { background: var(--low-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="report-header">
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Friday, 11 December 2026 &nbsp;·&nbsp;
+    <strong>Scan time:</strong> ~3:50pm AEDT (Melbourne) — final full sweep ahead of the ~4:00pm close<br>
+    <strong>Window:</strong> Full trading day, research focus on ~12:50pm–3:50pm since <code>1250_sweep.md</code><br>
+    <strong>Announcements reviewed:</strong> ~330 total today &nbsp;·&nbsp; ~55 new since 12:50pm (4 price-sensitive) &nbsp;·&nbsp;
+    <strong>Material items found:</strong> 4 new/updated + 4 confirmed carryover stories &nbsp;·&nbsp;
+    <strong>High-priority candidates:</strong> 6 (MIN, EOS, TTM, INA, HZR, GL1)
+  </div>
+  <div class="carryover-note">
+    <strong>Carryover note:</strong> WOW, BSA, GL1, BM8, AMX (from the 9:35am report) and INA, HZR, MKR, ZEU, CAY, TTM's earlier "paused" status (from the 10:19am/12:50pm sweeps) are <strong>not re-reported in full</strong> below unless something changed. GL1, INA, HZR, WOW and BM8 are revisited briefly with confirmed afternoon price action. TTM, MIN and EOS are new, standalone stories for this window.
+  </div>
+  <div class="disclaimer">
+    This is a research/screening tool, not financial advice. Nothing below is a recommendation to buy, sell, enter or short — it is evidenced research for the reader's own judgment. Facts, interpretation and speculation are kept visibly separate; anything unconfirmed is marked <strong>"Not verified."</strong>
+  </div>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked, prioritizing what's new since 9:35am)</h2>
+
+<div class="card dir-mixed">
+  <div class="card-title">1. MIN — Mineral Resources Limited <span class="badge">🟡 Debt / Strategic transaction</span></div>
+  <p><strong>Time:</strong> 1:02pm &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 66/100</span></p>
+  <p><strong>Announcement:</strong> POSCO Holdings has paid US$765m (~A$1.16bn) cash for a 30% interest in a new joint venture (LithCo) holding MinRes' 50% interests in the Wodgina and Mt Marion lithium operations. MinRes retains 70% of LithCo (35% equivalent interest in each operation).</p>
+  <p><strong>Score breakdown:</strong> Materiality 20/25, Surprise 10/20, Financial impact 17/20, Sector/macro support 4/10, Liquidity 10/10, Technical 2/10, Freshness 3/5</p>
+  <p><strong>Why it matters:</strong> The cash proceeds will redeem MinRes' US$750m 9.25% senior notes due 2028 on 15 December, cutting annual interest costs by ~US$69m (~A$105m) and pushing the next bond maturity out to May 2030. Weighted average cost of debt falls from 7.4% to 6.9% and weighted average tenor extends from 4.4 to 5.1 years — a material deleveraging event for a company that has faced persistent balance-sheet scrutiny.</p>
+  <p><strong>What changed:</strong> A previously flagged joint-venture structure (referenced back to a 12 November 2025 ASX announcement) has now formally completed, with cash received.</p>
+  <p><strong>Financial impact:</strong> US$765m cash in; ~A$105m/year in reduced interest costs; MinRes will not recognise an accounting gain on sale and expects to pay cash tax on the transaction in 1H FY28 — company-disclosed, not a broker estimate.</p>
+  <p><strong>Expectation/surprise:</strong> The JV/partnership direction was foreshadowed over a year ago, so this is a "completion" surprise more than a "new deal" surprise.</p>
+  <p><strong>Market/sector context:</strong> Lands in a soft tape — MinRes shares are down on the day despite the positive balance-sheet news, consistent with broader market/lithium-sector weakness overriding company-specific good news (see Section 6).</p>
+  <p><strong>Technical/price-reaction context:</strong> Confirmed via direct market data at ~3:50pm AEDT: MIN last traded <strong>$39.55, down 3.79% ($-1.56)</strong> on the day, off an intraday high of $40.22 and low of $38.71 — the stock fell <em>despite</em> this positive, company-confirmed catalyst.</p>
+  <p><strong>Key risks:</strong></p>
+  <ul>
+    <li>The deleveraging benefit is real but MinRes retains majority control and ongoing operating risk at Wodgina/Mt Marion.</li>
+    <li>Lithium price/sector sentiment remains a swing factor independent of this transaction.</li>
+    <li>Cash tax liability in 1H FY28 is a known future cash outflow partially offsetting headline proceeds.</li>
+  </ul>
+  <p><strong>What to watch:</strong> Confirmation of the 15 December note redemption; any analyst re-rating of MinRes' credit profile; whether the stock stabilises once broader market weakness eases.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261211/pdf/077r5r5ff4rz4f.pdf" target="_blank">ASX announcement — MinRes and POSCO Holdings complete lithium partnership</a>; IBKR live market data snapshot (this run)</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">2. EOS — Electro Optic Systems Holdings <span class="badge">🟡 Contract (mixed)</span></div>
+  <p><strong>Time:</strong> 3:29pm &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 62/100</span></p>
+  <p><strong>Announcement:</strong> Record Unconditional Order Book of A$1,420m (vs A$846m at 30 Jun 2026), driven by the Kuwait contract (£370m/~A$700m) entering force on 1 Dec. But EOS has walked back two long-standing conditional contracts: it no longer believes the Korean Goldrone HELW conditional contract (US$80m) can be satisfied in 2027 and is reviewing whether to continue it; and two Ukrainian RWS conditional contracts (up to US$121m/~A$180m combined) are now "unlikely to proceed." Separately, funding-agreement amendments with Export Finance Australia are expected to free up ~A$75m into cash.</p>
+  <p><strong>Score breakdown:</strong> Materiality 15/25, Surprise 12/20, Financial impact 13/20, Sector/macro support 6/10, Liquidity 6/10, Technical 5/10, Freshness 5/5</p>
+  <p><strong>Why it matters:</strong> A textbook case for the materiality test's warning against reading only the positive-sounding headline: the unconditional order book hitting an all-time high is real, but it's accompanied by EOS conceding that ~US$200m (~A$300m) of previously-disclosed <em>conditional</em> contract value is now unlikely or under genuine threat.</p>
+  <p><strong>What changed:</strong> Korea: EOS had previously held out hope conditions could be met in 2027; that hope is now explicitly withdrawn, with a formal review underway. Ukraine: EOS has redirected RWS supply to other European customers, reducing Ukraine's own direct need for the conditional contracts.</p>
+  <p><strong>Financial impact:</strong> Unconditional order book +68% since 30 Jun 2026 (A$846m → A$1,420m) — company-disclosed. ~A$75m funding/liquidity benefit from Export Finance Australia also company-confirmed. ~US$200m of conditional-contract value now at risk is not yet a realised loss but removes previously-flagged upside.</p>
+  <p><strong>Expectation/surprise:</strong> The Kuwait-driven order-book jump was already flagged 1 December; today's figure is incremental. The Korea/Ukraine walk-backs are the more newsworthy, moderately surprising element.</p>
+  <p><strong>Market/sector context:</strong> Global defence/rearmament remains a supportive multi-year sector theme, independent of today's mixed company-specific signal.</p>
+  <p><strong>Technical/price-reaction context:</strong> Via IBKR snapshot at ~3:50pm: EOS's pre-announcement intraday range was $6.81–$7.11; the latest trade print was <strong>$7.34</strong>, above that range — but the snapshot's "close" flag makes this <strong>not fully verified</strong> as a live price; treat directionally only.</p>
+  <p><strong>Key risks:</strong></p>
+  <ul>
+    <li>The Korea contract review could end in formal termination, a headline negative when/if confirmed.</li>
+    <li>Order-book growth is lumpy and concentrated (Kuwait now dominant); diversification risk remains.</li>
+    <li>"Record order book" headlines can overshadow conditional-contract erosion in less careful market commentary.</li>
+  </ul>
+  <p><strong>What to watch:</strong> Outcome of the Korea conditional-contract review; further Ukraine-related disclosure; delivery execution on the Kuwait and MARSS C2 contracts.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261211/pdf/077rb0222y9nb4.pdf" target="_blank">ASX announcement — EOS Business Update</a>; IBKR live market data snapshot (this run)</p>
+</div>
+
+<div class="card dir-down">
+  <div class="card-title">3. TTM — Titan Minerals Limited <span class="badge">🔴 Takeover (collapse)</span></div>
+  <p><strong>Time:</strong> 3:37pm (follow-up to an 11:00am update already flagged in <code>1250_sweep.md</code>) &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 47/100</span></p>
+  <p><strong>Announcement:</strong> Lingbao Gold Group has <strong>formally withdrawn</strong> its non-binding Indicative Proposal (previously described only as "paused") and ended due-diligence access. Titan states the previously circulated indicative prices of A$0.90 cash / A$1.10 scrip per share "should not be relied on in any way." Titan's own capital-raising plan proceeds regardless.</p>
+  <p><strong>Score breakdown:</strong> Materiality 16/25, Surprise 8/20, Financial impact 14/20, Sector/macro support 3/10, Liquidity 1/10 (suspended), Technical 0/10 (suspended), Freshness 5/5</p>
+  <p><strong>Why it matters:</strong> Removes any ambiguity from this morning's "paused" language — the Lingbao proposal is now definitively dead. For a stock whose last confirmed trade (before suspension) was A$0.55, the withdrawn indicative prices (A$0.90–A$1.10) represented a meaningful premium the market can no longer price in.</p>
+  <p><strong>What changed:</strong> "Paused" (11:00am) → "formally withdrawn, discussions ended" (3:37pm), within the same trading day — an unusually fast deterioration.</p>
+  <p><strong>Financial impact:</strong> No company-confirmed raising figure yet; loss of optionality is relative to the withdrawn A$0.90–$1.10/share range versus a last trade of A$0.55.</p>
+  <p><strong>Expectation/surprise:</strong> Given the gold-price-volatility reason cited this morning, formal withdrawal was plausible, but the same-day timing is itself notable.</p>
+  <p><strong>Market/sector context:</strong> Gold-price volatility is the company's own stated reason — idiosyncratic, not a broad sector signal.</p>
+  <p><strong>Technical/price-reaction context:</strong> Not verified — TTM remains suspended pending the capital raising; IBKR snapshot returned a stale/closed last price of $0.55 with no change data.</p>
+  <p><strong>Key risks:</strong></p>
+  <ul>
+    <li>The pending capital raising's size/price/dilution is still unknown and could be materially dilutive.</li>
+    <li>No replacement bidder or corporate-action catalyst has emerged to offset the loss of takeover optionality.</li>
+    <li>Suspension continues, so there is no market mechanism to re-price the stock until reinstatement.</li>
+  </ul>
+  <p><strong>What to watch:</strong> Capital raising terms once announced; the reinstatement request and timing; shareholder reaction once trading resumes.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261211/pdf/077rb3zy56ngjd.pdf" target="_blank">ASX announcement — Titan Minerals Additional Corporate Update</a>; <code>1250_sweep.md</code></p>
+</div>
+
+<div class="card dir-down">
+  <div class="card-title">4. INA — Ingenia Communities Group <span class="badge">🔴 Takeover (collapse of rival bid)</span></div>
+  <p><strong>Time:</strong> Originated 10–11 Dec morning (carried from <code>1250_sweep.md</code>); confirmed still holding into the afternoon &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 76/100</span></p>
+  <p><strong>Announcement:</strong> Final rival suitor AVID has confirmed in writing it will not submit a binding offer before the 15 December deadline tied to Ingenia's superior-proposal termination right. Ingenia separately declined to engage on a non-binding ~$1.093bn offer from Discovery Parks for its Ingenia Holidays business.</p>
+  <p><strong>Score breakdown:</strong> Materiality 22/25, Surprise 15/20, Financial impact 16/20, Sector/macro support 4/10, Liquidity 9/10, Technical 8/10, Freshness 2/5 (carried, not new this window)</p>
+  <p><strong>Why it matters:</strong> The day's single largest confirmed percentage mover, and it remains so into the close — AVID's exit (it had offered $5.35 cash per security vs the Peet scheme's $2.12-equivalent terms) removes the takeover-premium optionality the market had been pricing in.</p>
+  <p><strong>What changed:</strong> No further ASX announcement from INA in the 12:50pm–3:50pm window; this is confirmation of persistence, not a new development.</p>
+  <p><strong>Financial impact:</strong> Directly reflected in the share-price move below; Barrenjoey reportedly cut its price target ~18% to A$4.40 (secondary source, not independently re-verified this run).</p>
+  <p><strong>Expectation/surprise:</strong> AVID's exit had been foreshadowed as the 15 December deadline approached, but the scale of the reaction suggests the market had still been assigning real probability to a higher bid emerging.</p>
+  <p><strong>Market/sector context:</strong> Property/living-sector specific; not macro-driven.</p>
+  <p><strong>Technical/price-reaction context:</strong> Confirmed via IBKR live snapshot at ~3:50pm: INA last traded <strong>$3.35, down 23.52% ($-1.03)</strong> on the day, intraday range $3.21–$3.54 — materially unchanged from the 1250 sweep's -23.29% read, confirming the move has held through the afternoon rather than reversing.</p>
+  <p><strong>Key risks:</strong> Residual risk is now concentrated in the Peet scheme's 15 December second court hearing; a procedural hiccup there would be a fresh negative catalyst layered on today's move.</p>
+  <p><strong>What to watch:</strong> The 15 December court hearing outcome; any statement from Discovery Parks on its declined approach.</p>
+  <p class="sources"><strong>Sources:</strong> <code>1250_sweep.md</code>; IBKR live market data snapshot (this run)</p>
+</div>
+
+<div class="card dir-up">
+  <div class="card-title">5. HZR — Hazer Group <span class="badge">🟢 Government-permit / Partnership</span></div>
+  <p><strong>Time:</strong> Originated 9:59am (carried from <code>1019_sweep.md</code>/<code>1250_sweep.md</code>); confirmed still holding into the afternoon &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 59/100</span></p>
+  <p><strong>Announcement:</strong> M Resources named <strong>preferred bidder</strong> for the Whyalla Steelworks process (confirmed independently via a SA Premier/PM government statement), with an associated $7.3m placement anchored by M Resources funding Hazer's Kwinana facility toward a targeted 1H2028 FID, plus an in-principle graphite offtake with Generation Steel at $400/t.</p>
+  <p><strong>Score breakdown:</strong> Materiality 18/25, Surprise 14/20, Financial impact 10/20, Sector/macro support 4/10, Liquidity 4/10, Technical 7/10, Freshness 2/5 (carried, not new this window)</p>
+  <p><strong>Why it matters:</strong> An upgrade from "shortlisted" to government-confirmed "preferred bidder" status for a strategically important asset is a genuine step-change for a company of Hazer's size, materially de-risking its Kwinana funding path.</p>
+  <p><strong>What changed:</strong> No further ASX update since the 1250 sweep; confirmation of persistence.</p>
+  <p><strong>Financial impact:</strong> Whyalla outcome is explicitly "subject to further transaction steps," not yet locked in; the $7.3m placement and Kwinana FID funding path are more concrete.</p>
+  <p><strong>Expectation/surprise:</strong> Genuinely positive surprise relative to the prior shortlist-stage disclosure.</p>
+  <p><strong>Market/sector context:</strong> Green hydrogen/green steel thematic — sentiment toward the sub-sector is mixed broadly, making this more stock-specific than sector-wide.</p>
+  <p><strong>Technical/price-reaction context:</strong> Confirmed via IBKR live snapshot at ~3:50pm: HZR last traded <strong>$0.305, up 19.61% ($+0.05)</strong> on the day, off an intraday high of $0.33 and low of $0.27 — a strong, sustained move, moderating only slightly from the 1250 sweep's +17.65% read.</p>
+  <p><strong>Key risks:</strong> The Whyalla deal is not binding on Hazer; the placement is dilutive; "preferred bidder" is not the same as a signed, unconditional contract.</p>
+  <p><strong>What to watch:</strong> Formal signing of Whyalla-related agreements; Kwinana FID progress toward 1H2028.</p>
+  <p class="sources"><strong>Sources:</strong> <code>1019_sweep.md</code>, <code>1250_sweep.md</code>; IBKR live market data snapshot (this run)</p>
+</div>
+
+<div class="card dir-up">
+  <div class="card-title">6. GL1 — Global Lithium Resources <span class="badge">🟢 Takeover</span></div>
+  <p><strong>Time:</strong> Originated 8:27am (carried from <code>0935_full.md</code>); confirmed real price follow-through into the afternoon &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y &nbsp;|&nbsp; <span class="score">Catalyst Score: 47/100</span></p>
+  <p><strong>Announcement:</strong> FIRB approval received for the Titan Scheme (binding cash takeover by Titan Australia Mining at A$1.15/share).</p>
+  <p><strong>Score breakdown:</strong> Materiality 14/25, Surprise 5/20, Financial impact 10/20, Sector/macro support 3/10, Liquidity 6/10, Technical 7/10, Freshness 2/5 (carried, not new this window)</p>
+  <p><strong>Why it matters:</strong> A de-risking (not value-creating) catalyst whose effect is now visibly showing up in the share price closing the gap toward the fixed $1.15 deal price — exactly as the materiality framework would predict.</p>
+  <p><strong>What changed:</strong> No further ASX update since this morning; today's price action is confirmation, not new information.</p>
+  <p><strong>Financial impact:</strong> Deal price fixed at A$1.15/share cash; no change today.</p>
+  <p><strong>Expectation/surprise:</strong> Low — an expected regulatory step.</p>
+  <p><strong>Market/sector context:</strong> Lithium sector backdrop remains soft-to-flat generally, making today's stock-specific move more notable by contrast.</p>
+  <p><strong>Technical/price-reaction context:</strong> Confirmed via IBKR live snapshot at ~3:50pm: GL1 last traded <strong>$1.082, up 10.97% ($+0.107)</strong> — a real, confirmed re-rating narrowing the gap to the $1.15 scheme price (implied residual spread ~6%, consistent with remaining shareholder-vote/timing risk rather than deal-break risk).</p>
+  <p><strong>Key risks:</strong> Residual shareholder-vote risk (scheme meeting expected late December) and any shift in lithium-sector sentiment before mid-January implementation.</p>
+  <p><strong>What to watch:</strong> Scheme meeting notice/date.</p>
+  <p class="sources"><strong>Sources:</strong> <code>0935_full.md</code>; IBKR live market data snapshot (this run)</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">7. WOW — Woolworths Group <span class="badge">🟡 Other / Cyber incident</span></div>
+  <p><strong>Time:</strong> Ongoing since 4–8 December; no new ASX announcement found in the 12:50pm–3:50pm window &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y (prior disclosures) &nbsp;|&nbsp; <span class="score">Catalyst Score: 43/100</span></p>
+  <p><strong>Announcement:</strong> Second cyber incident continues to force a shutdown of online shopping, Everyday Rewards, Big W and Milkrun; as of the most recent public reporting found (9–10 Dec), management has given no restoration timetable.</p>
+  <p><strong>Score breakdown:</strong> Materiality 15/25, Surprise 3/20, Financial impact 8/20, Sector/macro support 4/10, Liquidity 10/10, Technical 2/10, Freshness 1/5</p>
+  <p><strong>Why it matters:</strong> Remains a live, unresolved operational crisis at a top-20 retailer with a broker-estimated (not company-confirmed) ~$29m/day online-sales hit, now running several days with no confirmed restoration date.</p>
+  <p><strong>What changed:</strong> Nothing new confirmed since the 9:35am report; carried forward because the situation remains unresolved, not because of fresh news.</p>
+  <p><strong>Financial impact:</strong> Still the Ord Minnett ~$29m/day estimate flagged this morning — unconfirmed by the company, un-updated today.</p>
+  <p><strong>Expectation/surprise:</strong> None today.</p>
+  <p><strong>Market/sector context:</strong> Retail/consumer discretionary remains under a mild cloud from this story; no new sector read-through today.</p>
+  <p><strong>Technical/price-reaction context:</strong> Confirmed via IBKR live snapshot at ~3:50pm: WOW last traded <strong>$39.07, up 0.08% ($+0.03)</strong> on the day — essentially flat, suggesting the market has largely absorbed the known facts rather than pricing in incremental deterioration today.</p>
+  <p><strong>Key risks:</strong> Duration of the outage remains unknown; regulatory/class-action exposure from the underlying data breach is separate and unquantified.</p>
+  <p><strong>What to watch:</strong> Any ASX update on service restoration or a revised, company-confirmed revenue-impact figure before Monday.</p>
+  <p class="sources"><strong>Sources:</strong> <code>0935_full.md</code>; IBKR live market data snapshot (this run)</p>
+</div>
+
+<div class="card dir-mixed">
+  <div class="card-title">8. BM8 — Battery Age Minerals <span class="badge">🟡 Trading halt / Other</span></div>
+  <p><strong>Time:</strong> Suspension lodged 9:09am 9 Dec (escalation); no resolving announcement found in today's full feed &nbsp;|&nbsp; <strong>Price-sensitive:</strong> Y (suspension notice itself) &nbsp;|&nbsp; <span class="score">Catalyst Score: not meaningfully scorable</span></p>
+  <p><strong>Announcement:</strong> Remains in voluntary suspension (ASX Listing Rule 17.2) pending an announcement on unidentified "recent media speculation," due by the earlier of that announcement or the start of trade Tuesday 15 December.</p>
+  <p><strong>Why it matters:</strong> An unusually long, unexplained suspension on a small-cap now stretching across multiple trading days with zero substantive disclosure — exactly the kind of information vacuum that can produce a sharp gap move whenever it resolves.</p>
+  <p><strong>What changed:</strong> Nothing — still unresolved as of this scan, confirmed by the absence of any BM8 item anywhere in today's full ~330-row announcements feed.</p>
+  <p><strong>Key risks:</strong> Complete information vacuum continues; no clues found in sources checked today either.</p>
+  <p><strong>What to watch:</strong> The resolving announcement, due by Tuesday 15 December at the latest — now the key near-term date for this stock.</p>
+  <p class="sources"><strong>Sources:</strong> <code>0935_full.md</code>; today's full ASX announcements feed (confirms no update)</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Halt/Suspension lodged</th><th>Status as of ~3:50pm</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr class="row-mixed"><td>BM8</td><td>Battery Age Minerals</td><td>9 Dec → escalated to LR 17.2 suspension 9:09am 11 Dec</td><td>Still unresolved; no update found anywhere in today's ~330-row feed</td><td>High — unusually long, unexplained; resolves by Tue 15 Dec at latest</td></tr>
+<tr class="row-down"><td>TTM</td><td>Titan Minerals</td><td>Suspended pending capital raising (implied by 3:37pm wording, not a standalone headline today)</td><td>Still suspended; raising details not yet announced</td><td>High — takeover optionality now fully gone; raising terms unknown</td></tr>
+<tr><td>AMU</td><td>American Uranium</td><td>Today 9:13am</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>AD1</td><td>Adneo</td><td>Today 9:13am</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>AS1</td><td>Asara Resources</td><td>Today 9:05am</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>LRD</td><td>Lord Resources</td><td>Today 8:50am</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>BML</td><td>Boab Metals</td><td>Today 9:54am/10:00am (two notices)</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>SX2</td><td>Southern Cross Gold</td><td>Today 10:03am/10:08am (two notices)</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>SPA</td><td>Spacetalk</td><td>Today 9:50am</td><td>Unresolved — no update found since the halt</td><td>Reason still not disclosed</td></tr>
+<tr><td>AEM</td><td>Advanced Engineered Materials</td><td>10 Dec 1:00pm</td><td>Not re-verified this run — carried as unresolved</td><td>Reason not verified</td></tr>
+<tr><td>IXC</td><td>Invex Therapeutics</td><td>10 Dec 9:22am</td><td>Not re-verified this run — carried as unresolved</td><td>Reason not verified</td></tr>
+<tr><td>HMD</td><td>HeraMED</td><td>10 Dec 9:41am</td><td>Not re-verified this run — carried as unresolved</td><td>Reason not verified</td></tr>
+<tr><td>AR9</td><td>archTIS</td><td>10 Dec 9:16am</td><td>Not re-verified this run — carried as unresolved</td><td>Reason not verified</td></tr>
+<tr><td>BC8</td><td>Black Cat Syndicate</td><td>10 Dec 10:12am</td><td>Not re-verified this run — carried as unresolved</td><td>Reason not verified</td></tr>
+<tr class="row-up"><td>MKR</td><td>Manuka Resources</td><td>9 Dec 9:17am</td><td>Resolved 10:40am today via $5.9m placement</td><td>Stock fell 27.66% on the dilutive terms (per 1250 sweep)</td></tr>
+<tr><td>ZEU</td><td>Zeus Resources</td><td>9 Dec 9:08am</td><td>Resolved 9:55am today — visual (not assayed) chalcopyrite intercept</td><td>Low materiality pending lab assays</td></tr>
+<tr><td>CAY</td><td>Canyon Resources</td><td>9 Dec</td><td>Resolved 9:48am today — reinstatement to quotation</td><td>Outcome of the downsized entitlement offer not independently confirmed</td></tr>
+</tbody>
+</table>
+<p class="caveat"><strong>Observation:</strong> Seven small-cap halts (AMU, AD1, AS1, LRD, BML, SX2, SPA) initiated today remain completely unresolved into the close, now several hours old with zero substantive disclosure — a cluster worth flagging for Monday's open.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No Appendix 4E, 4D, 4C or 5B filings were found today. This remains expected — December-quarter Appendix 4C/5B reports are not due until late January 2027, consistent with the 9:35am report. EOS's "Business Update" (Section 1) contains guidance-adjacent order-book disclosure but is not a formal results/guidance release and is covered in full there. <strong>No formal earnings guidance upgrades or downgrades identified today.</strong></p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>TTM (Titan Minerals)</td><td>Not yet disclosed</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Unspecified, tied to the now fully collapsed Lingbao context</td><td>Terms unknown; stock remains suspended until announced</td></tr>
+<tr><td>CPM (Cooper Metals)</td><td>~$2.70m total (entitlement offer)</td><td>$0.075/share</td><td>Not verified vs market</td><td>35.9m new shares + 9.0m free options</td><td>Not detailed in this announcement</td><td>Only ~$0.79m (29%) taken up by eligible shareholders; underwriter placed the rest — weak take-up signal</td></tr>
+<tr><td>LPM (Lithium Plus Minerals)</td><td>$70,500 (SPP)</td><td>$0.10/share</td><td>Not verified</td><td>705,000 new shares</td><td>Lei DSO Lithium Project PFS; offtake/funding discussions; exploration</td><td>Trivial amount — a funding-gap signal, not a meaningful catalyst on its own</td></tr>
+<tr class="row-down"><td>MKR (Manuka Resources) — carried</td><td>$5.90m placement (163.89m new shares)</td><td>Not verified</td><td>Not verified</td><td>163.89m new shares</td><td>De-slime circuit at Wonawinta; commissioning pushed to Mar/Apr 2027</td><td>Confirmed dilutive — stock fell 27.66% today per 1250 sweep; repeat small-tranche raiser pattern</td></tr>
+<tr><td>CAY (Canyon Resources) — carried</td><td>Reinstated 9:48am; final amount <strong>not verified</strong></td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Minim Martap bauxite project (Cameroon) completion funding</td><td>Prior version reportedly saw a ~A$48m shortfall on a larger target; today's reinstatement doesn't confirm the final subscription outcome</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr class="row-up"><td>GL1</td><td>Lithium</td><td>FIRB approval, Titan Scheme takeover (carried)</td><td>De-risking, confirmed with real price re-rating today</td><td>See Section 1</td></tr>
+<tr><td>WHC</td><td>Coal</td><td>Binding agreement to acquire a further 7.5% interest in Narrabri Mine from POSCO International/KOMIR subsidiaries for A$50m; completion targeted March 2027 quarter</td><td>Low for a company of Whitehaven's size — a modest, logical bolt-on, not individually price-sensitive</td><td>Increases WHC's Narrabri stake to 85%; a clean, uncontested transaction amid an otherwise volatile session</td></tr>
+<tr><td>SNX, STK, ORE, EM2, EL8, VUL — carried</td><td>Copper/gold, gold, gold, copper, uranium, lithium</td><td>Exploration/operational updates flagged this morning</td><td>Not re-verified this run — no fresh figures found</td><td>Treat all as "awaiting primary-source verification" per this morning's caveats; no change today</td></tr>
+</tbody>
+</table>
+<p class="caveat"><strong>Commodity price summary:</strong> No fresher same-day figures for gold, copper, iron ore or lithium could be reliably sourced and date-pinned to 11 December this run. Carry forward this morning's directional reads: gold elevated but down ~2.1% overnight on rate expectations; copper firm near record levels on a concentrate shortage; uranium firming (~US$89–90/lb); iron ore direction unclear/conflicting; lithium carbonate/spodumene stale and soft-to-flat. <strong>Treat all as directional only, not confirmed for today's session.</strong></p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><strong>Macro carryover</strong> (confirmed context from <code>0935_full.md</code>, not re-verified with fresher figures this run): Wall Street's Thursday session closed sharply lower (Dow -3.13%, S&amp;P 500 -2.91%, Nasdaq -3.03%) on the Nscale/Anthropic Monarch data-centre financing pause plus a hawkish Fed hold. ASX SPI futures were pointing to a ~1.5% lower open this morning.</p>
+<p><strong>How today's session actually traded:</strong> <strong>Not verified</strong> — no reliable, date-pinned ASX 200 index level for the current session could be sourced this run; web search results returned only stale data up to 8–10 December, and a direct index query via available market-data tools returned no data. The one directly-confirmed data point is <strong>Mineral Resources (MIN) trading down 3.79% intraday despite a clearly positive, company-confirmed debt-reduction announcement</strong> — consistent with (but not proof of) broadly soft/risk-off conditions persisting into the afternoon. Readers should check a live ASX 200 feed directly for the confirmed close.</p>
+<table>
+<thead><tr><th>Sector</th><th>Verdict</th><th>Reasoning</th></tr></thead>
+<tbody>
+<tr class="row-mixed"><td>Lithium (MIN, GL1, PLS)</td><td>🟡 NEUTRAL/mixed</td><td>MIN fell 3.79% despite a genuinely positive deleveraging announcement; GL1 rose 10.97% on deal-specific (not sector) news — stock-specific catalysts dominating a generally soft lithium tape today</td></tr>
+<tr><td>Resources/coal (WHC)</td><td>🟡 NEUTRAL</td><td>Clean, modest bolt-on acquisition; no broader signal</td></tr>
+<tr class="row-mixed"><td>Defence (EOS)</td><td>🟡 NEUTRAL/mixed</td><td>Record order book is sector-supportive, but today's update is dominated by company-specific conditional-contract news rather than a sector-wide signal</td></tr>
+<tr class="row-up"><td>Green hydrogen/steel (HZR)</td><td>🟢 Stock-specific support</td><td>HZR's +19.6% move reflects an idiosyncratic government-contract outcome, not a sector-wide re-rating</td></tr>
+<tr><td>Retail/consumer discretionary (WOW)</td><td>🟡 NEUTRAL (stabilising)</td><td>WOW essentially flat today despite an unresolved cyber crisis — suggests the market has largely priced in known facts</td></tr>
+<tr class="row-down"><td>Property/living sector (INA)</td><td>🔴 CONTRADICTED (stock-specific)</td><td>INA's -23.5% move is a company/deal-specific collapse in takeover optionality, not a sector-wide signal</td></tr>
+<tr><td>Gold producers</td><td>🟡 NEUTRAL (carried)</td><td>No fresher sector-wide confirmation today; carry forward this morning's "contradicted" read with caution</td></tr>
+</tbody>
+</table>
+<p class="sources"><strong>Sources:</strong> <code>0935_full.md</code>; IBKR live market data (this run, individual stocks only — no confirmed index-level read)</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group wl-high">
+  <div class="wl-title">🔥 High Priority</div>
+  <ul>
+    <li><strong>MIN</strong> — $1.16bn POSCO lithium-partnership completion; major deleveraging, but stock fell on the day — worth understanding the disconnect</li>
+    <li><strong>EOS</strong> — Record A$1.42bn order book, but two conditional contracts (Korea US$80m, Ukraine ~US$180m) now flagged as unlikely/under review — genuinely mixed, not simply bullish</li>
+    <li><strong>TTM</strong> — Lingbao takeover proposal formally dead; still suspended pending an unquantified capital raising</li>
+    <li><strong>INA</strong> — Final rival suitor AVID exits; -23.5% move has held through the afternoon; 15 Dec court hearing is the next catalyst</li>
+    <li><strong>HZR</strong> — Whyalla preferred-bidder status (government-confirmed) holding a strong +19.6% gain into the close</li>
+    <li><strong>GL1</strong> — FIRB approval continuing to re-rate the stock (+10.97%) toward the fixed $1.15 scheme price</li>
+  </ul>
+</div>
+
+<div class="watchlist-group wl-watch">
+  <div class="wl-title">👀 Watch</div>
+  <ul>
+    <li><strong>WOW</strong> — cyber crisis still unresolved, but price action flat today; watch for a restoration update or revised revenue-impact figure</li>
+    <li><strong>BM8</strong> — suspension now stretching several trading days with zero disclosure; resolves by Tue 15 Dec at the latest</li>
+    <li><strong>AMU, AD1, AS1, LRD, BML, SX2, SPA</strong> — seven unresolved halts from today alone, all still open with no disclosed reason heading into the weekend</li>
+    <li><strong>AEM, IXC, HMD, AR9, BC8</strong> — still-unresolved halts carried from 9–10 Dec</li>
+    <li><strong>PLS (PLS Group / Pilbara Minerals)</strong> — MUFG substantial-holder notice shows voting power reduced from 9.82% to 6.43% (disclosed 11 Dec, change dated 7 Dec); passive/nominee-style movement, not necessarily an active investment signal, but worth tracking given PLS's size</li>
+    <li><strong>INN (Innovaero)</strong> — $333k matching Defence Industry grant + reaffirmed FY27 guidance ($30–34m revenue); minor on its own but a defence-microcap worth tracking given the sector's momentum</li>
+    <li><strong>DTR (Dateline Resources)</strong> — Ninth Circuit stay-motion decision on the Colosseum Gold-HREE injunction remains pending; no ruling found this run either; still binary and could land any day</li>
+  </ul>
+</div>
+
+<div class="watchlist-group wl-low">
+  <div class="wl-title">⚠️ Avoid/Low Priority</div>
+  <ul>
+    <li>CPM, LPM capital raisings — both trivial in size relative to materiality thresholds</li>
+    <li>CYM — routine EGM resolution results, no new information</li>
+    <li>WHC Narrabri stake increase — clean but immaterial relative to company size</li>
+    <li>Routine substantial-holder, director's-interest, NTA/fund-update and buy-back notices</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>MIN — Mineral Resources Limited</h3>
+<p><strong>Why it made the list:</strong> A confirmed, company-disclosed $1.16bn deleveraging transaction at a major diversified resources company — yet the stock fell 3.79% on the day it was announced.</p>
+<p><strong>What the market may be reacting to:</strong> Likely broader market/lithium-sector weakness overriding the company-specific good news, though a company-specific concern cannot be ruled out from today's information alone.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> If MIN recovers in line with a broader market bounce next session, that supports "macro overwhelmed a good-news day." Continued underperformance on a day peers/the index rally would point to an unsurfaced company-specific concern.</p>
+<p><strong>Biggest risk:</strong> Reading too much into a single day's price action without a confirmed index/peer benchmark (not available this run).</p>
+<p><strong>What to monitor:</strong> Confirmation of the 15 December bond redemption; analyst commentary on the transaction's tax/accounting treatment; broader market direction Monday.</p>
+
+<h3>EOS — Electro Optic Systems Holdings</h3>
+<p><strong>Why it made the list:</strong> A genuinely two-sided announcement — record order-book growth set against the quiet unwinding of ~US$200m in previously-disclosed conditional contract value — that tests whether the market reads past the positive headline.</p>
+<p><strong>What the market may be reacting to:</strong> The net framing is ambiguous; the post-announcement price tick-up (not fully verified) suggests the market leaned toward the positive framing today.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> A formal Korea contract termination would confirm the negative thread; new contract wins would support the positive thread.</p>
+<p><strong>Biggest risk:</strong> Treating "record order book" as unambiguously bullish without netting the conditional-contract write-backs.</p>
+<p><strong>What to monitor:</strong> Korea conditional-contract review outcome; delivery milestones on the Kuwait and MARSS C2 contracts; a confirmed, continuously-traded price once verified against a clean intraday feed.</p>
+
+<h3>INA — Ingenia Communities Group</h3>
+<p><strong>Why it made the list:</strong> The day's largest confirmed percentage mover, with the decline holding steady through the afternoon rather than reversing — a genuine, resolved end to a multi-bidder takeover contest.</p>
+<p><strong>What the market may be reacting to:</strong> The definitive loss of upside optionality from a materially higher ($5.35/security) rival bid, leaving the lower Peet-scheme terms ($2.12-equivalent) as the only path forward.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> A clean 15 December second court hearing and scheme implementation would confirm the thesis; a late objection, adjournment or fresh unsolicited approach would invalidate it.</p>
+<p><strong>Biggest risk:</strong> The Barrenjoey price-target cut cited in secondary sources is not independently re-verified this run.</p>
+<p><strong>What to monitor:</strong> The 15 December court hearing; any statement on the declined Discovery Parks approach for Ingenia Holidays.</p>
+
+<div class="closing-box">
+  <h2 style="margin-top:0; border-bottom:none;">Today's 3 most important catalysts</h2>
+  <ol>
+    <li><strong>MIN — $1.16bn POSCO lithium-partnership completion / debt reduction — Score 66</strong> — Company-confirmed ~A$105m/year interest savings and extended debt maturity, yet the stock fell 3.79% on the day — a clean test case of company-specific good news being overridden by broader market flows.</li>
+    <li><strong>EOS — Record A$1.42bn order book vs. ~US$200m of conditional contracts now at risk — Score 62</strong> — A genuinely mixed announcement that rewards careful reading past the positive headline.</li>
+    <li><strong>TTM — Lingbao takeover proposal formally and completely withdrawn — Score 47</strong> — Same-day deterioration from "paused" to "dead," removing takeover optionality entirely while the stock remains suspended pending an unquantified capital raising.</li>
+  </ol>
+  <p class="note">Note: INA's -23.5% move remains the single largest confirmed price reaction of the day by magnitude, but is carried forward from the 12:50pm sweep rather than new to this window — see Section 1, #4.</p>
+
+  <h2 style="border-bottom:none;">Key market-wide risks today</h2>
+  <ul>
+    <li>No confirmed ASX 200 index level could be sourced for today's session this run — readers should check a live feed directly; the one confirmed data point (MIN -3.79% despite good news) is consistent with continued risk-off conditions following Thursday's Wall Street selloff, but is not proof of the index-wide move.</li>
+    <li>A cluster of seven small-cap trading halts initiated today (AMU, AD1, AS1, LRD, BML, SX2, SPA) remain completely unresolved heading into the weekend, with no disclosed reason for any of them — elevated risk of a surprise announcement before Monday's open.</li>
+    <li>The Woolworths cyber crisis remains unresolved with no company-confirmed restoration timetable, even though today's share-price reaction was muted — the operational and reputational risk has not gone away just because the stock is flat.</li>
+    <li>BM8's unusually long, unexplained voluntary suspension resolves by Tuesday 15 December at the latest, and TTM remains suspended pending an unquantified capital raising — both represent binary, hard-to-handicap gap-risk situations.</li>
+    <li>EOS's conditional-contract walk-backs (Korea, Ukraine) are a reminder that order-book headlines in the defence sector can mask material erosion in the non-guaranteed pipeline.</li>
+  </ul>
+</div>
+
+</div>
+</body>
+</html>
