@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASX Pre-Market Catalyst Report — 14 Dec 2026, 09:35</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1c2230;
+    --text-muted: #5b6472;
+    --border: #dde1e7;
+    --accent: #2c3e82;
+    --green-bg: #eafaf0;
+    --green-border: #28a745;
+    --red-bg: #fdecec;
+    --red-border: #d9363e;
+    --amber-bg: #fff8e6;
+    --amber-border: #e0a800;
+    --table-stripe: #f2f4f7;
+    --code-bg: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14181f;
+      --card-bg: #1b212b;
+      --text: #e7eaf0;
+      --text-muted: #9aa3b2;
+      --border: #2d3542;
+      --accent: #8fa2e8;
+      --green-bg: #15301f;
+      --green-border: #3fb765;
+      --red-bg: #3a1a1c;
+      --red-border: #e26469;
+      --amber-bg: #3a2f10;
+      --amber-border: #e4b73a;
+      --table-stripe: #212836;
+      --code-bg: #232b38;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14181f;
+    --card-bg: #1b212b;
+    --text: #e7eaf0;
+    --text-muted: #9aa3b2;
+    --border: #2d3542;
+    --accent: #8fa2e8;
+    --green-bg: #15301f;
+    --green-border: #3fb765;
+    --red-bg: #3a1a1c;
+    --red-border: #e26469;
+    --amber-bg: #3a2f10;
+    --amber-border: #e4b73a;
+    --table-stripe: #212836;
+    --code-bg: #232b38;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1rem 5rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.2rem 2.2rem 2.8rem;
+  }
+  @media (max-width: 600px) {
+    .page { padding: 1.5rem 1.1rem 2rem; border-radius: 8px; }
+    body { padding: 1rem 0.5rem 3rem; }
+  }
+  h1 {
+    font-size: 1.55rem;
+    margin: 0 0 0.3rem;
+    color: var(--accent);
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin: 2.2rem 0 0.9rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--border);
+    color: var(--text);
+  }
+  h3 {
+    font-size: 1.02rem;
+    margin: 1.6rem 0 0.5rem;
+  }
+  p { margin: 0.5rem 0; }
+  .meta {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    margin-bottom: 1.6rem;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    background: var(--code-bg);
+    border-left: 3px solid var(--accent);
+    padding: 0.8rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 1.5rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8rem 0 1.4rem;
+    font-size: 0.9rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--code-bg);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  ul, ol { padding-left: 1.4rem; margin: 0.5rem 0; }
+  li { margin: 0.3rem 0; }
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0 1.4rem;
+    background: var(--card-bg);
+  }
+  .catalyst.dir-green { border-left-color: var(--green-border); background: linear-gradient(90deg, var(--green-bg), var(--card-bg) 10%); }
+  .catalyst.dir-red { border-left-color: var(--red-border); background: linear-gradient(90deg, var(--red-bg), var(--card-bg) 10%); }
+  .catalyst.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(90deg, var(--amber-bg), var(--card-bg) 10%); }
+  .catalyst-title {
+    font-weight: 700;
+    font-size: 1.02rem;
+    margin-bottom: 0.3rem;
+  }
+  .catalyst-sub {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+  }
+  .score-badge {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    background: var(--code-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    margin-left: 0.3rem;
+  }
+  .field-label { font-weight: 600; }
+  .watch-group {
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin: 0.9rem 0;
+    border: 1px solid var(--border);
+  }
+  .watch-high { background: var(--green-bg); border-left: 5px solid var(--green-border); }
+  .watch-mid { background: var(--amber-bg); border-left: 5px solid var(--amber-border); }
+  .watch-low { background: var(--red-bg); border-left: 5px solid var(--red-border); }
+  .watch-group h3 { margin-top: 0; }
+  .source-link { word-break: break-word; }
+  code {
+    background: var(--code-bg);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+  footer {
+    margin-top: 2.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+  .takeaway-box {
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Monday, 14 December 2026 &nbsp;|&nbsp;
+    <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) — ahead of the 10:00am open<br>
+    <strong>Coverage window:</strong> Since Friday 11 Dec ~7:00pm sweep (incorporates this morning's 8:15am sweep)<br>
+    <strong>Announcements reviewed:</strong> ~229 items on the ASX feed from ~7:30am AEDT, plus targeted verification &nbsp;|&nbsp;
+    <strong>Material items found:</strong> ~10 &nbsp;|&nbsp;
+    <strong>High-priority candidates:</strong> WC8, SX2, AS1, NNL
+  </div>
+
+  <div class="disclaimer">
+    <strong>Research/screening tool, not financial advice.</strong> Nothing in this report is a recommendation to buy, sell, enter or short. Several items below carry unresolved "Not verified" details because same-morning ASX announcement bodies are not yet indexed by search — primary-source PDF confirmation is recommended before acting on anything here.
+  </div>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst dir-green">
+    <div class="catalyst-title">1. WC8 — Wildcat Resources <span class="score-badge">Score 58/100</span> 🟢</div>
+    <div class="catalyst-sub">"Tabba Tabba awarded Major Project Status by Aus Government" · 8:18am AEDT · Government-permit/Regulatory approval · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> Tabba Tabba is a 74.1Mt @ 1.0% Li2O lithium-tantalum resource in WA with a Definitive Feasibility Study reported "close to finalising" as of May 2026. Federal Major Project Facilitation status (via the agency WC8 had been engaging with since at least October 2025) typically accelerates approvals/permitting and signals government-level support.</p>
+    <p><span class="field-label">What changed:</span> First formal confirmation of the status grant, not a restatement of the known engagement process.</p>
+    <p><span class="field-label">Financial impact:</span> Not a direct cash-flow event; de-risks the approvals pathway for a project nearing DFS completion.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Partially anticipated given the known 2025 MPFA engagement. <em>Not verified:</em> exact terms of the status grant.</p>
+    <p><span class="field-label">Market/sector context:</span> Lithium sector sentiment mixed through 2026; government backing is a positive idiosyncratic offset.</p>
+    <p><span class="field-label">Technical context:</span> Not verified.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>DFS not yet finalised</li>
+      <li>Major project status is facilitative, not a guarantee of approval or funding</li>
+      <li>Lithium price remains well off cycle highs</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Detail on what the status actually confers; any DFS release following shortly after.</p>
+    <p><span class="field-label">Sources:</span> ASX feed; <a class="source-link" href="https://www.nasdaq.com/articles/wildcat-resources-updates-lithium-tantalum-resource-tabba-tabba">Nasdaq</a>; <a class="source-link" href="https://www.northernminer.com/?p=1003871346">Northern Miner site visit</a></p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <div class="catalyst-title">2. SX2 — Southern Cross Gold <span class="score-badge">Score 56/100</span> 🟡</div>
+    <div class="catalyst-sub">"SX2 to Undertake a US$150m Equity Raising" · 9:26–9:29am AEDT · Capital raising · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> Resolves SX2's carried-over trading halt. A new, separate raise from the C$143m/A$162m placement closed in stages through May 2025 for Sunday Creek — a US$150m raise signals funding for the next development phase, at the cost of fresh dilution.</p>
+    <p><span class="field-label">What changed:</span> New capital raising announced; halt resolved by the announcement itself.</p>
+    <p><span class="field-label">Financial impact:</span> Materially dilutive near-term; net effect on valuation depends on pricing/discount — <em>not verified</em>.</p>
+    <p><span class="field-label">Expectation/surprise:</span> SX2 has a track record of large periodic raises — directionally expected, but size/timing/price newly disclosed. Materiality flag: a raise funding genuine de-risking differs from one plugging a funding gap — not verified which applies.</p>
+    <p><span class="field-label">Market/sector context:</span> Gold sentiment reasonably firm historically; broad risk-off tape into today's open (see Section 6) could pressure bookbuild pricing.</p>
+    <p><span class="field-label">Technical context:</span> Not verified.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Dilution; placement price/discount unknown</li>
+      <li>Risk-off tape could affect bookbuild pricing</li>
+      <li>Sunday Creek still has permitting/approval steps outstanding</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Placement price/discount once lodged; use-of-funds breakdown; institutional support.</p>
+    <p><span class="field-label">Sources:</span> ASX feed; <a class="source-link" href="https://www.marketindex.com.au/asx/sx2/announcements/sx2-to-undertake-capital-raising-by-private-placement-3A666973">MarketIndex (2025 precedent)</a> — today's exact terms not independently verified.</p>
+  </div>
+
+  <div class="catalyst dir-green">
+    <div class="catalyst-title">3. AS1 — Asara Resources <span class="score-badge">Score 50/100</span> 🟢</div>
+    <div class="catalyst-sub">"Asara secures $20m strategic investment" · 9:15am AEDT · Capital raising/Partnership · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> Resolves AS1's carried-over halt. Framed as a "strategic investment" rather than a generic placement — if a genuine strategic partner is involved, this reads as third-party validation of the Kada Gold Project (Guinea), on top of a $60m placement at $0.125/share completed mid-2026.</p>
+    <p><span class="field-label">What changed:</span> New $20m commitment; investor identity/nature not yet confirmed.</p>
+    <p><span class="field-label">Financial impact:</span> Extends Kada funding runway; dilution impact depends on pricing — not verified.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Asara has raised capital multiple times through 2025–26 — another raise isn't a surprise alone, but the "strategic" framing would be incremental if confirmed.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Investor identity/strategic rationale unconfirmed</li>
+      <li>Dilution</li>
+      <li>Guinea jurisdictional/sovereign risk</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Confirmation of investor identity and whether "strategic" reflects an offtake/JV angle vs. a standard placement.</p>
+    <p><span class="field-label">Sources:</span> ASX feed; <a class="source-link" href="https://smallcaps.com.au/article/asara-resources-raises-60m-to-fast-track-kada-gold-exploration">Smallcaps background</a></p>
+  </div>
+
+  <div class="catalyst dir-green">
+    <div class="catalyst-title">4. NNL — Nordic Resources <span class="score-badge">Score 45/100</span> 🟢</div>
+    <div class="catalyst-sub">"New Finland Resource puts NNL over 2Moz Gold Equivalent" · Resource upgrade · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> Continues an established resource-growth trajectory in Finland (Kopsa, Kiimala Trend/Angesneva, Hirsikangas). Last verified combined district total (Oct 2026) was ~1.93Moz AuEq (55.2Mt @ 1.09g/t AuEq) — today's "over 2Moz" is a modest ~4–5% step-up, <strong>not</strong> the large jump an initial screening pass suggested.</p>
+    <p><span class="field-label">Financial impact:</span> Supports the long-term development case; no direct near-term cash flow impact. Round-number thresholds (2Moz) can draw outsized thematic attention.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Low — continuation of a well-flagged trend. Correcting the record vs. an earlier overstated read.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Resource, not reserve</li>
+      <li>Permitting/financing path to production still ahead</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Measured &amp; Indicated proportion of the new ounces; any scoping/PFS guidance.</p>
+    <p><span class="field-label">Sources:</span> <a class="source-link" href="https://stockhead.com.au/resources/nordic-resources-lifts-finnish-bounty-to-1-23moz-with-maiden-hirsikangas-resource">Stockhead</a>; <a class="source-link" href="https://smallcaps.com.au/article/nordic-resources-lifts-kopsa-gold-copper-silver-mre-to-152moz-aueq">Smallcaps</a> — today's exact figure/JORC table not verified.</p>
+  </div>
+
+  <div class="catalyst dir-green">
+    <div class="catalyst-title">5. CXO — Core Lithium <span class="score-badge">Score 40/100</span> 🟢</div>
+    <div class="catalyst-sub">"Thick High-Grade Lithium Intersections Extend BP33" · 9:30am AEDT · Exploration · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> Continues a well-established run of strong drill results at Finniss's BP33 zone (prior comparable: 34.08m @ 2.09% Li2O, Aug 2026). Extends known mineralisation rather than a new discovery.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Low — in line with the established 2026 trend. Lithium price remains the dominant valuation driver, not incremental drill results.</p>
+    <p><span class="field-label">Key risks:</span> Lithium price remains depressed vs. 2022–23 peaks; results alone don't change near-term cash flow.</p>
+    <p><span class="field-label">What to watch:</span> Follow-up resource update; lithium carbonate/spodumene price trend.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <div class="catalyst-title">6. TBN — Tamboran Resources <span class="score-badge">Score 38/100</span> 🟡</div>
+    <div class="catalyst-sub">"Appointment of Scott Sheffield as Chairman" · 9:15am AEDT · Management change · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> Sheffield (founder/former CEO of Pioneer Natural Resources) joined Tamboran's board in July 2025 under the Sheffield Group's ~17.6% shareholding agreement. Elevation to Chairman deepens an already-known relationship rather than introducing a new party, but signals continued US shale engagement with Tamboran's Beetaloo strategy.</p>
+    <p><span class="field-label">Key risks:</span> Governance-concentration risk if the Sheffield Group's influence grows disproportionately; Beetaloo remains early-stage/capital-intensive.</p>
+    <p><span class="field-label">What to watch:</span> Any accompanying strategy or capital commitment alongside the appointment.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <div class="catalyst-title">7. OFX — OFX Group <span class="score-badge">Not scored</span> 🟡</div>
+    <div class="catalyst-sub">"Conclusion of Strategic Review" · 8:22am AEDT · Strategic review/M&amp;A · Price-sensitive: Y</div>
+    <p><span class="field-label">Why this needs reading before acting:</span> OFX's strategic review already produced a binding Transaction Process Deed (July 2026) for an all-cash acquisition by Equals Group at A$1.00/share — a 108% premium, valuing OFX at ~$247m. A later Nov 2026 filing referenced a "Strategic Review Update," implying the process continued past that deal.</p>
+    <p><span class="field-label">What changed:</span> Unclear whether today's "conclusion" confirms final implementation of the Equals scheme, or a different outcome entirely. <strong>Do not assume continuity with the known Equals deal without reading the primary announcement.</strong></p>
+    <p><span class="field-label">Sources:</span> <a class="source-link" href="https://kalkinemedia.com/au/news/announcements/ofx-group-to-be-acquired-by-equals-in-247-million-all-cash-deal-with-108-premium">Kalkine — OFX/Equals deal</a> — today's content not verified.</p>
+  </div>
+
+  <div class="catalyst dir-red">
+    <div class="catalyst-title">8. WOW — Woolworths Group <span class="score-badge">Not scored</span> 🔴</div>
+    <div class="catalyst-sub">"Further update on criminal cyber incidents" · 9:17am AEDT · Regulatory/Operational · Price-sensitive: Y</div>
+    <p><span class="field-label">Why it matters:</span> An initial breach affecting ~14m customer records was disclosed ~4 Dec 2026; a second incident around 8 Dec forced Woolworths to pull down online shopping and Everyday Rewards, reportedly still offline as of the last verified check. WOW is an ASX20 constituent — any material escalation would move a heavily-weighted index stock.</p>
+    <p><span class="field-label">What changed:</span> Content not read — flagged for direct verification before open given index weight.</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>ACM</td><td>Not identified</td><td>9:19am</td><td>Not stated in feed</td><td>New halt</td><td>Not verified</td></tr>
+      <tr><td>DM1</td><td>Not identified</td><td>9:19am</td><td>Not stated in feed</td><td>New halt</td><td>Not verified</td></tr>
+      <tr><td>OIL</td><td>Not identified</td><td>9:04am</td><td>Not stated in feed</td><td>New halt</td><td>Not verified</td></tr>
+      <tr><td>TAT</td><td>Not identified</td><td>8:54am</td><td>Not stated in feed</td><td>New halt</td><td>Not verified</td></tr>
+      <tr><td>APA</td><td>APA Group (if correctly identified)</td><td>8:47am</td><td>Not stated in feed</td><td><strong>Unconfirmed — possible feed-scrape error.</strong> No corroborating news found for a halt in an ASX50 stock this size.</td><td>If genuine, high significance — verify directly before open</td></tr>
+      <tr><td>SX2</td><td>Southern Cross Gold</td><td>9:26am</td><td>Resolved — US$150m equity raise (Section 1)</td><td>Halt resolved</td><td>Material — see Section 1</td></tr>
+      <tr><td>AS1</td><td>Asara Resources</td><td>9:15am</td><td>Resolved — $20m strategic investment (Section 1)</td><td>Halt resolved</td><td>Material — see Section 1</td></tr>
+      <tr><td>AMU</td><td>American Uranium</td><td>Carried from Fri 11 Dec</td><td>Prior pattern: capital-raise halts</td><td>Not verified</td><td>Unknown</td></tr>
+      <tr><td>AD1</td><td>AdNeo Ltd</td><td>Carried from Fri 11 Dec</td><td>Prior pattern: capital-raise halt</td><td>Not verified</td><td>Unknown</td></tr>
+      <tr><td>LRD</td><td>Lord Resources</td><td>Carried from Fri 11 Dec</td><td>Capital raising / Ilgarari exploration</td><td>Not verified</td><td>Unknown</td></tr>
+      <tr><td>BML</td><td>Boab Metals</td><td>Halt from 11 Dec</td><td>Pending Sorby Hills finance-facility announcement (A$236m Syndicated Facility Agreement, Apr 2026)</td><td>Not verified — due to lapse by Tue 15 Dec</td><td><strong>Potentially material</strong> if it confirms financial close/first drawdown</td></tr>
+      <tr><td>SPA</td><td>Spacetalk Ltd</td><td>Carried from Fri 11 Dec</td><td>Prior pattern: capital-raise halts</td><td>Not verified</td><td>Unknown</td></tr>
+      <tr><td>BM8</td><td>Battery Age Minerals</td><td>Carried from Fri 11 Dec</td><td>LR 17.2 extended suspension, reason not found</td><td>Not verified</td><td>Unknown</td></tr>
+    </tbody>
+  </table>
+  <p style="color:var(--text-muted); font-size:0.88rem;">Same-morning halt lifts/extensions for illiquid small caps are not reliably indexed by web search; unresolved rows should be checked directly against the ASX company announcements page before the open.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr><td>CEN</td><td>November 2026 Operating Report (routine monthly cadence)</td><td>N/A</td><td>Not verified</td><td>Low, unless metrics diverge from recent trend</td></tr>
+      <tr><td>OFX</td><td>"Conclusion of Strategic Review"</td><td>N/A</td><td>Ambiguous — see Section 1</td><td>Potentially material, content unread</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>SX2</td><td>US$150m</td><td>Not verified</td><td>Not verified</td><td>Material — new raise atop May 2025's C$143m/A$162m placement</td><td>Presumed Sunday Creek development — not verified</td><td>Pricing/discount unknown; risk-off tape could pressure bookbuild</td></tr>
+      <tr><td>AS1</td><td>$20m</td><td>Not verified</td><td>Not verified</td><td>Moderate — follows $60m placement at $0.125/share and $25m Jul 2025 raise</td><td>Kada Gold Project — not verified if earmarked differently</td><td>Investor identity/"strategic" nature unconfirmed</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>WC8</td><td>Lithium-tantalum</td><td>Major Project Status grant (Tabba Tabba)</td><td>Moderate-high</td><td>See Section 1, #1</td></tr>
+      <tr><td>NNL</td><td>Gold-copper-silver</td><td>District resource &gt;2Moz AuEq (incremental)</td><td>Moderate</td><td>See Section 1, #4 — correct the record on magnitude</td></tr>
+      <tr><td>CXO</td><td>Lithium</td><td>High-grade BP33 extension at Finniss</td><td>Low-moderate</td><td>Continuation of known trend</td></tr>
+      <tr><td>LRM</td><td>Rare earths (NdPr)</td><td>Minta Est drilling extends NdPr-bearing monazite zones</td><td>Not verified</td><td>Relevant to magnet-metal demand theme; grade/width not verified</td></tr>
+      <tr><td>BSN</td><td>Rare earth oxide</td><td>8m at 1,677ppm MREO</td><td>Not verified</td><td>Grade context vs. prior intercepts not established</td></tr>
+      <tr><td>AW1</td><td>Indium/molybdenum</td><td>Highest grade indium/molybdenum hits at West Desert</td><td>Not verified</td><td>Very fresh (9:34am) — too recent to cross-check</td></tr>
+      <tr><td>CZR</td><td>Copper-gold</td><td>High-grade assays reported</td><td>Not verified</td><td>Not independently reviewed</td></tr>
+      <tr><td>GSN</td><td>Gold</td><td>High-grade zones at Golden Boulder</td><td>Not verified</td><td>Not independently reviewed</td></tr>
+      <tr><td>WMC</td><td>Gold</td><td>Outstanding high-grade results from Golden Age</td><td>Not verified</td><td>Not independently reviewed</td></tr>
+      <tr><td>GBR</td><td>Gold</td><td>Further high-grade results at Peak Hill</td><td>Not verified</td><td>Not independently reviewed</td></tr>
+      <tr><td>NMR</td><td>Gold</td><td>45m at 4.67g/t gold at Blackjack</td><td>Not verified</td><td>Decent headline if confirmed — worth a direct check</td></tr>
+      <tr><td>MGX/TAM</td><td>Gold</td><td>Jims Gold Mine delivers strong drill results (dual-ticker)</td><td>Not verified</td><td>Dual-ticker structure unusual — verify relationship between codes</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <p>Markets were closed over the weekend (Sat 12/Sun 13 Dec); the relevant "overnight" read is the Friday 11 Dec US/ASX session plus the preceding week — a materially risk-negative backdrop heading into today's open:</p>
+  <ul>
+    <li><strong>US equities (Fri 11 Dec close):</strong> S&amp;P 500 +0.3% on the day but <strong>-3.2% for the week</strong>; Dow -3.5% wk; Nasdaq -2.5% wk. Thursday 10 Dec was the worst session (S&amp;P -2.9%, Nvidia near 2026 lows) on inflation/AI-capex concerns.</li>
+    <li><strong>Fed policy — genuinely hawkish:</strong> Hiked 25bp on Wed 9 Dec (an increase, not a cut), with a dot-plot pointing to ~2 more 2027 hikes toward a ~4.60% terminal rate.</li>
+    <li><strong>ASX (Fri 11 Dec close):</strong> S&amp;P/ASX 200 at 8,874.8, <strong>-2.44% on the day, -3.13% for the week</strong> — banks, staples and resources all sold off together.</li>
+    <li><strong>AUD/USD:</strong> Weakened to ~0.658, near 2026 lows, as the hawkish Fed widens the policy divergence against an RBA on hold at 4.85%.</li>
+    <li><strong>SPI 200 futures / implied Monday open:</strong> Not verified — no confirmed current quote found.</li>
+    <li><strong>Commodities (gold/copper/iron ore/oil):</strong> Not verified for the 12–13 Dec window — available data points were stale.</li>
+    <li><strong>Materials/Critical minerals: CONTRADICTED.</strong> Wed 9 Dec saw sector-specific weakness (Victory Metals -12.0%, Hastings Technology Metals -8.3% on a CEO redundancy, US1 Critical Minerals -8.7%), underperforming the broader ASX200.</li>
+    <li><strong>Banks/Staples/Broad market: CONTRADICTED</strong> (fully participated in Friday's across-the-board selloff).</li>
+    <li><strong>Gold: NEUTRAL/Not verified</strong> — a hawkish Fed is typically a headwind for gold, but no confirmed spot price move found this run.</li>
+  </ul>
+  <p><strong>Net read:</strong> The macro/sector backdrop into today's 10am open is <strong>net negative</strong> — a hawkish Fed, a weak AUD near cycle lows, and back-to-back heavy losing weeks for both US and Australian equities, with no confirmed positive overnight catalyst. This should discount the financial/valuation and sector/macro components of every score above relative to a neutral-or-better macro day.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watch-group watch-high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>WC8</strong> — Major Project Status confirmation for Tabba Tabba; genuine federal-level validation of a near-DFS lithium-tantalum project.</li>
+      <li><strong>SX2</strong> — US$150m raise resolves the halt and funds Sunday Creek's next phase, but dilution terms are unverified — read the placement terms before assuming a clean positive.</li>
+      <li><strong>AS1</strong> — $20m "strategic investment" resolves the halt; verify investor identity before treating as more than routine funding.</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>BML</strong> — Boab Metals halt may resolve into a Sorby Hills financial-close/drawdown announcement before Tuesday's deadline.</li>
+      <li><strong>NNL</strong> — Resource past 2Moz AuEq, but incremental on an already-known trajectory, not a surprise.</li>
+      <li><strong>OFX</strong> — "Conclusion of strategic review" headline is ambiguous against the known Equals takeover — read the primary announcement.</li>
+      <li><strong>WOW</strong> — Cyber-incident saga update for an ASX20 stock; content unverified, check before open given index weight.</li>
+      <li><strong>DTR</strong> — Dateline Resources' Ninth Circuit stay motion on the Colosseum injunction remains unresolved; a binary, potentially sharp two-way mover whenever it lands.</li>
+      <li><strong>USC</strong> — Federal Court of Australia has listed judgment for 10:15am Monday 22 December 2026 in the US1/Apex v. Baghdadi (Dateline MD) dispute — a live litigation overhang with a now-concrete date.</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-low">
+    <h3>⚠️ Avoid/Low Priority</h3>
+    <ul>
+      <li><strong>ACM, DM1, OIL, TAT</strong> — new trading halts with no stated reason visible in the headline feed; too little information to assess.</li>
+      <li><strong>APA</strong> — possible feed-scrape error; treat the "halt" as unconfirmed until checked against the primary ASX list.</li>
+      <li>Remaining Section 5 drill-result items (CZR, GSN, WMC, GBR, NMR, MGX/TAM, AW1, LRM, BSN) — routine daily junior-exploration news flow, not independently verified.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. WC8 — Wildcat Resources</h3>
+  <p><span class="field-label">Why it made the list:</span> A federal Major Project Facilitation status grant is a genuine, relatively rare regulatory catalyst type for a near-DFS lithium project, not routine news flow.</p>
+  <p><span class="field-label">What the market may be reacting to:</span> De-risked approvals pathway and implicit government endorsement, potentially compressing time-to-FID.</p>
+  <p><span class="field-label">What would confirm/invalidate the thesis:</span> Reading the grant terms — specific approval-timeline commitments, or a facilitative/advisory status with limited teeth?</p>
+  <p><span class="field-label">Biggest risk:</span> Lithium price remains well below cycle highs; status doesn't guarantee project economics or funding.</p>
+  <p><span class="field-label">What to monitor:</span> Follow-up DFS release (near-complete as of May 2026); parallel WA state-government approvals news.</p>
+
+  <h3>2. SX2 — Southern Cross Gold</h3>
+  <p><span class="field-label">Why it made the list:</span> A US$150m raise is large relative to SX2's prior raise history and resolves a multi-day halt — the market will price this heavily at the open regardless of direction.</p>
+  <p><span class="field-label">What the market may be reacting to:</span> Whether this is growth-funding for a de-risking milestone or a larger-than-expected dilution hit — the materiality test cuts both ways until terms are known.</p>
+  <p><span class="field-label">What would confirm/invalidate the thesis:</span> Placement price/discount to last close, and the use-of-funds statement (decline construction vs. general working capital).</p>
+  <p><span class="field-label">Biggest risk:</span> Heavy dilution on top of an already dilutive 2025 raise cycle, compounded by a risk-off macro tape that could force a wider discount.</p>
+  <p><span class="field-label">What to monitor:</span> Opening price reaction relative to the (unverified) placement price once confirmed.</p>
+
+  <h3>3. DTR — Dateline Resources (Colosseum / Ninth Circuit)</h3>
+  <p><span class="field-label">Why it made the list:</span> A textbook non-ASX-native catalyst — a binary US federal court ruling on a preliminary injunction determining whether Dateline can resume work at Colosseum (Mojave National Preserve). It has been "under submission" since late October with no ruling yet, so it can land on any trading day without warning.</p>
+  <p><span class="field-label">What the market may be reacting to:</span> Nothing yet today — a standing watch item, but the single highest-asymmetry pending event on the whole watchlist.</p>
+  <p><span class="field-label">What would confirm/invalidate the thesis:</span> A Ninth Circuit ruling staying the injunction (positive, work resumes) or upholding it (negative, project stays blocked) — reportedly both DOJ and the Department of War have filed in support of resuming operations, a detail worth independently re-confirming.</p>
+  <p><span class="field-label">Biggest risk:</span> No visibility on timing; holding into an unresolved binary event carries asymmetric volatility risk either way.</p>
+  <p><span class="field-label">What to monitor:</span> Court docket updates; any DTR ASX announcement on receipt of a ruling.</p>
+
+  <div class="takeaway-box">
+    <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>WC8 — Major Project Status for Tabba Tabba — Score 58 —</strong> rarest catalyst type today (federal regulatory validation), for a near-DFS project, with a credible de-risking narrative.</li>
+      <li><strong>SX2 — US$150m equity raise — Score 56 —</strong> resolves a multi-day halt with a raise large enough to move the stock materially either way depending on unverified pricing terms.</li>
+      <li><strong>AS1 — $20m strategic investment — Score 50 —</strong> resolves its halt with a "strategic" framing that, if confirmed genuine, is the most differentiated of today's capital-raising stories.</li>
+    </ol>
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-top:0;">Key market-wide risks today</h3>
+    <ul>
+      <li><strong>Hawkish Fed overhang:</strong> A 25bp hike plus a dot-plot pointing to further 2027 hikes is genuinely risk-negative, atypical for recent cycles.</li>
+      <li><strong>Momentum risk:</strong> Both US (-3.2% wk) and ASX (-3.13% wk) equities enter today on a heavy losing week — downside momentum can persist into a Monday open absent a clear positive catalyst.</li>
+      <li><strong>Weak AUD:</strong> Near 2026 lows against the USD, reflecting Fed/RBA policy divergence.</li>
+      <li><strong>Unresolved small-cap halts:</strong> AMU, AD1, LRD, BML, SPA, BM8 remain unconfirmed and could resolve, for better or worse, at any point today.</li>
+      <li><strong>Data/verification gaps:</strong> SX2 raise terms, AS1 investor identity, OFX "conclusion" content, WOW cyber update content, and the APA halt itself are not yet independently verifiable via search — primary-source ASX PDF reads are recommended before the 10am open.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <strong>Sources:</strong> ASX today's-announcements feed (asx.com.au/asx/v2/statistics/todayAnns.do);
+    <a class="source-link" href="https://www.nasdaq.com/articles/wildcat-resources-updates-lithium-tantalum-resource-tabba-tabba">Nasdaq</a>,
+    <a class="source-link" href="https://www.northernminer.com/?p=1003871346">Northern Miner</a>,
+    <a class="source-link" href="https://stockhead.com.au/resources/nordic-resources-lifts-finnish-bounty-to-1-23moz-with-maiden-hirsikangas-resource">Stockhead</a>,
+    <a class="source-link" href="https://smallcaps.com.au/article/nordic-resources-lifts-kopsa-gold-copper-silver-mre-to-152moz-aueq">Smallcaps</a>,
+    <a class="source-link" href="https://kalkinemedia.com/au/news/announcements/ofx-group-to-be-acquired-by-equals-in-247-million-all-cash-deal-with-108-premium">Kalkine (OFX/Equals)</a>,
+    <a class="source-link" href="https://www.marketindex.com.au/asx/sx2/announcements/sx2-to-undertake-capital-raising-by-private-placement-3A666973">MarketIndex</a>,
+    <a class="source-link" href="https://kalkine.com.au/news/announcements/boab-metals-enters-trading-halt-pending-sorby-hills-finance-facility-announcement">Kalkine (Boab Metals)</a>,
+    <a class="source-link" href="https://www.valuethemarkets.com/news/press-releases/us-court-reserves-decision-on-colosseum-injunction-stay">valuethemarkets.com (Colosseum)</a>;
+    US1 Critical Minerals ASX announcement 8 Dec 2026; prior sweep <code>reports/2026-12-14/0815_sweep.md</code>; prior close sweep <code>reports/2026-12-11/1903_sweep.md</code>.
+  </footer>
+
+</div>
+</body>
+</html>
