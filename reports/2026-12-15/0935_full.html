@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 15 Dec 2026, 09:35</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card-bg: #ffffff;
+    --text: #1f2430;
+    --muted: #5b6270;
+    --border: #e1e3e8;
+    --accent: #2b3a55;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9a4d;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff6e0;
+    --amber-border: #d79b1e;
+    --table-stripe: #f4f5f7;
+    --code-bg: #eef0f4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171c;
+      --card-bg: #1c1f26;
+      --text: #e6e8ec;
+      --muted: #9aa1ad;
+      --border: #2d313b;
+      --accent: #9db3d8;
+      --green-bg: #15291c;
+      --green-border: #3bb161;
+      --red-bg: #2c1618;
+      --red-border: #e2615f;
+      --amber-bg: #2b2412;
+      --amber-border: #e0ab3b;
+      --table-stripe: #20232b;
+      --code-bg: #262a33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15171c;
+    --card-bg: #1c1f26;
+    --text: #e6e8ec;
+    --muted: #9aa1ad;
+    --border: #2d313b;
+    --accent: #9db3d8;
+    --green-bg: #15291c;
+    --green-border: #3bb161;
+    --red-bg: #2c1618;
+    --red-border: #e2615f;
+    --amber-bg: #2b2412;
+    --amber-border: #e0ab3b;
+    --table-stripe: #20232b;
+    --code-bg: #262a33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 16px 80px;
+  }
+  header.titleblock {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin: 0 0 10px;
+    color: var(--accent);
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 42px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 28px 0 8px;
+  }
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.92rem;
+  }
+  .meta-table td {
+    padding: 4px 10px 4px 0;
+    color: var(--muted);
+    vertical-align: top;
+  }
+  .meta-table td.val {
+    color: var(--text);
+    font-weight: 600;
+  }
+  .disclaimer {
+    background: var(--code-bg);
+    border-left: 4px solid var(--accent);
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-top: 16px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 22px;
+    font-size: 0.9rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) {
+    background: var(--table-stripe);
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin: 18px 0;
+  }
+  .card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 10%); }
+  .card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 10%); }
+  .card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 10%); }
+  .card h3 {
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: var(--code-bg);
+    color: var(--muted);
+    border: 1px solid var(--border);
+  }
+  .score {
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .card dl {
+    margin: 10px 0 0;
+  }
+  .card dt {
+    font-weight: 700;
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+  .card dd {
+    margin: 2px 0 0;
+  }
+  ul.risks {
+    margin: 4px 0 0;
+    padding-left: 20px;
+  }
+  .sources {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-top: 12px;
+    word-break: break-word;
+  }
+  .sources a { color: var(--accent); }
+  .watch-group {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    border: 1px solid var(--border);
+  }
+  .watch-high { background: var(--green-bg); border-color: var(--green-border); }
+  .watch-mid { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watch-low { background: var(--red-bg); border-color: var(--red-border); }
+  .watch-group h3 { margin-top: 0; }
+  .watch-group ul { margin: 6px 0 0; padding-left: 20px; }
+  .watch-group li { margin-bottom: 4px; }
+  .summary-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 20px 0;
+  }
+  .summary-box ol, .summary-box ul { padding-left: 20px; }
+  code {
+    background: var(--code-bg);
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.88em;
+  }
+  footer {
+    margin-top: 50px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--accent); }
+  .research-tool-note {
+    font-weight: 700;
+    color: var(--red-border);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="titleblock">
+    <h1>ASX Pre-Market Catalyst Report</h1>
+    <table class="meta-table">
+      <tr><td>Date</td><td class="val">Tuesday, 15 December 2026</td></tr>
+      <tr><td>Scan time</td><td class="val">~9:35am AEDT (Melbourne)</td></tr>
+      <tr><td>Coverage window</td><td class="val">Since yesterday's final sweep (~7:00pm, 14 Dec) through this morning's pre-open rush (7:30am–9:34am, 15 Dec)</td></tr>
+      <tr><td>Announcements reviewed</td><td class="val">~190 rows on the ASX today's-announcements feed, plus targeted follow-up research</td></tr>
+      <tr><td>Material announcements found</td><td class="val">~20 price-sensitive items assessed as catalyst-relevant</td></tr>
+      <tr><td>High-priority candidates</td><td class="val">8 ranked below</td></tr>
+    </table>
+    <div class="disclaimer research-tool-note">This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security.</div>
+  </header>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="card dir-red">
+    <h3>1. ING — Inghams Group Limited <span class="badge">Guidance down</span> <span class="badge">Price sensitive</span> 🔴</h3>
+    <div>Catalyst Score: <span class="score">67/100</span> — Materiality 20/25, Surprise 16/20, Financial impact 14/20, Sector/macro 4/10, Liquidity 8/10, Technical 0/10 (not verified), Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>8:41am AEDT, 15 Dec 2026 (companion 8:43am: FY27 results-briefing logistics)</dd>
+      <dt>Why it matters</dt><dd>Inghams has escalated from narrowing FY27 guidance (12 Nov) to withdrawing it altogether. A withdrawal with no replacement number typically signals the company itself cannot currently forecast the outcome — usually read as more concerning than a defined miss.</dd>
+      <dt>What changed</dt><dd>FY27 guidance of Underlying EBIT (post-AASB16) $155–170m / Underlying EBITDA (pre-AASB16) $190–210m (set 12 Nov, itself a $10m cut to the original Aug-2026 range) has been withdrawn in full.</dd>
+      <dt>Financial impact</dt><dd>No replacement range given. Prior cuts cited weak Australian Wholesale pricing (-8.3% vs PCP), ~$30m extra transport/packaging costs (Middle East disruption), and $40–50m higher feed costs.</dd>
+      <dt>Expectation / surprise</dt><dd>Not verified — no analyst consensus figure located; today's stated reason for withdrawal unverified (access-gated document). For calibration only: the Feb-2026 cut triggered a ~13.5–16% single-day fall; the Nov narrowing moved the stock ~-5.3%.</dd>
+      <dt>Market/sector context</dt><dd>Consumer staples already under pressure Monday (Woolworths -4.72% on cyber-incident costs) — a second staples-sector negative surprise.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Today's stated reason for withdrawal is unverified — could reflect something more specific than generic uncertainty.</li><li>No consensus benchmark available to size the "surprise."</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>Opening reaction vs Monday's $2.16 close; any follow-up halt or clarifying statement; the FY27 interim-results briefing.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX feed, 15 Dec 2026</a>; <a href="https://announcements.asx.com.au/asxpdf/20261112/pdf/076htnk13tcz9p.pdf">Inghams FY27 Trading Update PDF, 12 Nov 2026</a></div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>2. APA — APA Group (stapled; also ASX:AP2) <span class="badge">Capital raising</span> <span class="badge">Price sensitive</span> 🟡</h3>
+    <div>Catalyst Score: <span class="score">62/100</span> — Materiality 22/25, Surprise 5/20, Financial impact 15/20, Sector/macro 5/10, Liquidity 10/10, Technical 0/10, Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>8:59am AEDT, 15 Dec 2026</dd>
+      <dt>Why it matters</dt><dd>The largest single capital-markets event of the window: a $1.1bn institutional placement (the institutional leg of a $1.2bn total raise), resolving the halt flagged in the last two sweep reports. Funds a ~$6bn organic growth pipeline tied to contracted power generation — a growth story, not a balance-sheet repair raise.</dd>
+      <dt>What changed</dt><dd>Priced at $10.60/security (7.8% discount to Friday's $11.50 close); ~103.8m new securities (~7.8% dilution); "well oversubscribed." A non-underwritten $100m SPP follows (capped $30,000/holder), opening 21 Dec, closing 22 Jan 2027.</dd>
+      <dt>Financial impact</dt><dd>~7.8% dilution at completion; proceeds fund growth capex. Trading halt expected lifted before today's open; settlement 17 Dec; new shares trade from 18 Dec.</dd>
+      <dt>Expectation / surprise</dt><dd>Low — flagged the prior afternoon; today is the mechanical completion step.</dd>
+      <dt>Market/sector context</dt><dd>Hawkish global rate backdrop (RBA on hold at 4.85%, Fed hiking further) is a general headwind for yield/infrastructure names.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Discount placements create a near-term dilution/supply overhang even when "oversubscribed."</li><li>Execution risk on the ~$6bn multi-year growth pipeline.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>Reopening price vs the $10.60 placement price and Friday's $11.50 close; SPP uptake from 21 Dec.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vg1qmcc2hh9.pdf">APA placement announcement PDF, 15 Dec 2026</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>3. SGI — Stealth Group Holdings Limited <span class="badge">Acquisition</span> <span class="badge">Price sensitive</span> 🟢</h3>
+    <div>Catalyst Score: <span class="score">59/100</span> — Materiality 18/25, Surprise 10/20, Financial impact 16/20, Sector/macro 5/10, Liquidity 5/10, Technical 0/10, Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>8:35am / 8:37am / 9:18am AEDT, 15 Dec 2026</dd>
+      <dt>Why it matters</dt><dd>Stealth has agreed to acquire Pacific Optics — a wholesale distributor to ~8,700 petrol/convenience retail outlets across Australia and NZ — for up to ~$74m (implied ~5.2x FY26 adjusted EBITDA). Third acquisition in Stealth's consolidation strategy, following Force Technology (2024) and Hardware & Building Traders (Nov 2025).</dd>
+      <dt>What changed</dt><dd>Binding deal for 100% of Pacific Optics Pty Ltd and Signature Marketing NZ Ltd: $69m upfront (cash-free, debt-free) + up to $5m earn-out tied to EBITDA.</dd>
+      <dt>Financial impact</dt><dd>Funded via $42m cash at completion ($40m new CBA debt facility + $2m existing cash) plus $27m in 10-year vendor convertible notes (8% coupon, convertible at $1.35/share into ~14.8% of shares on issue if fully converted).</dd>
+      <dt>Expectation / surprise</dt><dd>Moderate — anticipated once the 4 Dec halt/suspension was flagged, but deal size is a meaningful step-up from the prior two deals.</dd>
+      <dt>Market/sector context</dt><dd>Neutral — discretionary/convenience retail supply chain, no strong overnight macro signal either way.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Integration risk across three acquisitions inside ~2 years.</li><li>New debt plus convertible notes raise leverage and future dilution risk.</li><li>Earn-out depends on post-completion EBITDA performance.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>Reaction on reinstatement after an 11-day suspension; reception to the EBITDA multiple and funding mix.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.marketindex.com.au/asx/sgi">Market Index — SGI announcements</a>; <a href="https://www.tipranks.com/news/company-announcements/stealth-global-holdings-acquires-hardware-building-traders-to-expand-market-leadership">TipRanks — Stealth Group Holdings coverage</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>4. TCG — Turaco Gold Limited <span class="badge">Resource upgrade</span> <span class="badge">Price sensitive</span> 🟢</h3>
+    <div>Catalyst Score: <span class="score">53/100</span> — Materiality 18/25, Surprise 8/20, Financial impact 14/20, Sector/macro 3/10, Liquidity 6/10, Technical 0/10, Freshness 4/5</div>
+    <dl>
+      <dt>Time</dt><dd>~9:11am AEDT, 15 Dec 2026</dd>
+      <dt>Why it matters</dt><dd>Afema (Côte d'Ivoire, permit granted to 2033) has grown from a 2.52Moz maiden estimate (2024) to a reported 5.4Moz today — a ~16% rise on the last confirmed figure (4.65Moz, 18 Mar 2026). A resource of this scale, permitted and feeding an imminent DFS, is a company-scale catalyst.</dd>
+      <dt>What changed</dt><dd>Resource grown and upgraded to higher average grade across Afema's seven deposits.</dd>
+      <dt>Financial impact</dt><dd>Supports pending DFS economics and future financing discussions; exact new tonnes/grade breakdown not independently verified.</dd>
+      <dt>Expectation / surprise</dt><dd>Moderate — continues an established upward-revision pattern; today's jump is larger than a purely incremental step.</dd>
+      <dt>Market/sector context</dt><dd>Headwind — spot gold fell ~1.6% overnight on USD strength/hawkish Fed repricing.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Exact tonnage/grade for today's update not verified from the primary ASX PDF.</li><li>DFS economics (capex, NPV, IRR) not yet released.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>Share-price reaction; timing guidance for the DFS release.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX feed, 15 Dec 2026</a>; prior Turaco resource update (18 Mar 2026, 4.65Moz)</div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>5. TTM — Titan Minerals Limited <span class="badge">Capital raising</span> <span class="badge">Price sensitive</span> 🟡</h3>
+    <div>Catalyst Score: <span class="score">48/100</span> — Materiality 14/25, Surprise 12/20, Financial impact 10/20, Sector/macro 3/10, Liquidity 4/10, Technical 0/10, Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>9:05am / 9:37am AEDT, 15 Dec 2026</dd>
+      <dt>Why it matters</dt><dd>Resolves a live takeover-speculation situation. Titan was in voluntary suspension after a non-binding approach from Lingbao Gold Group to acquire 100% of the company; talks were paused 11 Dec, and Titan pivoted to an institutionally led raise. Any takeover-premium speculation is likely to unwind on reopening, offset by new funding certainty for Dynasty Gold (Ecuador, 65.6Mt @ 1.85g/t Au).</dd>
+      <dt>What changed</dt><dd>$18m institutional placement completed; new NED Dan Vujcic (ex-SolGold CEO) appointed 12 Dec; shares reinstated after an ~5-week suspension.</dd>
+      <dt>Financial impact</dt><dd>Placement price, discount and share count not verified from today's primary documents.</dd>
+      <dt>Expectation / surprise</dt><dd>Broad shape flagged 11 Dec; the market's reaction to losing takeover optionality is the open question.</dd>
+      <dt>Market/sector context</dt><dd>Headwind — gold down ~1.6% overnight.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Lingbao's approach is only "paused," not terminated.</li><li>Placement terms unverified — dilution impact unknown.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>First-trade reaction after reinstatement; any further Lingbao commentary.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.sharecafe.com.au/2026/12/11/titan-minerals-provides-corporate-update-regarding-acquisition-proposal-and-board-changes/">Titan Minerals corporate update, 11 Dec 2026 — Sharecafe</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX feed, 15 Dec 2026</a></div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>6. IMR — Imricor Medical Systems, Inc. <span class="badge">Regulatory</span> <span class="badge">Price sensitive</span> 🟡 unverified</h3>
+    <div>Catalyst Score: <span class="score">48/100</span> (high-uncertainty — content unverified) — Materiality 15/25, Surprise 10/20, Financial impact 10/20, Sector/macro 5/10, Liquidity 3/10, Technical 0/10, Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>9:04am AEDT, 15 Dec 2026</dd>
+      <dt>Why it matters</dt><dd>Imricor's modular FDA Premarket Approval process (manufacturing module closed Sept 2026, third module reviewed Oct 2026) was targeting full approval within calendar 2026. Mid-December sits inside that window, making this a binary-outcome item — could be the approval itself, a further module update, or a setback.</dd>
+      <dt>What changed</dt><dd><strong>Not verified</strong> — substantive content of today's update could not be confirmed from any secondary source; the announcement text itself was access-gated.</dd>
+      <dt>Financial impact</dt><dd>Not verified — could range from minor (routine status) to major (full PMA approval unlocking US commercialisation).</dd>
+      <dt>Expectation / surprise</dt><dd>Not verified.</dd>
+      <dt>Market/sector context</dt><dd>Neutral — company-specific regulatory catalyst.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Explicitly binary-direction — treat secondary commentary with caution until the primary document is read.</li><li>Low ASX liquidity could produce an outsized/illiquid reaction either way.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>The actual announcement text (not yet accessible) and the opening price gap itself.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX feed, 15 Dec 2026</a>; background: <a href="https://www.marketindex.com.au/asx/imr/announcements/fda-completes-review-of-third-pma-module-3A703615">FDA completes review of third PMA module — Market Index</a>; <a href="https://www.marketindex.com.au/asx/imr/announcements/fda-accepts-imricor-pma-manufacturing-module-3A700872">FDA accepts Imricor PMA manufacturing module — Market Index</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>7. A1M / GNG — AIC Mines Limited / GR Engineering Services Limited <span class="badge">Production</span> <span class="badge">Price sensitive</span> 🟢</h3>
+    <div>Catalyst Score: <span class="score">47/100</span> — Materiality 15/25, Surprise 5/20, Financial impact 13/20, Sector/macro 3/10, Liquidity 6/10, Technical 0/10, Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>8:53am AEDT, 15 Dec 2026 (identical release from both companies)</dd>
+      <dt>Why it matters</dt><dd>AIC Mines (owner/operator) has completed commissioning of its Eloise copper-gold plant expansion, built under a $77.6m fixed-price EPC contract by GR Engineering (contractor, not a JV partner). Plant reached 1.1Mtpa nameplate on the original schedule, commercial production targeted from 1 January 2027 — a genuine execution milestone.</dd>
+      <dt>What changed</dt><dd>Plant ramped from 725,000tpa to 1.1Mtpa nameplate, on-budget/on-schedule, ahead of first ore from the nearby Jericho deposit; targets 20,000+ tonnes p.a. copper concentrate output from FY28.</dd>
+      <dt>Financial impact</dt><dd>Positive for AIC Mines (higher future revenue/output); positive for GR Engineering (confirms contract delivery, likely triggers final payment milestones).</dd>
+      <dt>Expectation / surprise</dt><dd>Low — delivered on schedule, no negative surprises reported.</dd>
+      <dt>Market/sector context</dt><dd>Headwind — copper fell ~3% overnight on AI-capex demand-destruction concerns; BHP's US ADR -4.36% overnight.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Weak overnight copper price could cap the positive reaction.</li><li>Commercial production start (1 Jan 2027) is still a forward date.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>A1M and GNG price reaction set against the broader copper-sector tape.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://discoveryalert.com/asx-stock-news/mining/gng-aic-mines-eloise-plant-nameplate-capacity-december-2026/">Discovery Alert — Eloise plant nameplate capacity</a>; <a href="https://kalkine.com.au/news/mining/aic-mines-awards-776mn-epc-contract-to-expand-eloise-processing-plant-to-11mtpa-capacity">Kalkine — AIC Mines EPC contract</a></div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>8. BM8 — Battery Age Minerals Limited <span class="badge">Exploration/Acquisition</span> <span class="badge">Price sensitive</span> 🟢 early-stage</h3>
+    <div>Catalyst Score: <span class="score">45/100</span> — Materiality 15/25, Surprise 10/20, Financial impact 8/20, Sector/macro 4/10, Liquidity 3/10, Technical 0/10, Freshness 5/5</div>
+    <dl>
+      <dt>Time</dt><dd>8:20am / 9:10am / 9:30am AEDT, 15 Dec 2026</dd>
+      <dt>Why it matters</dt><dd>A battery-metals explorer has emerged from a trading halt/voluntary suspension with a frontier-jurisdiction gold project in Egypt's new "Open Blocks" licensing round, plus a small placement — the classic "halt → transformational asset + raise → reinstatement" micro-cap pattern.</dd>
+      <dt>What changed</dt><dd>Awarded preliminary successful-applicant status (8 Dec) for the Ba83 block (~107km²) hosting the historic Anbat prospect; formal exploration agreement not yet executed. Proposed terms: 6% gold royalty, 23% state profit share, 2-year renewable licence.</dd>
+      <dt>Financial impact</dt><dd>Historical (non-JORC, unverified) 2017 estimate of 5.9Mt @ 1.1g/t Au (209,000oz); a separate larger regional non-JORC estimate (~540,000oz) is not confirmed as applying to BM8's licence. $2.2m placement at $0.035/share (~6% premium to last close) funds near-term work.</dd>
+      <dt>Expectation / surprise</dt><dd>Moderate-high — frontier jurisdiction, fresh licensing-round catalyst.</dd>
+      <dt>Market/sector context</dt><dd>Headwind — gold down ~1.6% overnight.</dd>
+      <dt>Technical context</dt><dd>Not verified.</dd>
+      <dt>Key risks</dt><dd><ul class="risks"><li>Formal exploration agreement not yet executed — terms could still change.</li><li>Headline historical resource figures are non-current/non-JORC.</li><li>Only ~2% of the licence block has seen prior drilling.</li></ul></dd>
+      <dt>What to watch at/after open</dt><dd>Reaction on reinstatement; timing of formal licence execution.</dd>
+    </dl>
+    <div class="sources">Sources: <a href="https://www.marketindex.com.au/asx/bm8">Market Index — BM8 announcements</a>; <a href="https://discoveryalert.com/asx-stock-news/mining/bm8-battery-age-minerals-anbat-gold-project-december-2026/">Discovery Alert — BM8 Anbat Gold Project</a></div>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>STV</td><td>Swift TV Ltd (fmr Swift Networks Group)</td><td>9:19am</td><td>LR 3.13.1 — pending material announcement on a major customer contract award</td><td>Halted, to resume by Thu 17 Dec or on announcement</td><td>Contract-win catalyst pending; enterprise in-room entertainment/engagement tech</td></tr>
+      <tr><td>AVL</td><td>Australian Vanadium Limited</td><td>9:16am</td><td>LR 17.1 — pending "material commercial development"</td><td>Halted, to resume by Thu 17 Dec or on announcement</td><td>Vague wording keeps outcome genuinely open; vanadium (Gabanintha) developer</td></tr>
+      <tr><td>ROC</td><td>RocketBoots Limited</td><td>9:33am</td><td>Not verified — document inaccessible</td><td>Halted</td><td>Computer-vision/software co.; reason unconfirmed</td></tr>
+      <tr><td>IOV</td><td>Ion Video Ltd (fmr Linius Technologies)</td><td>9:30am</td><td>Not verified — document inaccessible; status may have escalated to suspension</td><td>Halted/possibly suspended</td><td>Video-infrastructure/AI tech; reason unconfirmed</td></tr>
+      <tr><td>IFG</td><td>InFocus Group Holdings (fmr Frugl Group)</td><td>9:28am</td><td>Not verified — document inaccessible</td><td>Halted</td><td>iGaming/data-intelligence co.; reason unconfirmed</td></tr>
+    </tbody>
+  </table>
+  <p>Reinstatements completed this morning: <strong>BM8</strong>, <strong>SGI</strong>, <strong>TTM</strong> — all covered in Section 1. <strong>APA</strong>'s halt is expected lifted before today's open.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr><td>ING (Inghams Group)</td><td>No new result released</td><td>FY27 guidance <strong>withdrawn in full</strong> (was EBIT $155–170m / EBITDA $190–210m as of 12 Nov)</td><td>Escalation from a narrowed range to a full withdrawal; reason behind today's move not verified</td><td>Negative; see Section 1 #1</td></tr>
+    </tbody>
+  </table>
+  <p>No other earnings/guidance-type releases in this window were assessed as material.</p>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>APA</td><td>$1.1bn placement (part of $1.2bn total) + $100m SPP</td><td>$10.60/security</td><td>7.8% to last close</td><td>~7.8% of securities on issue</td><td>~$6bn growth pipeline, contracted power generation</td><td>Discount/supply overhang; multi-year execution risk</td></tr>
+      <tr><td>TTM (Titan Minerals)</td><td>$18m institutional placement</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Dynasty Gold Project funding after paused Lingbao talks</td><td>Terms unconfirmed; takeover-premium unwind risk</td></tr>
+      <tr><td>LRD (Lord Resources)</td><td>~$1.738m total (placement + director + rights issue)</td><td>$0.012/share</td><td>7.7% (14.3% to 15-day VWAP)</td><td>Material for a micro-cap; rights issue not underwritten</td><td>Spinifex Copper/Gold acquisition + Bulloo Downs/Ashburton work</td><td>Exploration-only assets; small non-underwritten raise</td></tr>
+      <tr><td>BM8 (Battery Age Minerals)</td><td>$2.2m placement (two tranches)</td><td>$0.035/share</td><td><strong>Premium</strong> of ~6%</td><td>62.86m new shares + options @ $0.07</td><td>Anbat Gold Project (Egypt) advancement</td><td>Licence not yet executed; Tranche 2 needs shareholder approval</td></tr>
+      <tr><td>SGI (Stealth Group)</td><td>$40m debt facility + $27m 10-yr vendor convertible notes</td><td>Notes convert at $1.35/share</td><td>n/a</td><td>Up to ~14.8% if notes fully convert</td><td>Funds $69m+ Pacific Optics acquisition</td><td>Leverage increase; future conversion dilution</td></tr>
+      <tr><td>GGE (Grand Gulf Energy)</td><td>Non-renounceable entitlement offer</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified (likely small)</td><td>Terms entirely unconfirmed</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>TCG (Turaco Gold)</td><td>Gold</td><td>Afema resource to 5.4Moz at higher grade</td><td>High</td><td>See Section 1 #4; feeds pending DFS</td></tr>
+      <tr><td>GBM (GBM Resources)</td><td>Gold</td><td>Drummond Basin resource to 2.2Moz (from ~1.84Moz)</td><td>Moderate</td><td>~20% uplift; exact new figures not independently verified</td></tr>
+      <tr><td>EL8 (Elevate Uranium)</td><td>Uranium</td><td>Marenica resource upgraded ahead of a study</td><td>Moderate</td><td>Continues a genuine pattern of 2026 upgrades; new figure not verified</td></tr>
+      <tr><td>AMU (American Uranium)</td><td>Uranium</td><td>First-ever scoping study, Lo Herma ISR (Wyoming)</td><td>Moderate</td><td>Genuine de-risking milestone; today's capex/NPV/IRR not verified</td></tr>
+      <tr><td>AKA (Aureka)</td><td>Gold</td><td>First shipment of gold concentrate</td><td>Moderate-high</td><td>Explorer-to-producer transition via toll milling; tonnes/grade not verified</td></tr>
+      <tr><td>OLY (Olympio Metals)</td><td>Silver/gold</td><td>6m @ 320g/t Ag &amp; 3.15g/t Au (channel samples, Jacknife)</td><td>Moderate</td><td>Bonanza-grade channel result at a historic high-grade district</td></tr>
+      <tr><td>TM1 (Terra Metals)</td><td>PGM-Ni-Cu</td><td>21m @ 4.84g/t 3E incl. 1m @ 30.24g/t 3E</td><td>Moderate</td><td>High-grade pre-maiden-resource intercept; note live tenure dispute with GIB Mining</td></tr>
+      <tr><td>ML8, NMG, XPD, ENR, KAO, SBR, AWJ, ALV, ASQ, M96, SVA, RAP, IVR, PSC, PMM, GL1, JNS</td><td>Various</td><td>Routine drilling/soil/permitting/corporate items</td><td>Low</td><td>Screened non-material; XPD is gold not silver (correcting an earlier mischaracterisation); SVA's identity unverified</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <div class="summary-box">
+    <p><strong>US markets (Mon 14 Dec session):</strong> Risk-off reversal — S&amp;P 500 -1.15% (6,984.58), Dow -1.01% (48,499.55), Nasdaq -1.18% (23,308.75), VIX +5.85% to 24.61. Chips led declines (SOX -3.07%); major banks fell ~2-3% on renewed Fed-hike fears plus reported cyberattack concerns. St Louis Fed's Musalem said policy "needs to be more restrictive"; markets now price ~80% odds of a January hike. → <strong>CONTRADICTED</strong> for ASX banks and chip/AI-infrastructure tech.</p>
+    <p><strong>ASX SPI futures:</strong> -24 points (-0.27%), implying a modestly soft open (~8,857). Monday's ASX session: Tech best (+1.76%), Energy worst (-2.67%), Materials flat, Woolworths -4.72% on cyber costs. → <strong>NEUTRAL-to-CONTRADICTED</strong> broad market.</p>
+    <p><strong>AUD/USD:</strong> 0.6453–0.6456, down ~1.08%, a 1-year low, on RBA-Fed policy divergence. → Mildly <strong>SUPPORTIVE</strong> for USD earners via translation, broadly risk-off otherwise.</p>
+    <p><strong>Commodities:</strong> Iron ore roughly flat (~US$88.75–89.71/t). Gold -1.6% (~US$3,664–3,685/oz) and copper -2.9% to -3.0% both fell sharply overnight; silver -3.91%. Brent/WTI roughly flat. Lithium: not verified for ASX sentiment. → <strong>CONTRADICTED</strong> for gold/copper miners; <strong>NEUTRAL</strong> for bulk/iron-ore and energy.</p>
+    <p><strong>Rates:</strong> RBA held at 4.85% (8 Dec); Fed hiked to 4.00–4.25% (9 Dec) with two more 2027 hikes signalled. → <strong>CONTRADICTED</strong> for banks, REITs and duration-sensitive names.</p>
+    <p><strong>Idiosyncratic domestic theme:</strong> A cluster of cyber-security incidents (Woolworths, Wesfarmers, Origin's "1Bill" unit) weighing on consumer/retail sentiment independent of the US macro lead.</p>
+  </div>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watch-group watch-high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>ING</strong> — guidance withdrawal, negative, large financial-impact uncertainty</li>
+      <li><strong>APA</strong> — $1.1bn placement completed, resolves prior halt, large-cap significance</li>
+      <li><strong>SGI</strong> — $69–74m accretive acquisition, reinstated after 11-day suspension</li>
+      <li><strong>TCG</strong> — Afema resource to 5.4Moz, feeds imminent DFS</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>TTM</strong> — funding secured but takeover-premium unwind risk on reopening</li>
+      <li><strong>IMR</strong> — binary-outcome FDA update, content unverified — read the primary document before acting</li>
+      <li><strong>A1M / GNG</strong> — on-schedule production milestone against a weak overnight copper tape</li>
+      <li><strong>BM8</strong> — frontier Egypt gold licence + placement, licence not yet formally executed</li>
+      <li><strong>AMU, GBM, EL8</strong> — genuine resource/study progress in uranium and gold, smaller-cap</li>
+      <li><strong>STV, AVL</strong> — trading halts with confirmed but still-unresolved "pending material announcement" reasons</li>
+      <li><strong>AAU</strong> — non-price-sensitive update on Cuban JV US sanctions situation; content unverified but an active non-ASX-native catalyst thread</li>
+      <li><strong>USC / DTR</strong> — Federal Court judgment on the US REE tenement dispute listed for 10:15am, 22 Dec 2026; DTR's separate Colosseum injunction/Ninth Circuit appeal unresolved</li>
+      <li><strong>CUV</strong> (Clinuvel) — CUV105 topline vitiligo data still not released, guided "by December 2026"</li>
+      <li><strong>KP2</strong> (Kore Potash) — formal sale process update (14 Dec evening) still not independently verified in full</li>
+      <li><strong>WOW</strong> (Woolworths) — cyber-incident cost still not quantified by the company; a single secondary aggregator flagged a possible ~$180m sales impact (cross-check recommended)</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-low">
+    <h3>⚠️ Avoid/Low Priority</h3>
+    <ul>
+      <li><strong>LRD</strong> (Lord Resources/Spinifex Metals) — early-stage, mostly tenement-application-stage acquisition; small non-underwritten raise</li>
+      <li><strong>GGE</strong> (Grand Gulf Energy) — entitlement offer terms entirely unconfirmed; likely very small based on history</li>
+      <li><strong>ROC, IOV, IFG</strong> — halted with no verifiable reason yet disclosed</li>
+      <li>Routine exploration/administrative cluster: ML8, NMG, XPD, ENR, KAO, SBR, AWJ, ALV, ASQ, M96, SVA, RAP, IVR, PSC, PMM, GL1, JNS — screened non-material this morning</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. ING — Inghams Group</h3>
+  <p><strong>Why it made the list:</strong> A full guidance withdrawal is a materially worse signal than the November narrowing, for an ASX-300 staple with real earnings visibility issues.<br>
+  <strong>What the market may be reacting to:</strong> Uncertainty about how much further earnings could fall, and whether withdrawal implies an undisclosed operational problem.<br>
+  <strong>What would confirm/invalidate:</strong> The actual stated reason in today's primary document; analyst notes through the day; the FY27 interim-results briefing.<br>
+  <strong>Biggest risk:</strong> Acting on headline framing without the underlying reason, which is still unverified.<br>
+  <strong>What to monitor:</strong> Opening price gap vs Monday's $2.16 close; sell-side commentary through the session.</p>
+
+  <h3>2. SGI — Stealth Group Holdings</h3>
+  <p><strong>Why it made the list:</strong> A large, accretive-looking acquisition (~5.2x EBITDA) continuing a repeatable consolidation strategy.<br>
+  <strong>What the market may be reacting to:</strong> Deal multiple, funding structure, and integration track record from the prior two deals.<br>
+  <strong>What would confirm/invalidate:</strong> Post-reinstatement price action; investor-presentation detail on synergies and pro forma leverage.<br>
+  <strong>Biggest risk:</strong> Integration risk across three acquisitions in under two years; conversion dilution from the $27m vendor notes.<br>
+  <strong>What to monitor:</strong> Reinstatement-day volume and price; broker notes on pro forma EPS accretion.</p>
+
+  <h3>3. TCG — Turaco Gold</h3>
+  <p><strong>Why it made the list:</strong> A resource approaching 5.4Moz with a granted mining permit is a structural catalyst heading toward a DFS and financing decisions.<br>
+  <strong>What the market may be reacting to:</strong> Scale and grade of the increase relative to existing expectations for Afema.<br>
+  <strong>What would confirm/invalidate:</strong> Verification of exact tonnes/grade in the primary document; the DFS release and its capex/NPV/IRR outputs.<br>
+  <strong>Biggest risk:</strong> Weak overnight gold price could dampen sentiment despite genuinely positive company-specific news; DFS economics still pending.<br>
+  <strong>What to monitor:</strong> DFS timing guidance; gold price trajectory over the following days.</p>
+
+  <div class="summary-box">
+    <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>ING — Inghams Group</strong> — FY27 earnings guidance withdrawn in full — Score 67 — largest negative earnings-visibility surprise of the morning.</li>
+      <li><strong>APA — APA Group</strong> — $1.1bn institutional placement completed — Score 62 — largest capital-markets event in the window.</li>
+      <li><strong>SGI — Stealth Group Holdings</strong> — $69–74m Pacific Optics acquisition, reinstated — Score 59 — largest accretive M&amp;A deal relative to company size.</li>
+    </ol>
+    <h3>Key market-wide risks today</h3>
+    <ul>
+      <li>Hawkish Fed repricing (~80% odds of a January hike) driving a broad risk-off tone; ASX SPI futures point to a soft open.</li>
+      <li>Gold (-1.6%) and copper (-2.9% to -3.0%) both fell sharply overnight — a headwind for the morning's several resource-sector catalysts regardless of company-specific news quality.</li>
+      <li>AUD/USD at a 1-year low on RBA-Fed divergence — mixed signal (translation tailwind for USD earners, broader risk-off signal otherwise).</li>
+      <li>A cluster of unresolved cyber-security incidents (Woolworths, Wesfarmers, Origin's "1Bill" unit) is an idiosyncratic domestic risk theme.</li>
+      <li>Several binary-outcome items remain open and unverified in content (IMR's FDA update; STV's and AVL's pending halt announcements) — treat secondary commentary with caution until primary documents are read.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p><strong>Sources:</strong> ASX today's-announcements feed (<code>asx.com.au/asx/v2/statistics/todayAnns.do</code>, fetched live ~9:35am AEDT, 15 Dec 2026);
+    <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vg1qmcc2hh9.pdf">APA placement PDF</a>;
+    <a href="https://announcements.asx.com.au/asxpdf/20261112/pdf/076htnk13tcz9p.pdf">Inghams FY27 Trading Update PDF</a>;
+    <a href="https://www.marketindex.com.au/asx/sgi">Market Index — SGI</a>;
+    <a href="https://www.tipranks.com/news/company-announcements/stealth-global-holdings-acquires-hardware-building-traders-to-expand-market-leadership">TipRanks — Stealth Group Holdings</a>;
+    <a href="https://www.marketindex.com.au/asx/bm8">Market Index — BM8</a>;
+    <a href="https://discoveryalert.com/asx-stock-news/mining/bm8-battery-age-minerals-anbat-gold-project-december-2026/">Discovery Alert — BM8</a>;
+    <a href="https://www.marketindex.com.au/asx/lrd">Market Index — LRD</a>;
+    <a href="https://discoveryalert.com/asx-stock-news/mining/lrd-lord-resources-spinifex-copper-acquisition-december-2026/">Discovery Alert — LRD</a>;
+    <a href="https://www.sharecafe.com.au/2026/12/11/titan-minerals-provides-corporate-update-regarding-acquisition-proposal-and-board-changes/">Sharecafe — Titan Minerals</a>;
+    <a href="https://discoveryalert.com/asx-stock-news/mining/gng-aic-mines-eloise-plant-nameplate-capacity-december-2026/">Discovery Alert — Eloise plant</a>;
+    <a href="https://kalkine.com.au/news/mining/aic-mines-awards-776mn-epc-contract-to-expand-eloise-processing-plant-to-11mtpa-capacity">Kalkine — AIC Mines EPC</a>;
+    <a href="https://www.marketindex.com.au/asx/imr">Market Index — IMR</a>;
+    <a href="https://www.marketindex.com.au/asx/aau/announcements/us-sanctions-of-cuban-joint-venture-company-2A1678011">Market Index — AAU</a>;
+    <a href="https://announcements.asx.com.au/asxpdf/20261208/pdf/077lr7jglbb8ls.pdf">USC 8 Dec 2026 filing</a>;
+    prior reports <code>reports/2026-12-15/0815_sweep.md</code>, <code>reports/2026-12-14/1903_sweep.md</code>.</p>
+    <p class="research-tool-note">Research/screening tool only — not financial advice.</p>
+  </footer>
+
+</div>
+</body>
+</html>
