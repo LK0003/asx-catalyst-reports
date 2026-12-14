@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 14 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1d2229;
+    --muted: #5b6472;
+    --border: #dde1e7;
+    --accent: #2563eb;
+    --green-bg: #e9f7ef;
+    --green-border: #2fa360;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff7e0;
+    --amber-border: #d99a1b;
+    --table-head: #eef1f5;
+    --table-alt: #f6f8fa;
+    --hi-bg: #fff1ee;
+    --hi-border: #e2583a;
+    --watch-bg: #eef5ff;
+    --watch-border: #3b82c4;
+    --avoid-bg: #f1f1f3;
+    --avoid-border: #9aa0a8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c;
+      --card-bg: #1b1f26;
+      --text: #e7e9ec;
+      --muted: #9aa3b0;
+      --border: #30363f;
+      --accent: #6ea8fe;
+      --green-bg: #11291c;
+      --green-border: #2fa360;
+      --red-bg: #2c1618;
+      --red-border: #d64545;
+      --amber-bg: #2b2210;
+      --amber-border: #d99a1b;
+      --table-head: #23272f;
+      --table-alt: #1f232b;
+      --hi-bg: #2c1a14;
+      --hi-border: #e2583a;
+      --watch-bg: #14202c;
+      --watch-border: #3b82c4;
+      --avoid-bg: #202329;
+      --avoid-border: #70767e;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171c;
+    --card-bg: #1b1f26;
+    --text: #e7e9ec;
+    --muted: #9aa3b0;
+    --border: #30363f;
+    --accent: #6ea8fe;
+    --green-bg: #11291c;
+    --green-border: #2fa360;
+    --red-bg: #2c1618;
+    --red-border: #d64545;
+    --amber-bg: #2b2210;
+    --amber-border: #d99a1b;
+    --table-head: #23272f;
+    --table-alt: #1f232b;
+    --hi-bg: #2c1a14;
+    --hi-border: #e2583a;
+    --watch-bg: #14202c;
+    --watch-border: #3b82c4;
+    --avoid-bg: #202329;
+    --avoid-border: #70767e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    padding: 24px 16px 64px;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px clamp(16px, 5vw, 48px);
+  }
+  h1 {
+    font-size: 1.65rem;
+    margin: 0 0 4px;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.2em 0 0.8em;
+    padding-bottom: 0.3em;
+    border-bottom: 2px solid var(--border);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 1.6em 0 0.5em;
+  }
+  h4 { font-size: 0.95rem; margin: 1em 0 0.3em; }
+  p { margin: 0.6em 0; }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .meta strong { color: var(--text); }
+  .disclaimer {
+    font-size: 0.88rem;
+    color: var(--muted);
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 16px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8em 0 1.4em;
+    font-size: 0.88rem;
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 0.4em; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 7px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-alt); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { padding-left: 1.3em; margin: 0.5em 0; }
+  li { margin: 0.25em 0; }
+  code {
+    background: var(--table-head);
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2em 0;
+  }
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 1em 0 1.6em;
+  }
+  .catalyst.dir-green { border-left-color: var(--green-border); background: var(--green-bg); }
+  .catalyst.dir-red { border-left-color: var(--red-border); background: var(--red-bg); }
+  .catalyst.dir-amber { border-left-color: var(--amber-border); background: var(--amber-bg); }
+  .catalyst h3 { margin-top: 0; }
+  .tag-row {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 0.6em;
+  }
+  .tag-row span { margin-right: 14px; display: inline-block; }
+  .score {
+    font-weight: 700;
+  }
+  .watchlist-group {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 8px;
+    padding: 12px 18px;
+    margin: 0.8em 0;
+  }
+  .watchlist-group.hi { border-left-color: var(--hi-border); background: var(--hi-bg); }
+  .watchlist-group.watch { border-left-color: var(--watch-border); background: var(--watch-bg); }
+  .watchlist-group.avoid { border-left-color: var(--avoid-border); background: var(--avoid-bg); }
+  .watchlist-group h3 { margin-top: 0; }
+  .topcat {
+    margin: 0.3em 0 1.4em;
+    padding-left: 1.3em;
+  }
+  .topcat li { margin: 0.35em 0; }
+  footer {
+    margin-top: 2.5em;
+    padding-top: 1em;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>ASX Afternoon Catalyst Report</h1>
+<p class="meta">
+<strong>Date:</strong> Monday, 14 December 2026<br>
+<strong>Scan time:</strong> ~3:45pm AEDT (Melbourne) — ahead of the ~4:00pm close<br>
+<strong>Coverage window:</strong> Since the 9:35am full report (incorporates the 10:15am and 12:39pm sweeps)<br>
+<strong>Announcements reviewed:</strong> ~420 items on the ASX today's-announcements feed (7:30am–3:44pm AEDT), ~73 new since the 12:39pm sweep's cutoff<br>
+<strong>Material announcements found:</strong> ~8 high-confidence candidates for this afternoon window<br>
+<strong>High-priority candidates:</strong> WOW, APA, CUV, SYL — see Section 1<br>
+<strong>Carried vs new:</strong> The 9:35am report's five AM catalysts (WC8, SX2, AS1, NNL, CXO) had no follow-up today and are not re-reported in full — see Section 7. This report focuses on new afternoon developments: a correction on the APA halt, a quantified Woolworths cyber-incident hit, Clinuvel's binary Phase III readout, and a Symal contract.
+</p>
+<div class="disclaimer">
+<strong>Research/screening tool, not financial advice.</strong> Nothing here is a recommendation to buy, sell, enter or short. Several items carry "Not verified" tags — the ASX's own PDF viewer could not be reached for primary-text confirmation this run, so content relies on secondary-source corroboration (wire services, ABC News' live markets blog, financial media). Confirm against the primary ASX announcement before acting.
+</div>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="catalyst dir-red">
+<h3>1. WOW — Woolworths Group — "Further update on criminal cyber incidents"</h3>
+<div class="tag-row">
+<span>🕐 9:17am AEDT</span><span>🏷 Regulatory/Operational</span><span>💥 Price-sensitive: Y</span><span class="score">Score: 64/100</span><span>🔴 Direction</span>
+</div>
+<p><strong>Why it matters:</strong> First time the cyber-incident saga (initial ~14m-record breach disclosed 4 Dec; second incident ~8 Dec took online shopping and Everyday Rewards offline) has been attached to a company-sourced dollar figure. Per ABC News' live markets coverage today, Woolworths told the market sales have been hit by roughly <strong>$180 million so far</strong>, with about <strong>$140 million</strong> lost between 8–13 December. WOW is an ASX20 constituent, so a confirmed nine-figure trading hit is a genuine, quantifiable negative catalyst.</p>
+<p><strong>What changed:</strong> Move from "scope/duration unconfirmed" (9:35am report) to a company-attributed dollar estimate.</p>
+<p><strong>Financial impact:</strong> $180m is meaningful but should be weighed against WOW's $45bn+ annual revenue base. Online sales are ~18% of WOW's business per secondary reporting, so a prolonged shutdown compounds the hit.</p>
+<p><strong>Expectation/surprise:</strong> Moderate negative surprise — analyst estimates had ranged $120–220m/week; this is the first management-sourced number.</p>
+<p><strong>Market/sector context:</strong> Coles +2.4% and Metcash +0.9% today — consistent with sales diversion away from Woolworths.</p>
+<p><strong>Technical/price-reaction:</strong> WOW down ~2.2% at the open, ~3.2% by late morning per ABC's live blog (not re-verified at 3:45pm).</p>
+<p><strong>Key risks:</strong></p>
+<ul>
+<li>Self-reported figure may understate full P&amp;L impact (margin, remediation cost, regulatory penalties)</li>
+<li>Online shopping still reported offline as of this update</li>
+</ul>
+<p><strong>What to watch:</strong> Resumption of online services/Everyday Rewards; any guidance downgrade; OAIC regulatory response.</p>
+<p><strong>Sources:</strong> <a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News — Markets live blog, 14 Dec 2026</a>; background: <a href="https://itwire.com/business-it-news/security/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads">itwire</a>; <a href="https://www.thenewdaily.com.au/themoneyedition/companies-that-matter/2026/12/09/woolworths-cyberattack-puts-millions-in-daily-sales-at-risk-as-share-price-slides">The New Daily</a>.</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>2. APA — APA Group — Trading halt / $1.2bn capital raising (correcting the record)</h3>
+<div class="tag-row">
+<span>🕐 Halt 8:47am; updates 9:49–10:22am</span><span>🏷 Capital raising</span><span>💥 Price-sensitive: Y</span><span class="score">Score: 60/100</span><span>🟡 Direction</span>
+</div>
+<p><strong>Why it matters — correction notice:</strong> The 9:35am report flagged this halt as a "possible feed-scrape error"; the 12:39pm sweep inferred it had likely resolved by ~9:50am. <strong>Per ABC News' live markets blog, that inference was wrong: APA entered the halt to raise ~$1.2 billion in equity at $10.60/share (7.3% discount to last close), with trading due to resume Tuesday 15 December — the halt is ongoing into tomorrow, not resolved today.</strong></p>
+<p><strong>What changed:</strong> Confirmation of the halt's actual purpose and that it remains in effect.</p>
+<p><strong>Financial impact:</strong> A ~$1.2bn raise is large for an ASX50 infrastructure name; 7.3% is a standard-to-moderate placement discount. Tied to APA's "contracted power generation growth strategy" — consistent with its ~$3.5bn organic growth pipeline (incl. the ~$1.3bn Brigalow Peaking Power Plant).</p>
+<p><strong>Expectation/surprise:</strong> Low-moderate — APA has a pattern of funding growth via periodic raises; today's specific scale/timing is new information.</p>
+<p><strong>Key risks:</strong></p>
+<ul>
+<li>Dilution scale not independently quantified as a % of register this run</li>
+<li>Terms rely on a single secondary source (ABC News), not yet corroborated against a primary ASX PDF</li>
+</ul>
+<p><strong>What to watch:</strong> Tuesday's resumption price action relative to $10.60; formal ASX detail on funded project(s).</p>
+<p><strong>Sources:</strong> <a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News — Markets live blog, 14 Dec 2026</a>; background: <a href="https://www.fool.com.au/2026/09/30/apa-group-unveils-1-3bn-brigalow-power-plant-deal-to-underpin-growth/">APA Brigalow Power Plant, Sept 2026</a>; prior sweep <code>reports/2026-12-14/1239_sweep.md</code>.</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>3. CUV — Clinuvel Pharmaceuticals — "CLINUVEL Topline Results CUV105 — Investor Webinar"</h3>
+<div class="tag-row">
+<span>🕐 2:08pm AEDT</span><span>🏷 Clinical milestone</span><span>💥 Price-sensitive: not flagged</span><span class="score">Score: not reliably scored — binary, unread</span><span>🟡 Direction (unresolved)</span>
+</div>
+<p><strong>Why it matters:</strong> CUV105 is Clinuvel's Phase III trial of SCENESSE® (afamelanotide) with adjunct narrowband UVB in vitiligo patients with darker skin types (Fitzpatrick IV–VI), 210 patients globally, T-VASI50 primary endpoint. Company guidance pointed to a December 2026 topline release — today's webinar is very likely the actual readout. A positive result de-risks the vitiligo franchise and the follow-on CUV107 study; a miss removes a long-anticipated catalyst.</p>
+<p><strong>What changed:</strong> This is the readout itself (if confirmed), the highest-information-content event on Clinuvel's calendar this quarter.</p>
+<p><strong>Financial impact:</strong> Not assessable without reading the actual result. <strong>This is a case where the headline alone tells you nothing about direction — do not assume "results released" equals "positive results."</strong></p>
+<p><strong>Key risks:</strong></p>
+<ul>
+<li>Genuine binary outcome, unread this run</li>
+<li>No live CUV price data could be confirmed (indexed quotes were stale, dated October 2026)</li>
+</ul>
+<p><strong>What to watch:</strong> The T-VASI50 responder rate vs. UVB-alone control; management commentary on CUV107 timing; analyst reaction notes.</p>
+<p><strong>Sources:</strong> ASX feed (idsId 03178480); <a href="https://kalkinemedia.com/au/news/announcements/clinuvel-reports-progress-on-scenesse-vitiligo-trials-cuv105-topline-data-expected-by-december-2026">Kalkine — CUV105 trial design and Dec 2026 guidance</a>; actual results <strong>not independently verified — primary-source read strongly recommended.</strong></p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>4. SYL — Symal Group — "Symal awarded approx $205m in data centre and renewables"</h3>
+<div class="tag-row">
+<span>🕐 1:34pm AEDT</span><span>🏷 Contract</span><span>💥 Price-sensitive: Y</span><span class="score">Score: 46/100</span><span>🟢 Direction</span>
+</div>
+<p><strong>Why it matters:</strong> Symal has a track record of large contract wins in power/infrastructure (the $347m Gawara Baya wind farm contract; the $62.6m Ballan Road upgrade) and already does data-centre-adjacent electrical works via its Digital Infrastructure division. A ~$205m combined award would be a meaningful backlog addition if confirmed.</p>
+<p><strong>What changed:</strong> New contract headline; <strong>this run could not independently corroborate the $205m figure, client, or scope</strong> — not yet in any indexed secondary source, and the ASX PDF could not be fetched (access-restricted to automated retrieval).</p>
+<p><strong>Market/sector context:</strong> Data-centre capex remains structurally supported (AI/cloud buildout); NextDC +2.6% today is a loose, unconfirmed read-through.</p>
+<p><strong>Key risks:</strong></p>
+<ul>
+<li>Contract-win headlines can carry conditionality (notice-to-proceed timing, financial close) not evident from the headline</li>
+<li>$205m figure entirely unverified outside the ASX feed headline this run</li>
+</ul>
+<p><strong>What to watch:</strong> Primary-source confirmation of value/counterparty/timeline; any follow-up Notice to Proceed.</p>
+<p><strong>Sources:</strong> ASX feed (idsId 03178475); background: <a href="https://www.marketindex.com.au/asx/syl/announcements/symal-awarded-347-million-project-3A662191">Market Index — Symal $347m Gawara Baya award</a>; <a href="https://hotcopper.com.au/news/asx-news/151241/symal-scores-350m-deal-to-build-wind-farm-at-gawara-baya-nth-qld/">HotCopper</a>.</p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>5. Uranium sector — DYL, PDN, BOE and others — broad rally, no confirmed single catalyst</h3>
+<div class="tag-row">
+<span>🕐 Through today's session</span><span>🏷 Other (sector-wide)</span><span class="score">Score: 40/100</span><span>🟢 Direction</span>
+</div>
+<p><strong>Why it matters:</strong> Per ABC News, Deep Yellow up more than 15% and Paladin Energy up ~7% today, with "uranium miners buying" cited directly. This plausibly explains the 12:39pm sweep's "unexplained" movers Bannerman Energy (+19.5%) and Atomic Eagle (+16%) as sector-wide rather than company-specific.</p>
+<p><strong>Key risks:</strong> No confirmed fundamental trigger (policy, contract, price move) was identified via search — momentum without a news anchor carries two-way reversal risk.</p>
+<p><strong>What to watch:</strong> Any uranium price move or policy/contract news after today's close; whether BMN/AEU retrace absent follow-up news.</p>
+<p><strong>Sources:</strong> <a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News — Markets live blog, 14 Dec 2026</a>; prior sweep <code>reports/2026-12-14/1239_sweep.md</code>.</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>6. SRL — Sunrise Energy Minerals — +20.1%, ASX200 top mover, no confirmed PS announcement</h3>
+<div class="tag-row">
+<span>🕐 Through today's session</span><span>🏷 Other</span><span class="score">Score: 28/100</span><span>🟡 Direction (unexplained)</span>
+</div>
+<p><strong>Why it matters:</strong> ABC News lists SRL as today's ASX200 top mover at +20.1%. Secondary sources describe an extended, volatile rally tied to the Syerston scandium project, a proposed US-backed financing arrangement, possible Nasdaq listing, and a pending redomiciliation vote — but <strong>no result pinned today's move to a dated, confirmed catalyst</strong>, and at least one source notes a prior SRL rally occurred despite no new price-sensitive announcement.</p>
+<p><strong>Key risks:</strong> High — unexplained moves in a stock already up several hundred percent over the trailing year carry significant two-way reversal risk.</p>
+<p><strong>What to watch:</strong> Any dated SRL announcement; the scheme booklet/redomiciliation timeline.</p>
+<p><strong>Sources:</strong> <a href="https://www.ibtimes.com.au/sunrise-energy-metals-shares-us-nasdaq-listing-rally-1879727">ibtimes.com.au</a>; <a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News live blog</a>.</p>
+</div>
+
+<div class="catalyst dir-red">
+<h3>7. WES — Wesfarmers — Bunnings cyber incident, broadened scope</h3>
+<div class="tag-row">
+<span>🕐 1:10pm AEDT</span><span>🏷 Regulatory/Operational</span><span class="score">Score: 32/100</span><span>🔴 Direction (mild)</span>
+</div>
+<p><strong>Why it matters:</strong> A separate incident from the Woolworths saga, part of the same broader December 2026 retail cyber-incident wave. Wesfarmers first disclosed a Bunnings breach (~70,000 records) on 10 December; today's update discloses further unauthorised access through its online order platforms.</p>
+<p><strong>Financial impact:</strong> Per ABC's summary, Wesfarmers states Bunnings services are not disrupted and no share-price move was reported in connection with this update — markedly less severe than WOW's situation so far.</p>
+<p><strong>Key risks:</strong> Breach scope has already broadened once; further escalation cannot be ruled out.</p>
+<p><strong>What to watch:</strong> Quantification of records affected by this additional vector; any trading disruption.</p>
+<p><strong>Sources:</strong> <a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News live blog</a>; <a href="https://www.intelligentcio.com/apac/2026/12/10/bunnings-discloses-data-breach-affecting-approximately-70000-customer-and-supplier-records/">intelligentcio.com</a>.</p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>8. BML — Boab Metals — Sorby Hills financial close (carried, now confirmed complete)</h3>
+<div class="tag-row">
+<span>🕐 9:37am AEDT</span><span>🏷 Debt/Production</span><span>💥 Price-sensitive: Y</span><span class="score">Score: 38/100</span><span>🟢 Direction</span>
+</div>
+<p><strong>Why it matters:</strong> The 9:35am report flagged this as a watch item ahead of a Tuesday halt-lapse deadline. The 12:39pm sweep confirmed <strong>financial close and first drawdown on the A$236m Syndicated Facility Agreement</strong>, with construction at Sorby Hills now underway.</p>
+<p><strong>Key risks:</strong> Construction/ramp-up execution risk now replaces financing risk.</p>
+<p><strong>What to watch:</strong> Construction milestones and timeline to first production.</p>
+<p><strong>Sources:</strong> ASX PDF (idsId 03178333, read via prior sweep); <code>reports/2026-12-14/1239_sweep.md</code>.</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>APA</td><td>APA Group</td><td>8:47am</td><td><strong>Confirmed: ~$1.2bn equity raise at $10.60/share (7.3% discount)</strong> — corrects earlier "resolved" framing</td><td><strong>Still halted — resumes Tue 15 Dec</strong></td><td>High — see Section 1</td></tr>
+<tr><td>M2M</td><td>Mt Malcolm Mines NL</td><td>11:27am/11:33am</td><td>Not stated</td><td>Still halted</td><td>Low-moderate — small-cap gold explorer</td></tr>
+<tr><td>TAT</td><td>Not identified this run</td><td>8:54am</td><td>Not stated</td><td>Still halted, zero follow-up</td><td>Unknown — unusually opaque</td></tr>
+<tr><td>OIL</td><td>Not identified this run</td><td>9:04am</td><td>Not stated</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>DM1</td><td>Not identified this run</td><td>9:19am</td><td>Not stated</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>ACM</td><td>Not identified this run</td><td>9:19am</td><td>Not stated</td><td>Still halted</td><td>Unknown</td></tr>
+<tr><td>IVZ</td><td>Not identified this run</td><td>9:39am</td><td>Not stated</td><td>Resumed — quotation/options activity afternoon</td><td>Resolved — likely routine raise completion</td></tr>
+<tr><td>SX2</td><td>Southern Cross Gold</td><td>9:26am</td><td>US$150m equity raise — see 9:35am report</td><td>Resolved this morning</td><td>Carried — no new terms found</td></tr>
+<tr><td>AS1</td><td>Asara Resources</td><td>9:15am</td><td>$20m strategic investment — see 9:35am report</td><td>Resolved this morning</td><td>Carried — investor identity unconfirmed</td></tr>
+<tr><td>AMU, AD1, LRD, SPA, BM8</td><td>Various (carried from Fri 11 Dec)</td><td>—</td><td>Prior pattern: capital-raise halts</td><td>No announcement found in today's full-day feed for any</td><td>Not verified — check ASX suspended-securities list directly</td></tr>
+</tbody>
+</table>
+<p class="meta">Four halts (TAT, OIL, DM1, ACM) begun between 8:54–9:19am remain open with zero follow-up as of 3:44pm — unusually opaque; verify directly against the ASX halt list before the close.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No new standalone result/guidance update with a confirmed consensus comparison was identified this afternoon. Afternoon rows were dominated by routine LIC/fund monthly NTA and performance updates (WQG, WCM, ALF, ACQ, CIN, PCI, URF, PCX, MA1, MRE, BHD, GCI, ARG) — not individually assessed.</p>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>BFG</td><td>Unaudited PBT $39.5m, down 18% on pcp</td><td>N/A</td><td>Not verified vs. consensus</td><td>Low-moderate — carried from midday</td></tr>
+<tr><td>CUV</td><td>CUV105 Phase III topline (webinar, content unread)</td><td>Guided for Dec 2026</td><td>Unknown — binary, unresolved</td><td>Potentially high — see Section 1 #3</td></tr>
+<tr><td>MIO</td><td>Half Yearly Report to 30 Sept 2026</td><td>N/A</td><td>Not verified</td><td>Not assessed this run</td></tr>
+</tbody>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>APA</td><td>~$1.2bn</td><td>$10.60/sh</td><td>7.3%</td><td>Material in $ terms; % not quantified</td><td>Contracted power generation growth strategy</td><td>Single-source figure, not yet corroborated vs primary PDF; halt extends to Tue</td></tr>
+<tr><td>SX2</td><td>US$150m</td><td>Not verified</td><td>Not verified</td><td>Material — on top of 2025's C$143m</td><td>Presumed Sunday Creek</td><td>Carried — terms unconfirmed</td></tr>
+<tr><td>AS1</td><td>$20m</td><td>Not verified</td><td>Not verified</td><td>Moderate</td><td>Kada Gold Project</td><td>Carried — investor identity unconfirmed</td></tr>
+<tr><td>BC8</td><td>$30m placement + $5m SPP</td><td>A$0.55/sh</td><td>17.3%</td><td>Material</td><td>General/balance sheet</td><td>Carried from 12:39pm sweep</td></tr>
+<tr><td>AR9</td><td>$4.66m placement + $1.0m loan</td><td>A$0.065/sh</td><td>28.6% to 15-day VWAP</td><td>Deep dilution</td><td>Not specified</td><td>Related-party loan — governance flag</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>BML</td><td>Lead-silver-zinc</td><td>Sorby Hills financial close + first drawdown (A$236m)</td><td>Moderate-high</td><td>See Section 1 #8</td></tr>
+<tr><td>CYM</td><td>Copper</td><td>Nebari debt facility increase + heap leach at commercial rates</td><td>Moderate</td><td>Carried from 12:39pm sweep</td></tr>
+<tr><td>DYL, PDN, BOE</td><td>Uranium</td><td>Broad rally (DYL &gt;+15%, PDN ~+7%)</td><td>Sector-wide, driver unconfirmed</td><td>See Section 1 #5</td></tr>
+<tr><td>SRL</td><td>Scandium</td><td>+20.1%, no confirmed PS announcement</td><td>Unexplained — treat cautiously</td><td>See Section 1 #6</td></tr>
+<tr><td>BMN, AEU</td><td>Uranium</td><td>+19.5% / +16%, no company-specific news found</td><td>Plausibly sector-driven (see #5)</td><td>Not confirmed at company level</td></tr>
+</tbody>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p>Markets were closed over the weekend; the 9:35am report covered Friday's risk-negative close (ASX200 8,874.8, -2.44% day/-3.13% week; hawkish Fed; weak AUD). Updating with today's confirmed session data:</p>
+<ul>
+<li><strong>ASX 200 today:</strong> Opened +0.2% at 8,889; by ~12:25pm AEDT down ~0.2% at <strong>8,856</strong> (ABC News live blog). No confirmed 3:30–3:45pm close figure found this run.</li>
+<li><strong>Materials: SUPPORTED (reversal from Friday).</strong> BHP +1.2%, Rio Tinto +1.6% — a bounce after Friday's materials-led selloff.</li>
+<li><strong>Uranium: STRONGLY SUPPORTED.</strong> Deep Yellow &gt;+15%, Paladin ~+7% — see Section 1 #5. No confirmed fundamental trigger found.</li>
+<li><strong>Energy/Oil: MIXED/CONTRADICTED.</strong> Oil fell ~6% Friday on Middle East de-escalation hopes, then rose Monday on reported Houthi attacks on Saudi targets — yet Woodside (-4.6%) and Karoon (-5.6%, worst ASX200 performer) both fell. Internally inconsistent signal, not resolved this run.</li>
+<li><strong>Travel/Airlines: SUPPORTED.</strong> Virgin Australia +5.3%, Qantas +4.6% — consistent with lower near-term fuel-cost expectations, not independently confirmed as driver.</li>
+<li><strong>Supermarkets/Retail:</strong> Company-specific divergence, not a clean sector read — WOW down on the quantified cyber hit; Coles +2.4%, Metcash +0.9% as apparent beneficiaries.</li>
+<li><strong>Banks:</strong> Big four down ~0.5–1% — modest, broadly in line with a soft-to-flat index day.</li>
+<li><strong>Gold:</strong> Spot flat ~US$3,728/oz as of ~12:20pm AEDT — not independently re-verified against a second source.</li>
+<li><strong>Critical minerals/rare earths (non-ASX-native check):</strong> An explicit search for US federal court/DOJ/agency action affecting ASX-listed critical-minerals names found <strong>no new ruling today</strong>. DTR's (Dateline Resources) Ninth Circuit Colosseum stay motion remains pending (last confirmed status: 4 Nov 2026 filing). USC's Federal Court judgment remains listed for 10:15am Mon 22 Dec 2026 — unchanged.</li>
+</ul>
+<p><strong>Net read:</strong> A mixed, stock/sector-specific day rather than a clean broad-market reversal or continuation of Friday's selloff — materials and uranium rebounded, energy/oil names fell despite a firmer oil price, and the two confirmed company-specific negatives (WOW, APA) are large-cap-specific rather than market-wide signals.</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group hi">
+<h3>🔥 High Priority</h3>
+<ul>
+<li><strong>WOW</strong> — First quantified ($180m) financial impact disclosure from the cyber-incident saga; confirmed negative catalyst for an ASX20 name.</li>
+<li><strong>APA</strong> — Halt remains open into Tuesday for a ~$1.2bn raise at $10.60 (7.3% discount) — corrects earlier "resolved" framing.</li>
+<li><strong>CUV</strong> — CUV105 topline Phase III vitiligo data appears released today; genuinely binary, unread by this report.</li>
+</ul>
+</div>
+
+<div class="watchlist-group watch">
+<h3>👀 Watch</h3>
+<ul>
+<li><strong>SYL</strong> — $205m contract headline, unverified figure/client.</li>
+<li><strong>Uranium sector (DYL, PDN, BOE, BMN, AEU)</strong> — Broad rally, no confirmed fundamental trigger.</li>
+<li><strong>SRL</strong> — Today's ASX200-topping +20.1% move has no confirmed dated catalyst.</li>
+<li><strong>WES/Bunnings</strong> — Breach scope has broadened once already; mirrors WOW's earlier trajectory.</li>
+<li><strong>TAT, OIL, DM1, ACM</strong> — Four same-day halts with zero follow-up through the full session.</li>
+<li><strong>AMU, AD1, LRD, SPA, BM8</strong> — Carried-over halts, no announcement found in today's entire feed.</li>
+<li><strong>DTR</strong> — Ninth Circuit Colosseum stay motion remains unresolved; highest-asymmetry pending event, unchanged today.</li>
+</ul>
+</div>
+
+<div class="watchlist-group avoid">
+<h3>⚠️ Avoid/Low Priority</h3>
+<ul>
+<li>Routine LIC/fund NTA and monthly performance updates (WQG, WCM, ALF, ACQ, CIN, PCI, URF, PCX, MA1, MRE, BHD, GCI, ARG) — no discrete catalyst content.</li>
+<li>M2M (Mt Malcolm Mines) — halted with no stated reason.</li>
+<li>Carried-forward AM catalysts (WC8, SX2, AS1, NNL, CXO) — fully covered in the 9:35am report, no follow-up today.</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. CUV — Clinuvel Pharmaceuticals</h3>
+<p><strong>Why it made the list:</strong> A genuine binary Phase III clinical readout (CUV105, vitiligo) landed today, consistent with long-standing December 2026 guidance — and this report has not read the actual result.</p>
+<p><strong>What the market may be reacting to:</strong> Unknown — exactly the situation where a headline carries zero directional information on its own.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> The T-VASI50 responder rate and statistical significance vs. UVB-alone; management commentary on CUV107's path.</p>
+<p><strong>Biggest risk:</strong> Assuming "results are out" means "results are good."</p>
+<p><strong>What to monitor:</strong> Analyst notes and the ASX PDF once accessible; any unusual CUV volume tomorrow.</p>
+
+<h3>2. APA — APA Group</h3>
+<p><strong>Why it made the list:</strong> A ~$1.2bn raise by an ASX50 infrastructure name, still halted into Tuesday, with a live correction to how earlier reports characterized the halt.</p>
+<p><strong>What the market may be reacting to:</strong> Funding for APA's known contracted-generation growth pipeline rather than balance-sheet distress — unconfirmed from a primary source this run.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> The specific project(s) named in APA's placement documentation; the market's reception of $10.60 on Tuesday.</p>
+<p><strong>Biggest risk:</strong> This report's only source for the raise's terms is a single secondary outlet.</p>
+<p><strong>What to monitor:</strong> Tuesday's resumption price action relative to $10.60.</p>
+
+<h3>3. WOW — Woolworths Group</h3>
+<p><strong>Why it made the list:</strong> The first company-sourced dollar figure ($180m, $140m over six days) attached to a six-week-old incident for an ASX20 constituent.</p>
+<p><strong>What the market may be reacting to:</strong> Confirmation the financial hit is real and material, with Coles/Metcash apparent beneficiaries.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> Whether online services resume this week (capping the hit) or the incident drags into the pre-Christmas period (compounding it).</p>
+<p><strong>Biggest risk:</strong> The figure is management's own estimate and may not capture margin, remediation cost, or retention effects.</p>
+<p><strong>What to monitor:</strong> Confirmation of online-service restoration timing; any OAIC statement.</p>
+
+<hr>
+
+<h2>Today's 3 most important catalysts</h2>
+<ol class="topcat">
+<li><strong>WOW — Quantified cyber-incident sales hit (~$180m) — Score 64 — Why:</strong> First confirmed, company-sourced dollar figure attached to a multi-week ASX20 incident, with clear beneficiary read-through.</li>
+<li><strong>APA — $1.2bn capital raise, halt extends to Tuesday — Score 60 — Why:</strong> A material correction to how earlier reports characterized the APA halt, with a concrete binary event now in view.</li>
+<li><strong>CUV — CUV105 Phase III topline readout — Score not reliably assigned (binary, unread) — Why:</strong> The highest-information-content, least-understood event on today's list.</li>
+</ol>
+
+<h2>Key market-wide risks today</h2>
+<ul>
+<li><strong>Opaque halts:</strong> Four halts (TAT, OIL, DM1, ACM) produced zero follow-up through a full session.</li>
+<li><strong>Single-source reliance:</strong> Today's two largest-cap catalysts (WOW's $180m figure, APA's raise terms) both rely on one secondary source (ABC News) this run.</li>
+<li><strong>Unexplained sector/stock momentum:</strong> The uranium rally and SRL's +20.1% move both lack a confirmed fundamental trigger.</li>
+<li><strong>Energy-sector internal inconsistency:</strong> Oil-sensitive equities fell today despite a reported rise in the oil price — unresolved mechanism.</li>
+<li><strong>Christmas-trading-period timing:</strong> Both major retail cyber incidents are unfolding during the highest-volume trading weeks of the year.</li>
+</ul>
+
+<footer>
+<strong>Sources:</strong> ASX today's-announcements feed (<code>asx.com.au/asx/v2/statistics/todayAnns.do</code>, 420 rows, 7:30am–3:44pm AEDT); <a href="https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624">ABC News — Markets live blog, 14 Dec 2026</a>; <a href="https://kalkinemedia.com/au/news/announcements/clinuvel-reports-progress-on-scenesse-vitiligo-trials-cuv105-topline-data-expected-by-december-2026">Kalkine — CUV105 guidance</a>; <a href="https://www.marketindex.com.au/asx/syl/announcements/symal-awarded-347-million-project-3A662191">Market Index — Symal history</a>; <a href="https://itwire.com/business-it-news/security/woolworths-switches-off-online-shopping-in-australia-and-new-zealand-as-its-cyber-crisis-spreads">itwire</a>; <a href="https://www.intelligentcio.com/apac/2026/12/10/bunnings-discloses-data-breach-affecting-approximately-70000-customer-and-supplier-records/">intelligentcio.com</a>; <a href="https://www.ibtimes.com.au/sunrise-energy-metals-shares-us-nasdaq-listing-rally-1879727">ibtimes.com.au</a>; prior reports <code>reports/2026-12-14/0935_full.md</code>, <code>reports/2026-12-14/1015_sweep.md</code>, <code>reports/2026-12-14/1239_sweep.md</code>.
+</footer>
+
+</div>
+</body>
+</html>
