@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASX Pre-Market Catalyst Report — 16 Dec 2026, 9:35am</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card-bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6b6b6f;
+    --border: #e2e1dd;
+    --accent: #1f5c4a;
+    --green-bg: #eef7f0;
+    --green-border: #3a9b5c;
+    --red-bg: #fbeeee;
+    --red-border: #c84c4c;
+    --amber-bg: #fdf6e8;
+    --amber-border: #d6a119;
+    --table-stripe: #f6f6f4;
+    --code-bg: #f0efec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17181a;
+      --card-bg: #1f2123;
+      --text: #e8e8e6;
+      --muted: #a3a3a0;
+      --border: #34363a;
+      --accent: #5bc999;
+      --green-bg: #16281e;
+      --green-border: #3a9b5c;
+      --red-bg: #2c1a1a;
+      --red-border: #c84c4c;
+      --amber-bg: #2b2415;
+      --amber-border: #d6a119;
+      --table-stripe: #232527;
+      --code-bg: #26282b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17181a;
+    --card-bg: #1f2123;
+    --text: #e8e8e6;
+    --muted: #a3a3a0;
+    --border: #34363a;
+    --accent: #5bc999;
+    --green-bg: #16281e;
+    --green-border: #3a9b5c;
+    --red-bg: #2c1a1a;
+    --red-border: #c84c4c;
+    --amber-bg: #2b2415;
+    --amber-border: #d6a119;
+    --table-stripe: #232527;
+    --code-bg: #26282b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0 16px;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 0 80px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 6px;
+    color: var(--accent);
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.2em 0 0.7em;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--border);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 1.6em 0 0.5em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+  }
+  .disclaimer {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.88rem;
+    margin: 16px 0 8px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0.8em 0 1.4em;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 7px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--code-bg);
+    font-weight: 600;
+  }
+  tr:nth-child(even) td {
+    background: var(--table-stripe);
+  }
+  .catalyst {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 1em 0 1.6em;
+  }
+  .catalyst.dir-green { border-left-color: var(--green-border); }
+  .catalyst.dir-red { border-left-color: var(--red-border); }
+  .catalyst.dir-amber { border-left-color: var(--amber-border); }
+  .catalyst h3 { margin-top: 0; }
+  .tag-row {
+    font-size: 0.86rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    padding: 1px 8px;
+    border-radius: 12px;
+    background: var(--code-bg);
+    color: var(--text);
+    font-size: 0.86rem;
+  }
+  .caveat {
+    background: var(--red-bg);
+    border: 1px solid var(--red-border);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    margin: 8px 0;
+  }
+  ul { margin: 0.4em 0 0.8em; padding-left: 1.3em; }
+  li { margin-bottom: 3px; }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+  }
+  .wl-high { background: var(--red-bg); border: 1px solid var(--red-border); }
+  .wl-watch { background: var(--amber-bg); border: 1px solid var(--amber-border); }
+  .wl-low { background: var(--table-stripe); border: 1px solid var(--border); }
+  .sources {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); }
+  .bottom-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 1.5em;
+  }
+  code {
+    background: var(--code-bg);
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2em 0;
+  }
+  footer {
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin-top: 2.5em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta"><strong>Date:</strong> Wednesday, 16 December 2026 &nbsp;|&nbsp; <strong>Scan time:</strong> ~9:35am AEDT (Melbourne)</div>
+  <div class="meta"><strong>Coverage window:</strong> ASX announcements from ~7:00pm AEDT 15 Dec 2026 through ~9:35am AEDT 16 Dec 2026, plus overnight US/commodity context.</div>
+  <div class="meta"><strong>Announcements reviewed:</strong> ~150+ rows &nbsp;|&nbsp; <strong>Material items found:</strong> ~35 &nbsp;|&nbsp; <strong>High-priority candidates:</strong> 10</div>
+  <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security.</div>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst dir-amber">
+    <h3>1. CUV — Clinuvel Pharmaceuticals — CUV105 vitiligo topline results 🟡</h3>
+    <div class="tag-row">~9:24am AEDT &nbsp;|&nbsp; Clinical milestone &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 68/100</span></div>
+    <p><strong>Why it matters:</strong> A genuine, long-scheduled, binary Phase III readout — not a surprise filing. Clinuvel pre-announced in October that topline CUV105 results (210-patient trial of SCENESSE + narrowband UVB vs narrowband UVB alone, in vitiligo patients with darker skin types) were due in December 2026, with an investor webinar confirmed for 6:00pm AEDT <strong>today</strong>. SCENESSE is currently approved for erythropoietic protoporphyria, not vitiligo — a positive readout would open a materially larger addressable market; a miss would remove a near-term growth narrative the market has been pricing in.</p>
+    <p><strong>What changed:</strong> Topline results announcement and webinar details released this morning.</p>
+    <p><strong>Financial impact / Expectation vs surprise:</strong> Not verified — the actual efficacy/safety outcome could not be confirmed via secondary sources at scan time. This is the single most consequential unknown in today's report.</p>
+    <p><strong>Market/sector context:</strong> Sector-neutral; stock-specific. <strong>Technical context:</strong> Not verified — no live price/chart data available.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Binary outcome — a miss or ambiguous result could trigger a sharp de-rating</li>
+      <li>Even a "positive" headline needs checking against statistical significance, not just direction</li>
+      <li>Vitiligo remains off-label pending further steps (CUV107) even if CUV105 succeeds</li>
+    </ul>
+    <p><strong>What to watch:</strong> Read the full announcement for the actual primary-endpoint result before the open; watch the opening auction for an outsized move; tonight's 6pm webinar may add detail.</p>
+    <div class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX announcements feed</a>; <a href="https://www.clinuvel.com/investors/asx-announcements/">Clinuvel investor announcements</a>; <a href="https://kalkine.com.au/news/healthcare/what-does-the-vitiligo-readout-timeline-mean-for-clinuvel-pharmaceuticals-asxcuv">Kalkine background</a></div>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>2. SX2 — Southern Cross Gold — Reinstatement + upsized placement to US$175m 🟡</h3>
+    <div class="tag-row">8:47am–9:20am AEDT &nbsp;|&nbsp; Capital raising / Halt resolution &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 58/100</span></div>
+    <p><strong>Why it matters:</strong> SX2 had been suspended pending a capital raise since at least yesterday's reports. This morning the halt was resolved: an <strong>upsized</strong> private placement to US$175m was announced and the stock was reinstated at 9:20am. Resolving the overhang is typically a relief factor, but an upsized raise also signals larger-than-first-flagged dilution and/or stronger demand — both readings are plausible and the net effect depends on pricing/structure not detailed in the headline.</p>
+    <p><strong>What changed:</strong> Halt lifted; placement size increased to US$175m.</p>
+    <div class="caveat"><strong>Verification note:</strong> The US$175m figure is sourced only to the ASX feed headline — could not cross-check against SX2's market cap or placement price/discount via secondary sources in time for this scan.</div>
+    <p><strong>Market/sector context:</strong> Gold sector — overnight gold price was soft (see Section 6), a mild headwind for the read-through on any gold-sector raise.</p>
+    <p><strong>Key risks:</strong> Dilution magnitude unverified; use-of-funds and placement price/discount not confirmed.</p>
+    <p><strong>What to watch:</strong> Read the placement terms in full before the open; watch for a follow-on SPP.</p>
+    <div class="sources">Sources: ASX announcements feed (SX2, 8:47am–9:20am AEDT, 16 Dec 2026)</div>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>3. TLX — Telix Pharmaceuticals — TLX250-Px (Zircaix) BLA resubmitted to FDA 🟢</h3>
+    <div class="tag-row">8:22am AEDT &nbsp;|&nbsp; Regulatory approval (process step) &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 48/100</span></div>
+    <p><strong>Why it matters:</strong> Confirmed via secondary sources as a <strong>resubmission</strong>, not a first-time filing — the original TLX250-Px (Zircaix, a kidney-cancer PET imaging agent) BLA received a Complete Response Letter on manufacturing/CMC grounds around August 2025. Today's resubmission is a genuine de-risking step, but the company itself guides to a <strong>2027</strong> regulatory decision, contingent on FDA acceptance.</p>
+    <p><strong>What changed:</strong> BLA resubmitted; Phase 3 ZIRCON data (300 patients, 284 evaluable, 86% sensitivity/87% specificity) reconfirmed.</p>
+    <p><strong>Expectation/surprise:</strong> Largely expected — the market has known a resubmission was coming since the CRL; this confirms timing rather than adding new substance.</p>
+    <p><strong>Key risks:</strong> FDA could raise further CMC queries; 2027 timeline leaves room for slippage.</p>
+    <p><strong>What to watch:</strong> FDA acceptance confirmation (~2 months after resubmission typically).</p>
+    <div class="sources">Sources: <a href="https://www.prnewswire.com/apac/news-releases/telix-files-tlx250-px-zircaix-bla-with-us-fda-302968436.html">PR Newswire</a>; <a href="https://stockwirex.com/asx-stock-news/biotech-health/tlx-telix-pharmaceuticals-zircaix-bla-resubmission-december-2026/">StockWireX</a>; <a href="https://heidelberg-pharma.com/en/research-development/other-projects">Heidelberg Pharma</a></div>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>4. BRI — Big River Industries — First court hearing outcome (CTL scheme) + trading update 🟢</h3>
+    <div class="tag-row">9:12am–9:14am AEDT &nbsp;|&nbsp; Takeover / Earnings &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 40/100</span></div>
+    <p><strong>Why it matters:</strong> BRI is subject to a binding scheme with CTL (Aust) at $1.62/share cash (less any special dividend up to $0.21 franked), signed 13 Nov 2026, with ~59.5% shareholder support already pledged. Today's "first court hearing" is an expected procedural gate, not a surprise.</p>
+    <p><strong>Key risks:</strong> If the hearing outcome was adverse/adjourned rather than clear, this would be a negative surprise — the headline alone doesn't confirm which.</p>
+    <p><strong>What to watch:</strong> Read the actual hearing outcome and the separate trading update figures.</p>
+    <div class="sources">Sources: ASX announcements feed (BRI, 9:12–9:14am); <a href="https://smallcaps.com.au/article/big-river-industries-agrees-to-dollar156m-ctl-takeover-proposal">Smallcaps background</a></div>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>5. INR — Ioneer — Advances financing for Rhyolite Ridge (US lithium/boron) 🟢</h3>
+    <div class="tag-row">9:09am AEDT &nbsp;|&nbsp; Debt/Financing &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 38/100</span></div>
+    <p><strong>Why it matters:</strong> Rhyolite Ridge already carries a US$996m DOE loan facility and cleared a federal court permit challenge. Financing-completion milestones are genuinely material for de-risking construction, but today's headline ("advances financing efforts") is vague.</p>
+    <p><strong>Key risks:</strong> Do not assume "advances" means "completes."</p>
+    <p><strong>What to watch:</strong> Full text for specific financing terms/quantum.</p>
+    <div class="sources">Sources: ASX announcements feed (INR, 9:09am); <a href="https://finance.yahoo.com/news/rhyolite-ridge-project-secures-996m-161640294.html">Yahoo Finance background</a></div>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>6. FFM — FireFly Metals — Favourable indicative debt and offtake offers received 🟢</h3>
+    <div class="tag-row">9:12am AEDT &nbsp;|&nbsp; Debt/Partnership &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 35/100</span></div>
+    <p><strong>Why it matters:</strong> FireFly raised ~A$244m equity in Dec 2025 and was reported debt-free; favourable indicative debt/offtake terms suggest lender confidence in the copper asset. "Indicative" means not yet binding.</p>
+    <p><strong>What to watch:</strong> The binding agreement announcement is the actual catalyst.</p>
+    <div class="sources">Sources: ASX announcements feed (FFM, 9:12am)</div>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>7. AGC — Australian Gold and Copper — South Cobar resource update ⚠️ unverified figure 🟡</h3>
+    <div class="tag-row">8:20am AEDT &nbsp;|&nbsp; Resource upgrade &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Not scored — verification failed</span></div>
+    <div class="caveat"><strong>Major caveat:</strong> The feed headline reads "South Cobar Mineral Resources Triple – 118Moz at 144g/t AgEq." This could <strong>not be corroborated</strong>. AGC's most recent confirmed resource (Achilles) is 38.5Moz AgEq (10.3Mt at 116g/t), and the company's stated 2026 target was to "more than double" that (~77Moz) — not a specific 118Moz figure. 118Moz would be 3x+ the known base; plausible only if several deposits were newly combined, but could equally be a feed parsing artifact. <strong>Do not treat this figure as confirmed until the primary ASX PDF is read.</strong></div>
+    <div class="sources">Sources: ASX announcements feed (AGC, 8:20am); background only (does not confirm today's figure): <a href="https://www.sharecafe.com.au/2025/12/11/australian-gold-and-copper-announces-initial-mineral-resource-estimate-for-achilles-deposit/">ShareCafe</a>, <a href="https://discoveryalert.com.au/australian-gold-copper-silver-resource-2025/">Discovery Alert</a></div>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>8. NYM — Narryer Gold Mines — Completes acquisition of Redhill Copper Project 🟢</h3>
+    <div class="tag-row">9:31am AEDT &nbsp;|&nbsp; Acquisition &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 32/100</span></div>
+    <p><strong>Why it matters:</strong> Completion removes conditionality risk; materiality depends on asset stage/quality, not detailed in the headline.</p>
+    <div class="sources">Sources: ASX announcements feed (NYM, 9:31am)</div>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>9. MND — Monadelphous (Kerman) — Rio Tinto contract ⚠️ likely update, not new award 🟡</h3>
+    <div class="tag-row">8:18am AEDT &nbsp;|&nbsp; Contract &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 20/100 (discounted)</span></div>
+    <div class="caveat">Echoes the already-public $165m Brockman Syncline 1 contract announced 31 July 2026. No evidence of a new, separate contract dated today — likely a milestone/construction-commencement update, not a fresh award. Confirm scope/value in full text before treating as new news.</div>
+    <div class="sources">Sources: <a href="https://www.fool.com.au/2026/07/31/monadelphous-lands-165m-rio-tinto-contract/">Fool.com.au</a>, <a href="https://www.monadelphous.com.au/news/2026/07/kerman-secures-design-and-construction-contract-with-rio-tinto/">Monadelphous (31 Jul 2026 original)</a></div>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>10. ASV — Advanced Share Registry — 1H27 trading update, ARR up 44% to $7.5m 🟢</h3>
+    <div class="tag-row">8:43am AEDT &nbsp;|&nbsp; Earnings/Guidance &nbsp;|&nbsp; Price-sensitive: Yes &nbsp;|&nbsp; <span class="score">Score 30/100</span></div>
+    <p><strong>Why it matters:</strong> A 44% ARR growth figure, if accurate, is a strong recurring-revenue signal — but $7.5m ARR is a small absolute base, limiting market-wide significance.</p>
+    <div class="sources">Sources: ASX announcements feed (ASV, 8:43am)</div>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+    <tr><td>SX2</td><td>Southern Cross Gold</td><td>Resolved 9:20am</td><td>Capital raise (placement upsized to US$175m, unverified)</td><td><strong>Reinstated</strong></td><td>Moderate-high — large raise relative to a junior explorer if figure accurate; dilution/pricing not yet verified</td></tr>
+    <tr><td>RON</td><td>Not verified</td><td>~9:24am</td><td>Not stated in feed</td><td>Halted</td><td>Not verified</td></tr>
+    <tr><td>SP3</td><td>Not verified</td><td>~9:21am</td><td>Not stated in feed</td><td>Halted</td><td>Not verified</td></tr>
+    <tr><td>BH6</td><td>Not verified</td><td>~9:20am</td><td>Not stated in feed</td><td>Halted</td><td>Not verified</td></tr>
+    <tr><td>HAR</td><td>Not verified</td><td>~9:20am</td><td>Not stated in feed</td><td>Halted</td><td>Not verified</td></tr>
+    <tr><td>EMD</td><td>Not verified</td><td>~9:16am</td><td>Not stated in feed</td><td>Halted</td><td>Not verified</td></tr>
+    <tr><td>TMX</td><td>Not verified</td><td>~9:14am</td><td>Not stated in feed</td><td>Halted</td><td>Not verified</td></tr>
+  </table>
+  <p style="font-size:0.9rem;color:var(--muted)">Six trading halts were lodged in the final pre-open minutes with no reason text visible on the feed at scan time — routine for the open-of-day halt wave, but worth checking individually once PDFs are available, as a halt immediately pre-open often precedes a capital raise or materially price-sensitive announcement.</p>
+
+  <h2>Section 3 — Results / Guidance</h2>
+  <table>
+    <tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr>
+    <tr><td>AEL</td><td>Not verified</td><td>Capex guidance improved (9:33am, PS)</td><td>Not verified</td><td>Potentially positive if capex guided materially lower</td></tr>
+    <tr><td>ESK</td><td>Not verified</td><td>Profit guidance (8:36am, PS)</td><td>Not verified vs prior (stale) guide</td><td>Unknown — could be upgrade or downgrade</td></tr>
+    <tr><td>AHL</td><td>Not verified</td><td>1H FY27 trading update (8:54am, PS)</td><td>Not verified</td><td>Unknown</td></tr>
+    <tr><td>ASV</td><td>ARR $7.5m, +44% YoY (headline)</td><td>1H27 trading update (8:43am, PS)</td><td>Modestly positive if confirmed</td><td>See Section 1 (#10)</td></tr>
+    <tr><td>BRI</td><td>Not verified</td><td>Trading update (9:14am, PS)</td><td>Not verified</td><td>Secondary to scheme context (Section 1 #4)</td></tr>
+    <tr><td>HDN</td><td>$124m gross valuation gains (headline)</td><td>Dividend also declared (8:24am, PS)</td><td>Not verified</td><td>Headline suggests positive; needs NTA confirmation</td></tr>
+  </table>
+
+  <h2>Section 4 — Capital Raisings / Dilution</h2>
+  <table>
+    <tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+    <tr><td>SX2</td><td>US$175m placement (upsized)</td><td>Not verified</td><td>Not verified</td><td>Likely significant if confirmed</td><td>Not verified</td><td>Headline-only figure</td></tr>
+    <tr><td>NHE</td><td>Entitlement issue</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Standard entitlement dilution</td></tr>
+    <tr><td>COB</td><td>Entitlement issue</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>As above</td></tr>
+    <tr><td>STX</td><td>SPP offer</td><td>Not verified</td><td>Not verified</td><td>Typically capped</td><td>Not verified</td><td>Lower dilution risk than a placement</td></tr>
+    <tr><td>ADR</td><td>Retail entitlement offer opens</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Follow-on retail leg</td></tr>
+    <tr><td>NOX</td><td>SPP results (PS)</td><td>Not verified</td><td>Not verified</td><td>Already executed</td><td>Not verified</td><td>Backward-looking, low forward risk</td></tr>
+    <tr><td>ACM</td><td>$750k placement, oversubscribed</td><td>Not verified</td><td>Not verified</td><td>Small quantum</td><td>Not verified</td><td>Oversubscription is a positive demand signal</td></tr>
+    <tr><td>TAT</td><td>$2.15m placement</td><td>Not verified</td><td>Not verified</td><td>Likely meaningful for small-cap</td><td>Aggressive exploration</td><td>Early-stage explorer funding risk</td></tr>
+    <tr><td>DM1</td><td>$550,000 placement</td><td>Not verified</td><td>Not verified</td><td>Likely material for micro-cap</td><td>Not verified</td><td>Very small raise suggests tightly funded</td></tr>
+    <tr><td>M2M</td><td>Placement (tied to Calypso drilling funding)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Drilling programme</td><td>Standard explorer risk</td></tr>
+  </table>
+
+  <h2>Section 5 — Mining / Exploration</h2>
+  <table>
+    <tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+    <tr><td>AGC</td><td>Silver-gold (AgEq)</td><td>"Triple – 118Moz at 144g/t AgEq" (headline only)</td><td>Potentially very high if confirmed — <strong>UNVERIFIED</strong></td><td>Do not act without reading the primary announcement</td></tr>
+    <tr><td>EMA</td><td>Rare earths (TREO)</td><td>Surface sampling up to 7,193ppm TREO</td><td>Early-stage, surface only</td><td>Not resource-defining</td></tr>
+    <tr><td>ERE</td><td>Rare earths</td><td>ANSTO first Korsnas MREC produced</td><td>Process/pilot milestone</td><td>Not a production/revenue event yet</td></tr>
+    <tr><td>H3E</td><td>Petroleum</td><td>PEL 81 &amp; 253 extended to Oct 2030</td><td>Low-moderate</td><td>Tenure risk removed, not a discovery</td></tr>
+    <tr><td>TVN</td><td>Rare earths/HM sands</td><td>Environmental approval pathway confirmed</td><td>Moderate</td><td>Pathway confirmed ≠ approval granted</td></tr>
+    <tr><td>CDR</td><td>Battery materials</td><td>Gram-scale high-purity MoSe2</td><td>Early-stage/lab</td><td>Pre-commercial proof-of-concept</td></tr>
+    <tr><td>GLN</td><td>Lithium</td><td>First lithium chloride concentrate shipment update</td><td>Moderate if genuinely first</td><td>Check if truly first or routine</td></tr>
+    <tr><td>INR</td><td>Lithium/boron</td><td>Advances financing, Rhyolite Ridge</td><td>See Section 1 #5</td><td>—</td></tr>
+    <tr><td>EF2</td><td>Uranium/rare earths</td><td>Non-binding MOU signed</td><td><strong>Low</strong></td><td>MOUs rarely move the needle</td></tr>
+    <tr><td>AUQ</td><td>Copper</td><td>Prepays 50% of Trafigura loan</td><td>Moderate</td><td>Deleveraging positive</td></tr>
+    <tr><td>FFM</td><td>Copper</td><td>Favourable indicative debt/offtake</td><td>See Section 1 #6</td><td>—</td></tr>
+    <tr><td>NYM</td><td>Copper</td><td>Completes Redhill acquisition</td><td>See Section 1 #8</td><td>—</td></tr>
+    <tr><td>ODE, KRR, HN8, IVZ, BUX, HCH, BTM, RAP, AGD, AXR, LAT, T88, TXR, LM1, WCE, TSK, PGM</td><td>Various</td><td>Assorted drilling/sampling results</td><td>Generally low-moderate</td><td>Pre-resource stage; none independently verified as standout</td></tr>
+  </table>
+
+  <h2>Section 6 — Overnight / Sector Catalysts</h2>
+  <table>
+    <tr><th>Factor</th><th>Reading</th><th>Sector read-through</th></tr>
+    <tr><td>US equities</td><td>S&amp;P 500 -1.30% to 6,893.46; Dow -1.6% to 47,713.51; Nasdaq -0.9% to 23,106.43 (close 15 Dec 2026). Hot Nov core PPI lifted Jan Fed hike odds to 82.7%</td><td><strong>CONTRADICTED</strong> for ASX growth/tech &amp; banks</td></tr>
+    <tr><td>Fed policy</td><td>25bp hike to 4.00–4.25% (~9–10 Dec); hawkish 2027 signal; 10-yr yield ~4.88–4.93% (11 Dec)</td><td><strong>CONTRADICTED</strong> for rate-sensitive sectors; mixed for banks</td></tr>
+    <tr><td>Gold</td><td>-1.6% to $3,668.81/oz (14 Dec); recent low ~$3,640; not verified 15/16 Dec</td><td><strong>CONTRADICTED (mild)</strong> for gold miners, incl. SX2 context</td></tr>
+    <tr><td>AUD/USD</td><td>~0.6580–0.6600 (10 Dec), near 2026 lows; not verified 15/16 Dec</td><td><strong>NEUTRAL-to-SUPPORTED</strong> for AUD-cost/USD-revenue exporters</td></tr>
+    <tr><td>Copper</td><td>Not verified 15/16 Dec (stale: $12,195/t, 9 Dec)</td><td><strong>NEUTRAL</strong></td></tr>
+    <tr><td>Iron ore (62% Fe)</td><td>Not verified 15/16 Dec (stale: ~$82.66/t, 30 Nov)</td><td><strong>NEUTRAL</strong></td></tr>
+    <tr><td>Oil (Brent/WTI)</td><td>Not verified — 14 Dec wrap referenced "multi-month low", no confirmed number</td><td><strong>NEUTRAL-to-mild-NEGATIVE (unconfirmed)</strong></td></tr>
+    <tr><td>ASX SPI 200 futures</td><td>Monday 14 Dec wrap cited +0.33% (stale, pre-dates Tue US selloff); no confirmed Wed print</td><td><strong>Not verified</strong> — inference leans negative given Tue's US move</td></tr>
+    <tr><td>Critical minerals</td><td>No Dec-2026-dated fresh news found</td><td><strong>NEUTRAL</strong></td></tr>
+  </table>
+  <p><strong>Overall macro read:</strong> The dominant verified overnight signal is a sharp US equity selloff driven by hawkish inflation/Fed-hike repricing, with gold and AUD both soft. This argues for a cautious, likely negative-leaning open for growth/tech, banks and gold miners — but several ASX-specific inputs (SPI futures print, iron ore, copper, oil) could not be confirmed for the current session and should be checked against a live data source before the open.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group wl-high">
+    <strong>🔥 High Priority</strong>
+    <ul>
+      <li><strong>CUV</strong> — Binary Phase III vitiligo readout due today; outcome unknown, read the full announcement before the open.</li>
+      <li><strong>SX2</strong> — Reinstated after a capital raise upsized to US$175m (unverified detail) — check placement terms for dilution impact.</li>
+      <li><strong>TLX</strong> — BLA resubmission confirms de-risking progress on Zircaix after its 2025 CRL; moderate, longer-dated catalyst.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group wl-watch">
+    <strong>👀 Watch</strong>
+    <ul>
+      <li><strong>AGC</strong> — "118Moz" resource claim needs verification against the primary ASX PDF before being treated as real.</li>
+      <li><strong>BRI</strong> — Takeover process (court hearing) advancing; deal economics already fixed at $1.62/share.</li>
+      <li><strong>INR, FFM</strong> — Financing/offtake progress on US lithium and copper projects respectively; both headline-level only.</li>
+      <li><strong>DTR</strong> — Standing watch: Ninth Circuit stay decision on the Colosseum injunction remains pending and overdue.</li>
+      <li><strong>NTU</strong> — Standing watch: Treasurer's Federal Court action against China-linked shareholders; no update in 24–48h.</li>
+      <li>Six unexplained trading halts (RON, SP3, BH6, HAR, EMD, TMX) — reasons not yet disclosed.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group wl-low">
+    <strong>⚠️ Avoid / Low Priority</strong>
+    <ul>
+      <li><strong>MND</strong> — Likely a duplicate/update of the already-public 31 July 2026 Rio Tinto contract.</li>
+      <li><strong>EF2</strong> — Non-binding MOU only; low materiality.</li>
+      <li>Bulk of early-stage drilling/sampling announcements — pre-resource stage, none independently verified as standout.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. CUV — Clinuvel Pharmaceuticals</h3>
+  <p><strong>Why it made the list:</strong> The single highest-materiality, cleanest catalyst of the day — a real Phase III readout with a confirmed release date.<br>
+  <strong>What the market may be reacting to:</strong> The actual trial outcome — whether SCENESSE + NB-UVB met statistical significance over NB-UVB alone.<br>
+  <strong>What would confirm/invalidate the thesis:</strong> The full announcement's stated primary endpoint result and confidence interval, plus tonight's webinar.<br>
+  <strong>Biggest risk:</strong> Headline framing could overstate a marginal or safety-caveated result.<br>
+  <strong>What to monitor:</strong> Opening price reaction; post-announcement analyst notes; webinar Q&amp;A tonight.</p>
+
+  <h3>2. SX2 — Southern Cross Gold</h3>
+  <p><strong>Why it made the list:</strong> A reportedly large upsized raise (US$175m, unverified) resolving a multi-day halt is a significant structural event for a junior explorer.<br>
+  <strong>What the market may be reacting to:</strong> Confirmation the raise was oversubscribed (demand signal) versus the dilution cost to existing holders.<br>
+  <strong>What would confirm/invalidate the thesis:</strong> The placement price, discount, and use-of-funds statement versus SX2's pre-raise market cap.<br>
+  <strong>Biggest risk:</strong> If the figure is confirmed and large relative to market cap, dilution could outweigh the positive signal.<br>
+  <strong>What to monitor:</strong> Opening price versus placement price; any follow-on SPP.</p>
+
+  <h3>3. AGC — Australian Gold and Copper</h3>
+  <p><strong>Why it made the list:</strong> If genuine, "118Moz" would be one of the most material resource upgrades seen in recent reports — but it directly contradicts the known 38.5Moz base and the company's own ~double (not triple) 2026 target.<br>
+  <strong>What the market may be reacting to:</strong> Either a genuine large combined-deposit estimate or a misreported headline.<br>
+  <strong>What would confirm/invalidate the thesis:</strong> The actual ASX PDF resource table (tonnes, grade, ounces, classification by deposit).<br>
+  <strong>Biggest risk:</strong> Acting on an unverified number for a small-cap resource announcement.<br>
+  <strong>What to monitor:</strong> AGC's actual price reaction — a genuine triple should produce an outsized move; a modest move would itself suggest the headline figure is wrong.</p>
+
+  <div class="bottom-box">
+    <h2 style="margin-top:0;border:none;">Today's 3 most important catalysts</h2>
+    <ol>
+      <li><strong>CUV</strong> — Clinuvel CUV105 vitiligo topline readout — Score 68 — 🟡 A genuine, scheduled, binary Phase III clinical event; outcome unknown at scan time.</li>
+      <li><strong>SX2</strong> — Reinstatement + US$175m upsized placement — Score 58 — 🟡 Resolves a multi-day halt but with an unverified, potentially large dilution quantum.</li>
+      <li><strong>TLX</strong> — TLX250-Px (Zircaix) BLA resubmission — Score 48 — 🟢 Confirmed regulatory de-risking step after 2025's CRL, though the ultimate decision is ~2027.</li>
+    </ol>
+    <h2 style="border:none;">Key market-wide risks today</h2>
+    <ul>
+      <li>US equities sold off sharply overnight (S&amp;P 500 -1.3%) on hawkish Fed/hot-inflation repricing — a risk-off lead-in for growth, tech and bank-sensitive ASX names.</li>
+      <li>Gold was soft into the close (-1.6% to ~$3,669/oz, 14 Dec) — a headwind for the gold sector, including context for SX2's raise.</li>
+      <li>Several standard commodity/futures inputs (iron ore, copper, oil, live SPI 200 futures, current AUD/USD) could not be verified for the current session.</li>
+      <li>Six trading halts were lodged in the final pre-open minutes with no stated reason — any could precede a materially price-sensitive announcement at or after the open.</li>
+      <li>Two unverified headline figures (AGC's "118Moz" claim; SX2's raise terms) carry real risk of being mis-stated or mis-parsed.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <strong>Sources:</strong> ASX today's-announcements feed (<code>asx.com.au/asx/v2/statistics/todayAnns.do</code>, fetched ~9:35am AEDT); <code>reports/2026-12-16/0815_sweep.md</code> and <code>reports/2026-12-15/1903_sweep.md</code> for prior cutoffs; web search cross-checks across all named tickers and overnight US equities/rates/gold/AUD data — individual source URLs cited inline above; items marked "Not verified" could not be confirmed via available secondary sources at scan time.
+  </footer>
+
+</div>
+</body>
+</html>
