@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASX Afternoon Catalyst Report — 15 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --panel: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5b5f66;
+    --border: #e2e4e8;
+    --accent: #0f4c81;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9e4f;
+    --red-bg: #fdecec;
+    --red-border: #d0342c;
+    --amber-bg: #fff6e5;
+    --amber-border: #c98a12;
+    --table-head: #eef1f5;
+    --table-alt: #f7f9fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15161a;
+      --panel: #1d1f24;
+      --text: #e7e8ea;
+      --muted: #a2a6ad;
+      --border: #32353c;
+      --accent: #6fb1e8;
+      --green-bg: #113621;
+      --green-border: #3dbf65;
+      --red-bg: #3a1716;
+      --red-border: #e05b53;
+      --amber-bg: #3a2d0e;
+      --amber-border: #e0a83c;
+      --table-head: #262933;
+      --table-alt: #202329;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15161a;
+    --panel: #1d1f24;
+    --text: #e7e8ea;
+    --muted: #a2a6ad;
+    --border: #32353c;
+    --accent: #6fb1e8;
+    --green-bg: #113621;
+    --green-border: #3dbf65;
+    --red-bg: #3a1716;
+    --red-border: #e05b53;
+    --amber-bg: #3a2d0e;
+    --amber-border: #e0a83c;
+    --table-head: #262933;
+    --table-alt: #202329;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 2.5rem 1rem 5rem;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.5rem clamp(1rem, 4vw, 3rem);
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 2.4rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--accent);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 1.8rem 0 0.6rem;
+  }
+  h4 {
+    font-size: 0.95rem;
+    margin: 1.2rem 0 0.3rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 0.15rem 0;
+  }
+  .disclaimer {
+    margin-top: 1.2rem;
+    padding: 0.8rem 1rem;
+    background: var(--table-head);
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8rem 0 1.4rem;
+    font-size: 0.88rem;
+  }
+  caption { caption-side: top; text-align: left; font-weight: 600; margin-bottom: 0.3rem; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: var(--table-alt); }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.2rem 0; }
+  a { color: var(--accent); }
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1.2rem 0 1.8rem;
+    background: var(--panel);
+  }
+  .catalyst.dir-green { border-left-color: var(--green-border); background: var(--green-bg); }
+  .catalyst.dir-red { border-left-color: var(--red-border); background: var(--red-bg); }
+  .catalyst.dir-amber { border-left-color: var(--amber-border); background: var(--amber-bg); }
+  .catalyst h3 { margin-top: 0; display: flex; align-items: center; gap: 0.5rem; }
+  .score-badge {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.1rem 0.7rem;
+    margin-left: auto;
+  }
+  .sub-meta {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0.2rem 0 0.7rem;
+  }
+  .sub-meta span { margin-right: 1rem; }
+  .watch-group {
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin: 0.8rem 0;
+  }
+  .watch-high { background: var(--red-bg); border: 1px solid var(--red-border); }
+  .watch-mid { background: var(--amber-bg); border: 1px solid var(--amber-border); }
+  .watch-low { background: var(--table-head); border: 1px solid var(--border); }
+  .watch-group h4 { margin-top: 0; color: var(--text); }
+  blockquote {
+    border-left: 4px solid var(--accent);
+    margin: 1rem 0;
+    padding: 0.4rem 1rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .final-box {
+    background: var(--table-head);
+    border-radius: 10px;
+    padding: 1.2rem 1.4rem;
+    margin-top: 1.5rem;
+  }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2.2rem 0; }
+  code { background: var(--table-head); padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+  .footer-note { font-size: 0.8rem; color: var(--muted); margin-top: 2rem; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <p class="meta"><strong>Date:</strong> Tuesday, 15 December 2026</p>
+  <p class="meta"><strong>Scan time:</strong> ~3:45–3:52pm AEDT (Melbourne), ahead of the ~4:00pm close</p>
+  <p class="meta"><strong>Coverage window:</strong> Primarily the afternoon session (~12:33pm through to ~3:52pm); Section 1 focuses on what's new since the 9:35am full report</p>
+  <p class="meta"><strong>Announcements reviewed:</strong> ~372 rows on the ASX today's-announcements feed; ~75 rows fell in the 12:33pm–3:52pm window (5 price-sensitive)</p>
+  <p class="meta"><strong>Material items found:</strong> 8 flagged as genuinely catalyst-relevant for this report</p>
+  <p class="meta"><strong>Carried vs new:</strong> ING, APA, SGI, TCG, TTM (catalyst itself), BM8, A1M/GNG and the DTR/USC watch item are <strong>not re-reported in full</strong> — see the one-line "confirmed" notes in Section 7. This report leads with <strong>IMR</strong> (a binary FDA item now resolved by a confirmed market reaction), <strong>SX2</strong> (a large-cap suspension missed by the 9:35am report), <strong>PPC/INA</strong> (Peet scheme now court-approved), <strong>AVL</strong> (the announcement behind this morning's flagged halt, with a notable reversal), and others that crystallised this afternoon.</p>
+
+  <p class="disclaimer">This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security.</p>
+
+  <h2>Section 1 — Top Catalysts</h2>
+
+  <div class="catalyst dir-red">
+    <h3>🔴 1. IMR — Imricor Medical Systems, Inc. <span class="score-badge">Score 68/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 9:04am AEDT (reaction confirmed this afternoon)</span><span><strong>Type:</strong> Regulatory update</span><span><strong>Price-sensitive:</strong> Yes</span></p>
+    <p><strong>Announcement:</strong> "U.S. FDA Regulatory Program Update". This morning's report flagged this as a genuine binary-direction unknown. Having now read the document and observed a confirmed <strong>−18.6%</strong> reaction (traded value ~$3.18m), this is the clearest case today of the company's own framing being overridden by the market's independent read.</p>
+    <p><strong>What changed:</strong> PMA Module 4 (final module, containing pivotal VISABL-AFL trial data) now expected to be submitted in <strong>Q1 2027</strong>. The Module 3 deficiency response (submitted 16 Oct 2026) won't be reviewed until "early 2027." The Dispersive Electrode will now be reviewed under the PMA rather than a faster 510(k) pathway. VISABL-AFL enrolment was slowed by patient-scheduling issues. The company states explicitly: "None of these updates reflect any negative findings by FDA... these updates relate to the timing and order of the remaining steps, not their outcome."</p>
+    <p><strong>Financial impact:</strong> Imricor is pre-revenue in the US pending full PMA approval; delay extends the cash-burn runway before commercialisation can begin. No quantified runway/capital-raise risk disclosed.</p>
+    <p><strong>Expectation/surprise:</strong> The key judgement call: the company denies any negative substance, yet the market sold off sharply on real volume. A cumulative string of delays (enrolment, Module 3 review pickup, Module 4 submission) is plausibly read by the market as structural rather than one-off. Treat the price action, not the company's own characterisation, as the more reliable signal.</p>
+    <p><strong>Technical/price context:</strong> Confirmed −18.56% (price $0.9325, volume 3.41m, traded value ~$3.18m) — a genuine, liquid sell-off.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>This resolves this morning's "unknown direction" flag negatively, but the approval pathway remains open — sentiment could reverse again on a further update.</li>
+      <li>No verified analyst consensus submission date exists to benchmark today's Q1 2027 figure against.</li>
+    </ul>
+    <p><strong>What to watch:</strong> Whether the sell-off extends or stabilises into the close; broker commentary on the cumulative delay pattern.</p>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vgs0fbrp55b.pdf">ASX announcement PDF</a>; TradingView ASX screener (~3:30pm AEDT).</p>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>🟢 2. PPC / INA — Peet Limited / Ingenia Communities Group <span class="score-badge">Score 63/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 3:23pm AEDT</span><span><strong>Type:</strong> Takeover completion</span><span><strong>Price-sensitive:</strong> Yes (both)</span></p>
+    <p><strong>Announcement:</strong> "Court Approves Scheme of Arrangement" (PPC) / "Acquisition of Peet Unconditional" (INA). The Federal Court (WA) has approved the scheme under which Ingenia acquires 100% of Peet — a deal first announced ~26 Aug 2026, reported at the time worth roughly $900m–$1bn, forming Australia's largest listed land-lease/residential-communities platform.</p>
+    <p><strong>What changed:</strong> Peet lodges the Court's orders with ASIC tomorrow (16 Dec), at which point the scheme becomes effective; Peet shares expected suspended from close of trade tomorrow; implementation targeted 4 January 2027. Scheme Record Date 4:00pm Perth time, 18 Dec 2026.</p>
+    <p><strong>Financial impact:</strong> Per secondary reporting (not verified from today's primary documents): consideration reported as ~$0.68 cash + 0.3367 new Ingenia securities per Peet share with a mix-and-match election; maximum-cash elections reportedly exceeded the available cash pool and were scaled back.</p>
+    <p><strong>Expectation/surprise:</strong> Low — court approval following an already-reported shareholder vote is the expected next step, not a fresh surprise.</p>
+    <p><strong>Market/sector context:</strong> ASX 200 Property Trusts was today's best-performing major sector (+2.23%).</p>
+    <p><strong>Technical/price context:</strong> Confirmed — PPC +7.14% to $1.875 (vol 8.54m), INA +4.45% to $3.635 (vol 11.56m).</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Peet flags Australian residential markets are "currently experiencing challenging conditions" post-completion.</li>
+      <li>An older (Sept 2026), unverified and conflicting report of a possible approach for Ingenia itself ($5.55 or $4.75/security depending on source) remains unresolved in secondary reporting — not referenced in today's documents.</li>
+    </ul>
+    <p><strong>What to watch:</strong> Confirmation tomorrow that ASIC lodgement occurs and PPC is suspended as flagged.</p>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077w180q8v7kqx.pdf">PPC release</a>; <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077w15w6dcl78k.pdf">INA release</a>; background: <a href="https://www.peet.com.au/about-us/news-and-events/ingenias-proposed-acquisition-of-peet-limited/">Peet — Ingenia's Proposed Acquisition</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>🟡 3. AVL — Australian Vanadium Limited <span class="score-badge">Score 60/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 11:16am AEDT</span><span><strong>Type:</strong> Government-permit / preferred-proponent</span><span><strong>Price-sensitive:</strong> Yes</span></p>
+    <p><strong>Announcement:</strong> "AVL Selected as Preferred Proponent to Deliver the Kalgoorlie VBESS". This is the "material commercial development" behind this morning's flagged 9:16am halt. AVL/VSUN Energy selected by the WA Government as Preferred Proponent for a 50MW/500MWh vanadium flow battery, with Sumitomo Electric and Sedgman/CIMIC as named partners, and AVL now invited to negotiate a Funding Agreement for <strong>up to $150m</strong> in WA Government support.</p>
+    <p><strong>What changed:</strong> "Preferred Proponent" status secured; the $150m figure is a ceiling for a Funding Agreement still to be negotiated — not a signed, quantified grant.</p>
+    <p><strong>Expectation/surprise — the key case study of today's report:</strong> "Preferred Proponent... invited to negotiate... up to $150m" is conditional language at multiple points. AVL opened higher (+6.3% this morning) but had reversed to <strong>−4.17%</strong> by this afternoon — the market, on reflection, appears to have priced the conditionality and execution risk more heavily than the headline "selected" framing suggested. Never infer direction from headline tone alone.</p>
+    <p><strong>Market/sector context:</strong> ASX 200 Materials was roughly flat today (−0.25%) — this reversal looks company-specific, not sector-driven.</p>
+    <p><strong>Technical/price context:</strong> Confirmed AVL $0.23, −4.17% (vol 2.25m) as at ~3:30pm, having been positive earlier in the session.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>The Funding Agreement is not yet negotiated — terms could disappoint or fall through.</li>
+      <li>"Up to $150m" is a cap, not a committed figure.</li>
+    </ul>
+    <p><strong>What to watch:</strong> Whether the stock stabilises or continues to fade; any Funding Agreement timing guidance.</p>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vrt4ryc4qxf.pdf">ASX announcement PDF</a>; ASX header API (~3:30pm AEDT).</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>🟡 4. SX2 — Southern Cross Gold Consolidated Ltd. <span class="score-badge">Score 57/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 9:07am AEDT (missed by the 9:35am report)</span><span><strong>Type:</strong> Trading halt / capital raising pending</span><span><strong>Price-sensitive:</strong> Yes</span></p>
+    <p><strong>Announcement:</strong> "Suspension from Quotation". Southern Cross Gold (ASX:SX2 / TSX:SXGC / OTCQX:SXGCF, market cap ~$2.3bn) voluntarily suspended its CDIs under LR 17.2 "pending an announcement... in relation to a capital raising." Given the company's size, this is a materially larger raise-in-progress than most of today's microcap halts, and was not picked up this morning.</p>
+    <p><strong>What changed:</strong> Voluntary suspension to manage continuous-disclosure obligations ahead of a raise announcement; no size, price or structure disclosed yet.</p>
+    <p><strong>Financial impact:</strong> Not verified — entirely dependent on the raise terms. SX2's flagship asset is the Sunday Creek gold-antimony project (Victoria); the company has run several 2025–2026 funding rounds (incl. a reported CA$143m placement) to accelerate it.</p>
+    <p><strong>Market/sector context:</strong> Gold sentiment mixed-to-soft this morning (spot gold −1.6% overnight) — a mild headwind for a dilutive raise, all else equal.</p>
+    <p><strong>Technical/price context:</strong> Not verified — suspended, zero volume, last traded $8.53.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Raise size, price and discount entirely unknown — dilution impact cannot be assessed yet.</li>
+      <li>Price discovery may be occurring on TSX/OTCQX while the ASX line is suspended — not checked in this report.</li>
+    </ul>
+    <p><strong>What to watch:</strong> The capital-raising announcement itself, expected imminently; reinstatement timing.</p>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vh20mng4t17.pdf">ASX suspension notice</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>🟡 5. ALV — Alvo Minerals / Bluebush Florence (REE) <span class="score-badge">Score 47/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 9:26am AEDT</span><span><strong>Type:</strong> Exploration</span><span><strong>Price-sensitive:</strong> Yes</span></p>
+    <p><strong>Announcement:</strong> "Florence Grows West: Highest XREO Auger Results Extend and Upgrade" — 85 new auger holes extended mineralisation to ~2.5km x 1.5km, pXRF readings up to 3,459ppm XREO. This is the second clear headline-positive/price-negative divergence today (−10.98%, traded value ~$1.54m).</p>
+    <p><strong>What tempers the headline:</strong> pXRF readings are explicitly flagged as preliminary, not a substitute for laboratory assays, and report only three of the rare earth oxides (cerium, lanthanum, yttrium) rather than full TREO (which includes the more valuable terbium, dysprosium, neodymium, praseodymium). No laboratory assays are included; they are expected "over coming months."</p>
+    <p><strong>Expectation/surprise:</strong> Plausibly explained by the gap between the "highest... extend and upgrade" headline and the underlying substance — preliminary, partial, non-laboratory-grade readings, with the real test (lab TREO assays) still months away.</p>
+    <p><strong>Technical/price context:</strong> Confirmed −10.98% (price $0.073, volume 21.16m).</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>No laboratory-confirmed grades exist yet — treat ppm figures as indicative only.</li>
+      <li>A small-cap's single-day move can reflect profit-taking after a run-up; this report cannot distinguish that from a verdict on the result.</li>
+    </ul>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vkvfj05cffn.pdf">ASX announcement PDF</a>; TradingView ASX screener.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>🟡 6. MMA — Maronan Metals Limited <span class="score-badge">Score 42/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 2:15pm AEDT</span><span><strong>Type:</strong> Takeover timing update</span><span><strong>Price-sensitive:</strong> No</span></p>
+    <p><strong>Announcement:</strong> "Update on Target's Statement and Independent Expert's Report Timing". Maronan is subject to an unconditional off-market offer from Isa Resources (Kinterra Capital) at $0.63 cash/share (Isa/Kinterra holds 42.31%). Today's update pushes the combined Target's Statement/IER to "by 5 January 2027," with the Board continuing to recommend acceptance subject to the Independent Expert's conclusion.</p>
+    <p><strong>What changed:</strong> Timing only — no change to offer price or Board recommendation stance.</p>
+    <p><strong>Technical/price context:</strong> MMA flat (0.0%) at $0.63 — exactly pinned to the offer price.</p>
+    <p><strong>Key risks:</strong> The Independent Expert's fair/reasonable conclusion remains outstanding until 5 Jan 2027.</p>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vysmfyhtnmv.pdf">ASX announcement PDF</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>🟡 7. NXT — NEXTDC Limited <span class="score-badge">Score 42/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> 12:49pm AEDT</span><span><strong>Type:</strong> Debt drawdown</span><span><strong>Price-sensitive:</strong> Yes</span></p>
+    <p><strong>Announcement:</strong> "NEXTDC Draws A$1,200 Million of Committed Funding" — net $1.2bn drawn (further senior debt net of a $200m repayment, plus a $700m Hybrid Securities tranche to La Caisse) to fund FY27 capex ($4.5–5.0bn, already guided), tied to the contracted forward order book at S4 Sydney, M2/M3 Melbourne and KL1 Kuala Lumpur.</p>
+    <p><strong>What changed:</strong> Converts already-committed undrawn funding to cash; total liquidity explicitly unchanged before transaction costs. A mechanical action within an already-disclosed capital plan, not new guidance.</p>
+    <p><strong>Expectation/surprise:</strong> Very low — fully consistent with prior guidance.</p>
+    <p><strong>Technical/price context:</strong> NXT roughly flat, −0.16% at $12.40.</p>
+    <p><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261215/pdf/077vw8bx2qkqfp.pdf">ASX announcement PDF</a>.</p>
+  </div>
+
+  <div class="catalyst dir-red">
+    <h3>🔴 8. TTM — Titan Minerals Limited (update, no new announcement) <span class="score-badge">Score 39/100</span></h3>
+    <p class="sub-meta"><span><strong>Time:</strong> Price-action update only</span><span><strong>Type:</strong> Takeover-premium unwind (continuation)</span></p>
+    <p>No new announcement this afternoon. This morning's report flagged, as an open risk, that TTM's reopening after its $18m placement could see takeover-premium speculation (from the paused Lingbao Gold approach) unwind. The 12:33pm sweep showed −14.5% since reinstatement; this afternoon's screener confirms the stock remains down sharply (−12.7% to −14.5%) — the flagged risk has materialised, not reversed.</p>
+    <p><strong>Key risk:</strong> Lingbao's approach was "paused," not terminated — any fresh statement could reverse this quickly.</p>
+    <p><strong>Sources:</strong> TradingView ASX screener; <code>reports/2026-12-15/1233_sweep.md</code>; <code>reports/2026-12-15/0935_full.md</code>.</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status (~3:50pm)</th><th>Potential significance</th></tr>
+    <tr><td>SX2</td><td>Southern Cross Gold Consolidated Ltd</td><td>9:07am</td><td>LR 17.2 — voluntary suspension pending a capital-raising announcement</td><td>Suspended, volume 0</td><td>Large-cap ($2.3bn) raise in train — see Section 1 #4</td></tr>
+    <tr><td>STV</td><td>Swift TV Ltd</td><td>9:19am</td><td>LR 3.13.1 — pending material announcement on a major customer contract award</td><td>Still halted, volume 0</td><td>Unresolved; contract-win catalyst still pending</td></tr>
+    <tr><td>IFG</td><td>InFocus Group Holdings</td><td>9:28am</td><td>Not verified — document inaccessible</td><td>Still halted, volume 0</td><td>Unresolved</td></tr>
+    <tr><td>ROC</td><td>RocketBoots Limited</td><td>9:33am</td><td>Not verified — document inaccessible</td><td>Still halted, volume 0</td><td>Unresolved</td></tr>
+    <tr><td>IOV</td><td>Ion Video Ltd</td><td>9:30am</td><td>Not verified — document inaccessible</td><td>statusCode "RE", volume 0 — not yet trading</td><td>Unresolved</td></tr>
+  </table>
+  <p>Reinstatements trading with confirmed reactions: <strong>AVL</strong> (−4.17%, Section 1 #3), <strong>TTM</strong> (−12.7%, Section 1 #8), <strong>BM8</strong> (+12.1%), <strong>SGI</strong> (+9.1%) — the latter two confirm but add no new information to this morning's catalysts. <strong>APA</strong>'s halt lifted as expected.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <p>No new earnings results or guidance releases were identified in the 12:33pm–3:52pm window. <strong>ING</strong>'s full FY27 guidance withdrawal (reported this morning) remains unchanged — no follow-up found this afternoon.</p>
+  <table>
+    <tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr>
+    <tr><td>ING (Inghams Group)</td><td>No new result this afternoon</td><td>FY27 guidance remains withdrawn (reported 9:35am)</td><td>Unchanged since this morning</td><td>See 9:35am report, Section 1 #1</td></tr>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+    <tr><td>SX2 (Southern Cross Gold)</td><td>Not yet disclosed — pending announcement</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Likely Sunday Creek project (historical pattern)</td><td>Entirely unknown terms; large-cap so size could be meaningful</td></tr>
+    <tr><td>NXT (NEXTDC)</td><td>$1.2bn drawn against committed facilities (not a new raise)</td><td>n/a</td><td>n/a</td><td>None — no new securities issued</td><td>FY27 capex ($4.5–5.0bn guided)</td><td>Minimal — fully pre-guided, mechanical drawdown</td></tr>
+    <tr><td>RCM (Rapid Critical Metals)</td><td>SPP closing date extended, 17 Dec → 27 Jan 2027</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Administrative extension only</td><td>Low — procedural, not a change in raise terms</td></tr>
+  </table>
+  <p>No other new raise announcements identified this afternoon. APA, TTM, BM8, SGI and LRD raises reported this morning are not re-tabulated here.</p>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+    <tr><td>ALV (Alvo Minerals / Bluebush)</td><td>Rare earths (HREE)</td><td>"Highest XREO" auger results at Florence, pXRF only</td><td>Low-moderate</td><td>See Section 1 #5 — headline-positive but confirmed −11% reaction; no lab assays yet</td></tr>
+    <tr><td>SVL (Silver Mines) — update only</td><td>Silver</td><td>NSW IPC refused Bowdens consent (reported earlier today)</td><td>High (negative)</td><td>Reaction has <strong>worsened</strong> intraday, ~−75.2% this morning → <strong>−76.8%</strong> this afternoon — intensifying, not stabilising</td></tr>
+  </table>
+  <p>No other new mining/exploration releases of note this afternoon; TCG, GBM, EL8, AMU, AKA, OLY, TM1 unchanged since earlier reports.</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <p><strong>How today's session actually traded</strong> (confirmed index/sector data, ~3:50pm AEDT):</p>
+  <table>
+    <tr><th>Index/Sector</th><th>Change</th><th>Read-through</th></tr>
+    <tr><td>S&amp;P/ASX 200 (XJO)</td><td>−0.22% (8,846.4)</td><td>Broadly in line with this morning's soft-open thesis (SPI implied ~8,857); slightly weaker through the day</td></tr>
+    <tr><td>S&amp;P/ASX 100 (XTO)</td><td>−0.29%</td><td>Large-caps modestly softer</td></tr>
+    <tr><td>Financials (XFJ)</td><td>−1.40%</td><td><strong>CONFIRMED</strong> — consistent with the hawkish-Fed/rate headwind flagged this morning</td></tr>
+    <tr><td>Utilities (XUJ)</td><td>−2.45%</td><td><strong>CONFIRMED</strong> — worst major sector today, consistent with rate sensitivity</td></tr>
+    <tr><td>Energy (XEJ)</td><td>−0.83%</td><td>Mild continuation of Monday's Brent-slide weakness</td></tr>
+    <tr><td>Materials (XMJ)</td><td>−0.25%</td><td>Roughly flat — morning's gold/copper weakness didn't translate to a broad rout</td></tr>
+    <tr><td>Industrials (XNJ)</td><td>+0.04%</td><td>Flat</td></tr>
+    <tr><td>Information Technology (XIJ)</td><td>+0.84%</td><td><strong>CONTRADICTED</strong> overnight US chip selloff — local tech decoupled</td></tr>
+    <tr><td>Health Care (XHJ)</td><td>+0.73%</td><td>Supportive</td></tr>
+    <tr><td>Consumer Discretionary (XDJ)</td><td>+1.41%</td><td>Supportive</td></tr>
+    <tr><td>Consumer Staples (XSJ)</td><td>+1.93%</td><td>Notable bounce — partial reversal of Monday's Woolworths-led weakness</td></tr>
+    <tr><td>Property Trusts (XPJ)</td><td>+2.23%</td><td>Best sector today — boosted in part by PPC/INA completion (stock-specific, not a pure yield read-through)</td></tr>
+  </table>
+  <p><strong>Overnight (US, Mon 14 Dec close) and commodities:</strong> No material change since the 9:35am report — US equities closed risk-off (S&amp;P −1.15%, Nasdaq −1.18%, VIX +5.85%) on hawkish Fed repricing (~80% odds of a Jan hike); gold −1.6%, copper −2.9% to −3.0% overnight. <strong>Not verified</strong> whether gold/copper moved further during today's Asian session — no reliable live source was available. AUD/USD was at a 1-year low (~0.6453–0.6456) this morning; today's level is <strong>not verified</strong>.</p>
+  <p><strong>Sector read-through summary:</strong> Rate-sensitive sectors (Financials, Utilities) <strong>CONFIRMED</strong> the hawkish-Fed headwind. Materials and Energy were <strong>NEUTRAL</strong> rather than following overnight commodity weakness into a broad rout. Technology, Health Care, Discretionary and Staples <strong>CONTRADICTED</strong> the risk-off overnight lead — stock-specific and rotational dynamics dominated the afternoon more than the carried-over US macro narrative.</p>
+  <p><strong>Idiosyncratic domestic theme:</strong> No new developments found this afternoon on the cyber-security incident cluster (Woolworths, Wesfarmers, Origin Energy); Consumer Staples' +1.93% bounce is a partial, not confirmed-causal, reversal of Monday's weakness.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watch-group watch-high">
+    <h4>🔥 High Priority</h4>
+    <ul>
+      <li><strong>IMR</strong> — confirmed −18.6% reaction to an FDA update the company frames as non-negative; this morning's binary uncertainty has resolved, negatively</li>
+      <li><strong>PPC / INA</strong> — Peet scheme court-approved and unconditional; ~$900m–1bn deal de-risked into 4 Jan 2027 implementation</li>
+      <li><strong>AVL</strong> — VBESS preferred-proponent status, but a confirmed intraday reversal to −4.17% despite the positive headline — a genuine caution flag</li>
+      <li><strong>SX2</strong> — large-cap ($2.3bn) suspension pending a capital-raising announcement, missed entirely this morning</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-mid">
+    <h4>👀 Watch</h4>
+    <ul>
+      <li><strong>ALV</strong> — another headline-positive/price-negative divergence (−11%); pXRF only, no lab assays yet</li>
+      <li><strong>TTM</strong> — takeover-premium unwind continuing to play out as flagged this morning (−12.7% to −14.5%)</li>
+      <li><strong>MMA</strong> — takeover timing delay to 5 Jan 2027; pinned at the $0.63 offer price</li>
+      <li><strong>NXT</strong> — mechanical $1.2bn funding drawdown, no surprise, included for completeness</li>
+      <li><strong>STV, IFG, ROC, IOV</strong> — trading halts from this morning remain unresolved into the close</li>
+      <li><strong>SVL</strong> — Bowdens reaction has worsened intraday (−75.2% → −76.8%); carried from this morning, not re-reported in full</li>
+      <li><strong>AAU, USC/DTR, CUV, KP2, WOW</strong> — carried from the 9:35am report; no new developments found this afternoon, including a targeted non-ASX-native-catalyst search (US court/DOJ/DOE/SEC actions)</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-low">
+    <h4>⚠️ Avoid/Low Priority</h4>
+    <ul>
+      <li><strong>EMB</strong> — "Results of EGM," zero volume, immaterial microcap</li>
+      <li><strong>DWG</strong> — board change with positive framing, but a −11.5% reaction on thin ($107k) traded value — plausibly liquidity noise</li>
+      <li><strong>AXE</strong> — confirmed −16.3% move with <strong>no corresponding ASX announcement found today</strong> — flagged per the instruction to note missing information rather than invent a cause</li>
+      <li><strong>RCM, DUB</strong> — purely administrative notices (SPP extension; share-consolidation mechanics)</li>
+      <li><strong>CIM</strong> — routine $145m wholesale notes issuance, debt capital markets administration</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. IMR — Imricor Medical Systems</h3>
+  <p><strong>Why it made the list:</strong> The clearest resolved binary-outcome item of the day, and a genuine divergence between company framing and market reaction.</p>
+  <p><strong>What the market may be reacting to:</strong> A pattern of cumulative delays across all four PMA modules, read as more structural than the company's "timing and order, not outcome" language suggests.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Any broker note addressing the delay pattern; the actual Q1 2027 submission, if on schedule; VISABL-AFL enrolment progress.</p>
+  <p><strong>Biggest risk:</strong> Acting on a single day's reaction without broker-level context on normal FDA PMA review timelines for a novel device category.</p>
+  <p><strong>What to monitor into tomorrow:</strong> Whether the sell-off extends, stabilises, or partially reverses.</p>
+
+  <h3>2. AVL — Australian Vanadium Limited</h3>
+  <p><strong>Why it made the list:</strong> A rare, directly observable same-day example of the market fading an apparently positive headline (halt → +6.3% on reopening → −4.17% by afternoon).</p>
+  <p><strong>What the market may be reacting to:</strong> The conditionality of "preferred proponent... invited to negotiate... up to $150m" language, and possible scepticism about government-backed vanadium-storage economics.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Actual Funding Agreement terms once negotiated; analyst commentary on today's reversal.</p>
+  <p><strong>Biggest risk:</strong> Treating one day's reversal as a definitive verdict rather than short-term profit-taking after the initial pop.</p>
+  <p><strong>What to monitor into tomorrow:</strong> Whether AVL stabilises, fades further, or recovers.</p>
+
+  <h3>3. PPC / INA — Peet / Ingenia Communities</h3>
+  <p><strong>Why it made the list:</strong> The largest, most unambiguous completion milestone today — a ~$900m–1bn scheme now court-approved with a firm implementation date.</p>
+  <p><strong>What the market may be reacting to:</strong> Removal of completion risk, against the best-performing ASX 200 sector today (Property Trusts +2.23%).</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Confirmation tomorrow of ASIC lodgement and PPC's suspension; clarification of the unresolved Ingenia-takeover rumour.</p>
+  <p><strong>Biggest risk:</strong> The unverified, conflicting $5.55/$4.75-per-security Ingenia-takeover rumour from September 2026, if real and live.</p>
+  <p><strong>What to monitor into tomorrow:</strong> PPC's suspension from trading at the close Wednesday 16 Dec, as flagged.</p>
+
+  <div class="final-box">
+    <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>IMR — Imricor Medical Systems</strong> — FDA PMA timeline update, confirmed −18.6% reaction — Score 68 — resolves this morning's flagged binary-outcome uncertainty with a clear (if company-disputed) negative market verdict.</li>
+      <li><strong>PPC / INA — Peet / Ingenia Communities</strong> — Federal Court approves scheme; acquisition unconditional — Score 63 — the largest, most de-risked completion event of the day.</li>
+      <li><strong>AVL — Australian Vanadium</strong> — Kalgoorlie VBESS preferred-proponent status, but a confirmed intraday reversal to −4.17% — Score 60 — the day's clearest headline-vs-reaction divergence on a liquid, well-covered stock.</li>
+    </ol>
+    <h3>Key market-wide risks today</h3>
+    <ul>
+      <li>Rate-sensitive sectors (Financials −1.40%, Utilities −2.45%) confirmed the hawkish-Fed read-through, while Tech, Health, Discretionary and Staples traded against it — a split session that makes any single macro story incomplete.</li>
+      <li>Multiple headline-positive announcements (AVL's VBESS selection, ALV's "highest" auger results) produced confirmed negative reactions — conditional/preliminary language mattered more than headline tone.</li>
+      <li>SVL's Bowdens-refusal sell-off intensified rather than stabilised (−75.2% → −76.8%), suggesting a structural, not one-off, repricing.</li>
+      <li>SX2's large-cap ($2.3bn) suspension pending a raise is a genuinely open, sizeable item heading into tomorrow with no visibility on terms.</li>
+      <li>Commodity and AUD moves could not be independently re-verified for today's Asian session — treat this morning's overnight figures as the last confirmed data point.</li>
+    </ul>
+  </div>
+
+  <p class="footer-note"><strong>Sources:</strong> ASX today's-announcements feed (asx.com.au/asx/v2/statistics/todayAnns.do, fetched ~3:30pm AEDT, 372 rows); individual ASX announcement PDFs (idsId 03178793 IMR, 03178836 ALV, 03178912 AVL, 03178953 NXT, 03178956 DWG, 03178981 MMA, 03178987 CIM, 03178994 DTM/GDM, 03178996 DUB, 03178999 RCM, 03179005 EMB, 03179009 INA, 03179010 PPC, 03178797 SX2); ASX header API for live price/volume/status checks; TradingView ASX screener (gainers/losers scan, ~3:30pm AEDT); background: <a href="https://www.peet.com.au/about-us/news-and-events/ingenias-proposed-acquisition-of-peet-limited/">Peet — Ingenia's Proposed Acquisition</a>, <a href="https://kalkine.com.au/news/real-estate/peet-asxppc-how-will-the-scheme-election-results-affect-shareholders">Kalkine — Peet scheme election results</a>, <a href="https://www.newsfilecorp.com/release/250395/Southern-Cross-Gold-Arranges-C143M-Funding-to-Accelerate-Sunday-Creek-GoldAntimony-Project">Southern Cross Gold funding background</a>; prior reports reports/2026-12-15/0935_full.md, reports/2026-12-15/1015_sweep.md, reports/2026-12-15/1233_sweep.md.</p>
+
+</div>
+</body>
+</html>
