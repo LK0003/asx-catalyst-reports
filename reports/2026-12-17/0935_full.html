@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 17 Dec 2026, 9:35am</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card-bg: #ffffff;
+    --text: #1c1e21;
+    --muted: #5b6168;
+    --border: #d8dbe0;
+    --accent: #2b5fb8;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9e4f;
+    --red-bg: #fdeceb;
+    --red-border: #d4463a;
+    --amber-bg: #fdf4e3;
+    --amber-border: #d9962c;
+    --table-stripe: #f2f4f7;
+    --table-head: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171a;
+      --card-bg: #1d2023;
+      --text: #e7e9ec;
+      --muted: #9aa1ab;
+      --border: #33383e;
+      --accent: #6ea0f0;
+      --green-bg: #16281c;
+      --green-border: #3aa860;
+      --red-bg: #2c1817;
+      --red-border: #d4564a;
+      --amber-bg: #2b2213;
+      --amber-border: #d9a13c;
+      --table-stripe: #23262a;
+      --table-head: #272b30;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15171a;
+    --card-bg: #1d2023;
+    --text: #e7e9ec;
+    --muted: #9aa1ab;
+    --border: #33383e;
+    --accent: #6ea0f0;
+    --green-bg: #16281c;
+    --green-border: #3aa860;
+    --red-bg: #2c1817;
+    --red-border: #d4564a;
+    --amber-bg: #2b2213;
+    --amber-border: #d9a13c;
+    --table-stripe: #23262a;
+    --table-head: #272b30;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 16px 80px;
+  }
+  header.titleblock {
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 2px 0;
+  }
+  .disclaimer {
+    margin-top: 14px;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    background: var(--card-bg);
+    border-radius: 6px;
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+    letter-spacing: -0.005em;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 26px 0 8px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 0 0 18px;
+    border-left-width: 5px;
+  }
+  .dir-green { border-left-color: var(--green-border); background: linear-gradient(var(--green-bg), var(--card-bg) 40%); }
+  .dir-red { border-left-color: var(--red-border); background: linear-gradient(var(--red-bg), var(--card-bg) 40%); }
+  .dir-amber { border-left-color: var(--amber-border); background: linear-gradient(var(--amber-bg), var(--card-bg) 40%); }
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .ticker {
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .score {
+    margin-left: auto;
+    font-size: 0.85rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .tags {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .tags span {
+    display: inline-block;
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 2px 9px;
+    margin: 2px 6px 2px 0;
+  }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 3px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 24px;
+    font-size: 0.92rem;
+    background: var(--card-bg);
+  }
+  caption { caption-side: top; text-align: left; font-weight: 600; margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .watch-group {
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    padding: 14px 18px;
+    margin-bottom: 16px;
+  }
+  .watch-high { background: var(--green-bg); border-left: 5px solid var(--green-border); }
+  .watch-mid { background: var(--amber-bg); border-left: 5px solid var(--amber-border); }
+  .watch-low { background: var(--red-bg); border-left: 5px solid var(--red-border); }
+  .watch-group h3 { margin-top: 0; }
+  .watch-group ul { margin: 4px 0; }
+  .sources {
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+    padding-top: 16px;
+  }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); }
+  .bottom-line {
+    background: var(--table-head);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-top: 10px;
+  }
+  .bottom-line h3 { margin-top: 0; }
+  strong { font-weight: 650; }
+  code { background: var(--table-head); padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="titleblock">
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <p class="meta"><strong>Date:</strong> Thursday, 17 December 2026</p>
+  <p class="meta"><strong>Scan time:</strong> ~9:35am AEDT (Melbourne)</p>
+  <p class="meta"><strong>Coverage window:</strong> Since yesterday evening's final sweep (~7:03pm AEDT, 16 Dec) through this morning's pre-open feed, including the 8:00–9:35am filing wave ahead of the 10:00am open.</p>
+  <p class="meta"><strong>Announcements reviewed:</strong> ~110 ASX filings plus secondary coverage, market wraps and the 8:15am sweep for continuity.</p>
+  <p class="meta"><strong>Material announcements found:</strong> ~20 price-sensitive items assessed as plausibly material.</p>
+  <p class="meta"><strong>High-priority candidates:</strong> 5 (PME, AR3, ORD, KNI, AAR), with VNT and LFT carried over from the 8:15am sweep still unresolved on detail.</p>
+  <div class="disclaimer">This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security. Facts, interpretation and speculation are kept visibly separate; unverifiable figures are marked "Not verified" rather than invented.</div>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="card dir-green">
+  <div class="card-head"><span class="ticker">1. PME — Pro Medicus</span><span class="score">Score 68/100 🟢</span></div>
+  <div class="tags"><span>Contract</span><span>Price-sensitive: Yes</span><span>8:46am AEDT</span></div>
+  <p><strong>A$185m 10-year contract with Northwell Health.</strong></p>
+  <p><strong>Fact:</strong> ASX feed confirms an 8:46am filing titled "A$185M 10-year contract with Northwell Health" (headline/value as shown on feed; full PDF not retrieved this scan).</p>
+  <p><strong>Why it matters:</strong> Pro Medicus (Visage Imaging) has built its growth narrative on a cadence of large, long-term US hospital imaging-software contracts — NYC Health + Hospitals (A$128m/10yr, Nov 2026), Beth Israel Lahey Health (A$90m/7yr, May 2026), Northwestern Medicine (A$37m renewal, Apr 2026). At A$185m/10yr this would be among the largest in that series if the figure holds.</p>
+  <p><strong>Financial impact:</strong> Not verified in detail — A$185m over 10 years implies roughly A$18–19m/year if recognised evenly, a meaningful single-digit-% revenue addition, but SaaS-style contracts often back-load revenue as go-lives ramp.</p>
+  <p><strong>Expectation/surprise:</strong> Not verified vs. consensus — market expects periodic large wins from PME; reaction likely hinges on whether $185m beats the typical recent deal size (it appears to).</p>
+  <ul>
+    <li><strong>Key risks:</strong> $185m/10-year figure not independently confirmed via secondary sources this morning (too fresh to index); revenue-recognition profile unconfirmed; PME trades at a premium multiple where even good news can underwhelm.</li>
+    <li><strong>What to watch:</strong> Opening price reaction vs. prior contract-win days; any broker notes quantifying annualised value.</li>
+  </ul>
+  <p><strong>Sources:</strong> ASX today's-announcements feed (fetched ~9:35am AEDT); pattern context from prior PME contract coverage (NYC H+H, Beth Israel Lahey, Northwestern Medicine releases).</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head"><span class="ticker">2. ORD</span><span class="score">Score 55/100 🟢</span></div>
+  <div class="tags"><span>Resource upgrade</span><span>Price-sensitive: Yes</span><span>8:33am AEDT</span></div>
+  <p><strong>Maiden 300koz gold resource at Barimaia.</strong></p>
+  <p><strong>Fact:</strong> ASX feed headline only; grade, classification split (Measured/Indicated/Inferred) and cut-off not retrieved this scan.</p>
+  <p><strong>Why it matters:</strong> A maiden (first-ever) resource is new information by definition — there is no prior market expectation "priced in," so 300koz is a genuine data point for a project with no prior defined resource.</p>
+  <ul>
+    <li><strong>Key risks:</strong> Company identity/ticker not independently cross-checked; classification split materially affects how "real" 300koz is; small-cap explorers carry high dilution risk even on good news.</li>
+    <li><strong>What to watch:</strong> Grade/classification detail once available; reaction magnitude relative to peer gold-resource releases this morning.</li>
+  </ul>
+  <p><strong>Sources:</strong> ASX today's-announcements feed, ticker ORD, 8:33am, fetched ~9:35am AEDT.</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head"><span class="ticker">3. KNI</span><span class="score">Score 50/100 🟢</span></div>
+  <div class="tags"><span>Resource upgrade</span><span>Price-sensitive: Yes</span><span>8:33am AEDT</span></div>
+  <p><strong>Mineral Resource Estimate of 246koz gold-equivalent.</strong></p>
+  <p><strong>Fact:</strong> Feed headline only; not independently verified beyond the feed.</p>
+  <p><strong>Why it matters:</strong> Another same-morning resource disclosure in the gold space; whether maiden or upgrade changes the materiality significantly and was not confirmed this scan.</p>
+  <ul><li><strong>Key risks:</strong> Cannot confirm maiden-vs-upgrade status, grade, or gold-equivalent commodity mix this scan.</li></ul>
+  <p><strong>Sources:</strong> ASX today's-announcements feed, ticker KNI, 8:33am.</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head"><span class="ticker">4. AAR — Astral Resources</span><span class="score">Score 42/100 🟢</span></div>
+  <div class="tags"><span>Resource upgrade</span><span>Price-sensitive: Yes</span><span>8:46am AEDT</span></div>
+  <p><strong>Kamperman gold resource up 22% (Feysville project, WA).</strong></p>
+  <p><strong>Fact:</strong> Kamperman previously carried a first-time resource of ~2Mt at 1.3g/t for ~83,800oz (per undated secondary coverage), lifting Feysville's total to ~1.46Moz. Today's headline reports +22% — an inferred ~102koz at Kamperman if applied to contained ounces (inference, not confirmed).</p>
+  <p><strong>Expectation/surprise:</strong> Partly expected — company had flagged more drilling; magnitude is the new data point.</p>
+  <ul><li><strong>Key risks:</strong> Base figures from secondary coverage, not verified against today's release.</li></ul>
+  <p><strong>Sources:</strong> ASX feed, ticker AAR, 8:46am; prior Feysville resource coverage (date not confirmed).</p>
+</div>
+
+<div class="card dir-green">
+  <div class="card-head"><span class="ticker">5. AR3 — Australian Rare Earths</span><span class="score">Score 48/100 🟢</span></div>
+  <div class="tags"><span>Exploration/development milestone</span><span>Price-sensitive: Yes</span><span>9:11am AEDT</span></div>
+  <p><strong>First MREO produced for customer qualification (Koppamurra).</strong></p>
+  <p><strong>Fact:</strong> AR3's Koppamurra pilot has progressed through 2026 from extraction toward a mixed rare earth hydroxide (MREOH) intermediate, with company guidance (secondary coverage, undated) targeting first bulk MREO qualification samples around late September 2026 and a pilot campaign to December 2026 feeding the DFS flowsheet. Today's filing appears to be the culmination of that guided program.</p>
+  <p><strong>Why it matters:</strong> Getting qualification-grade product to prospective offtake partners is a genuine de-risking step for a pre-revenue rare-earths developer, though not itself a binding commercial outcome.</p>
+  <ul>
+    <li><strong>Key risks:</strong> No offtake, pricing or volume terms attached; downstream cost curve/DFS outcome unconfirmed; REE economics highly sensitive to Chinese pricing (not checked this scan).</li>
+  </ul>
+  <p><strong>Sources:</strong> ASX feed, ticker AR3, 9:11am; secondary Koppamurra pilot-program coverage.</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head"><span class="ticker">6. VNT — Ventia</span><span class="score">Score 35/100 🟡</span></div>
+  <div class="tags"><span>Contract</span><span>Price-sensitive: Yes</span><span>8:04am AEDT · carried over</span></div>
+  <p><strong>Defence Maintenance Contract extension.</strong> Value/duration still not verified despite a second look. Ventia has a history of sequential DMC extensions with Defence (e.g. a ~$107m one-year extension disclosed Feb 2026) — likely incremental rather than transformative unless value is unusually large.</p>
+  <p><strong>Sources:</strong> ASX feed, 8:04am; Ventia newsroom pattern context.</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head"><span class="ticker">7. LFT — Li-FT Power</span><span class="score">Not scored — unverified 🟡</span></div>
+  <div class="tags"><span>Exploration</span><span>Price-sensitive: Yes</span><span>8:14pm AEDT 16 Dec · carried over</span></div>
+  <p><strong>Further Adina Lithium summer-program results.</strong> Still unable to retrieve actual assay/intercept figures. Continues a 2026 series (26 Oct and 17 Nov releases; the October one reportedly containing 45m @ 2.71% Li₂O) feeding an MRE/PEA targeted for early 2027. Genuine assay surprises in this series have previously moved the stock, but without today's grades this cannot be scored.</p>
+  <p><strong>Sources:</strong> ASX feed (confirms 8:14pm entry); prior Market Index coverage of the Adina-Galinée series.</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head"><span class="ticker">8. CHW</span><span class="score">Score 38/100 🟡</span></div>
+  <div class="tags"><span>Exploration</span><span>Price-sensitive: Yes</span><span>9:03am AEDT</span></div>
+  <p><strong>"Best niobium result to date" with yttrium-rich REE credits.</strong> Headline only; no grade/intercept data retrieved. Niobium + yttrium-rich REE taps the critical-minerals theme, but "best result to date" is a relative superlative without an absolute number in the headline.</p>
+  <p><strong>Sources:</strong> ASX feed, ticker CHW, 9:03am.</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head"><span class="ticker">9. Trading halts — PPY, OB1, AVE, EMP</span><span class="score">Not scored 🟡</span></div>
+  <div class="tags"><span>Trading halt</span><span>Price-sensitive: Yes</span><span>8:42–9:21am AEDT</span></div>
+  <p>Four price-sensitive halts called within a 40-minute window this morning — a cluster worth flagging collectively (see Section 2). Halts immediately pre-open often precede capital raisings or transaction announcements.</p>
+</div>
+
+<div class="card dir-amber">
+  <div class="card-head"><span class="ticker">10. OCL — Objective Corporation</span><span class="score">Score 30/100 🟡</span></div>
+  <div class="tags"><span>Acquisition</span><span>Price-sensitive: Yes</span><span>9:01am AEDT</span></div>
+  <p><strong>Acquisition of OneBlink.</strong> OCL is a serial bolt-on acquirer (Isovist, NZ$5m, Jul 2025; Simflofy, $6.2m, 2022); deal size not confirmed this scan but the pattern suggests a similarly modest, non-transformative purchase.</p>
+  <p><strong>Sources:</strong> ASX feed, 9:01am; Objective Corporation Isovist-acquisition pattern context.</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<caption>Four price-sensitive halts called this morning; reasons undisclosed in the headline feed</caption>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>PPY</td><td>Not verified</td><td>8:42am</td><td>Not verified</td><td>Halted</td><td>Unknown — recommend checking at open</td></tr>
+<tr><td>OB1</td><td>Not verified</td><td>8:44am</td><td>Not verified</td><td>Halted</td><td>Unknown</td></tr>
+<tr><td>AVE</td><td>Not verified</td><td>9:15am</td><td>Not verified</td><td>Halted</td><td>Unknown</td></tr>
+<tr><td>EMP</td><td>Not verified</td><td>9:21am</td><td>Not verified</td><td>Halted</td><td>Unknown</td></tr>
+</tbody>
+</table>
+<p>Could not retrieve the underlying halt-request letters (which typically state the reason — pending announcement, capital raising, or transaction) for any of these four this scan; ticker-specific Market Index announcement pages returned HTTP 403. No "Suspension from quotation" notices were identified today. Treat all four as "watch for the follow-up announcement at/after resumption."</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>SGL</td><td>Half year report + investor presentation for "1H FY27" filed 8:54–8:56am</td><td>Not verified</td><td>Not verified</td><td>Not verified — company identity/figures unconfirmed this scan</td></tr>
+<tr><td>MEZ — Meridian Energy</td><td>November 2026 monthly operating report, 7:30am (carried over)</td><td>N/A — routine monthly disclosure</td><td>Not verified</td><td>Low — recurring disclosure unless figures show significant deviation (not checked)</td></tr>
+</tbody>
+</table>
+<p>No other results/guidance-type announcements were identified as price-sensitive in today's feed. A quiet session for results relative to reporting-season peaks.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>BRU</td><td>A$1.7m placement completed + SPP launched</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Small absolute size suggests modest dilution, but SPP sizing undisclosed; company/project identity not confirmed this scan</td></tr>
+</tbody>
+</table>
+<p>No other capital-raising announcements identified as price-sensitive today. The four trading halts in Section 2 are the more likely source of capital-raising news later, once they resume.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>ORD</td><td>Gold</td><td>Maiden 300koz resource, Barimaia</td><td>Potentially high</td><td>Grade/classification split not verified</td></tr>
+<tr><td>KNI</td><td>Gold (AuEq)</td><td>MRE of 246koz AuEq</td><td>Moderate</td><td>Maiden vs. upgrade status not confirmed</td></tr>
+<tr><td>AAR</td><td>Gold</td><td>Kamperman +22% (Feysville, WA)</td><td>Moderate</td><td>Partly anticipated; magnitude is the new data</td></tr>
+<tr><td>AR3</td><td>Rare earths</td><td>First MREO for customer qualification</td><td>Moderate</td><td>De-risking milestone, not a binding offtake</td></tr>
+<tr><td>CHW</td><td>Niobium + yttrium REE</td><td>"Best niobium result to date"</td><td>Not verified</td><td>No grade/width data retrieved</td></tr>
+<tr><td>NMG</td><td>Gold (inferred)</td><td>Lydia drilling results</td><td>Not verified</td><td>Commodity/figures not retrieved</td></tr>
+<tr><td>TAT</td><td>Gold</td><td>High-grade at undrilled Spaniard prospect</td><td>Not verified</td><td>No grade/width retrieved</td></tr>
+<tr><td>JRL</td><td>Gold</td><td>Rock chips up to 14.1g/t, Globe Shaft</td><td>Low-moderate</td><td>Rock chips, not drilling — early-stage</td></tr>
+<tr><td>SLB</td><td>Tungsten</td><td>High-grade at Hill of Leaders</td><td>Not verified</td><td>No width/intercept data retrieved</td></tr>
+<tr><td>ESR</td><td>Copper-gold</td><td>Laleno Dome porphyry update</td><td>Not verified</td><td>No figures retrieved</td></tr>
+<tr><td>GML</td><td>Gold</td><td>High-grade step-out, Cowza</td><td>Not verified</td><td>No figures retrieved</td></tr>
+<tr><td>RAP</td><td>Copper</td><td>Up to 37% Cu, Home of Bullion</td><td>Watch for width/tonnage</td><td>High grade if confirmed, likely narrow/vein-style</td></tr>
+<tr><td>LRV</td><td>Tungsten</td><td>Final assays, high-grade, Clarks Gully</td><td>Not verified</td><td>No figures retrieved</td></tr>
+<tr><td>WC1</td><td>Scandium</td><td>Ongoing Salazar HPAL/leach testwork series</td><td>Low-moderate</td><td>Continuation of an incremental disclosure series (prior ~81–92% recovery reported)</td></tr>
+<tr><td>AWJ</td><td>Base metals (unconfirmed)</td><td>Upgraded integrated study + Munda ore reserve</td><td>Not verified</td><td>Reserve upgrade is a step up from resource-stage; figures not retrieved</td></tr>
+</tbody>
+</table>
+<p><strong>Overall read:</strong> An unusually dense cluster of gold/critical-minerals exploration releases landed in the 8:30–9:35am window. Without grade/width/tonnage detail for most of these (headline-only this scan), treat the ranked order as provisional until primary PDF detail or secondary coverage is available, likely after 10am.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><strong>US equities (Tue 15 Dec close, XTB):</strong> S&amp;P 500 -1.3% (lowest close since April 2026), Dow -1.6%, Nasdaq 100 -0.9%. Wed pre-market futures +0.5%/+0.9%; per Kalkine's 17 Dec wrap, the S&amp;P 500 and Nasdaq went on to post their "strongest gains in weeks" Wednesday — tech the only sector with a strong gain, Dow only edged higher and stayed slightly negative for the year. → <strong>SUPPORTED</strong> for ASX tech (narrow breadth).</p>
+<p><strong>Chipmakers:</strong> Philadelphia semiconductor index surged; Micron rose on an Apple supply deal for Virginia-made memory chips; Nvidia rose on signals of possible eased China chip-export restrictions (no specifics named). → Limited direct ASX read-through but broadly risk-supportive.</p>
+<p><strong>ASX 200 futures:</strong> Flat into today's open after a fourth straight down session Wednesday, led by the major banks. → <strong>NEUTRAL</strong> for the open.</p>
+<p><strong>Banks:</strong> Westpac -4.64% on a downbeat AGM Wednesday; CBA also fell sharply. → <strong>CONTRADICTED</strong> (negative carry-over) for the bank-heavy ASX 200.</p>
+<p><strong>Energy:</strong> Oil fell to lowest closes since early August on Tuesday (Brent -1.9%, -13% for December) before jumping overnight on reports of drone attacks on tankers near Iraq's Basra port. Meanwhile Viva Energy -16.14% and Ampol slumped Wednesday on weaker refining margins. → <strong>Mixed: SUPPORTED for upstream (WDS, STO); CONTRADICTED for refiners (VEA, ALD).</strong></p>
+<p><strong>Gold:</strong> Bullion eased -0.6% overnight as the USD index pushed toward its highest since March 2025. → <strong>CONTRADICTED (mildly negative)</strong> for ASX gold producers, even as a flurry of gold exploration news (ORD, KNI, AAR, JRL, GML, TAT) is company-specific rather than price-driven.</p>
+<p><strong>AUD/USD:</strong> Slid to ~0.6450–0.6500, a 13-month low, on a stronger USD and Fed/RBA rate-differential dynamics (RBA detail conflicting across sources — flagged as not fully verified). → <strong>SUPPORTED</strong> for USD-revenue exporters/miners; <strong>CONTRADICTED</strong> for importers.</p>
+<p><strong>Rates/Fed:</strong> Fed hiked 25bp to 4.00–4.25% last week; dot plot points to further 2027 hikes; NY Fed's Williams called inflation "stubbornly high," pushing the 2% target out to 2029; markets price ~70% odds of a January hike. → <strong>CONTRADICTED</strong> for rate-sensitive sectors (REITs, high-multiple growth).</p>
+<p><strong>Local macro:</strong> Australian November labour force data due today — a modest employment rebound is expected after two months of declines (per Kalkine wrap; consensus not independently verified). A same-day domestic catalyst for rate expectations and banks.</p>
+<p><strong>Non-ASX-native catalyst check (required search):</strong> No new development found on the Dateline Resources (DTR)/US Critical Minerals (US1) Colosseum injunction matter beyond what was already known — DOJ's motion to stay the 10 Aug 2026 injunction (disclosed 28 Sept), a Department of War "critical asset" declaration ahead of an Oct 26 hearing, and a Federal Court judgment reportedly listed for 22 Dec 2026. <strong>Status unchanged, no new filing found this scan.</strong> Broader search for other ASX critical-minerals/defence names with fresh US federal agency or court action in the last 24–48 hours returned nothing new and dated. Recommend re-running this search at the next sweep.</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group watch-high">
+  <h3>🔥 High Priority</h3>
+  <ul>
+    <li><strong>PME</strong> — Large, above-recent-average US contract win ($185m/10yr) in a stock with a track record of re-rating on such news.</li>
+    <li><strong>ORD</strong> — Maiden 300koz gold resource; genuinely new information, no prior "priced in" expectation.</li>
+    <li><strong>AR3</strong> — Rare-earths qualification-sample milestone; real de-risking step for a critical-minerals developer.</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-mid">
+  <h3>👀 Watch</h3>
+  <ul>
+    <li><strong>PPY / OB1 / AVE / EMP</strong> — Four unexplained trading halts in a 40-minute pre-open window; follow-up could be capital raisings or transactions.</li>
+    <li><strong>KNI, AAR, CHW, NMG, TAT, JRL, SLB, ESR, GML, RAP, LRV, WC1, AWJ</strong> — Dense exploration/resource cluster; worth a second pass once grade/width/tonnage detail surfaces.</li>
+    <li><strong>VNT, LFT</strong> — Carried over from the 8:15am sweep; value/assay detail still unconfirmed.</li>
+    <li><strong>DTR / US1</strong> — No new filing today, but the Colosseum Federal Court judgment is reportedly only 5 days away (22 Dec).</li>
+    <li><strong>Banks (WBC, CBA, NAB, ANZ)</strong> — Four straight down sessions into today; watch whether jobs data and the US tech bounce stabilise them.</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-low">
+  <h3>⚠️ Avoid / Low Priority</h3>
+  <ul>
+    <li><strong>OCL</strong> — Bolt-on M&amp;A (OneBlink) consistent with a long pattern of small, non-transformative acquisitions.</li>
+    <li><strong>BRU</strong> — Small ($1.7m) placement/SPP; limited scale.</li>
+    <li><strong>SGL, MXO</strong> — Could not independently confirm company identity or figures this scan.</li>
+    <li><strong>MEZ, FBU and ~40 routine buy-back/substantial-holder/quotation notices</strong> — Administrative, not catalysts.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. PME — Pro Medicus</h3>
+<p><strong>Why it made the list:</strong> Largest-value contract in a recurring, business-model-core deal series; stock has a history of material re-ratings on comparable news.</p>
+<p><strong>What the market may be reacting to:</strong> Confirmation that PME's US hospital pipeline keeps producing above-trend deal sizes, supporting the growth narrative behind its premium valuation.</p>
+<p><strong>What would confirm/invalidate:</strong> Confirmation of the $185m/10-year terms via the ASX PDF or broker note; a strong opening move consistent with prior contract-win days would confirm, a muted reaction would invalidate the "above-trend" read.</p>
+<p><strong>Biggest risk:</strong> Premium valuation where even good news can underwhelm; 10-year SaaS-style revenue typically ramps slowly, limiting near-term P&amp;L impact.</p>
+<p><strong>What to monitor:</strong> Opening move vs. ASX 200/healthcare-tech sub-index; sell-side commentary quantifying annualised value.</p>
+
+<h3>2. ORD — Maiden 300koz gold resource, Barimaia</h3>
+<p><strong>Why it made the list:</strong> A maiden resource is unambiguously new information with no prior market price built in.</p>
+<p><strong>What the market may be reacting to:</strong> Scale (300koz) relative to the company's market capitalisation.</p>
+<p><strong>What would confirm/invalidate:</strong> Classification detail (Measured/Indicated vs. Inferred) and grade; low-grade, Inferred-weighted detail would temper the read.</p>
+<p><strong>Biggest risk:</strong> Company identity/project detail not independently verified this scan.</p>
+<p><strong>What to monitor:</strong> PDF release detail; opening reaction; any new broker coverage.</p>
+
+<h3>3. AR3 — First MREO for customer qualification, Koppamurra</h3>
+<p><strong>Why it made the list:</strong> Concrete technical milestone in a sector under active government and market attention, achieved broadly on the company's own guided timeline.</p>
+<p><strong>What the market may be reacting to:</strong> Validation that AR3's downstream flowsheet (extraction → MREOH → MREO) works at pilot scale — a precondition for offtake discussions.</p>
+<p><strong>What would confirm/invalidate:</strong> Any named or unnamed offtake-partner engagement following the samples; a DFS timeline update. Lack of commercial follow-through would weaken the thesis.</p>
+<p><strong>Biggest risk:</strong> This is a technical, not commercial, milestone — no binding agreement, pricing or volume disclosed; REE economics highly sensitive to Chinese pricing (not checked this scan).</p>
+<p><strong>What to monitor:</strong> DFS timeline commentary; offtake MOU/binding-agreement announcements; broader REE price moves.</p>
+
+<div class="bottom-line">
+<h3>Today's 3 most important catalysts</h3>
+<ol>
+  <li><strong>PME</strong> — A$185m 10-year Northwell Health contract — Score 68 — largest recent deal in a core, re-rating-prone contract series for a premium-rated ASX 200 healthcare-software name.</li>
+  <li><strong>ORD</strong> — Maiden 300koz gold resource at Barimaia — Score 55 — genuinely new information, though classification/grade detail is still unconfirmed.</li>
+  <li><strong>AR3</strong> — First MREO customer-qualification samples, Koppamurra — Score 48 — concrete de-risking milestone, broadly on the company's own guided timeline.</li>
+</ol>
+</div>
+
+<h2>Key market-wide risks today</h2>
+<ul>
+  <li><strong>Four straight down sessions for ASX banks</strong> heading into today's open, with Westpac's AGM (-4.64%) and a sharp CBA fall Wednesday — today's November jobs data could swing rate expectations and bank sentiment sharply either way.</li>
+  <li><strong>Hawkish Fed trajectory</strong> (rates at 4.00–4.25%, further 2027 hikes flagged, ~70% market-priced odds of a January hike) is a headwind for rate-sensitive ASX sectors even as US tech staged an overnight bounce.</li>
+  <li><strong>AUD at a 13-month low (~0.645–0.650)</strong> cuts both ways — supportive for USD-revenue exporters/miners, a drag elsewhere, and a general risk-off signal into the local session.</li>
+  <li><strong>Four unexplained pre-open trading halts</strong> (PPY, OB1, AVE, EMP) — reasons undisclosed; could resolve as routine capital raisings or more significant transactions.</li>
+  <li><strong>Oil/energy sub-sector dispersion</strong> — Wednesday's refining-margin-driven slump in Viva Energy/Ampol vs. the overnight Basra-related crude jump creates a genuine split between upstream and downstream reads.</li>
+</ul>
+
+<div class="sources">
+<strong>Sources:</strong> ASX today's-announcements feed (asx.com.au/asx/v2/statistics/todayAnns.do, fetched ~9:35am AEDT, 17 Dec 2026); Kalkine Media — <a href="https://kalkinemedia.com/au/news/morning-wrap/asx-morning-wrap-17-dec-2026-asx-200-futures-flat-as-chipmakers-lift-sp-500-woolies-outage-drags-on">ASX Morning Wrap 17 Dec 2026</a>; XTB — <a href="https://www.xtb.com/en/market-analysis/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026">Morning Wrap, S&amp;P 500 lowest since April (16.12.2026)</a>; FXStreet — <a href="https://www.fxstreet.com/news/australian-dollar-goes-through-065-to-a-13-month-low-202612142218">AUD/USD 13-month low coverage</a>; secondary company-news coverage as cited inline above; <code>reports/2026-12-17/0815_sweep.md</code> for continuity on VNT/LFT/MEZ and the DTR/US1 non-ASX-native catalyst check.
+</div>
+
+</div>
+</body>
+</html>
