@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 16 Dec 2026, 3:45pm</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --text:#1b1f27; --muted:#5b6472; --border:#dde1e7;
+    --accent:#2b5fd9; --green:#1a7f37; --green-bg:#e9f7ee; --red:#c0272d; --red-bg:#fcebec;
+    --amber:#9a6700; --amber-bg:#fff6e0; --hi-bg:#fff1ee; --watch-bg:#eef6ff; --avoid-bg:#f1f2f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14161b; --card:#1d2027; --text:#e8eaef; --muted:#9aa3b2; --border:#2d313a;
+      --accent:#6e9bff; --green:#4fd17a; --green-bg:#133420; --red:#ff6b70; --red-bg:#3a1b1d;
+      --amber:#e0b84d; --amber-bg:#352a0f; --hi-bg:#3a241f; --watch-bg:#1c2a3a; --avoid-bg:#24272e;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14161b; --card:#1d2027; --text:#e8eaef; --muted:#9aa3b2; --border:#2d313a;
+    --accent:#6e9bff; --green:#4fd17a; --green-bg:#133420; --red:#ff6b70; --red-bg:#3a1b1d;
+    --amber:#e0b84d; --amber-bg:#352a0f; --hi-bg:#3a241f; --watch-bg:#1c2a3a; --avoid-bg:#24272e;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:28px 16px 80px;}
+  header.masthead{
+    background:var(--card); border:1px solid var(--border); border-radius:12px;
+    padding:22px 24px; margin-bottom:24px;
+  }
+  h1{font-size:1.6rem; margin:0 0 6px; letter-spacing:-0.01em;}
+  .subtitle{color:var(--muted); font-size:0.95rem; margin-bottom:14px;}
+  .meta-grid{display:grid; grid-template-columns:1fr; gap:4px; font-size:0.92rem;}
+  @media(min-width:640px){ .meta-grid{grid-template-columns:1fr 1fr;} }
+  .meta-grid div b{color:var(--muted); font-weight:600;}
+  .disclaimer{
+    margin-top:14px; padding:10px 14px; background:var(--amber-bg); color:var(--amber);
+    border-radius:8px; font-size:0.85rem; font-weight:600;
+  }
+  .note-box{
+    background:var(--watch-bg); border:1px solid var(--border); border-radius:10px;
+    padding:14px 16px; margin-bottom:28px; font-size:0.92rem;
+  }
+  section{margin-bottom:34px;}
+  h2{
+    font-size:1.25rem; border-bottom:2px solid var(--accent); padding-bottom:8px; margin-bottom:16px;
+  }
+  h3{font-size:1.05rem; margin:0 0 4px;}
+  .card{
+    background:var(--card); border:1px solid var(--border); border-left:5px solid var(--border);
+    border-radius:10px; padding:16px 18px; margin-bottom:16px;
+  }
+  .card.dir-green{border-left-color:var(--green); background:linear-gradient(var(--card),var(--card)) padding-box, none; }
+  .card.dir-green{ background-color:var(--green-bg); }
+  .card.dir-red{ border-left-color:var(--red); background-color:var(--red-bg); }
+  .card.dir-amber{ border-left-color:var(--amber); background-color:var(--amber-bg); }
+  .tag-row{display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 10px;}
+  .tag{
+    display:inline-block; font-size:0.75rem; font-weight:600; padding:2px 9px; border-radius:999px;
+    background:var(--border); color:var(--text);
+  }
+  .tag.score{background:var(--accent); color:#fff;}
+  .card p{margin:6px 0;}
+  .card p b{color:var(--muted);}
+  .card ul{margin:6px 0; padding-left:20px;}
+  table{
+    width:100%; border-collapse:collapse; margin-bottom:10px; font-size:0.9rem;
+    background:var(--card);
+  }
+  caption{caption-side:top; text-align:left; font-weight:600; margin-bottom:6px;}
+  th, td{border:1px solid var(--border); padding:8px 10px; text-align:left; vertical-align:top;}
+  th{background:var(--accent); color:#fff; font-weight:600;}
+  tr:nth-child(even) td{background:rgba(127,127,127,0.06);}
+  .watchlist-group{
+    border-radius:10px; padding:14px 18px; margin-bottom:14px; border:1px solid var(--border);
+  }
+  .watchlist-group.hi{background:var(--hi-bg);}
+  .watchlist-group.watch{background:var(--watch-bg);}
+  .watchlist-group.avoid{background:var(--avoid-bg);}
+  .watchlist-group h3{margin-bottom:8px;}
+  .watchlist-group ul{margin:0; padding-left:20px;}
+  .watchlist-group li{margin-bottom:6px;}
+  .final-box{
+    background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 18px;
+    margin-bottom:16px;
+  }
+  .final-box ol, .final-box ul{padding-left:22px;}
+  footer{
+    color:var(--muted); font-size:0.82rem; border-top:1px solid var(--border);
+    padding-top:16px; margin-top:30px;
+  }
+  a{color:var(--accent);}
+  code{background:var(--border); padding:1px 5px; border-radius:4px; font-size:0.85em;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <h1>ASX Afternoon Catalyst Report</h1>
+    <div class="subtitle">Wednesday, 16 December 2026 — scan time ~3:45pm AEDT (Melbourne), ahead of the ~4:00pm close</div>
+    <div class="meta-grid">
+      <div><b>Coverage window:</b> ~7:00am–3:30pm AEDT, 16 Dec 2026 (414 feed rows)</div>
+      <div><b>Material announcements found:</b> ~15 new/updated since 12:40pm</div>
+      <div><b>High-priority candidates:</b> 9</div>
+      <div><b>Prior reports today:</b> 9:35am full, 10:15am &amp; 12:40pm sweeps</div>
+    </div>
+    <div class="disclaimer">Research/screening tool only — not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security.</div>
+  </header>
+
+  <div class="note-box">
+    <b>Carryover vs new:</b> CUV's vitiligo trial result, IVZ's dry exploration well and CTM's project-funding deferral were all <b>resolved and confirmed via direct reading of the primary ASX PDF</b> in the 12:40pm sweep — condensed below, not re-explained in full. Genuinely <b>new since 9:35am</b>: MGH's Independent Board Committee pushing back on the $4.25/share take-private proposal; RAU's trading halt pending a response to media speculation; MinRes's US$750m note redemption; FleetPartners' scheme court approval with an Independent Expert fairness opinion; six capital-raising/exploration trading halts (RON, SP3, BH6, HAR, EMD, TMX) now with confirmed reasons; and AQZ's cyber security incident, which sits inside a broader cyber-security theme weighing on bank sentiment today.
+  </div>
+
+  <section>
+    <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+    <div class="card dir-red">
+      <h3>1. CUV — Clinuvel Pharmaceuticals — CUV105 vitiligo trial MISSED primary endpoint</h3>
+      <div class="tag-row"><span class="tag score">Score 74/100</span><span class="tag">🔴 Confirmed negative</span><span class="tag">Clinical milestone</span><span class="tag">Price-sensitive</span><span class="tag">RESOLVED — carried from 12:40pm sweep</span></div>
+      <p><b>Why it matters:</b> This morning's binary Phase III readout is now confirmed negative — <b>no statistically significant difference</b> vs narrowband UVB alone on T-VASI/F-VASI repigmentation at day 140/224. Board decision on the CUV105 program <b>deferred to January 2027</b> pending independent review — the program's continuation itself is now in question.</p>
+      <p><b>What changed:</b> Unknown outcome (9:35am) → confirmed trial miss, with immediate stock reaction.</p>
+      <p><b>Financial impact:</b> Materially negative — removes the near-term vitiligo growth narrative; core EPP indication unaffected but far smaller.</p>
+      <p><b>Expectation/surprise:</b> Genuine negative surprise — market knew the date, not the outcome.</p>
+      <p><b>Technical/price-reaction:</b> <b>Verified</b> −34.86%/−34.98% move, rel-vol 7.89x, A$6.2m traded value by 12:40pm.</p>
+      <p><b>Key risks:</b> Program discontinuation risk ahead of Jan 2027 board decision; tonight's 6pm webinar may move the stock further.</p>
+      <p><b>What to watch:</b> Tonight's webinar; analyst notes; price stabilisation into the close.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179338 (read in full); <code>reports/2026-12-16/1240_sweep.md</code>.</p>
+    </div>
+
+    <div class="card dir-amber">
+      <h3>2. MGH — Maas Group Holdings — IBC signals $4.25/share take-private proposal undervalues the company</h3>
+      <div class="tag-row"><span class="tag score">Score 60/100</span><span class="tag">🟡 Outcome uncertain</span><span class="tag">Takeover / Strategic review</span><span class="tag">Price-sensitive</span><span class="tag">NEW</span></div>
+      <p><b>Why it matters:</b> On 14 Dec, MGH disclosed an unsolicited, non-binding proposal from founder/MD/CEO Wes Maas's vehicle (W&amp;E Maas Holdings) to acquire the rest of MGH at <b>$4.25 cash/share</b>. Today the Independent Board Committee's preliminary view: <b>$4.25 undervalues the company</b>. A founder-led related-party take-private with the independent directors pushing back early is a genuinely live, high-stakes situation.</p>
+      <p><b>What changed:</b> "A proposal exists" → "independent directors say the price is too low."</p>
+      <p><b>Financial impact:</b> Could be significant either way. IBC cites $1.1bn secured electrical work-in-hand, FY27 EBITDA guidance $190–260m (vs $143.3m FY26), buyback at avg $3.84/share, and $130–220m of expected property capital-recycling by 30 Jun 2027 as unrecognised value.</p>
+      <p><b>Expectation/surprise:</b> Moderately surprising — an explicit public "undervalues" stance before even appointing a financial adviser.</p>
+      <p><b>Key risks:</b> Proposal remains non-binding/conditional; MFO could walk away; Wes Maas's dual role is a structural conflict.</p>
+      <p><b>What to watch:</b> IBC financial adviser appointment; any revised MFO proposal; MGH price vs $4.25.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179509 (read in full); MGH's 14 Dec 2026 announcement (referenced, not re-read this scan).</p>
+    </div>
+
+    <div class="card dir-red">
+      <h3>3. IVZ — Invictus Energy — Musuma-1 well a dry hole in Zimbabwe</h3>
+      <div class="tag-row"><span class="tag score">Score 68/100</span><span class="tag">🔴 Confirmed negative</span><span class="tag">Exploration</span><span class="tag">Price-sensitive</span><span class="tag">RESOLVED — carried from 12:40pm sweep</span></div>
+      <p><b>Why it matters:</b> Musuma-1 (Cabora Bassa Basin), drilled to 1,166m, <b>did not encounter significant moveable hydrocarbons</b> in the primary Dande Formation target; well plugged and abandoned. Focus reverts to the existing, producing Mukuyu Gas Field.</p>
+      <p><b>Financial impact:</b> Negative for exploration upside; Mukuyu unaffected.</p>
+      <p><b>Technical/price-reaction:</b> <b>Verified</b> −61.76%/−60.29% move, rel-vol 4.61x, A$905k traded value by 12:40pm.</p>
+      <p><b>Key risks:</b> Market reassessing broader exploration portfolio value post write-off.</p>
+      <p><b>What to watch:</b> Updated work-program statement; Mukuyu operational updates.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179329 (read in full); <code>reports/2026-12-16/1240_sweep.md</code>.</p>
+    </div>
+
+    <div class="card dir-amber">
+      <h3>4. RAU — Resouro Strategic Metals — Trading halt pending response to media speculation</h3>
+      <div class="tag-row"><span class="tag score">Score 46/100</span><span class="tag">🟡 Unresolved</span><span class="tag">Trading halt</span><span class="tag">Price-sensitive</span><span class="tag">NEW</span></div>
+      <p><b>Why it matters:</b> RAU holds the Tiros rare earths/titanium project in Brazil (June 2026 PEA: ~US$714.9m after-tax NPV). Halt requested specifically "pending release of an announcement responding to <b>recent media speculation</b>" — unlike the standard capital-raising boilerplate seen elsewhere today. No corroborating media report found.</p>
+      <p><b>Financial impact / Expectation:</b> Not verified — genuinely unresolved; could range from takeover interest to a negative story being rebutted.</p>
+      <p><b>Market/sector context:</b> Rare earths sector has seen large 2026 M&amp;A (e.g. USA Rare Earth's US$2.8bn Serra Verde deal in Brazil), raising plausibility of a strategic angle.</p>
+      <p><b>Key risks:</b> Pure unknown until the announcement lands — do not speculate on direction.</p>
+      <p><b>What to watch:</b> Response announcement, due by the earlier of release or Friday 18 Dec 2026 open.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179502 (halt request letter, read in full); web search found no corroborating report.</p>
+    </div>
+
+    <div class="card dir-red">
+      <h3>5. CTM — Centaurus Metals — Jaguar Nickel Sulphide funding deferred, first production to H1 2030</h3>
+      <div class="tag-row"><span class="tag score">Score 55/100</span><span class="tag">🔴 Confirmed negative</span><span class="tag">Debt/Financing</span><span class="tag">Price-sensitive</span><span class="tag">RESOLVED — carried from 12:40pm sweep</span></div>
+      <p><b>Why it matters:</b> Development funding package for Jaguar (Brazil) deferred, citing equity-market conditions and unacceptable dilution; first production pushed to H1 2030. Glencore/CNGR sunset-date extension talks ongoing; cash A$42m.</p>
+      <p><b>Technical/price-reaction:</b> <b>Verified</b> −17.86% move (exact match, screener/header), rel-vol 2.72x, A$522k traded value by 12:40pm.</p>
+      <p><b>Key risks:</b> Further funding slippage if Glencore/CNGR extension isn't secured; dilution still likely, just deferred.</p>
+      <p><b>What to watch:</b> Glencore/CNGR sunset-extension outcome; revised funding package.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179406 (read in full); <code>reports/2026-12-16/1240_sweep.md</code>.</p>
+    </div>
+
+    <div class="card dir-green">
+      <h3>6. MIN — Mineral Resources — Redeems US$750m notes, cuts annualised interest cost ~$175m</h3>
+      <div class="tag-row"><span class="tag score">Score 52/100</span><span class="tag">🟢 Positive</span><span class="tag">Debt/Capital management</span><span class="tag">Large-cap</span><span class="tag">NEW</span></div>
+      <p><b>Why it matters:</b> MinRes redeemed in full its US$750m 9.25% notes due Oct 2028, funded from the POSCO Holdings transaction proceeds (11 Dec 2026). Completes a 12-month run of capital-management steps cutting annualised interest cost ~$175m; tenor extended 4.4→5.1 years; cost of debt 7.4%→6.9%. Next maturity May 2030.</p>
+      <p><b>Financial impact:</b> Genuinely material — flows straight to pre-tax earnings, removes a 2028 maturity wall.</p>
+      <p><b>Expectation/surprise:</b> Largely expected (pre-flagged funding source), but the cumulative ~$175m saving figure is a useful new data point.</p>
+      <p><b>What to watch:</b> Further capital-management announcements; FY guidance reflecting lower interest expense.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179480 (read in full).</p>
+    </div>
+
+    <div class="card dir-green">
+      <h3>7. FPR — FleetPartners Group — Court approves Scheme Meeting; Expert finds SG Fleet deal fair, near top of range</h3>
+      <div class="tag-row"><span class="tag score">Score 41/100</span><span class="tag">🟢 Modest positive</span><span class="tag">Takeover (process)</span><span class="tag">Price-sensitive</span><span class="tag">NEW</span></div>
+      <p><b>Why it matters:</b> NSW Supreme Court ordered the Scheme Meeting and approved Scheme Booklet distribution for SG Fleet's (Pacific Equity Partners-backed) 100% acquisition at <b>$5.30 cash/share</b>. Independent Expert (Grant Samuel) assessed controlling-interest value at <b>$4.78–$5.34</b> — $5.30 sits near the top of range; Scheme deemed in shareholders' best interests absent a Superior Proposal.</p>
+      <p><b>Financial impact:</b> Low incremental impact — deal already priced; Expert's framing modestly reduces vote-down/renegotiation risk.</p>
+      <p><b>Key risks:</b> Standard scheme risk remains (vote, second court hearing); Superior Proposal carve-out explicitly noted by the Expert.</p>
+      <p><b>What to watch:</b> Scheme Booklet release later today; shareholder vote date.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179499 (read in full).</p>
+    </div>
+
+    <div class="card dir-amber">
+      <h3>8. Capital-raising halt wave — RON, SP3, BH6, HAR, EMD, TMX (+ EMN, still halted)</h3>
+      <div class="tag-row"><span class="tag score">Score 35/100 (group)</span><span class="tag">🟡 Unresolved</span><span class="tag">Trading halt</span><span class="tag">Price-sensitive</span><span class="tag">NEW detail</span></div>
+      <p><b>Why it matters:</b> Six small-cap halts flagged as "reason not stated" at 9:35am now read in full: <b>RON, HAR, TMX, SP3</b> cite a <b>proposed capital raising</b>; <b>EMD</b> cites a <b>capital raising and company update</b>; <b>BH6</b> is the outlier — pending <b>material exploration results</b> from the White Dam Project, not a raise. <b>EMN</b> remains halted from this morning on a confirmed capital-raising basis. None had resumed or released its announcement by ~3:30pm.</p>
+      <p><b>Key risks:</b> Standard small-cap placement dilution risk for six names; BH6 carries binary exploration-result risk instead.</p>
+      <p><b>What to watch:</b> Each company's substantive announcement, due by the earlier of release or Friday 18 Dec 2026 open.</p>
+      <p><b>Sources:</b> ASX halt-request letters, idsId 03179340 / 03179326 / 03179323 / 03179322 / 03179315 / 03179308 (all read in full); EMN per <code>reports/2026-12-16/1240_sweep.md</code>.</p>
+    </div>
+
+    <div class="card dir-amber">
+      <h3>9. AQZ — Alliance Aviation — Cyber security incident disclosed, amid a broader cyber scare weighing on bank sentiment</h3>
+      <div class="tag-row"><span class="tag score">Score 30/100</span><span class="tag">🟡 Low impact, sector-themed</span><span class="tag">Other / Operational</span><span class="tag">NEW</span></div>
+      <p><b>Why it matters:</b> Alliance is investigating an incident first detected 14 Dec 2026; affected data limited to a small amount of employee/contractor personal and commercial data; <b>no customer data</b>, <b>no impact to aircraft operations or flight safety</b>, and the company states the incident is <b>not expected to affect earnings</b>. Flagged here because it sits inside a live, sector-wide cyber-incident wave (Woolworths, Origin Energy, Australia Post, Bunnings named in market wraps) cited as a contributor to today's bank-sector weakness.</p>
+      <p><b>Key risks:</b> Company's "no earnings impact" assessment could change if investigation scope widens.</p>
+      <p><b>What to watch:</b> Any update if circumstances "materially change" (company's wording); fresh disclosures from other companies in the same wave.</p>
+      <p><b>Sources:</b> ASX PDF idsId 03179487 (read in full); <a href="https://stockhead.com.au/news/lunch-wrap-cyber-jitters-rattle-banks-as-softer-metals-drag-on-asx/" target="_blank" rel="noopener">Stockhead Lunch Wrap</a>.</p>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Section 2 — Trading Halts</h2>
+    <table>
+      <tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+      <tr><td>RAU</td><td>Resouro Strategic Metals</td><td>Halted 1:30pm (paused 12:50pm)</td><td>Responding to media speculation (unspecified)</td><td>Halted</td><td>Unresolved — see Section 1 #4</td></tr>
+      <tr><td>EMN</td><td>(ticker not otherwise identified this scan)</td><td>Halted 10:03am (confirmed this morning)</td><td>Proposed capital raising (institutional placement + SPP)</td><td>Halted</td><td>Moderate — confirmed raise, terms undisclosed</td></tr>
+      <tr><td>RON</td><td>Ronin Resources</td><td>Halted 9:24am</td><td>Proposed capital raising</td><td>Halted</td><td>Standard small-cap raise risk</td></tr>
+      <tr><td>SP3</td><td>Spectur</td><td>Halted 9:21am</td><td>Proposed capital raising</td><td>Halted</td><td>Standard small-cap raise risk</td></tr>
+      <tr><td>BH6</td><td>Broken Hill Gold</td><td>Halted 9:20am</td><td>Material exploration results, White Dam Project</td><td>Halted</td><td>Binary exploration-result catalyst</td></tr>
+      <tr><td>HAR</td><td>Haranga Resources</td><td>Halted 9:20am</td><td>Proposed capital raising</td><td>Halted</td><td>Standard small-cap raise risk</td></tr>
+      <tr><td>EMD</td><td>Empax Group</td><td>Halted 9:16am</td><td>Capital raising and a company update</td><td>Halted</td><td>Standard small-cap raise risk + unspecified update</td></tr>
+      <tr><td>TMX</td><td>Terrain Minerals</td><td>Halted 9:14am</td><td>Proposed capital raising</td><td>Halted</td><td>Standard small-cap raise risk</td></tr>
+    </table>
+    <p style="color:var(--muted); font-size:0.88rem;">All eight halts remained in effect as of ~3:30pm AEDT. Each resolves by the earlier of its own announcement or the open of trade Friday 18 December 2026.</p>
+  </section>
+
+  <section>
+    <h2>Section 3 — Results / Guidance</h2>
+    <p>No new results/guidance announcements of note were identified in the 12:40pm–3:45pm window beyond Section 1 items (CUV's trial result functions as a de facto guidance event via the deferred board decision). The 9:35am report's Section 3 items (AEL, ESK, AHL, ASV, BRI, HDN) were not re-verified this run.</p>
+  </section>
+
+  <section>
+    <h2>Section 4 — Capital Raisings / Dilution</h2>
+    <table>
+      <tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+      <tr><td>RON, SP3, HAR, TMX, EMD, EMN</td><td>Not yet disclosed</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Six separate small-cap raises in halt simultaneously — unusual clustering for one session</td></tr>
+      <tr><td>ADR</td><td>Administrative update only — options expiry changed to 9 Dec 2028 (4 Appendix 3B updates, 3:08–3:21pm)</td><td>n/a</td><td>n/a</td><td>n/a</td><td>n/a</td><td>Routine correction, not a new capital event</td></tr>
+      <tr><td>NHE</td><td>Update to proposed issue of securities (1:44pm)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Follow-on correction to the already-flagged entitlement issue</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Section 5 — Mining / Exploration</h2>
+    <table>
+      <tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+      <tr><td>IVZ</td><td>Oil &amp; gas</td><td>Musuma-1 dry hole, Zimbabwe — confirmed negative</td><td>High (confirmed)</td><td>See Section 1 #3</td></tr>
+      <tr><td>CTM</td><td>Nickel sulphide</td><td>Jaguar funding deferred, first production to H1 2030</td><td>High (confirmed)</td><td>See Section 1 #5</td></tr>
+      <tr><td>RAU</td><td>Rare earths/titanium (Brazil)</td><td>Halt pending response to media speculation</td><td>Unknown — could be high or low</td><td>See Section 1 #4</td></tr>
+      <tr><td>BH6</td><td>Gold</td><td>Halt pending material exploration results, White Dam Project</td><td>Potentially high once released</td><td>Binary — watch for follow-up</td></tr>
+      <tr><td>MIN</td><td>Lithium/iron ore/mining services</td><td>US$750m note redemption — balance-sheet, not exploration</td><td>Moderate</td><td>See Section 1 #6</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Section 6 — Overnight / Sector Catalysts</h2>
+    <table>
+      <tr><th>Factor</th><th>Reading</th><th>Sector read-through</th></tr>
+      <tr><td>US equities (overnight into open)</td><td>S&amp;P 500 −1.3%, Dow −1.6%, Nasdaq −0.9% (15 Dec close); NY Fed's Williams flagged AI-driven investment as a persistent inflation risk, "further hikes may be appropriate in 2027"</td><td><b>CONTRADICTED</b> for growth/tech and bank-sensitive ASX names</td></tr>
+      <tr><td>ASX 200 today</td><td>Not confirmed to the exact point level; secondary sources describe the index down ~0.5%–1.4% through the morning/lunch session (ranges conflict — directional only), extending Tuesday's loss</td><td><b>CONTRADICTED</b> overall; 7 of 11 sectors reported higher at lunchtime per one source</td></tr>
+      <tr><td>Banks</td><td>ASX 200 Banks index down ~1.3% at midday; big four down 1.2%–2.3%; CBA cited down ~3% in one source</td><td><b>CONTRADICTED</b> — hawkish-rate backdrop plus a corporate-Australia cyber-security wave (Woolworths, Origin Energy, Australia Post, Bunnings) and overnight falls in JPMorgan/Wells Fargo/BofA (−2–3%) on similar concerns; AQZ's own disclosure (Section 1 #9) sits in this theme</td></tr>
+      <tr><td>Gold miners</td><td>Pantoro +2%, Northern Star +2.15%, Ora Banda +3.28% (one source) even as spot gold eased to ~US$3,696–3,700; AUD gold recovering toward ~A$5,750/oz</td><td><b>SUPPORTED</b> — a narrow bright spot</td></tr>
+      <tr><td>Base/bulk metals</td><td>Copper down ~2–2.5% overnight; iron ore ~US$86.40/t; BHP/Rio/FMG down 1–2%</td><td><b>CONTRADICTED</b> for diversified miners</td></tr>
+      <tr><td>AUD/USD</td><td>~0.6425; firm USD (DXY ~106); 10-yr Treasury yield ~4.83%</td><td><b>NEUTRAL-to-SUPPORTED</b> for USD-revenue exporters</td></tr>
+      <tr><td>Energy</td><td>WTI below US$76/bbl on oversupply concerns; Woodside/Santos flagged under pressure</td><td><b>CONTRADICTED (mild)</b> for energy names</td></tr>
+      <tr><td>Macro data point</td><td>Australia's preliminary Dec composite PMI fell to 42.4 from 46.3 — sharpest contraction since mid-2020</td><td><b>CONTRADICTED</b> broadly</td></tr>
+      <tr><td>US tech (overnight)</td><td>Nvidia −3.6% on reported China AI-chip shipment suspensions (~50% below record high); Oracle +9.9% on 38% revenue growth</td><td>Mixed — limited direct ASX read-through</td></tr>
+      <tr><td>Non-ASX-native catalyst check</td><td><b>DTR:</b> no new development — Ninth Circuit stay decision on the Colosseum injunction remains pending/overdue. <b>NTU:</b> no new Federal Court development since ~8 Dec Treasurer enforcement action. Both standing watches, unchanged.</td><td><b>NEUTRAL</b> this run, but both remain live binary-catalyst watches</td></tr>
+    </table>
+    <p><b>Overall macro read:</b> Today's session continues, rather than reverses, the hawkish-Fed risk-off tone flagged at 9:35am — compounded by a sharp domestic PMI contraction and a corporate-Australia cyber-security scare hitting bank sentiment specifically. Gold miners are a genuine, if narrow, bright spot. Three confirmed negative, material stock-specific catalysts today (CUV, IVZ, CTM) reinforced the negative tone.</p>
+  </section>
+
+  <section>
+    <h2>Section 7 — Final Watchlist</h2>
+
+    <div class="watchlist-group hi">
+      <h3>🔥 High Priority</h3>
+      <ul>
+        <li><b>MGH</b> — IBC says the founder-led $4.25/share take-private proposal undervalues the company; watch for a revised bid or withdrawal.</li>
+        <li><b>RAU</b> — Trading halt pending a response to unspecified "media speculation" — genuinely unresolved.</li>
+        <li><b>CUV</b> — Confirmed Phase III vitiligo miss (−~35%); program's future deferred to Jan 2027; tonight's webinar may add detail.</li>
+      </ul>
+    </div>
+
+    <div class="watchlist-group watch">
+      <h3>👀 Watch</h3>
+      <ul>
+        <li><b>IVZ, CTM</b> — Both confirmed negative and already repriced; watch for follow-up strategy statements.</li>
+        <li><b>MIN</b> — Large-cap debt redemption/balance-sheet positive (~$175m annualised interest saving).</li>
+        <li><b>FPR</b> — Scheme progressing with a supportive Independent Expert opinion; process risk only from here.</li>
+        <li><b>Eight trading halts</b> (RAU, EMN, RON, SP3, BH6, HAR, EMD, TMX) — all unresolved as of 3:30pm; BH6 and RAU carry the more uncertain outcomes.</li>
+        <li><b>DTR, NTU</b> — Standing watch on pending US court/Treasurer actions; no change today.</li>
+        <li><b>AQZ</b> — Cyber incident disclosed; company says no expected earnings impact, but sits inside a live sector-wide theme.</li>
+      </ul>
+    </div>
+
+    <div class="watchlist-group avoid">
+      <h3>⚠️ Avoid / Low Priority</h3>
+      <ul>
+        <li>Routine AGM/GM results (WBC, ORI, ANX, OEL, NOX) — WBC remuneration report passed comfortably (2.76% against, well below the 25% strike threshold); nothing contested identified.</li>
+        <li>Administrative Appendix 3B corrections (ADR x4, NHE) — not new capital events.</li>
+        <li>ABX's $3.03m government grant and AEL's incoming chairman appointment — genuine but low-materiality, routine-scale news.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Section 8 — Best 3 to Research Further</h2>
+
+    <div class="final-box">
+      <h3>1. MGH — Maas Group Holdings</h3>
+      <p><b>Why it made the list:</b> A founder-led take-private attempt where the independent directors have pushed back early and publicly is a genuinely live, high-stakes situation with a binary-ish resolution path.</p>
+      <p><b>What the market may be reacting to:</b> Whether $4.25 was ever realistic, and whether MFO can/will raise it given the IBC's detailed valuation pushback.</p>
+      <p><b>What would confirm/invalidate:</b> IBC's financial adviser appointment and formal valuation; any revised MFO proposal; MGH price relative to $4.25.</p>
+      <p><b>Biggest risk:</b> MFO walks away entirely.</p>
+      <p><b>What to monitor:</b> Any ASX announcement from MGH or MFO; broker commentary on the IBC's case.</p>
+    </div>
+
+    <div class="final-box">
+      <h3>2. RAU — Resouro Strategic Metals</h3>
+      <p><b>Why it made the list:</b> A halt explicitly framed around "media speculation" rather than a routine capital raise, on a rare earths/titanium developer in a sector that has already seen large 2026 M&amp;A activity.</p>
+      <p><b>What the market may be reacting to:</b> Unknown — could range from strategic/takeover interest to a negative report being rebutted.</p>
+      <p><b>What would confirm/invalidate:</b> The substantive announcement, due by Friday 18 Dec 2026 at the latest.</p>
+      <p><b>Biggest risk:</b> Acting on pure speculation before the announcement lands.</p>
+      <p><b>What to monitor:</b> RAU's ASX announcement; any surfacing media report.</p>
+    </div>
+
+    <div class="final-box">
+      <h3>3. CUV — Clinuvel Pharmaceuticals</h3>
+      <p><b>Why it made the list:</b> The day's largest confirmed, material repricing event, with a genuinely open follow-on question about the program's survival.</p>
+      <p><b>What the market may be reacting to:</b> The confirmed statistical miss and the loss of a growth narrative beyond the smaller EPP indication.</p>
+      <p><b>What would confirm/invalidate:</b> Tonight's webinar; analyst commentary on trial design vs a genuine efficacy ceiling.</p>
+      <p><b>Biggest risk:</b> Treating today's move as the full repricing — a Jan 2027 discontinuation decision would be a second, separate catalyst.</p>
+      <p><b>What to monitor:</b> The webinar; confirmation of the January 2027 board decision date.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Today's 3 most important catalysts</h2>
+    <div class="final-box">
+      <ol>
+        <li><b>CUV</b> — Clinuvel CUV105 vitiligo trial miss, confirmed — Score 74 — 🔴 The day's largest, cleanest confirmed repricing event; program's future also in question.</li>
+        <li><b>MGH</b> — Independent Board Committee signals $4.25 take-private proposal undervalues the company — Score 60 — 🟡 A live, high-stakes founder-led take-private standoff, brand new today.</li>
+        <li><b>IVZ</b> — Musuma-1 dry hole, Zimbabwe, confirmed — Score 68 — 🔴 Second-largest confirmed repricing event; flagship exploration well abandoned.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2>Key market-wide risks today</h2>
+    <div class="final-box">
+      <ul>
+        <li>The hawkish-Fed, hot-inflation overnight lead-in has carried through the session, compounded by a sharp domestic PMI contraction (42.4 from 46.3, weakest since mid-2020).</li>
+        <li>A corporate-Australia cyber-security incident wave (Woolworths, Origin Energy, Australia Post, Bunnings, and now AQZ) is weighing specifically on bank-sector sentiment alongside overnight falls in major US banks.</li>
+        <li>Eight ASX-listed small/mid-caps remain in trading halts as of 3:30pm, most pending capital raisings — a genuine year-end financing cluster worth tracking into Friday's deadline.</li>
+        <li>Three confirmed negative, material catalysts today (CUV, IVZ, CTM) all landed on names flagged as unresolved/headline-only at 9:35am — headline-stage catalysts can resolve sharply negative even on a neutral-to-positive pre-market framing.</li>
+        <li>MGH's take-private standoff introduces fresh related-party-transaction governance scrutiny that could draw broader commentary on founder-led ASX take-privates generally.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Sources:</b> ASX today's-announcements feed (asx.com.au/asx/v2/statistics/todayAnns.do, fetched ~3:30pm AEDT, 414 rows, HTTP 200); primary ASX announcement PDFs read in full for CUV, IVZ, CTM (cross-referenced from <code>reports/2026-12-16/1240_sweep.md</code>), MGH, RAU, MIN, FPR, AQZ, ABX, AEL, WBC, ANX, ADR, RON, SP3, BH6, HAR, EMD, TMX, NHE; <code>reports/2026-12-16/0935_full.md</code>, <code>1015_sweep.md</code> and <code>1240_sweep.md</code> for continuity/deduplication; web search cross-checks for RAU/Resouro background, MGH/Maas Group background, Southern Cross Gold placement terms, Dateline Resources/Northern Minerals US court status, and today's ASX 200/sector market wraps, including <a href="https://stockhead.com.au/news/lunch-wrap-cyber-jitters-rattle-banks-as-softer-metals-drag-on-asx/" target="_blank" rel="noopener">Stockhead Lunch Wrap</a> and <a href="https://mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-16-2026" target="_blank" rel="noopener">Mitrade market news</a>. Items marked "Not verified" could not be confirmed via available sources at scan time.</p>
+    <p>Research/screening tool only — not financial advice.</p>
+  </footer>
+
+</div>
+</body>
+</html>
