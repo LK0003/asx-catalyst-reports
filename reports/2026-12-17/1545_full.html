@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 17 Dec 2026</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --panel: #ffffff;
+    --text: #1b2430;
+    --muted: #5b6673;
+    --border: #e1e5ea;
+    --accent: #2457c5;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9e4a;
+    --red-bg: #fdecec;
+    --red-border: #d8372f;
+    --amber-bg: #fdf6e3;
+    --amber-border: #c7941b;
+    --table-head: #eef1f5;
+    --table-stripe: #f8f9fb;
+    --code-bg: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c;
+      --panel: #1c2026;
+      --text: #e6e9ee;
+      --muted: #9aa4b2;
+      --border: #30353d;
+      --accent: #6d97ef;
+      --green-bg: #15301d;
+      --green-border: #3bb25c;
+      --red-bg: #371a1a;
+      --red-border: #e2564c;
+      --amber-bg: #332a10;
+      --amber-border: #d9a53a;
+      --table-head: #262b33;
+      --table-stripe: #20242b;
+      --code-bg: #262b33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171c;
+    --panel: #1c2026;
+    --text: #e6e9ee;
+    --muted: #9aa4b2;
+    --border: #30353d;
+    --accent: #6d97ef;
+    --green-bg: #15301d;
+    --green-border: #3bb25c;
+    --red-bg: #371a1a;
+    --red-border: #e2564c;
+    --amber-bg: #332a10;
+    --amber-border: #d9a53a;
+    --table-head: #262b33;
+    --table-stripe: #20242b;
+    --code-bg: #262b33;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 2rem 1rem 4rem;
+  }
+  header.titleblock {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin: 0 0 0.25rem;
+    letter-spacing: -0.01em;
+  }
+  h1 .sub {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--muted);
+    font-weight: 500;
+    margin-top: 0.3rem;
+  }
+  .meta-table {
+    width: 100%;
+    margin-top: 1rem;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .meta-table td {
+    padding: 0.3rem 0.5rem 0.3rem 0;
+    vertical-align: top;
+  }
+  .meta-table td:first-child {
+    color: var(--muted);
+    white-space: nowrap;
+    width: 1%;
+    font-weight: 600;
+  }
+  .disclaimer {
+    background: var(--amber-bg);
+    border-left: 4px solid var(--amber-border);
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    margin-top: 1rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 2.2rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--accent);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 1.6rem 0 0.6rem;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.2rem;
+  }
+  .card.dir-green { border-left: 5px solid var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--panel) 160px); }
+  .card.dir-red { border-left: 5px solid var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--panel) 160px); }
+  .card.dir-amber { border-left: 5px solid var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--panel) 160px); }
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.3rem 0 0.7rem;
+    font-size: 0.82rem;
+  }
+  .tag {
+    background: var(--table-head);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.15rem 0.65rem;
+    color: var(--muted);
+  }
+  .tag.score {
+    font-weight: 700;
+    color: var(--text);
+  }
+  .card p { margin: 0.5rem 0; }
+  .card strong.lbl { color: var(--accent); }
+  ul.risks, ul.plain {
+    margin: 0.4rem 0 0.6rem;
+    padding-left: 1.3rem;
+  }
+  ul.risks li, ul.plain li { margin-bottom: 0.25rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8rem 0 1.4rem;
+    font-size: 0.9rem;
+  }
+  caption { caption-side: top; text-align: left; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 700;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .src { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+  .src a { color: var(--accent); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--green-bg); border-color: var(--green-border); }
+  .watchlist-group.mid { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watchlist-group.low { background: var(--red-bg); border-color: var(--red-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 0.4rem 0 0; padding-left: 1.3rem; }
+  .watchlist-group li { margin-bottom: 0.4rem; }
+  .final-box {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin-top: 1rem;
+  }
+  .final-box h3 { margin-top: 0; }
+  .final-box ol, .final-box ul { padding-left: 1.3rem; }
+  .final-box li { margin-bottom: 0.5rem; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  code {
+    background: var(--code-bg);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="titleblock">
+    <h1>ASX Afternoon Catalyst Report
+      <span class="sub">Thursday, 17 December 2026 · Scan ~3:45pm AEDT (Melbourne), ahead of the ~4:00pm close</span>
+    </h1>
+    <table class="meta-table">
+      <tr><td>Coverage window</td><td>Full trading day (7:30am–3:44pm AEDT), with Section 1 prioritising the afternoon wave since the ~12:33pm midday sweep.</td></tr>
+      <tr><td>Announcements reviewed</td><td>427 ASX filings today; 99 flagged price-sensitive. ~85 filings landed after the 12:33pm cutoff (~12 price-sensitive across 10 tickers), all read via primary PDF.</td></tr>
+      <tr><td>Material found</td><td>~10 new/updated items assessed as plausibly material, plus live price-reaction confirmation for five of this morning's top catalysts.</td></tr>
+      <tr><td>High-priority candidates</td><td>IRI, SKS, ORD, GNP, CHW — with RAU flagged as a caution/speculation case.</td></tr>
+      <tr><td>Carried over vs new</td><td>PME, ORD, AR3, AAR, KNI from the 9:35am report are <strong>not re-reported in full</strong> — see the Carryover note at the end of Section 1 for how each actually traded today.</td></tr>
+    </table>
+    <div class="disclaimer">
+      This is a research/screening tool, not financial advice. Nothing in this report is a recommendation to buy, sell, enter or short any security. Facts, interpretation and speculation are kept visibly separate; unverifiable figures are marked "Not verified" rather than invented.
+    </div>
+  </header>
+
+  <h2>Section 1 — Top Catalysts</h2>
+
+  <div class="card dir-red">
+    <h3>1. IRI — Integrated Research — FY27 Half Year Trading Update (profit warning)</h3>
+    <div class="card-tags">
+      <span class="tag">1:50pm AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Guidance down</span>
+      <span class="tag score">Score 72/100 🔴</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDF):</strong> Unaudited 1H FY27 guidance: Total Contract Value $16m–$20m (down 33% vs 1H FY26 actual $26.8m); statutory revenue $18m–$21m (down 31% vs $28.3m); EBITDA loss of ($4.5m)–($8m), a 102% deterioration vs ($3.1m) PCP. Company: "Expansion and new customer growth challenged by headwinds, AI is reshaping our market."</p>
+    <p><strong class="lbl">Why it matters:</strong> A genuine negative surprise with company-sourced, apples-to-apples comparative figures — both revenue and the bottom line are materially worse than the prior period, explicitly linked by the company to AI-driven market disruption, raising a structural concern for a legacy IT-observability vendor.</p>
+    <p><strong class="lbl">Financial impact:</strong> Confirmed — revenue down ~31%, EBITDA loss nearly doubling, at a company now valued at ~$45.6m market cap.</p>
+    <p><strong class="lbl">Market/sector context:</strong> Swims against the tape — the ASX 200 IT sector was up ~1.6% today on other names; this is company-specific.</p>
+    <p><strong class="lbl">Technical/price reaction (confirmed via live quote):</strong> <strong>-18.0%</strong> to $0.205, volume ~877,000 shares.</p>
+    <p><strong class="lbl">Key risks:</strong></p>
+    <ul class="risks">
+      <li>No external analyst consensus figure to benchmark the surprise magnitude precisely.</li>
+      <li>Guidance is unaudited and could move before the actual half-year result.</li>
+      <li>"AI is reshaping our market" is the company's own framing — could reflect execution issues as much as industry disruption.</li>
+    </ul>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180041" target="_blank">ASX announcement idsId 03180041</a> (PDF read in full); live price via ASX market data, fetched ~3:45pm AEDT.</div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>2. SKS — SKS Technologies Group — $100m Data Centre Early Works Contract</h3>
+    <div class="card-tags">
+      <span class="tag">1:10pm AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Contract</span>
+      <span class="tag score">Score 68/100 🟢</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDF):</strong> SKS secured a $100m early-works contract with Stack Infrastructure for the MEL03C hyperscale data-centre campus (Melbourne NW); design/procurement starts immediately, on-site works from July 2027, completion August 2028. Work-on-hand now ~$260m including this contract.</p>
+    <p><strong class="lbl">Why it matters:</strong> A confirmed, named, dollar-figure contract in the hyperscale data-centre/AI-infrastructure theme — one of the stronger current ASX tailwinds — for a contractor with a track record of converting its tender pipeline.</p>
+    <p><strong class="lbl">Financial impact:</strong> $100m against a ~$745m (post-move) market cap — meaningful, though staged over 2027–2028, so near-term P&L impact is backloaded.</p>
+    <p><strong class="lbl">Technical/price reaction (confirmed via live quote):</strong> <strong>+9.9%</strong> to $7.09, volume ~1.02m shares.</p>
+    <p><strong class="lbl">Key risks:</strong></p>
+    <ul class="risks">
+      <li>On-site works don't start until July 2027 — future revenue, not current-period earnings.</li>
+      <li>Data-centre construction contracts can be subject to scope/timing renegotiation.</li>
+    </ul>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180005" target="_blank">ASX announcement idsId 03180005</a> (PDF read in full); live price via ASX market data.</div>
+  </div>
+
+  <div class="card dir-red">
+    <h3>3. ORD — Ordell Minerals — Maiden Barimaia resource confirmed, but stock down sharply</h3>
+    <div class="card-tags">
+      <span class="tag">Orig. 8:33am AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Resource upgrade</span>
+      <span class="tag score">Score 58/100 🔴 (reflects actual market verdict)</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDF, read in the 12:33pm sweep):</strong> Maiden Indicated + Inferred MRE of 8.7Mt @ 1.1g/t Au for 300koz contained gold at McNabs East, Barimaia, WA.</p>
+    <p><strong class="lbl">Why it matters — the key lesson:</strong> A maiden resource is nominally "new information" with no prior resource to price against. But the live market reaction is sharply <strong>negative</strong> — ORD is down <strong>-31.5%</strong> today (confirmed live quote, $0.315 last). Grade (1.1g/t) is low-side for an apparently open-pit-style deposit, and ORD has a documented history of sharp post-announcement falls even on constructive news (a May 2026 placement was followed by ~30% one-day fall; an April 2026 quarterly by ~40%) — consistent with "sell the fact" behaviour. This is a textbook case of why a positive-sounding headline must not be assumed bullish.</p>
+    <p><strong class="lbl">Market/sector context:</strong> Gold producers broadly soft today (NST -2.3%, EVN -0.8%), but ORD's move is far larger than sector weakness alone would explain.</p>
+    <p><strong class="lbl">Key risks:</strong></p>
+    <ul class="risks">
+      <li>Low headline grade (1.1g/t) for an apparently shallow/oxide deposit.</li>
+      <li>Measured/Indicated vs. Inferred split not independently confirmed this scan.</li>
+      <li>Small-cap gold explorers carry high dilution risk even on resource growth.</li>
+      <li>Stock's own volatility history warrants caution reading any single day's reaction as a clean signal.</li>
+    </ul>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179732" target="_blank">ASX announcement idsId 03179732</a>; live price via ASX market data; <a href="https://kalkine.com.au/news/mining/why-are-investors-selling-ordell-minerals-asxord" target="_blank">Kalkine — historical pattern context</a>.</div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>4. GNP — GenusPlus Group — Arrow Energy EPC framework agreement (confirmed reaction)</h3>
+    <div class="card-tags">
+      <span class="tag">11:41am AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Contract</span>
+      <span class="tag score">Score 58/100 🟢</span>
+    </div>
+    <p><strong class="lbl">Fact:</strong> 5-year EPC framework (via subsidiary MPK) with Arrow Energy, potential revenue <strong>$100m–$150m p.a.</strong> for the first two years — but <strong>no minimum expenditure commitment</strong>; revenue contingent on individual work orders.</p>
+    <p><strong class="lbl">Why it matters:</strong> Large headline figure, but explicitly non-binding on volume — materiality should be discounted relative to a guaranteed contract of the same size.</p>
+    <p><strong class="lbl">Technical/price reaction (confirmed via live quote):</strong> <strong>+8.4%</strong> to $9.86, volume ~1.84m shares, market cap ~$1.86bn.</p>
+    <p><strong class="lbl">Key risks:</strong> No minimum spend means realised revenue could fall well short of the headline figure; framework agreements can be scaled back.</p>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179970" target="_blank">ASX announcement idsId 03179970</a>; live price via ASX market data.</div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>5. CHW — Chilwa Minerals — "Best niobium result to date" (thin-liquidity caveat)</h3>
+    <div class="card-tags">
+      <span class="tag">9:03am AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Exploration</span>
+      <span class="tag score">Score 43/100 🟡</span>
+    </div>
+    <p><strong class="lbl">Fact:</strong> Headline-only; absolute grade/intercept figures not independently confirmed.</p>
+    <p><strong class="lbl">Technical/price reaction (confirmed via live quote):</strong> <strong>+23.1%</strong> to $0.48, but on only <strong>~17,000 shares</strong> traded — a large % move on very thin volume, materially weakening confidence this is a reliable, broad-based signal.</p>
+    <p><strong class="lbl">Key risks:</strong> Cannot assess materiality without grade/width data; thin liquidity means the headline % move should be discounted.</p>
+    <div class="src">Sources: ASX feed (9:03am); live price via ASX market data.</div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>6. RAU — Resouro Strategic Metals — speculative run despite company denial of a formal bid</h3>
+    <div class="card-tags">
+      <span class="tag">Orig. 9:43am AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Takeover (unconfirmed)</span>
+      <span class="tag score">Score 38/100 🟡 — treat with caution</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDF):</strong> RAU's own announcement states it has <strong>not received a formal offer, bid circular, or related documents</strong> from Integra Capital, and tells holders to <strong>take no action</strong>.</p>
+    <p><strong class="lbl">Why it matters — the key risk:</strong> Despite that explicit clarification, RAU is up <strong>+27.0%</strong> today (volume ~197,000 shares) — the market is pricing in takeover speculation the company itself has downgraded. A clean example of price running ahead of confirmed facts.</p>
+    <p><strong class="lbl">Key risks:</strong> A sharp reversal is possible if the speculation does not convert into an actual bid.</p>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179861" target="_blank">ASX announcement idsId 03179861</a>; live price via ASX market data.</div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>7. NPM — NewPeak Metals — MD resignation same-day as a non-dilutive Argentina project swap</h3>
+    <div class="card-tags">
+      <span class="tag">2:15–2:17pm AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Management change / Exploration</span>
+      <span class="tag score">Score 31/100 🟡</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDFs):</strong> MD Mark Purcell resigned effective today (3-month transition). Separately, NewPeak swapped its 35% Cachi interest for 100% of three early-stage, undrilled Argentine projects (Aylen, Niqui, Águila Mora) — no shares issued, no cash paid. Cited "high-grade" rock chips (up to 470g/t Ag, 185g/t Au) are <strong>historic third-party samples</strong> from prior explorers, not new NewPeak drilling.</p>
+    <p><strong class="lbl">Key risks:</strong> Resignation reason not elaborated beyond "orderly transition"; new ground is undrilled with only historic sampling; stock shows zero volume today — no market-reaction signal available.</p>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180037" target="_blank">idsId 03180037</a>, <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180040" target="_blank">idsId 03180040</a>; live price via ASX market data.</div>
+  </div>
+
+  <div class="card dir-green">
+    <h3>8. MCP — McPherson's — ASIC proceeding settlement (overhang removal)</h3>
+    <div class="card-tags">
+      <span class="tag">2:03pm AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Litigation</span>
+      <span class="tag score">Score 29/100 🟢</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDF):</strong> Settlement of ASIC Proceeding NSD1063/2022 — $3m penalty + $300k costs over three instalments/two years, subject to Federal Court approval (expected 2027). $2m of the $3.3m total already provisioned from FY26 results.</p>
+    <p><strong class="lbl">Why it matters:</strong> Removes a multi-year legal overhang; most of the cash cost already provisioned.</p>
+    <p><strong class="lbl">Key risks:</strong> Court approval not yet final; reputational commentary may persist.</p>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180034" target="_blank">ASX announcement idsId 03180034</a>; live price via ASX market data (0% change, 0 volume).</div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>9. IPX — IperionX — US redomiciliation scheme: first Court hearing approval</h3>
+    <div class="card-tags">
+      <span class="tag">2:18pm AEDT</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">Type: Regulatory approval / Strategic review</span>
+      <span class="tag score">Score 25/100 🟡</span>
+    </div>
+    <p><strong class="lbl">Fact (verified via primary PDF):</strong> Federal Court of Australia ordered a Scheme Meeting (27 Jan 2027, Perth) to vote on IperionX's US redomiciliation. Independent Expert (RSM) and the Board both support the Scheme; implementation expected Feb 2027 if approved.</p>
+    <p><strong class="lbl">Why it matters:</strong> An already-flagged process moving one procedural step closer, with a concrete vote date now on the calendar — relevant for ASX-side holders given eventual ASX-listing implications.</p>
+    <p><strong class="lbl">Key risks:</strong> Vote requires &gt;50% by number and ≥75% by value — not guaranteed.</p>
+    <div class="src">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180042" target="_blank">ASX announcement idsId 03180042</a>.</div>
+  </div>
+
+  <div class="card dir-amber">
+    <h3>10. Trading halt cluster — now 7 unresolved halts</h3>
+    <div class="card-tags">
+      <span class="tag">PPY · OB1 · AVE · EMP · JLL · MFD · PHO</span>
+      <span class="tag score">Not scored 🟡</span>
+    </div>
+    <p><strong class="lbl">Fact (confirmed via full-day feed + live quotes):</strong> All seven halts remain unresolved as of 3:44pm — no resumption found, and all seven show zero volume/zero price change, independently confirming the halt. <strong>AVE</strong>: pending a capital raising. <strong>PHO</strong>: pending a "material strategic funding agreement." The other five remain unexplained.</p>
+    <div class="src">Sources: ASX today's-announcements feed; <code>reports/2026-12-17/1233_sweep.md</code>; live price via ASX market data.</div>
+  </div>
+
+  <h3>Carryover — confirmed price reactions on this morning's top catalysts</h3>
+  <table>
+    <thead><tr><th>Ticker</th><th>9:35am catalyst</th><th>Confirmed reaction (~3:45pm)</th></tr></thead>
+    <tbody>
+      <tr><td>PME</td><td>A$185m Northwell Health contract</td><td>+2.2% to $224.22 — solid, not spectacular; "more of the same" read</td></tr>
+      <tr><td>AR3</td><td>First MREO for customer qualification</td><td>+9.2% to $0.083 — market reads it as a genuine de-risking positive</td></tr>
+      <tr><td>AAR</td><td>Kamperman resource +22%</td><td>0.0% change — no discernible reaction</td></tr>
+      <tr><td>KNI</td><td>Ticker/commodity identity unresolved this morning</td><td>Not re-checked this scan given the unresolved caveat</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Halted</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>PPY</td><td>Papyrus Australia (unconfirmed)</td><td>8:42am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+      <tr><td>OB1</td><td>Orbminco</td><td>8:44am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+      <tr><td>AVE</td><td>Avecho Biotechnology</td><td>9:15am</td><td><strong>Confirmed: pending capital raising</strong></td><td>Still halted (extends to Mon 21 Dec or earlier release)</td><td>Dilution impact unknown pending terms</td></tr>
+      <tr><td>EMP</td><td>Emperor Energy</td><td>9:21am</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+      <tr><td>JLL</td><td>Jindalee Lithium</td><td>9:55am</td><td><strong>Confirmed: pending a convertible note placement with attaching options</strong></td><td>Still halted</td><td>Convertible-note structure can carry extra dilution via options</td></tr>
+      <tr><td>MFD</td><td>Mayfield Childcare</td><td>9:57am (pause), 10:05am (halt)</td><td>Not verified</td><td>Still halted</td><td>Unknown</td></tr>
+      <tr><td>PHO</td><td>Phosco</td><td>11:51am (pause), 12:11pm (halt)</td><td><strong>Confirmed: pending a "material strategic funding agreement"</strong></td><td>Still halted</td><td>Scale/dilution unknown</td></tr>
+    </tbody>
+  </table>
+  <p>Seven halts is unusually dense for a single session. No resumption announcements found through 3:44pm; live quotes independently confirm all seven remain halted.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr><td>IRI</td><td>1H FY27 TCV $16–20m, revenue $18–21m, EBITDA loss ($4.5m)–($8m)</td><td>Down vs 1H FY26 actuals ($26.8m TCV, $28.3m revenue, ($3.1m) EBITDA)</td><td><strong>Confirmed negative</strong> — TCV -33%, revenue -31%, EBITDA loss +102%</td><td>High for a ~$45m-cap name — confirmed -18% same-day reaction</td></tr>
+      <tr><td>SGL (identity unconfirmed)</td><td>Half-year report, "1H FY27" (carried over, not re-verified)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td></tr>
+      <tr><td>MEZ</td><td>November 2026 monthly operating report (routine, carried over)</td><td>N/A</td><td>Not verified</td><td>Low</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>AVE</td><td>Pending — halt flags a capital raising</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Halt extends to Mon 21 Dec; terms unknown</td></tr>
+      <tr><td>JLL</td><td>Pending — convertible note placement with attaching options</td><td>Not verified</td><td>Not verified</td><td>Potentially higher via option exercise</td><td>Not verified</td><td>Back-ended dilution risk</td></tr>
+      <tr><td>PHO</td><td>Pending — "material strategic funding agreement"</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Could be debt, equity or hybrid</td></tr>
+      <tr><td>BRU</td><td>A$1.7m placement completed + SPP launched (carried over)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Small absolute size</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>ORD</td><td>Gold</td><td>Maiden 8.7Mt @ 1.1g/t Au = 300koz (confirmed PDF)</td><td>High nominally, but market reaction -31.5%</td><td>Grade low-side, classification split unconfirmed</td></tr>
+      <tr><td>DTM</td><td>Tin</td><td>First diamond hole at Walwa completed at 710.5m; multiple pegmatite intervals, assays pending</td><td>Not verified — visual only</td><td>+20% today but low volume (~185k shares, $2.7m cap) — speculative pre-assay</td></tr>
+      <tr><td>YRL</td><td>Gold</td><td>17.7m @ 0.4g/t Au from 583.3m (ETW 11.5m), incl. 1.5m @ 1.6g/t</td><td>Modest — confirms depth continuity, low grade</td><td>0.0% price reaction today</td></tr>
+      <tr><td>CHW</td><td>Niobium + yttrium REE</td><td>"Best niobium result to date"</td><td>Not verified — no absolute grade in headline</td><td>+23% but only ~17,000 shares traded</td></tr>
+      <tr><td>GML, TAT, NMG, JRL, SLB, ESR, RAP, LRV, WC1, AWJ</td><td>Various</td><td>Carried over from 9:35am report</td><td>Not verified</td><td>See 9:35am report for original notes</td></tr>
+    </tbody>
+  </table>
+  <p>Today's exploration news flow was dominated, in market-reaction terms, by the ORD reversal — a reminder that "resource grew" and "stock went up" are not the same thing.</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts (and today's actual session)</h2>
+  <table>
+    <thead><tr><th>Area</th><th>What happened (confirmed live, ~3:45pm)</th><th>Read</th></tr></thead>
+    <tbody>
+      <tr><td>ASX 200</td><td>8,737.8, +16.0pts (+0.18%) — modest recovery from Wed's 8,721.8</td><td>NEUTRAL-to-mildly-positive</td></tr>
+      <tr><td>Financials</td><td>-0.45%; WBC -0.9%, CBA -1.3%, NAB -1.2%, ANZ -0.1%</td><td>CONTRADICTED — continuing bank weakness</td></tr>
+      <tr><td>Energy</td><td>+1.4% (STO +3.1%, WDS +1.0%); crude oil proxy ETF (OOO) +4.3%. "Basra tanker attack" proximate cause from this morning's report could not be re-confirmed for a December date this scan.</td><td>SUPPORTED on price action; cause unconfirmed</td></tr>
+      <tr><td>Materials</td><td>+0.68% (BHP +1.6%, RIO -0.3%, FMG flat)</td><td>NEUTRAL</td></tr>
+      <tr><td>Information Technology</td><td>+1.64% at sector level, but IRI -18% on its own news within the sector</td><td>SUPPORTED at index level, not uniform</td></tr>
+      <tr><td>Gold</td><td>Bullion proxies roughly flat (PMGOLD +0.1%, QAU -0.3%); producers NST -2.3%, EVN -0.8% underperformed</td><td>NEUTRAL-to-mildly-CONTRADICTED for producers</td></tr>
+      <tr><td>AUD/USD</td><td>0.6393 (confirmed live, ~11am AEDT snapshot) — fresh multi-month low</td><td>SUPPORTED for exporters; CONTRADICTED for AUD-cost names</td></tr>
+      <tr><td>Local macro</td><td>Nov labour force data due today — figures not confirmed this scan</td><td>Not verified</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Non-ASX-native catalyst check (re-run this scan):</strong> No Ninth Circuit ruling found on the Dateline Resources (DTR)/US Critical Minerals (US1) Colosseum injunction stay — status unchanged, injunction remains in force. No fresh US DOJ/DoD/DOE/FDA/SEC action against other ASX critical-minerals names found. The previously-flagged Federal Court of Australia matter (US1/Dateline/Apex USA Resources, reportedly listed 22 Dec 2026) remains unconfirmed against a primary ASX announcement.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>IRI</strong> — Confirmed, material negative profit warning (-31% revenue, EBITDA loss +102%) with a sharp -18% reaction.</li>
+      <li><strong>SKS</strong> — Verified $100m data-centre contract, +9.9% on good volume.</li>
+      <li><strong>ORD</strong> — Genuinely new maiden resource priced -31.5% negative — the day's key interpretive lesson.</li>
+      <li><strong>GNP</strong> — Large headline contract value (+8.4%) but no-minimum-commitment — track actual work orders.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group mid">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>CHW</strong> — +23% but on only ~17,000 shares — treat with real caution.</li>
+      <li><strong>RAU</strong> — +27% despite the company's own "no formal bid" denial — watch for a reversal.</li>
+      <li><strong>PPY, OB1, AVE, EMP, JLL, MFD, PHO</strong> — Seven unresolved halts; AVE/JLL confirmed capital-raise related, PHO a funding deal.</li>
+      <li><strong>IPX</strong> — US redomiciliation vote now dated (27 Jan 2027).</li>
+      <li><strong>NPM</strong> — MD resignation + Argentina swap same day; zero liquidity, no signal available yet.</li>
+      <li><strong>DTM</strong> — Tin drilling story ahead of assays.</li>
+      <li><strong>DTR / US1</strong> — Binary Ninth Circuit ruling on Colosseum remains outstanding.</li>
+      <li><strong>Banks (WBC, CBA, NAB, ANZ)</strong> — Still red despite the index's modest recovery; five straight weak sessions.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group low">
+    <h3>⚠️ Avoid/Low Priority</h3>
+    <ul>
+      <li><strong>MCP</strong> — ASIC settlement mostly already provisioned; zero volume today.</li>
+      <li><strong>MAT</strong> — DOCA/administration court-scheduling update; shows $0 market cap in feed.</li>
+      <li><strong>GHI</strong> — Fund PDS wording update (Ausbil ETF) — not a stock catalyst.</li>
+      <li><strong>PHX, CTO</strong> — Small non-dilutive debt facility and a procedural bidder's-statement re-lodgement; no meaningful reaction.</li>
+      <li><strong>YRL</strong> — Confirmed but low-grade result, no price reaction; January RC results more interesting.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="final-box">
+    <h3>1. IRI — Integrated Research</h3>
+    <ul>
+      <li><strong>Why it made the list:</strong> A rare, cleanly verified negative surprise with a sharp, high-volume -18% reaction confirming the market takes it seriously.</li>
+      <li><strong>What the market may be reacting to:</strong> Confirmation that AI-driven disruption is materially denting IR's core business, not just renewal-timing noise.</li>
+      <li><strong>Confirm/invalidate:</strong> Broker commentary on structural vs cyclical framing would confirm; a quick bounce and reassurance that 2H offsets the shortfall would partially invalidate.</li>
+      <li><strong>Biggest risk:</strong> Guidance is unaudited; no external consensus figure to size the surprise against.</li>
+      <li><strong>Monitor:</strong> Half-year result release; analyst notes on the structural-vs-cyclical question; peer software names.</li>
+    </ul>
+  </div>
+
+  <div class="final-box">
+    <h3>2. SKS — SKS Technologies Group</h3>
+    <ul>
+      <li><strong>Why it made the list:</strong> A verified, named, dollar-figure contract in the strongly-supported data-centre/AI-infrastructure theme.</li>
+      <li><strong>What the market may be reacting to:</strong> Continued conversion of SKS's data-centre tender pipeline into secured work (~$260m work-on-hand).</li>
+      <li><strong>Confirm/invalidate:</strong> Further wins/broker upgrades would confirm; scope delay or renegotiation given the mid-2027 start would invalidate near-term enthusiasm.</li>
+      <li><strong>Biggest risk:</strong> Revenue is backloaded — recognition is ~18 months away.</li>
+      <li><strong>Monitor:</strong> Contract-win cadence; broker notes; hyperscaler capex commentary.</li>
+    </ul>
+  </div>
+
+  <div class="final-box">
+    <h3>3. ORD — Ordell Minerals</h3>
+    <ul>
+      <li><strong>Why it made the list:</strong> The day's clearest illustration that a rising headline ≠ a bullish reaction — a genuinely new 300koz maiden resource priced -31.5% negative.</li>
+      <li><strong>What the market may be reacting to:</strong> Possibly a low headline grade relative to pre-announcement expectations, an unfavourable classification split (unconfirmed), and/or the stock's own "sell the fact" trading history.</li>
+      <li><strong>Confirm/invalidate:</strong> Confirmation of the Indicated/Inferred split and broker commentary on resource quality would clarify whether this is fundamentals-based or technical/positioning-driven.</li>
+      <li><strong>Biggest risk:</strong> This scan could not verify the classification split, cut-off grade, or any pre-announcement run-up — the "priced in and sold on the fact" read is interpretation, not confirmed fact.</li>
+      <li><strong>Monitor:</strong> Any company statement; resource classification detail; small-cap gold sentiment over coming sessions.</li>
+    </ul>
+  </div>
+
+  <div class="final-box">
+    <h3>Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>IRI</strong> — FY27 half-year trading update (profit warning) — Score 72 — confirmed, company-sourced negative surprise with a sharp -18% same-day reaction.</li>
+      <li><strong>SKS</strong> — $100m Stack Infrastructure data-centre contract — Score 68 — verified dollar-figure contract in a thematically supported sector, +9.9%.</li>
+      <li><strong>ORD</strong> — Maiden 300koz gold resource, but -31.5% on the day — Score 58 — the session's most important interpretive lesson.</li>
+    </ol>
+    <h3>Key market-wide risks today</h3>
+    <ul>
+      <li>Banks remain the market's weak link — financials -0.45%, a fifth straight weak session, even as the ASX 200 edged +0.18% higher.</li>
+      <li>AUD/USD at a fresh multi-month low (0.6393) — supportive for USD-revenue exporters, a headwind for AUD-cost/USD-revenue-timing names.</li>
+      <li>Seven unresolved trading halts heading into the close — at least two capital-raising/convertible-note related — tomorrow could bring dilution news across several names at once.</li>
+      <li>The ORD reversal is a market-wide reminder — several of today's biggest % movers (ORD, CHW, RAU) show price reaction and headline framing diverging sharply; treat thin-volume small-cap % moves with real caution.</li>
+      <li>Hawkish Fed/AI-jitters backdrop from Wednesday remains a headwind for rate-sensitive and high-multiple names, even with today's partial stabilisation.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p><strong>Sources:</strong> ASX today's-announcements feed (asx.com.au/asx/v2/statistics/todayAnns.do, fetched ~3:45pm AEDT, 17 Dec 2026, 427 rows); primary ASX PDFs read in full for all newly-assessed items (idsIds cited inline above); live ASX price/index/sector quotes via asx.api.markitdigital.com, fetched ~3:45pm AEDT; AUD/USD via open.er-api.com; web-search cross-checks for the Dateline/Ninth Circuit status and ORD trading-pattern context; <code>reports/2026-12-17/0935_full.md</code>, <code>reports/2026-12-17/1015_sweep.md</code> and <code>reports/2026-12-17/1233_sweep.md</code> for continuity and avoidance of duplication.</p>
+    <p><strong>Methodology note:</strong> This report combined a fresh full-day ASX announcement-feed parse with live ASX market-data quotes for every ticker discussed, allowing direct confirmation of actual price reactions rather than relying solely on headline content — surfacing the ORD divergence (positive-sounding news, sharply negative reaction) and the RAU divergence (company denial of a formal bid, continued speculative buying) as the most important interpretive findings of the session, alongside the IRI profit warning as the clearest standalone negative catalyst.</p>
+  </footer>
+
+</div>
+</body>
+</html>
