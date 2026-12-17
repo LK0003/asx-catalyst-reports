@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 18 Dec 2026, 09:35</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1d23;
+    --muted: #5b6372;
+    --border: #dfe3ea;
+    --card-bg: #f8f9fb;
+    --accent: #2457c5;
+    --green-bg: #eafaf0;
+    --green-border: #2f9e5c;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff7e6;
+    --amber-border: #d99a1b;
+    --table-stripe: #f3f5f8;
+    --table-head: #eceff3;
+    --code-bg: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161a;
+      --text: #e7e9ee;
+      --muted: #9aa3b2;
+      --border: #2b2f38;
+      --card-bg: #1c1f26;
+      --accent: #6d94e8;
+      --green-bg: #112a1d;
+      --green-border: #2f9e5c;
+      --red-bg: #2c1515;
+      --red-border: #d64545;
+      --amber-bg: #2a2110;
+      --amber-border: #d99a1b;
+      --table-stripe: #1a1d23;
+      --table-head: #21252d;
+      --code-bg: #1f232b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161a;
+    --text: #e7e9ee;
+    --muted: #9aa3b2;
+    --border: #2b2f38;
+    --card-bg: #1c1f26;
+    --accent: #6d94e8;
+    --green-bg: #112a1d;
+    --green-border: #2f9e5c;
+    --red-bg: #2c1515;
+    --red-border: #d64545;
+    --amber-bg: #2a2110;
+    --amber-border: #d99a1b;
+    --table-stripe: #1a1d23;
+    --table-head: #21252d;
+    --code-bg: #1f232b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 32px 16px 80px;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin-bottom: 4px;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 14px;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin-top: 44px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin-top: 28px;
+    margin-bottom: 8px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  .disclaimer {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 16px 0 24px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 14px 0 22px;
+    font-size: 0.92rem;
+  }
+  caption { caption-side: top; text-align: left; font-weight: 600; margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  ul, ol { padding-left: 1.4em; }
+  li { margin-bottom: 4px; }
+  a { color: var(--accent); }
+  .catalyst-card {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    background: var(--card-bg);
+  }
+  .dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 90px); }
+  .dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 90px); }
+  .dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 90px); }
+  .card-title { font-weight: 700; font-size: 1.05rem; margin-bottom: 6px; }
+  .tag-row { margin: 6px 0 10px; font-size: 0.88rem; color: var(--muted); }
+  .tag {
+    display: inline-block;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2px 10px;
+    margin-right: 6px;
+    font-size: 0.82rem;
+    background: var(--bg);
+  }
+  .score { font-weight: 700; color: var(--accent); }
+  .field-label { font-weight: 600; margin-top: 8px; }
+  .sources { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+  .watch-group { border-radius: 8px; padding: 14px 18px; margin-bottom: 14px; border: 1px solid var(--border); }
+  .watch-high { background: var(--green-bg); border-color: var(--green-border); }
+  .watch-mid { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watch-low { background: var(--red-bg); border-color: var(--red-border); }
+  .watch-group h4 { margin: 0 0 8px; }
+  .closing-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 10px;
+  }
+  footer {
+    margin-top: 50px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <p class="meta"><strong>Date:</strong> 18 December 2026 &nbsp;|&nbsp; <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) &nbsp;|&nbsp; <strong>Announcements reviewed:</strong> ~180 &nbsp;|&nbsp; <strong>Material announcements found:</strong> ~20 &nbsp;|&nbsp; <strong>High-priority candidates:</strong> 10</p>
+  <div class="disclaimer">
+    <strong>Research/screening tool only — not financial advice.</strong> Nothing in this report is a recommendation to buy, sell, enter or short any security. Facts, interpretation and speculation are kept visibly separate throughout; anything not confirmed against a primary ASX filing is explicitly marked <strong>Not verified</strong>.
+  </div>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-title">1. VRC — Volt Resources — 9:26am — "Alabama Graphite Refinery DFS Delivers Strong Results"</div>
+    <div class="tag-row">
+      <span class="tag">Resource/Study upgrade</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟢 Direction</span>
+      <span class="tag score">Score: 62/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> Volt has been running a Definitive Feasibility Study (DFS) for its planned high-purity graphite refinery in Alabama since December 2025, aimed at supplying the US critical-minerals supply chain (the company is a member of the Military Power Sources/Defense Industrial Base Consortium). The DFS had slipped behind its original mid-2026 target and was only recently fully funded via an October 2026 placement — so a positive result today removes a key de-risking milestone for a US-domestic graphite refining project at a time when Washington is actively incentivizing non-China critical-mineral supply chains.</p>
+    <p><span class="field-label">What changed:</span> Company says the DFS "delivers strong results," confirming the project is more advanced economically than the June 2025 scoping study (pre-tax NPV US$136m, pre-tax IRR 58%, average annual EBITDA US$38m over 21 years, initial capex US$21m scaling to US$57m).</p>
+    <p><span class="field-label">Financial impact:</span> Not verified — could not access the primary ASX PDF to confirm this DFS's actual NPV/IRR/capex; the figures above are from the superseded 2025 scoping study and may differ materially.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Not verified — no published consensus exists for this nano-cap.</p>
+    <p><span class="field-label">Market/sector context:</span> Supportive — US critical-minerals/graphite domestic-supply-chain policy tailwind remains a live theme.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Nano-cap, pre-revenue; FID, financing and permitting still ahead</li>
+      <li>DFS economics can look attractive on paper but require years and further capital raisings</li>
+      <li>Project has already slipped schedule once</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Price/volume reaction at open; any NPV/IRR disclosed intraday; follow-up funding or offtake news.</p>
+    <p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>; <a href="https://www.marketindex.com.au/asx/vrc/announcements/graphite-refinery-study-confirms-strong-project-economics-6A1268801">Market Index — 2025 scoping study</a>; <a href="https://discoveryalert.com/asx-stock-news/mining/vrc-volt-resources-us-graphite-funding-november-2026/">DiscoveryAlert — VRC funding updates</a></p>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="card-title">2. AUB — AUB Group — 8:24am — "AUB agrees to sell Tysers Live"</div>
+    <div class="tag-row">
+      <span class="tag">Divestment/M&amp;A</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟡 Direction</span>
+      <span class="tag score">Score: 55/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> AUB is divesting Tysers Live — a non-core unit of the Tysers business it bought in 2022 — for up to £74m (≈A$123.1m), redeploying capital into higher-return opportunities. Portfolio-tidying rather than transformational, but a clean, cash-accretive divestment from a well-covered large-cap insurance broker.</p>
+    <p><span class="field-label">What changed:</span> Buyer is JCG Wholesale &amp; Specialty Holdings (Jencap Group, US). Structure: £60–65m upfront cash plus up to £9m earn-out after three years (≈3.0x–3.35x FY26 pro-forma revenue). Completion expected H1 2027.</p>
+    <p><span class="field-label">Financial impact:</span> FY27 underlying NPAT guidance stated unchanged after allowing for the sale.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Framed by management as capital recycling, not a forced sale — not verified against analyst consensus.</p>
+    <p><span class="field-label">Market/sector context:</span> Neutral-to-supportive — global insurance-broking divestment of non-core units is an active theme.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Completion conditional, 6+ months away (H1 2027)</li>
+      <li>£9m earn-out component contingent and deferred three years</li>
+      <li>Loses associated revenue from FY28</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Analyst commentary on multiple achieved vs. book value.</p>
+    <p class="sources">Sources: <a href="https://stockwirex.com/asx-stock-news/financials-fintech/aub-group-tysers-live-divestment-december-2026/">StockWireX — AUB Tysers Live Divestment</a>; ASX today's announcements feed.</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-title">3. CUF / TMS / EMM — Tennant Creek Copper-Gold Alliance — 8:21–9:21am — Processing studies</div>
+    <div class="tag-row">
+      <span class="tag">Resource upgrade / Scoping study</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟢 Direction</span>
+      <span class="tag score">Score: 58/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> CUF, TMS and EMM jointly progress a government co-funded (A$600k) study into a shared copper-gold processing facility at Tennant Creek, NT. This morning CUF released a "Combined Scoping Study" and a "Cost &amp; Engineering Study," while TMS released a related Bluebird processing-pathway update — a coordinated milestone that de-risks processing costs for all three juniors' deposits.</p>
+    <p><span class="field-label">What changed:</span> Formalises a shared-infrastructure processing pathway rather than standalone plants — typically capital-efficiency positive.</p>
+    <p><span class="field-label">Financial impact:</span> Not verified — primary PDFs with updated capex/NPV not yet accessible.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Expected — scheduled output of a disclosed, funded work program; content (economics) could still surprise either way.</p>
+    <p><span class="field-label">Market/sector context:</span> Supportive — copper price environment remains constructive for development-stage juniors.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Three-way alliance adds execution/governance complexity</li>
+      <li>Still pre-DFS, financing and permitting ahead</li>
+      <li>Small/illiquid stocks</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Specific capex/NPV numbers once PDFs accessible; CUF's separate consolidation to 100% Tennant Creek ownership (~January 2027).</p>
+    <p class="sources">Sources: ASX today's announcements feed; <a href="https://www.miningweekly.com/article/cufe-scoping-study-highlights-potential-of-tennant-creek-coppergold-project-2025-07-29">Mining Weekly — CuFe Orlando scoping study</a>; <a href="https://www.miningweekly.com/article/tennant-creek-alliance-receives-grants-for-shared-processing-study-2026-02-03">Mining Weekly — Alliance funding</a>; <a href="https://www.marketindex.com.au/asx/cuf/announcements/strategic-consolidation-of-100-ownership-of-tennant-creek-6A1350099">Market Index — CUF consolidation</a></p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-title">4. CUP — Count Limited — 8:26–8:27am — "Count Group to acquire Fitzpatricks Financial Group"</div>
+    <div class="tag-row">
+      <span class="tag">Acquisition</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟢 Direction</span>
+      <span class="tag score">Score: 54/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> Continues Count's active financial-advice roll-up (following Oracle Group ~$72.2m in March 2026 and Skybridge Financial ~75% stake in November 2026). Secondary reporting puts this deal at ~$32.1m, adding ~$2.1bn in funds under management/advice.</p>
+    <p><span class="field-label">What changed:</span> Another bolt-on acquisition expanding FUM/advice network — continues a credible growth thesis, not a step-change.</p>
+    <p><span class="field-label">Financial impact:</span> Not verified against the primary ASX PDF; funding structure (cash/scrip/debt) unconfirmed for this deal.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Direction expected (market knows Count is acquisitive); surprise is in deal terms/multiple, which is unverified.</p>
+    <p><span class="field-label">Market/sector context:</span> Neutral — financial advice consolidation is ongoing, not new overnight.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Integration risk across multiple concurrent acquisitions</li>
+      <li>Dilution risk if scrip-heavy funding</li>
+      <li>Adviser retention risk typical of advice roll-ups</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Confirmation of deal terms from primary filing; cumulative dilution from the year's acquisition spree.</p>
+    <p class="sources">Sources: <a href="https://stockwirex.com/asx-stock-news/industrials/cup-count-ltd-fitzpatricks-acquisition-december-2026">StockWireX — Count/Fitzpatricks</a>; <a href="https://www.sharecafe.com.au/2026/11/05/count-group-acquires-majority-stake-in-skybridge-financial-funds-with-25m-placement/">Sharecafe — Count/Skybridge</a></p>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="card-title">5. COH — Cochlear — 8:27am — "Anthony Bishop to succeed Dig Howitt as CEO &amp; President"</div>
+    <div class="tag-row">
+      <span class="tag">Management change</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟡 Direction</span>
+      <span class="tag score">Score: 42/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> CEO succession at a top-20 ASX healthcare name draws scrutiny, but this is long-planned, internally-sourced and low-disruption — the opposite of a shock departure.</p>
+    <p><span class="field-label">What changed:</span> Current EMEA President Anthony Bishop named to succeed CEO Dig Howitt (9+ years as CEO, 27 years at the company). Howitt remains CEO until 1 July 2027 and stays on to support transition through 18 December 2027 — an 18-month runway.</p>
+    <p><span class="field-label">Financial impact:</span> None disclosed to guidance; a leadership-continuity story, not an earnings event.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Low surprise — internal promotion, long notice period, chair's statement credits Howitt with doubling revenue and maintaining &gt;60% global market share.</p>
+    <p><span class="field-label">Market/sector context:</span> Neutral.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Any future strategic shift under new leadership is 18 months away and unknowable now</li>
+      <li>Key-person risk is low given the long handover</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Analyst commentary on strategic continuity.</p>
+    <p class="sources">Sources: <a href="https://www.capitalbrief.com/briefing/cochlear-taps-europe-boss-anthony-bishop-as-ceo-as-dig-howitt-retires-28c08e5e-8c5f-4da3-82d2-a17a6c0912fa/">Capital Brief</a>; <a href="https://stockwirex.com/asx-stock-news/biotech-health/coh-cochlear-anthony-bishop-ceo-succession-december-2026">StockWireX</a></p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-title">6. EOS — Electro Optic Systems — 8:40am — "New Order for RWS Upgrade Kits US$37m"</div>
+    <div class="tag-row">
+      <span class="tag">Contract</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟢 Direction</span>
+      <span class="tag score">Score: 52/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> EOS is a recurring beneficiary of global remote-weapon-station (RWS) demand tied to allied rearmament; continues a run of similar-sized wins (A$108m Hanwha/LAND 400-3, US$41m Ukraine, US$21m and US$32m North America deals).</p>
+    <p><span class="field-label">What changed:</span> New contract for upgrade kits (retrofitting existing systems) rather than new-build units — potentially higher-margin.</p>
+    <p><span class="field-label">Financial impact:</span> Not verified — customer identity, margin and delivery timeline unconfirmed; US$37m is meaningful but not transformational alone.</p>
+    <p><span class="field-label">Expectation/surprise:</span> A known, recurring part of EOS's business model — not a strategic surprise.</p>
+    <p><span class="field-label">Market/sector context:</span> Supportive — global defence spending tailwind intact.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>History of execution/delivery timing issues on large contracts</li>
+      <li>Customer concentration and FX risk (USD contract vs AUD costs)</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Delivery schedule and margin commentary if disclosed.</p>
+    <p class="sources">Sources: ASX today's announcements feed; Defence Connect (background on deal cadence).</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-title">7. VUL — Vulcan Energy Resources — 8:19am — "Optimised FDP unlocks potential EUR50m capital savings"</div>
+    <div class="tag-row">
+      <span class="tag">Production/Capex update</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟢 Direction</span>
+      <span class="tag score">Score: 48/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> Vulcan's Lionheart lithium/geothermal project in Germany already has a ~€2.2bn financing package secured; a capex-saving FDP revision directly improves project returns without new capital — genuinely positive, not cosmetic.</p>
+    <p><span class="field-label">What changed:</span> "Optimised" FDP unlocks potential EUR50m capex savings vs. the prior plan, following a string of 2026 de-risking updates (well tests showing 105–125 l/s vs. 84–94 l/s FDP target).</p>
+    <p><span class="field-label">Financial impact:</span> EUR50m against a multi-billion-euro project is a modest (~2%) but genuine positive; scope not verified against primary PDF.</p>
+    <p><span class="field-label">Expectation/surprise:</span> Continues an already-positive 2026 trend — not a step-change surprise.</p>
+    <p><span class="field-label">Market/sector context:</span> Mixed — lithium prices remain subdued, but Vulcan's combined lithium+geothermal model is less purely commodity-sensitive.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Pre-first-production; execution risk on a technically novel DLE + geothermal process</li>
+      <li>German regulatory/permitting timelines</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Updated FID-adjacent economics; construction progress updates.</p>
+    <p class="sources">Sources: ASX today's announcements feed; <a href="https://www.thinkgeoenergy.com/vulcan-energy-secures-full-funding-for-geothermal-lithium-project-in-germany/">ThinkGeoEnergy — Vulcan funding background</a></p>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="card-title">8. BNZ — Balter Gold Project Acquisition — 8:20am</div>
+    <div class="tag-row">
+      <span class="tag">Acquisition / Exploration</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟡 Direction</span>
+      <span class="tag score">Score: 40/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> Gold-project acquisitions by small-cap explorers can be materially re-rating if the asset has defined resources/high-grade history, but asset quality cannot be assessed without the primary PDF.</p>
+    <p><span class="field-label">What changed:</span> A related securities issue was filed the same morning, consistent with a scrip-funded deal structure.</p>
+    <p><span class="field-label">Financial impact:</span> Not verified — consideration, project stage, vendor identity unconfirmed.</p>
+    <p><span class="field-label">Market/sector context:</span> Supportive — firm gold price keeps small-cap gold M&amp;A activity elevated.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Early-stage asset risk</li>
+      <li>Dilution from associated placement</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Primary announcement content; scale of associated placement/dilution.</p>
+    <p class="sources">Sources: ASX today's announcements feed.</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <div class="card-title">9. TM1 — Terra Metals — 9:18am — "Southwest Resource Drilling Returns 72m @ 2.04g/t 3E"</div>
+    <div class="tag-row">
+      <span class="tag">Exploration</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟢 Direction</span>
+      <span class="tag score">Score: 44/100</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> Continues a strong multi-month drilling campaign at the Southwest PGM-Cu-Ni discovery (Dante project), which has progressively extended strike (to ~1,350m in recent updates) ahead of a maiden Mineral Resource Estimate targeted Q1 2027. Four rigs reportedly still turning in December.</p>
+    <p><span class="field-label">What changed:</span> Another wide, reasonably high-grade intercept adds to the resource-definition database.</p>
+    <p><span class="field-label">Financial impact:</span> Pre-resource, pre-economic study — no NPV/IRR yet.</p>
+    <p><span class="field-label">Expectation/surprise:</span> In line with the pattern of strong assays through the campaign — continuation rather than step-change.</p>
+    <p><span class="field-label">Market/sector context:</span> Supportive — PGM and copper-nickel exploration continues to draw speculative interest.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Pre-resource/pre-economic; stock has likely already re-rated through the campaign</li>
+      <li>Small-cap liquidity risk</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Maiden MRE (Q1 2027); step-out results outside known strike extent.</p>
+    <p class="sources">Sources: <a href="https://smallcaps.com.au/article/terra-metals-extends-southwest-strike-with-high-grade-reef-ahead-of-maiden-mre">Smallcaps — Terra Metals</a>; <a href="https://www.marketindex.com.au/asx/tm1/announcements/southwest-returns-14m-3-13g-t-80m-1-30g-t-3e-6A1342678">Market Index — TM1</a></p>
+  </div>
+
+  <div class="catalyst-card dir-amber">
+    <div class="card-title">10. Multi-name trading halt cluster — unresolved — PPY, OB1, AVE, EMP, JLL, MFD, PHO + new halts ANX, LRV, RMY, NAE + TMX suspension</div>
+    <div class="tag-row">
+      <span class="tag">Trading Halt / Suspension</span>
+      <span class="tag">Price-sensitive: Yes</span>
+      <span class="tag">🟡 Direction</span>
+      <span class="tag score">Score: 38/100 (watch-list, not single-stock)</span>
+    </div>
+    <p><span class="field-label">Why it matters:</span> Seven names have now been halted across two full trading days with no confirmed resumption/outcome as of this scan. Four fresh halts (ANX, LRV, RMY, NAE) plus a suspension (TMX) were added this morning. Halted/suspended names are the highest-probability gappers whenever they resume, in either direction.</p>
+    <p><span class="field-label">What changed:</span> New halts this morning: ANX, LRV, RMY, NAE (reasons not disclosed in headline); TMX moved to "Suspension from Quotation" — a step beyond a standard halt, typically indicating a compliance/disclosure issue.</p>
+    <p><span class="field-label">Key risks:</span></p>
+    <ul>
+      <li>Extended halts can presage dilutive capital raisings or restructurings</li>
+      <li>TMX's suspension (stronger than a halt) warrants independent confirmation of reason before assuming any resumption timeline</li>
+    </ul>
+    <p><span class="field-label">What to watch:</span> Resumption/outcome announcements through the morning.</p>
+    <p class="sources">Sources: <code>reports/2026-12-17/1908_sweep.md</code>; <code>reports/2026-12-18/0815_sweep.md</code>; ASX today's announcements feed.</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>PPY, OB1, AVE, EMP, JLL, MFD, PHO</td><td>Various</td><td>Halted since ≤16 Dec</td><td>Not verified (carried over)</td><td>Still halted — no resumption in 9:34am feed</td><td>High — multi-day halts with no resolution</td></tr>
+      <tr><td>ANX</td><td>Anax Metals</td><td>9:27am</td><td>Not verified (historically capital-raising related)</td><td>New halt</td><td>Moderate</td></tr>
+      <tr><td>LRV</td><td>—</td><td>9:19am</td><td>Not verified</td><td>New halt</td><td>Moderate</td></tr>
+      <tr><td>RMY</td><td>—</td><td>9:12am</td><td>Not verified</td><td>New halt</td><td>Moderate</td></tr>
+      <tr><td>NAE</td><td>—</td><td>9:08am</td><td>Not verified</td><td>New halt</td><td>Moderate</td></tr>
+      <tr><td>TMX</td><td>—</td><td>9:13am</td><td>Not verified</td><td><strong>Suspension from Quotation</strong></td><td>High — suspensions typically signal unresolved compliance issues</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <p>No standalone quarterly/half-year results or guidance updates were identified as materially new beyond items already covered in Section 1 (AUB's FY27 guidance reaffirmation alongside its Tysers Live divestment). The bulk of substantial-holder notices, buy-back updates and dividend/distribution notices in the feed (AFI, ALL, ARF, BOQ, BXB, DOW, KAR, KGN, MMS, RMS, SIQ, TCF, TYR, WHF, XRO, and others) are routine and not treated as catalysts.</p>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>HZR</td><td>SPP — Offer Booklet + Access Letter issued</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>SPP follow-on typically modest dilution</td></tr>
+      <tr><td>EPX</td><td>Entitlement Offer &amp; Capital Raise — "successfully completed" 8:46am, plus multiple same-morning securities filings</td><td>Not verified</td><td>Not verified</td><td>Already executed</td><td>Not verified</td><td>Multiple concurrent filings suggest settlement/cleanup, not a new raise</td></tr>
+      <tr><td>RON</td><td>Placement — "Stephen McIntosh Chairman, Tony Manini Advisor, Placement" 9:19am</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Named senior personnel (Chairman/Advisor) involved in the placement itself</td><td>Governance angle worth noting — insider participation alongside senior appointments</td></tr>
+      <tr><td>BNZ</td><td>Proposed securities issue alongside Balter Gold acquisition</td><td>Not verified</td><td>Not verified</td><td>Likely scrip-funded</td><td>Acquisition funding</td><td>See Section 1 item 8</td></tr>
+      <tr><td>LRD</td><td>Placement completed + quotation application</td><td>Not verified</td><td>Not verified</td><td>Already executed</td><td>Not verified</td><td>Routine</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>TM1</td><td>PGM-Cu-Ni</td><td>72m @ 2.04g/t 3E, Southwest (Dante project)</td><td>Moderate-High</td><td>See Section 1 item 9; maiden MRE targeted Q1 2027</td></tr>
+      <tr><td>DLI</td><td>Gold</td><td>Yinnetharra drilling and high-grade gold rock chips</td><td>Not verified</td><td>Early-stage rock-chip results; assay widths/grades not confirmed</td></tr>
+      <tr><td>GLM</td><td>Gold-Antimony</td><td>High-grade gold-antimony intersected at Junee JV</td><td>Not verified</td><td>Antimony is a current critical-minerals theme (China export restrictions)</td></tr>
+      <tr><td>ENV</td><td>Rare earths (Dy/Tb)</td><td>Further high-grade Dy-Tb enriched IAC clays — East Salinas</td><td>Not verified</td><td>Ionic adsorption clay rare-earth plays are a hot thematic given heavy rare-earth supply concerns</td></tr>
+      <tr><td>MGU</td><td>Rare earths</td><td>Test work returns up to 770ppm D-TREO in fines</td><td>Not verified</td><td>Grade context not independently benchmarked</td></tr>
+      <tr><td>NHU</td><td>Battery metals (Sweden)</td><td>K4 drilling paused — cash remains intact</td><td>Negative, low materiality</td><td>Framed as deliberate/cash-preservation, still a negative newsflow headline</td></tr>
+      <tr><td>CUF/TMS/EMM</td><td>Copper-gold</td><td>Tennant Creek Alliance processing studies</td><td>High</td><td>See Section 1 item 3</td></tr>
+      <tr><td>VRC</td><td>Graphite</td><td>Alabama Refinery DFS</td><td>High</td><td>See Section 1 item 1</td></tr>
+      <tr><td>MI6</td><td>—</td><td>Early Works Agreement with Zenith for power at Bullabulling</td><td>Moderate</td><td>Power infrastructure deals typically precede, not represent, a development decision</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <ul>
+    <li><strong>US markets / ASX 200 futures</strong> — <em>NEUTRAL-TO-CONTRADICTED.</em> Same-session (17 Dec) close data could not be confirmed at scan time. The two most recently confirmed prior sessions showed a risk-off tone: futures down ~89pts (-1.01%) ahead of 16 Dec after a broad Wall Street selloff, and down ~48pts (-0.54%) ahead of 15 Dec on US-dollar strength. Not verified for the most recent session — flag for the midday sweep. This argues for caution on how enthusiastically the market prices today's positive small-cap news.</li>
+    <li><strong>Commodities</strong> — Not verified for today specifically. Gold price has structurally remained supportive of gold-explorer M&amp;A activity (see BNZ).</li>
+    <li><strong>AUD/rates</strong> — Not verified for today.</li>
+    <li><strong>Non-ASX-native catalyst check (US court/agency actions)</strong> — Re-ran the standing Dateline Resources (DTR)/Colosseum Ninth Circuit check: <strong>status unchanged</strong>. District Court denied both the company's and US Government's stay-pending-appeal applications in early November; both then sought a stay from a three-judge Ninth Circuit panel (NPCA opposing). No ruling found as of this scan — the August 2026 preliminary injunction remains in force. A dormant but live catalyst: any Ninth Circuit ruling would be a same-day price mover sourced from a US court docket, not an ASX filing.</li>
+    <li><strong>XYZ (Block, Inc.) — Form 8-K referencing DOJ (8:26am)</strong> — Flagging for ASX-listed CDI holders. Could not confirm today's 8-K content from search alone. Background: Block previously disclosed setting aside US$240m related to ongoing DOJ settlement talks over Cash App compliance allegations; the SEC's parallel probe already closed with no enforcement action. Not verified whether today's filing is a settlement finalisation or procedural — worth independent confirmation given CDI sensitivity to DOJ headlines.</li>
+  </ul>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watch-group watch-high">
+    <h4>🔥 High Priority</h4>
+    <ul>
+      <li><strong>VRC</strong> — Alabama graphite DFS; confirm actual NPV/IRR/capex once primary PDF accessible.</li>
+      <li><strong>AUB</strong> — Tysers Live divestment; clean capital-recycling story, guidance reaffirmed.</li>
+      <li><strong>CUF / TMS / EMM</strong> — Tennant Creek Alliance processing studies; three-way read-through.</li>
+      <li>Trading-halt cluster (PPY/OB1/AVE/EMP/JLL/MFD/PHO) — highest gap-risk if/when resolved.</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-mid">
+    <h4>👀 Watch</h4>
+    <ul>
+      <li><strong>CUP</strong> — Fitzpatricks acquisition; confirm deal terms.</li>
+      <li><strong>COH</strong> — CEO succession; low near-term price impact but watch commentary.</li>
+      <li><strong>EOS</strong> — US$37m RWS order; confirm customer/margin.</li>
+      <li><strong>VUL</strong> — EUR50m FDP capex saving; incremental positive.</li>
+      <li><strong>TM1</strong> — continuing strong Southwest drilling ahead of Q1 2027 maiden MRE.</li>
+      <li><strong>TMX</strong> — suspension from quotation; confirm reason before assuming resumption timeline.</li>
+      <li><strong>DTR</strong> — dormant Ninth Circuit Colosseum ruling could land any day.</li>
+      <li><strong>MPP</strong> — Target's Statement lodged ahead of the 22 Dec deadline; board recommendation not yet confirmed.</li>
+    </ul>
+  </div>
+
+  <div class="watch-group watch-low">
+    <h4>⚠️ Avoid/Low Priority</h4>
+    <ul>
+      <li><strong>NHU</strong> — drilling pause (Sweden), negative but low materiality, cash-preservation framing.</li>
+      <li><strong>BNZ</strong> — early-stage gold acquisition, deal quality unverified, likely scrip-dilutive.</li>
+      <li><strong>ANX/LRV/RMY/NAE</strong> — fresh halts with no disclosed reason; too little information until resumption.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <h3>1. VRC (Volt Resources)</h3>
+  <p><strong>Why it made the list:</strong> A DFS result (not just a scoping study) for a US-domestic graphite refinery is a genuine de-risking event for a nano-cap, in a sector with active policy tailwinds.</p>
+  <p><strong>What the market may be reacting to:</strong> Confirmation that the long-delayed DFS has landed and reads positively, following a funding round explicitly earmarked to complete it.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Whether today's NPV/IRR/capex beat, match, or undershoot the 2025 scoping study (US$136m NPV, 58% IRR); whether offtake or strategic-partner discussions are referenced.</p>
+  <p><strong>Biggest risk:</strong> Nano-cap execution risk — a good DFS is still years and multiple raisings from production; this project has already slipped schedule once.</p>
+  <p><strong>What to monitor:</strong> Same-day investor presentation; follow-up funding or US government support (a US$5.4m non-dilutive US Government award is already in hand).</p>
+
+  <h3>2. CUF / TMS / EMM (Tennant Creek Copper-Gold Alliance)</h3>
+  <p><strong>Why it made the list:</strong> Simultaneous releases from alliance members on a shared processing pathway suggest a real milestone in a government co-funded study, not routine newsflow.</p>
+  <p><strong>What the market may be reacting to:</strong> Clarity on capex-sharing/processing economics de-risking all three companies' deposits.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Primary PDFs for updated combined capex/NPV vs. CUF's standalone July 2025 scoping study (A$355m NPV, 59.7% IRR).</p>
+  <p><strong>Biggest risk:</strong> Three-party alliance economics are more complex to execute than single-owner projects; still pre-DFS for the shared facility.</p>
+  <p><strong>What to monitor:</strong> Alliance governance updates; CUF's separate consolidation to 100% Tennant Creek ownership (~January 2027).</p>
+
+  <h3>3. Trading halt cluster — PPY/OB1/AVE/EMP/JLL/MFD/PHO (+ ANX/LRV/RMY/NAE, suspension TMX)</h3>
+  <p><strong>Why it made the list:</strong> Not a single-name thesis, but the highest-probability source of outsized same-day price moves — multi-day unresolved halts statistically skew toward dilutive raisings or restructuring outcomes once lifted.</p>
+  <p><strong>What the market may be reacting to:</strong> Nothing yet — that's the point; these are pre-resolution.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Resumption/outcome announcements through the morning session.</p>
+  <p><strong>Biggest risk:</strong> Information asymmetry — halted-stock news is unknown until released; any reaction is necessarily reactive, not predictive.</p>
+  <p><strong>What to monitor:</strong> ASX feed continuously through market open for resumption notices on all seven legacy names plus TMX's suspension reason.</p>
+
+  <div class="closing-box">
+    <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>VRC</strong> — Alabama Graphite Refinery DFS — Score 62 — First DFS-stage confirmation for a US-domestic critical-minerals refinery project, in a policy-supportive sector, though exact figures remain unverified.</li>
+      <li><strong>AUB</strong> — Tysers Live divestment (£74m) — Score 55 — Clean, guidance-neutral capital recycling from a large-cap insurance broker.</li>
+      <li><strong>CUF/TMS/EMM</strong> — Tennant Creek Alliance processing studies — Score 58 — Coordinated multi-company disclosure suggesting a real economic milestone on shared infrastructure for two advancing copper-gold juniors.</li>
+    </ol>
+    <h3>Key market-wide risks today</h3>
+    <ul>
+      <li><strong>Confirmed-data gap:</strong> Could not verify the most recent (17 Dec) ASX 200 close or overnight Wall Street/commodity moves at scan time — the two most recently confirmed prior sessions both showed a risk-off tone, arguing for caution on how enthusiastically today's catalysts get priced.</li>
+      <li><strong>Unresolved multi-day trading halts</strong> (seven names) plus a fresh suspension (TMX) represent concentrated, name-specific gap risk that could surface at any point in the session.</li>
+      <li><strong>Primary-source access constraints:</strong> Several of today's highest-scored catalysts (VRC DFS figures, CUF/TMS/EMM study economics, EOS contract terms, VUL FDP specifics, CUP deal terms) could not be verified against primary ASX PDFs this scan — treat headline-level materiality as provisional.</li>
+      <li><strong>MPP takeover situation:</strong> Target's Statement lodged ahead of its 22 December deadline; board recommendation content not yet accessible.</li>
+      <li><strong>Dormant US litigation catalyst (DTR):</strong> A Ninth Circuit ruling on the Colosseum injunction stay could land without warning, sourced from a US court docket rather than standard ASX screening.</li>
+    </ul>
+  </div>
+
+  <footer>
+    Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> (fetched ~9:34am AEDT) · <a href="https://www.marketindex.com.au/asx/vrc/announcements/graphite-refinery-study-confirms-strong-project-economics-6A1268801">Market Index — VRC</a> · <a href="https://stockwirex.com/asx-stock-news/financials-fintech/aub-group-tysers-live-divestment-december-2026/">StockWireX — AUB</a> · <a href="https://stockwirex.com/asx-stock-news/biotech-health/coh-cochlear-anthony-bishop-ceo-succession-december-2026">StockWireX — COH</a> · <a href="https://stockwirex.com/asx-stock-news/industrials/cup-count-ltd-fitzpatricks-acquisition-december-2026">StockWireX — CUP</a> · <a href="https://www.capitalbrief.com/briefing/cochlear-taps-europe-boss-anthony-bishop-as-ceo-as-dig-howitt-retires-28c08e5e-8c5f-4da3-82d2-a17a6c0912fa/">Capital Brief</a> · <a href="https://www.miningweekly.com/article/cufe-scoping-study-highlights-potential-of-tennant-creek-coppergold-project-2025-07-29">Mining Weekly — CuFe</a> · <a href="https://www.miningweekly.com/article/tennant-creek-alliance-receives-grants-for-shared-processing-study-2026-02-03">Mining Weekly — Alliance</a> · <a href="https://smallcaps.com.au/article/terra-metals-extends-southwest-strike-with-high-grade-reef-ahead-of-maiden-mre">Smallcaps — Terra Metals</a> · <a href="https://www.sharecafe.com.au/2026/12/08/metro-performance-glass-receives-full-takeover-offer-from-amari-metals-australia/">Sharecafe — MPP</a> · <a href="https://www.nzx.com/announcements/456503">NZX — MPP/MPG</a> · <a href="https://kalkine.com.au/news/announcements/dateline-resources-and-us-government-file-ninth-circuit-stay-motions-over-colosseum-injunction">Kalkine — DTR</a> · <code>reports/2026-12-17/1908_sweep.md</code> · <code>reports/2026-12-18/0815_sweep.md</code> for continuity.
+  </footer>
+
+</div>
+</body>
+</html>
