@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 18 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1d23;
+    --muted: #5b6270;
+    --border: #d9dce1;
+    --accent: #2451a3;
+    --card-bg: #f7f8fa;
+    --green-bg: #eafaf0;
+    --green-border: #22a85e;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff6e0;
+    --amber-border: #d99a1a;
+    --row-alt: #f2f4f7;
+    --table-header: #e7eaf0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171c;
+      --text: #e7e9ee;
+      --muted: #9aa1ae;
+      --border: #30343c;
+      --accent: #7ba6e8;
+      --card-bg: #1d2026;
+      --green-bg: #113322;
+      --green-border: #2fae6c;
+      --red-bg: #3a1a1a;
+      --red-border: #e06464;
+      --amber-bg: #3a2f10;
+      --amber-border: #e0ac2f;
+      --row-alt: #1a1d23;
+      --table-header: #23262e;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15171c;
+    --text: #e7e9ee;
+    --muted: #9aa1ae;
+    --border: #30343c;
+    --accent: #7ba6e8;
+    --card-bg: #1d2026;
+    --green-bg: #113322;
+    --green-border: #2fae6c;
+    --red-bg: #3a1a1a;
+    --red-border: #e06464;
+    --amber-bg: #3a2f10;
+    --amber-border: #e0ac2f;
+    --row-alt: #1a1d23;
+    --table-header: #23262e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0 16px 60px;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 32px 0 6px;
+    color: var(--accent);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 26px 0 8px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+  }
+  .disclaimer {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin: 18px 0 28px;
+  }
+  .whatsnew {
+    background: var(--card-bg);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 0.93rem;
+    margin: 0 0 28px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 14px 0 26px;
+    font-size: 0.92rem;
+  }
+  caption { text-align: left; font-size: 0.85rem; color: var(--muted); margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-header);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) {
+    background: var(--row-alt);
+  }
+  .card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 0 0 22px;
+    background: var(--card-bg);
+    border-left-width: 6px;
+  }
+  .card.dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 10%); }
+  .card.dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 10%); }
+  .card.dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 10%); }
+  .card h3 { margin-top: 0; }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 6px 0 12px;
+    font-size: 0.85rem;
+  }
+  .tag {
+    background: var(--table-header);
+    border-radius: 20px;
+    padding: 3px 11px;
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .score {
+    font-weight: 700;
+  }
+  .field-label {
+    font-weight: 600;
+    margin-top: 10px;
+    display: block;
+  }
+  ul.risks { margin: 4px 0 0 0; padding-left: 20px; }
+  ul.risks li { margin-bottom: 3px; }
+  .sources { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); }
+  .watchlist-group {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--green-bg); border-color: var(--green-border); }
+  .watchlist-group.watch { background: var(--amber-bg); border-color: var(--amber-border); }
+  .watchlist-group.avoid { background: var(--red-bg); border-color: var(--red-border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 6px 0 0 0; padding-left: 20px; }
+  .watchlist-group li { margin-bottom: 6px; }
+  .research-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    background: var(--card-bg);
+  }
+  .research-card h3 { margin-top: 0; }
+  .research-card dl { margin: 0; }
+  .research-card dt { font-weight: 600; margin-top: 8px; }
+  .research-card dd { margin: 2px 0 0 0; }
+  .bottom-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 26px 0;
+  }
+  .bottom-box ol, .bottom-box ul { padding-left: 22px; }
+  .bottom-box li { margin-bottom: 8px; }
+  footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  code { background: var(--table-header); padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>ASX Afternoon Catalyst Report</h1>
+<p class="meta"><strong>Date:</strong> 18 December 2026 &nbsp;|&nbsp; <strong>Scan time:</strong> ~3:45pm AEDT (Melbourne), ~15 minutes before the 4:00pm close</p>
+<p class="meta"><strong>Announcements reviewed:</strong> ~398 (full ASX today's-announcements feed, 7:30am–3:41pm AEDT) &nbsp;|&nbsp; <strong>Material announcements found:</strong> ~14 &nbsp;|&nbsp; <strong>High-priority candidates:</strong> 9</p>
+
+<div class="whatsnew">
+<strong>What's new vs carried over:</strong> The 9:35am full report and the two midday sweeps already covered the morning catalyst wave. This report does not re-report those catalysts' substance in full. Its main value-add: (1) confirmed, primary-source intraday price reactions for the morning's top names, obtained directly from ASX's own market-data API at scan time; (2) genuinely new announcements since 9:35am (IGO's tax-assessment escalation, RMY's entitlement-offer terms, weak MEL offer take-up); and (3) a verified, zero-ambiguity finding that the entire 12-name trading-halt/suspension cluster remains completely unresolved heading into the weekend close.
+</div>
+
+<div class="disclaimer">
+<strong>Research/screening tool only — not financial advice.</strong> Nothing in this report is a recommendation to buy, sell, enter or short any security. All figures are sourced as noted; anything not confirmed against a primary ASX filing is explicitly marked <strong>Not verified</strong>.
+</div>
+
+<h2>Section 1 — Top Catalysts</h2>
+
+<div class="card dir-amber">
+<h3>1. Trading halt/suspension cluster — 12 names — unresolved through the entire session</h3>
+<div class="tag-row">
+  <span class="tag">Trading Halt / Suspension</span>
+  <span class="tag">Price-sensitive: Yes (group)</span>
+  <span class="tag">🟡 Direction</span>
+  <span class="tag score">Score: 40/100</span>
+</div>
+<p><strong>Why it matters:</strong> As of this scan, every one of the 12 names flagged across today's reports — the legacy cluster PPY, OB1, AVE, EMP, JLL, MFD (halted since 16–17 Dec) plus today's ANX, RMY, NAE, TMX (halt/suspension from this morning) and AUG, DWG (halted later this morning) — shows zero traded volume for the entire session, confirmed directly against ASX's own market-data feed at ~3:45pm. None has resumed trading.</p>
+<span class="field-label">What changed</span>
+<p>ANX and RMY both released detailed explanatory announcements this morning (Whim Creek consolidation + US$50m funding/offtake; entitlement offer + convertible note terms) but neither stock has resumed trading despite the news being out for 5+ hours.</p>
+<span class="field-label">Financial impact</span><p>Not applicable at the group level; varies by name.</p>
+<span class="field-label">Expectation/surprise</span><p>Increasingly surprising — standard ASX halts are capped at two trading days before resumption or formal suspension; several names are now past or at that boundary.</p>
+<span class="field-label">Market/sector context</span><p>Not applicable (idiosyncratic, name-specific cluster).</p>
+<span class="field-label">Technical/price-reaction context</span><p>Confirmed: all 12 tickers show priceChangePercent = 0 and volume = 0 in ASX's live header feed as of ~3:45pm AEDT.</p>
+<span class="field-label">Key risks</span>
+<ul class="risks">
+<li>Halts/suspensions outlasting the standard limit often precede capital raisings at steep discounts or adverse disclosures.</li>
+<li>TMX's "Suspension from Quotation" still has no disclosed reason after a full trading day.</li>
+<li>NAE carries an unexplained status code ("RE") in the market-data feed — not verified what this denotes.</li>
+</ul>
+<span class="field-label">What to watch</span><p>Any resumption/outcome notices before Monday's open; whether ANX/RMY formally resume now that their news is out.</p>
+<p class="sources"><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> (fetched ~3:45pm AEDT, full-day feed, 398 rows); ASX market-data header API (direct query, this scan); <code>reports/2026-12-18/0935_full.md</code>; <code>1015_sweep.md</code>; <code>1240_sweep.md</code>.</p>
+</div>
+
+<div class="card dir-green">
+<h3>2. VRC — Volt Resources — Alabama graphite DFS — confirmed +20% price reaction</h3>
+<div class="tag-row">
+  <span class="tag">Resource/Study upgrade</span>
+  <span class="tag">Price-sensitive: Yes</span>
+  <span class="tag">🟢 Direction</span>
+  <span class="tag score">Score: 66/100</span>
+</div>
+<p><strong>Why it matters:</strong> The 9:35am report flagged this DFS result as a potential top catalyst but could not obtain live price data. That gap is now closed: VRC is confirmed +20.0% intraday on 44.6 million shares traded — by far the highest relative volume of any name checked this scan, a strong liquid-for-its-size validation that the DFS is being read as genuinely positive.</p>
+<span class="field-label">What changed since 9:35am</span>
+<p>No new announcement; the market reaction is now confirmed rather than unverified. Independent searches still could not locate the specific DFS NPV/IRR/capex figures — only the superseded June 2025 scoping study (US$136m pre-tax NPV, 58% IRR) is published, so the DFS magnitude remains Not verified even though the market's directional read is confirmed.</p>
+<span class="field-label">Financial impact</span><p>Not verified (DFS figures); market cap only ~A$13.6m — traded value today (~A$134k) is modest in absolute terms despite the headline percentage move.</p>
+<span class="field-label">Expectation/surprise</span><p>The DFS itself was anticipated; the scale of today's price/volume response is the genuine surprise.</p>
+<span class="field-label">Market/sector context</span><p>Supportive — US critical-minerals/graphite policy tailwind.</p>
+<span class="field-label">Technical/price-reaction context</span><p>+20.0%, volume 44.58m shares, last $0.003, market cap ~A$13.6m.</p>
+<span class="field-label">Key risks</span>
+<ul class="risks">
+<li>Nano-cap, pre-revenue, DFS economics still unconfirmed.</li>
+<li>Historical schedule slippage on this project.</li>
+<li>A 20% move on a $0.003 stock with only ~A$134k traded value can reverse quickly.</li>
+</ul>
+<span class="field-label">What to watch</span><p>Primary DFS figures once accessible; whether the move holds into Monday or fades.</p>
+<p class="sources"><strong>Sources:</strong> ASX market-data header API (this scan); <code>reports/2026-12-18/0935_full.md</code> Section 1 item 1; <a href="https://www.tipranks.com/news/company-announcements/volt-resources-advances-alabama-graphite-refinery-with-positive-scoping-study">TipRanks — Volt Resources advances Alabama graphite refinery</a>.</p>
+</div>
+
+<div class="card dir-red">
+<h3>3. IGO — Update on Tianqi Tax Audit — formal assessments now issued</h3>
+<div class="tag-row">
+  <span class="tag">Litigation/Tax contingency</span>
+  <span class="tag">Price-sensitive: Not flagged, substance material</span>
+  <span class="tag">🔴 Direction</span>
+  <span class="tag score">Score: 55/100</span>
+</div>
+<p><strong>Why it matters:</strong> A genuine escalation, not a repeat of the 10 December update. On 10 Dec, IGO disclosed the ATO's audit concluded Part IVA anti-avoidance provisions apply to the 2021 Tianqi restructure, seeking ~A$239m from Tianqi Lithium Holdings (TLH) — but assessments had not yet been issued. Today's 10:09am announcement confirms assessments have now been issued, starting statutory clocks for objection/appeal and payment.</p>
+<span class="field-label">What changed</span>
+<p>IGO holds an indemnity covering 49% of certain tax liabilities, capped at a maximum of A$96.75m. Even though 49% of A$239m would exceed that cap, IGO states its maximum exposure is capped at A$96.75m, and anticipates a near-term indemnity payment may be required even while TLH/TLC/TLEA consider objecting.</p>
+<span class="field-label">Financial impact</span><p>Up to A$96.75m potential cash outflow against a ~A$3.7bn market cap (~2.6%) — meaningful but bounded and already largely flagged on 10 Dec.</p>
+<span class="field-label">Expectation/surprise</span><p>Low-to-moderate — the liability/cap were already disclosed; today's news is the formal procedural step.</p>
+<span class="field-label">Market/sector context</span><p>Neutral — company-specific matter, not a lithium-price read-through.</p>
+<span class="field-label">Technical/price-reaction context</span><p>+0.82% intraday (last $4.92, vol 2.82m shares) — muted, consistent with the market already pricing the 10 Dec disclosure.</p>
+<span class="field-label">Key risks</span>
+<ul class="risks">
+<li>Objection/appeal process could run for years with an uncertain outcome.</li>
+<li>IGO says payment may be required even pending appeal — a near-term cash-flow item regardless of ultimate legal outcome.</li>
+</ul>
+<span class="field-label">What to watch</span><p>Confirmation of payment timing; analyst revisions to near-term free cash flow; Tianqi's own ASX filings.</p>
+<p class="sources"><strong>Sources:</strong> <a href="https://www.marketindex.com.au/asx/igo/announcements/update-on-tianqi-tax-audit-6A1359900">Market Index — IGO Tianqi tax audit update</a>; <a href="https://businessnews.com.au/article/IGO-Tianqi-on-hook-for-239m-tax-bill">Business News — IGO/Tianqi $239m tax bill</a>; <code>1015_sweep.md</code> item 1.</p>
+</div>
+
+<div class="card dir-amber">
+<h3>4. RMY — Entitlement Offer & Convertible Note terms disclosed</h3>
+<div class="tag-row">
+  <span class="tag">Capital raising/Dilution</span>
+  <span class="tag">Price-sensitive: Yes</span>
+  <span class="tag">🟡 Direction</span>
+  <span class="tag score">Score: 42/100</span>
+</div>
+<p><strong>Why it matters:</strong> RMY has been halted since 9:12am with "reason not disclosed." Terms are now confirmed: a 1-for-3 non-renounceable entitlement offer at $0.01/share raising A$2.25m (underwritten A$1.40m; directors/substantial holders committing ~A$851k), plus a separate A$1.0m secured convertible note (12%, 24 months, converting at $0.01) — steeply dilutive for a micro-cap (~A$5.7m market cap).</p>
+<span class="field-label">Financial impact</span><p>A$3.25m total raised against a A$5.7m market cap — large relative to company size, implying substantial dilution for non-participants.</p>
+<span class="field-label">Expectation/surprise</span><p>Not verified vs prior guidance; the halt telegraphed something was coming, but the specific structure is new.</p>
+<span class="field-label">Technical/price-reaction context</span><p>Stock remains halted — zero volume.</p>
+<span class="field-label">Key risks</span>
+<ul class="risks">
+<li>Heavy dilution for non-participating shareholders.</li>
+<li>Fixed low conversion price creates an overhang.</li>
+<li>Single external underwriter (HD Capital Partners) concentrates counterparty reliance.</li>
+</ul>
+<span class="field-label">What to watch</span><p>Resumption of trading and the reopening price; whether the raise fully completes.</p>
+<p class="sources"><strong>Sources:</strong> ASX announcements (idsId 03180462, 03180463, 10:15am); <code>1240_sweep.md</code>.</p>
+</div>
+
+<div class="card dir-amber">
+<h3>5. ANX — Whim Creek consolidation + US$50m funding/offtake — stock still halted</h3>
+<div class="tag-row">
+  <span class="tag">Acquisition/Financing</span>
+  <span class="tag">Price-sensitive: Yes</span>
+  <span class="tag">🟡 Direction</span>
+  <span class="tag score">Score: 45/100</span>
+</div>
+<p><strong>Why it matters:</strong> ANX released two announcements at 9:39–9:40am — Whim Creek consolidation and US$50m funding/offtake partner selection — which, if accurate, would meaningfully de-risk its copper project. No independent confirmation of terms/counterparty has been found, and the stock has not resumed trading more than five hours after the news.</p>
+<span class="field-label">Financial impact</span><p>Not verified.</p>
+<span class="field-label">Technical/price-reaction context</span><p>Zero volume, zero price change — halted all session.</p>
+<span class="field-label">Key risks</span><ul class="risks"><li>Headline-only information with no independent confirmation.</li><li>Continued halt beyond the news release is itself a flag worth resolving.</li></ul>
+<span class="field-label">What to watch</span><p>Resumption notice and reopening price; any follow-up clarifying announcement.</p>
+<p class="sources"><strong>Sources:</strong> ASX announcements (idsId 03180398, 03180402); ASX market-data header API (this scan); <code>1015_sweep.md</code> item 1.</p>
+</div>
+
+<div class="card dir-green">
+<h3>6. VUL — Vulcan Energy Resources — confirmed +9.2% reaction</h3>
+<div class="tag-row">
+  <span class="tag">Production/Capex update</span>
+  <span class="tag">Price-sensitive: Yes</span>
+  <span class="tag">🟢 Direction</span>
+  <span class="tag score">Score: 58/100</span>
+</div>
+<p><strong>Why it matters:</strong> VUL's "optimised FDP unlocks potential EUR50m capital savings" for the Lionheart project is now confirmed by the market: +9.18% intraday on 5.94m shares (~A$7.9m traded value) — a liquid, meaningful move for a mid-cap development name.</p>
+<span class="field-label">Financial impact</span><p>EUR50m saving (~2% of total capex) is modest in proportion but genuine; the market's reaction suggests a credible incremental de-risking read.</p>
+<span class="field-label">Market/sector context</span><p>Mixed — lithium prices remain subdued, but Vulcan's combined lithium/geothermal model is less purely commodity-sensitive.</p>
+<span class="field-label">Technical/price-reaction context</span><p>+9.18%, last $1.3375, vol 5.94m shares, market cap ~A$586m.</p>
+<span class="field-label">Key risks</span><ul class="risks"><li>Pre-first-production; novel-process execution risk.</li><li>German permitting timelines.</li></ul>
+<p class="sources"><strong>Sources:</strong> ASX market-data header API (this scan); <code>0935_full.md</code> Section 1 item 7.</p>
+</div>
+
+<div class="card dir-green">
+<h3>7. CUP — Count Limited — confirmed +7.4% reaction</h3>
+<div class="tag-row">
+  <span class="tag">Acquisition</span>
+  <span class="tag">Price-sensitive: Yes</span>
+  <span class="tag">🟢 Direction</span>
+  <span class="tag score">Score: 56/100</span>
+</div>
+<p><strong>Why it matters:</strong> Count's Fitzpatricks Financial Group acquisition (reported ~$32.1m, ~$2.1bn FUM/advice added) has drawn a firm market response: +7.37% on ~994k shares (~A$1.8m traded value) — stronger than a "non-step-change" framing might suggest.</p>
+<span class="field-label">Expectation/surprise</span><p>Direction expected; the strength of today's reaction is the surprise.</p>
+<span class="field-label">Technical/price-reaction context</span><p>+7.37%, last $1.82, vol 994,494 shares, market cap ~A$394m.</p>
+<span class="field-label">Key risks</span><ul class="risks"><li>Integration risk across concurrent acquisitions.</li><li>Funding/dilution risk if scrip-heavy.</li><li>Adviser retention.</li></ul>
+<p class="sources"><strong>Sources:</strong> ASX market-data header API (this scan); <code>0935_full.md</code> Section 1 item 4.</p>
+</div>
+
+<div class="card dir-green">
+<h3>8. BNZ — Benz Mining Corp. — Balter Gold Project — confirmed +5.8% (name correction)</h3>
+<div class="tag-row">
+  <span class="tag">Acquisition/Exploration</span>
+  <span class="tag">Price-sensitive: Yes</span>
+  <span class="tag">🟢 Direction</span>
+  <span class="tag score">Score: 50/100</span>
+</div>
+<p><strong>Correction to the 9:35am report:</strong> ticker BNZ is <strong>Benz Mining Corp.</strong>, not "Bonanza Gold" as stated this morning. The "Balter Gold Project Acquisition" announcement (8:20am) is confirmed genuine. Market reaction: +5.81% on ~1.02m shares (~A$4.65m traded value) at a ~A$1.63bn market cap — a liquid, real move.</p>
+<span class="field-label">Financial impact</span><p>Not verified — deal consideration and project stage remain unconfirmed.</p>
+<span class="field-label">Technical/price-reaction context</span><p>+5.81%, last $4.55, vol 1.02m shares, market cap ~A$1.63bn.</p>
+<span class="field-label">Key risks</span><ul class="risks"><li>Deal terms/dilution from associated securities issue unverified.</li><li>Early-stage asset risk typical of exploration-stage gold acquisitions.</li></ul>
+<p class="sources"><strong>Sources:</strong> ASX feed (idsId 03180238, 03180240, 8:20am); ASX market-data header API (this scan); <a href="https://tipranks.com/news/company-announcements/benz-mining-expands-with-australian-gold-projects">TipRanks — Benz Mining announcements</a>.</p>
+</div>
+
+<div class="card dir-amber">
+<h3>9. DTR — Dateline Resources — unexplained +4.6% move on heavy volume</h3>
+<div class="tag-row">
+  <span class="tag">Litigation (dormant)</span>
+  <span class="tag">Price-sensitive: Not confirmed</span>
+  <span class="tag">🟡 Direction</span>
+  <span class="tag score">Score: 38/100</span>
+</div>
+<p><strong>Why it matters:</strong> DTR is +4.60% on 10.45m shares (~A$951k traded value) — a real, liquid move — but repeated searches found no fresh Ninth Circuit ruling or any dated news for 18 Dec 2026 on the Colosseum injunction-stay matter. The move's cause is genuinely unverified.</p>
+<span class="field-label">Technical/price-reaction context</span><p>+4.60%, last $0.091, vol 10.45m shares, market cap ~A$349m.</p>
+<span class="field-label">Key risks</span><ul class="risks"><li>A Ninth Circuit ruling could land without warning and move the stock via a US court docket, independent of ASX announcements.</li></ul>
+<span class="field-label">What to watch</span><p>Any Ninth Circuit filing or ruling; ASX announcements from the company directly.</p>
+<p class="sources"><strong>Sources:</strong> ASX market-data header API (this scan); <a href="https://investingnews.com/doj-and-dow-move-to-support-resumption-of-operations-at-colosseum/">Investing News — DoJ/DoW support resumption at Colosseum</a>; <code>0935_full.md</code> Section 6.</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time halted</th><th>Reason</th><th>Status at 3:45pm</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td>PPY, OB1, AVE, EMP, JLL, MFD</td><td>Various</td><td>Since ≤16 Dec</td><td>Not verified (carried over)</td><td>Confirmed zero volume all session — still unresolved</td><td>High — multi-day halts now heading into the weekend</td></tr>
+<tr><td>ANX</td><td>Anax Metals</td><td>9:27am</td><td>Explained 9:39–40am (Whim Creek + US$50m funding/offtake)</td><td>Still zero volume despite explanatory news</td><td>High — unusual trading hasn't resumed</td></tr>
+<tr><td>RMY</td><td>RMA Global</td><td>9:12am</td><td>Explained 10:15–11:46am (entitlement offer + convertible notes)</td><td>Still zero volume</td><td>Moderate-High — reopening price is the real signal</td></tr>
+<tr><td>NAE</td><td>—</td><td>9:08am</td><td>Not verified; status code "RE"</td><td>Still halted</td><td>Moderate</td></tr>
+<tr><td>TMX</td><td>—</td><td>9:13am</td><td>Not verified</td><td>Suspension from Quotation — still unresolved</td><td>High — suspensions indicate unresolved compliance/disclosure issues</td></tr>
+<tr><td>AUG</td><td>—</td><td>9:35am</td><td>Not verified</td><td>Still halted</td><td>Moderate</td></tr>
+<tr><td>DWG</td><td>—</td><td>9:45am</td><td>Not verified</td><td>Still halted</td><td>Moderate</td></tr>
+</tbody>
+</table>
+<p>All 12 names above show confirmed zero traded volume for the full session via direct query of ASX's own market-data feed at ~3:45pm AEDT.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No standalone quarterly/half-year results releases were identified as new since 9:35am. The main guidance-relevant item is IGO's Tianqi tax-assessment escalation (Section 1 item 3). AUB's FY27 underlying NPAT guidance (reaffirmed this morning) saw a muted +0.12% price reaction today.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>RMY</td><td>A$2.25m entitlement offer + A$1.0m convertible notes</td><td>$0.01/share</td><td>Not verified (halted)</td><td>Heavy — 1-for-3, notes at fixed $0.01</td><td>Balance-sheet support (inferred)</td><td>A$1.40m underwritten; directors ~$851k committed</td></tr>
+<tr><td>MEL</td><td>Entitlement Offer Results (10:30am)</td><td>Not verified</td><td>Not verified</td><td>Weak take-up — only A$279,896 cash raised; shortfall absorbed by underwriter + debt-for-equity</td><td>Not verified</td><td>Mild negative signal on shareholder confidence</td></tr>
+<tr><td>CZN</td><td>Cleansing Prospectus + issue + quotation (2:26–2:57pm)</td><td>Not verified</td><td>Not verified</td><td>Already executed (post-placement cleanup)</td><td>Not verified</td><td>Traded value only ~A$635 today — too illiquid for the +10% move to be meaningful</td></tr>
+<tr><td>KLV</td><td>No raise — product update (Apple Pay live)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Traded value only ~A$8,150 — too illiquid for the +4.6% move to be meaningful</td></tr>
+<tr><td>HAR, SP3, EMN</td><td>Oversubscribed placement / Placement+Entitlement / Equity raising</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Carried over, routine small-cap dilutive raisings</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>VRC</td><td>Graphite</td><td>Alabama Refinery DFS</td><td>High</td><td>Confirmed +20% price reaction on heavy relative volume</td></tr>
+<tr><td>BNZ</td><td>Gold</td><td>Balter Gold Project acquisition</td><td>Moderate</td><td>Confirmed +5.8% reaction; name-corrected to Benz Mining Corp.</td></tr>
+<tr><td>DTR</td><td>Gold/REE</td><td>No new drilling — litigation-adjacent</td><td>Moderate (unexplained move)</td><td>+4.6% move with no confirmed news trigger found</td></tr>
+<tr><td>CUF/TMS/EMM</td><td>Copper-gold</td><td>Tennant Creek Alliance studies (carryover)</td><td>High substance, but 0% price reaction today</td><td>Market appears to have shrugged despite coordinated disclosure</td></tr>
+<tr><td>TM1</td><td>PGM-Cu-Ni</td><td>Southwest drilling (carryover)</td><td>Moderate</td><td>Flat price reaction; maiden MRE still targeted Q1 2027</td></tr>
+<tr><td>AXM</td><td>Gold-Ag-Zn-Pb-Cu</td><td>Mineral Resource Growth at Commonwealth (10:05am)</td><td>Not verified</td><td>Scale of upgrade unconfirmed against primary source</td></tr>
+</tbody>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<ul>
+<li><strong>ASX 200 (intraday, ~3:45pm AEDT):</strong> +0.50%, last 8,768.3 — sourced directly from ASX's own market-data feed this scan. <strong>SUPPORTED</strong> — a modestly positive session, consistent with several liquid small/mid-cap movers (VUL, CUP, BNZ) posting confirmed gains.</li>
+<li><strong>US overnight / commodities / AUD:</strong> Not verified for the specific 17 Dec (US)/18 Dec (AEDT) session — only stale 15–16 December data was found (risk-off tone on 16 Dec; gold/copper figures that may not reflect the close). Flag as a genuine data gap.</li>
+<li><strong>Non-ASX-native catalyst check:</strong> Re-ran the DTR/Colosseum Ninth Circuit check and a broader DOJ/court search — no fresh ruling found dated 18 December 2026. Remains dormant but live; independent monitoring (CourtListener/company IR) would be more reliable than search engines alone.</li>
+<li><strong>Sector read-through:</strong> Gold-linked/related small-mid caps all showed confirmed liquid gains today — NEUTRAL read for the halt cluster, which remains unresolved regardless of the index's modestly positive session.</li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group high">
+<h3>🔥 High Priority</h3>
+<ul>
+<li><strong>Trading halt/suspension cluster (12 names)</strong> — confirmed zero volume all session; maximum gap risk into Monday.</li>
+<li><strong>VRC</strong> — confirmed +20% reaction on heavy relative volume; DFS figures still unverified.</li>
+<li><strong>IGO</strong> — Tianqi tax assessments now formally issued; A$96.75m capped exposure.</li>
+<li><strong>RMY</strong> — dilutive terms confirmed; still halted — reopening price is the next signal.</li>
+<li><strong>ANX</strong> — funding/offtake news out but stock still not resumed; worth confirming why.</li>
+</ul>
+</div>
+
+<div class="watchlist-group watch">
+<h3>👀 Watch</h3>
+<ul>
+<li><strong>VUL</strong> — confirmed +9.2% reaction; incremental capex-saving positive.</li>
+<li><strong>CUP</strong> — confirmed +7.4% reaction to Fitzpatricks acquisition.</li>
+<li><strong>BNZ (Benz Mining Corp.)</strong> — confirmed +5.8% reaction; terms unverified.</li>
+<li><strong>DTR</strong> — unexplained +4.6% move; dormant Ninth Circuit ruling could land any day.</li>
+<li><strong>CUF/TMS/EMM</strong> — flat price reaction despite coordinated disclosure.</li>
+<li><strong>MEL</strong> — weak entitlement-offer take-up; mild negative signal.</li>
+<li><strong>TMX</strong> — suspension from quotation remains unresolved and unexplained.</li>
+</ul>
+</div>
+
+<div class="watchlist-group avoid">
+<h3>⚠️ Avoid/Low Priority</h3>
+<ul>
+<li><strong>CZN, KLV</strong> — large % moves but traded value of ~A$635 and ~A$8,150 respectively is too thin for real signal.</li>
+<li><strong>NAE, AUG, DWG</strong> — fresh halts with no disclosed reason; too little information until resumption.</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<div class="research-card">
+<h3>1. VRC (Volt Resources)</h3>
+<dl>
+<dt>Why it made the list</dt><dd>The only morning catalyst with a confirmed, strongly positive, liquid-for-its-size market reaction today (+20%, 44.6m shares).</dd>
+<dt>What the market may be reacting to</dt><dd>Confirmation that a long-delayed DFS has landed and reads positively for a US-domestic graphite refinery.</dd>
+<dt>What would confirm/invalidate the thesis</dt><dd>Access to the primary DFS figures versus the 2025 scoping study; whether the move holds past today.</dd>
+<dt>Biggest risk</dt><dd>Nano-cap execution risk; a 20% move on a $0.003 stock with only ~A$134k traded value can unwind quickly.</dd>
+<dt>What to monitor</dt><dd>Primary DFS figures; follow-up funding/government-support announcements.</dd>
+</dl>
+</div>
+
+<div class="research-card">
+<h3>2. The 12-name trading halt/suspension cluster</h3>
+<dl>
+<dt>Why it made the list</dt><dd>Highest-probability source of outsized moves at Monday's reopen — a 2-3 day pile-up confirmed completely untraded heading into a weekend.</dd>
+<dt>What the market may be reacting to</dt><dd>Nothing yet — pre-resolution by construction; ANX and RMY released news but still haven't reopened.</dd>
+<dt>What would confirm/invalidate the thesis</dt><dd>Resumption/outcome announcements before Monday's open; reopening prices for ANX and RMY.</dd>
+<dt>Biggest risk</dt><dd>Information asymmetry — outcomes for unresolved halts skew toward dilutive raises or adverse disclosures.</dd>
+<dt>What to monitor</dt><dd>ASX announcements feed through the weekend and into Monday's pre-open.</dd>
+</dl>
+</div>
+
+<div class="research-card">
+<h3>3. IGO (Tianqi tax assessment escalation)</h3>
+<dl>
+<dt>Why it made the list</dt><dd>A genuine procedural escalation on a large-cap, balance-sheet-relevant contingency, even though the price reaction suggests it was largely priced in.</dd>
+<dt>What the market may be reacting to</dt><dd>Confirmation the A$96.75m capped exposure is moving toward a near-term cash item.</dd>
+<dt>What would confirm/invalidate the thesis</dt><dd>Confirmation of payment timing; analyst commentary on free-cash-flow impact; TLH/TLC/TLEA's appeal filings.</dd>
+<dt>Biggest risk</dt><dd>The dispute could run for years on appeal, meaning "issued" status may not translate into near-term cash outflow.</dd>
+<dt>What to monitor</dt><dd>Any IGO follow-up disclosure on payment timing or appeal status into early 2027.</dd>
+</dl>
+</div>
+
+<div class="bottom-box">
+<h3>Today's 3 most important catalysts</h3>
+<ol>
+<li><strong>VRC</strong> — Alabama Graphite Refinery DFS — Score 66 — Confirmed +20% price reaction on heavy relative volume validates the morning's top catalyst, though underlying DFS figures remain unconfirmed.</li>
+<li><strong>IGO</strong> — Tianqi tax assessments issued — Score 55 — Large-cap balance-sheet contingency escalates to "formal assessment on foot," with a disclosed A$96.75m exposure cap.</li>
+<li><strong>VUL</strong> — Optimised FDP capex savings — Score 58 — Confirmed +9.2% liquid reaction to a genuine de-risking update for the Lionheart project.</li>
+</ol>
+</div>
+
+<div class="bottom-box">
+<h3>Key market-wide risks today</h3>
+<ul>
+<li><strong>Confirmed, unresolved 12-name halt/suspension cluster:</strong> the single largest concentrated risk heading into the weekend.</li>
+<li><strong>Data gaps on overnight/commodity context:</strong> no reliable same-day figures for Wall Street, gold, copper, iron ore or AUD; only the ASX 200's own intraday level is verified.</li>
+<li><strong>ANX and RMY still not trading despite news being out:</strong> worth independent confirmation of why before assuming a clean Monday resumption.</li>
+<li><strong>Dormant US litigation catalyst (DTR):</strong> a Ninth Circuit ruling could land without warning; today's unexplained +4.6% move underscores the overhang.</li>
+<li><strong>Thin-liquidity false positives:</strong> CZN and KLV showed large percentage moves on trivial dollar volume — a reminder that percentage screens alone can mislead.</li>
+</ul>
+</div>
+
+<footer>
+<p><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> (fetched ~3:45pm AEDT, full-day feed); ASX market-data header API <code>asx.api.markitdigital.com</code> (direct queries, this scan); <a href="https://www.marketindex.com.au/asx/igo/announcements/update-on-tianqi-tax-audit-6A1359900">Market Index — IGO Tianqi update</a>; <a href="https://businessnews.com.au/article/IGO-Tianqi-on-hook-for-239m-tax-bill">Business News — IGO/Tianqi tax bill</a>; <a href="https://www.tipranks.com/news/company-announcements/volt-resources-advances-alabama-graphite-refinery-with-positive-scoping-study">TipRanks — Volt Resources</a>; <a href="https://tipranks.com/news/company-announcements/benz-mining-expands-with-australian-gold-projects">TipRanks — Benz Mining</a>; <a href="https://investingnews.com/doj-and-dow-move-to-support-resumption-of-operations-at-colosseum/">Investing News — Colosseum</a>; <code>reports/2026-12-18/0935_full.md</code>; <code>1015_sweep.md</code>; <code>1240_sweep.md</code> for continuity.</p>
+</footer>
+
+</div>
+</body>
+</html>
