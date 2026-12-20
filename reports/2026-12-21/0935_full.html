@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Pre-Market Catalyst Report — 21 Dec 2026, 09:35</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card-bg: #ffffff;
+    --text: #1b1f24;
+    --muted: #5b6472;
+    --border: #e1e4e9;
+    --accent: #2563eb;
+    --green-bg: #eafbf1;
+    --green-border: #22a06b;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff8e6;
+    --amber-border: #d99a1b;
+    --table-head: #eef1f5;
+    --table-alt: #fafbfc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161a;
+      --card-bg: #1d2026;
+      --text: #e7e9ec;
+      --muted: #9aa3af;
+      --border: #30343c;
+      --accent: #5b8cff;
+      --green-bg: #0f2a1d;
+      --green-border: #2fa972;
+      --red-bg: #2c1515;
+      --red-border: #e06464;
+      --amber-bg: #2b2412;
+      --amber-border: #e3ab3a;
+      --table-head: #25292f;
+      --table-alt: #202329;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161a;
+    --card-bg: #1d2026;
+    --text: #e7e9ec;
+    --muted: #9aa3af;
+    --border: #30343c;
+    --accent: #5b8cff;
+    --green-bg: #0f2a1d;
+    --green-border: #2fa972;
+    --red-bg: #2c1515;
+    --red-border: #e06464;
+    --amber-bg: #2b2412;
+    --amber-border: #e3ab3a;
+    --table-head: #25292f;
+    --table-alt: #202329;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  header.report-header {
+    padding: 32px 0 20px;
+    border-bottom: 2px solid var(--border);
+    margin-bottom: 28px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .disclaimer {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: var(--amber-bg);
+    border-left: 4px solid var(--amber-border);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.08rem;
+    margin: 28px 0 10px;
+  }
+  .catalyst-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 20px;
+  }
+  .dir-green { border-left-color: var(--green-border); }
+  .dir-red { border-left-color: var(--red-border); }
+  .dir-amber { border-left-color: var(--amber-border); }
+  .cat-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .cat-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .score-badge {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--table-head);
+    color: var(--muted);
+    border: 1px solid var(--border);
+  }
+  .tagline {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .cat-card-section {
+    margin: 8px 0;
+  }
+  .cat-card-section strong {
+    display: inline;
+  }
+  ul.risks {
+    margin: 6px 0;
+    padding-left: 20px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 24px;
+    font-size: 0.92rem;
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-head);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) {
+    background: var(--table-alt);
+  }
+  .not-verified {
+    color: var(--muted);
+    font-style: italic;
+  }
+  .watch-group {
+    margin-bottom: 18px;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .watch-high { background: var(--green-bg); border-left: 5px solid var(--green-border); }
+  .watch-med { background: var(--amber-bg); border-left: 5px solid var(--amber-border); }
+  .watch-low { background: var(--red-bg); border-left: 5px solid var(--red-border); }
+  .watch-group h4 { margin: 0 0 8px; }
+  .watch-group ul { margin: 0; padding-left: 20px; }
+  .final-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 18px 0;
+  }
+  .sources {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.7;
+    word-break: break-word;
+  }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); }
+  .pill {
+    display: inline-block;
+    font-size: 0.78rem;
+    padding: 1px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    margin-right: 4px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="report-header">
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Monday 21 December 2026 &nbsp;|&nbsp;
+    <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) &nbsp;|&nbsp;
+    <strong>Announcements reviewed:</strong> 233 &nbsp;|&nbsp;
+    <strong>Material items found:</strong> ~35 of 66 price-sensitive &nbsp;|&nbsp;
+    <strong>High-priority candidates:</strong> 9
+  </div>
+  <div class="disclaimer">
+    Research/screening tool only — <strong>not financial advice</strong>. Nothing here is a recommendation to buy, sell, enter or short any security. Anything not confirmed against a primary ASX filing is marked <span class="not-verified">Not verified</span>.
+  </div>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">1. PME — Pro Medicus Limited 🟢</span>
+    <span class="score-badge">Score 74/100</span>
+  </div>
+  <div class="tagline">~8:31am | "PME signs A$288M, 7-year contract with Advocate Health" | Contract | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Visage Imaging (Pro Medicus's US subsidiary) has signed a 7-year, A$288m contract with Advocate Health — the third-largest not-for-profit health system in the US — to deploy its Visage 7 cloud-based imaging platform across Advocate's sites, replacing legacy PACS. Secondary reporting puts average annual value at ~A$41m and management reportedly called it one of the largest contracts in company history.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> New, incremental contract backlog; transaction/volume-based pricing means actual value could exceed the headline figure.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> ~A$41m/yr average over 7 years; phased go-lives from the June 2027 quarter — FY27 contribution is partial and backloaded.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> PME announces large US contracts regularly (Northwell $185m in Dec, NYC H+H $128m in Nov) — this continues, rather than breaks, an established pattern, though the quantum is above average.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> US hospital imaging/cloud-PACS migration remains a structural tailwind; PME trades on a premium multiple highly sensitive to the cadence of exactly these wins.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span> — no live chart data available this scan.</div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Contract value is volume-dependent — could under-deliver if scan volumes disappoint.</li>
+      <li>Richly priced stock — any slowdown in deal cadence is a bigger risk than any single win is a reward.</li>
+      <li>Go-live only from mid-2027 — limited near-term earnings impact.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Whether PME re-rates meaningfully given this is "more of the same but bigger"; watch for broker price-target revisions.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://www.tipranks.com/news/company-announcements/pro-medicus-signs-a288m-7-year-contract-with-advocate-health">TipRanks</a> · <a href="https://stockwirex.com/asx-stock-news/biotech-health/pme-pro-medicus-advocate-health-contract-december-2026/">StockwireX</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">2. RMS — Ramelius Resources 🟢</span>
+    <span class="score-badge">Score 68/100</span>
+  </div>
+  <div class="tagline">~9:13am | "Rebecca Roe Project fully permitted" | Government-permit/Regulatory approval | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Rebecca was already fully permitted; today's announcement claims the final routine Mining Act approvals for the <strong>Roe</strong> deposit have now also been secured, meaning the whole Rebecca-Roe project (DFS completed Oct 2025, ~9-year initial mine life) is unconditionally permitted — removing one of the last gating risks before a development/construction decision.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Progression from "Roe has Part V works approval, routine Mining Act approvals outstanding" (as of the Sept quarter) to "fully permitted" today.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Not quantified this scan; de-risks the path to first gold. One secondary source cites FY2029 for first gold, which conflicts with other reporting referencing mid-2027 early-works timing — a <span class="not-verified">timing inconsistency flagged as Not verified</span>, to be checked against the primary release.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Partially anticipated (Part V approval already known) but final sign-off timing was unconfirmed — a genuine, if incremental, positive surprise.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Gold sector sentiment broadly constructive; permitting de-risking stories are typically well received for producers with credible growth pipelines.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Conflicting secondary reporting on first-gold timing (2027 vs FY29).</li>
+      <li>Construction/funding decision still to come — permitting ≠ automatic development approval.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Any capital-allocation or FID commentary; broker NAV-uplift reaction.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://discoveryalert.com/asx-stock-news/mining/rms-ramelius-resources-rebecca-roe-approvals-december-2026/">Discovery Alert</a> · <a href="https://www.australianmining.com.au/ramelius-secures-key-works-approval-for-roe-gold-project/">Australian Mining</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">3. MEI — Meteoric Resources 🟢</span>
+    <span class="score-badge">Score 64/100</span>
+  </div>
+  <div class="tagline">~9:01am | "Meteoric Obtains Approval to Immediately Continue LI Process" | Litigation/Regulatory approval | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> On 11 Dec 2026, Brazil's state audit body (TCEMG) suspended the Installation Licence (LI) process for Meteoric's Caldeira rare earths project — a genuinely non-ASX-native, foreign-court-driven risk to the timetable of Meteoric's pending <strong>takeover by Lynas Rare Earths</strong>. Today's announcement reports that on 18 Dec 2026 the Tribunal de Justiça de Minas Gerais granted an injunction suspending the TCEMG order and directing FEAM to resume processing.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> A Brazilian court injunction reinstates the licensing pathway suspended just over a week ago — directly relevant to the Lynas scheme timetable (implementation guided to March 2027).</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Removes a specific, dated risk to the deal timetable; no direct P&L impact.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Positive relative to the overhang from the 11/14 Dec suspension news, but this is an <strong>interlocutory win, not final</strong> — TCEMG has 10 days to respond and the substantive dispute is unresolved.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Rare-earths permitting/approval risk in Brazil remains a live theme given the pending Lynas scheme.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Interlocutory only — TCEMG could still prevail on the merits.</li>
+      <li>Scheme timetable (March 2027) still described as "indicative and may change."</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Any Lynas (LYC) commentary; LYC has an unrelated-tagged "Change in substantial holding" notice today worth monitoring in context.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://discoveryalert.com/asx-stock-news/mining/mei-meteoric-resources-caldeira-installation-licence-december-2026/">Discovery Alert</a> · <a href="https://kalkinemedia.com/au/news/announcements/meteoric-resources-challenges-tcemgs-suspension-of-caldeira-rare-earth-project-installation-licence-process">Kalkine</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">4. AKN — AuKing Mining 🟢</span>
+    <span class="score-badge">Score 58/100</span>
+  </div>
+  <div class="tagline">~8:34am | "AKN Intersects 152m @ 1.09% TREO with Deeper Assays Pending" | Exploration | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> First deep diamond drill hole (26NH032) at the Tundulu Rare Earths Project (Malawi) returned 152m @ 1.09% TREO from 214m, with magnet rare earth oxides (MREO) at ~17.5% of that grade — following earlier shallower RC results (72m @ 1.51% TREO; 67m @ 1.68% TREO). More assays pending.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Confirms continuity and scale at depth, not just near-surface mineralisation — generally positive read-through for eventual resource size.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Pre-resource, exploration-stage; no reserve/resource estimate yet.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Genuinely new maiden-style result; 152m thickness is unusually large at this stage.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Rare earths remain a hot thematic (ex-China supply chain narrative); small-cap explorers with strong early intercepts have seen outsized re-ratings this cycle.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Small-cap, early-stage, pre-resource — high volatility, no JORC resource yet.</li>
+      <li>MREO only ~17.5% of TREO — bulk value depends on NdPr/heavy REE split not yet fully disclosed.</li>
+      <li>Deeper assays pending — could disappoint on reconciliation.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Follow-up assay batches; prone to large single-day % moves on thin liquidity.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://discoveryalert.com/asx-stock-news/mining/akn-auking-mining-tundulu-drill-results-december-2026/">Discovery Alert</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">5. EOS — Electro Optic Systems 🟢</span>
+    <span class="score-badge">Score 56/100</span>
+  </div>
+  <div class="tagline">~8:32am | "Acquisition of ATS – Presentation" / "HELW Amendment (EUR44m)" | Acquisition/Contract | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> EOS is acquiring Munich-based Autonomous Teaming Solutions (ATS), a counter-drone/AI autonomy specialist, for ~€50m (~A$84m: ~A$22m cash + ~A$62m escrowed EOS shares). Follows the May 2026 MARSS acquisition, extending EOS's counter-drone/C2 portfolio. The separate "HELW Amendment (EUR44m)" relates to its high-energy-laser-weapons program — exact terms <span class="not-verified">not independently verified</span> this scan.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Second counter-drone bolt-on acquisition in 2026, building toward an integrated detect-track-defeat offering.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> ~A$84m deal; completion expected H1 2027, subject to regulatory approval — not immediate.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Fits a well-telegraphed M&A strategy (MARSS precedent) — confirmatory more than surprising.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Global counter-drone demand is a strong, well-supported thematic (NATO/European defence spending).</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Share consideration = dilution (quantum vs. shares on issue not verified).</li>
+      <li>Completion ~mid-2027, regulatory-approval-dependent.</li>
+      <li>HELW amendment terms unverified.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Market reaction to the twin announcements; analyst commentary on dilution vs. strategic fit.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://www.addleshawgoddard.com/en/news/2026/ag-advises-electro-optic-systems-50-million-acquisition-german-defence-technology-company-ats/">Addleshaw Goddard</a> · <a href="https://smallcaps.com.au/article/electro-optic-systems-holdings-to-buy-german-defence-technology-business-ats">Smallcaps</a></div>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <div class="cat-head">
+    <span class="cat-title">6. DTR — Dateline Resources 🟡</span>
+    <span class="score-badge">Score 52/100</span>
+  </div>
+  <div class="tagline">~9:22am | "Trading Halt" | Trading Halt | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> DTR carries ongoing, genuinely non-ASX-native litigation risk: a US District Court preliminary injunction (10 Aug 2026) halted operations at its Colosseum gold/REE project in California; stay applications by Dateline and the DOJ were reportedly denied, with a Ninth Circuit appeal outstanding and undated as of early November. <strong>The stated reason for today's halt could not be verified this scan.</strong></div>
+  <div class="cat-card-section"><strong>What changed:</strong> Unknown pending the company's announcement — flagged specifically because of the stock's history of event-driven volatility (50%+ single-day moves on Colosseum news in 2026).</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> US critical-minerals/rare-earths permitting and litigation risk remains a live, closely watched theme for this name specifically.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Binary outcome risk once the halt lifts — could be materially positive or negative.</li>
+      <li>A linked Federal Court of Australia judgment (US1 Critical Minerals, USC) over related tenements is listed for 22 Dec 2026 — treat DTR and USC as linked watch items this week.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> The halt-ending announcement, expected within 2 trading days under standard ASX rules.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://stockhead.com.au/resources/resources-top-5-trump-backed-dateline-battles-on-at-colosseum-equus-lands-alcoa-gas-deal/">Stockhead</a> · <a href="https://stocksdownunder.com/dateline-resources-asxdtr-ninth-circuit-stay/">Stocksdownunder</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">7. TMK — TMK Energy 🟢</span>
+    <span class="score-badge">Score 46/100</span>
+  </div>
+  <div class="tagline">~9:32am | "LF-08 Already Producing Gas" | Production | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> TMK's eighth production well (LF-08) at the Gurvantes XXXV coal-seam-gas pilot project (Mongolia) is now producing gas, completing the 2026 work program. Results will inform the 2027 appraisal program.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Incremental milestone, not a new discovery — well completion was already flagged on 16 Dec.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Pre-revenue pilot stage; no production guidance verified.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Low — expected step in a disclosed work program.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Mongolian CSG remains a speculative, early-stage thematic.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks"><li>Pilot-stage only; CSG flow/de-pressurisation curves are typically slow and uncertain early on.</li></ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Flow-rate data over "coming weeks"; 2027 appraisal program scope.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://smallcaps.com.au/article/tmk-energy-nears-completion-of-eighth-pilot-gas-well-at-gurvantes">Smallcaps</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">8. AL3 — AML3D 🟢</span>
+    <span class="score-badge">Score 44/100</span>
+  </div>
+  <div class="tagline">~9:24am | "AML3D signs 3 year deal with US Navy supplier DMS" | Contract/Partnership | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> AML3D continues expanding its US Navy supplier network (prior deals with BlueForge Alliance ~A$2.6m, Northrop Grumman Marine Systems ~A$2.2m, Laser Welding Solutions). Today names a new counterparty, "DMS."</div>
+  <div class="cat-card-section"><strong>What changed:</strong> <span class="not-verified">Could not independently verify who "DMS" is, the contract value, or the 3-year term</span> against any source this scan — provisional pending the primary ASX PDF.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Consistent with AML3D's established pattern of sequential, modest-value wins (historically low single-digit millions each).</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> AUKUS/US submarine industrial-base investment remains supportive for allied additive-manufacturing suppliers.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks"><li>Actual contract value could be immaterial based on AML3D's past deal sizes.</li></ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Confirm contract value and counterparty identity from the primary release before weighting this.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://3dprintingindustry.com/news/aml3d-lands-us-navy-contract-for-obsolete-submarine-components-250387/">3D Printing Industry</a> (background only)</div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">9. CBE — Cobre Limited 🟢</span>
+    <span class="score-badge">Score 42/100</span>
+  </div>
+  <div class="tagline">~8:34am | "Cobre Production Rate Up 50% Since Operational Control" | Production | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Cobre took operational control of the Sierra Atacama copper cathode operation (Chile) at end-March 2026 and has been ramping since, reporting positive operating cash flow within 8 weeks. Today's "+50%" headline could not be reconciled against the closest verified secondary figure (+96% over four quarters, from a 6 Jul 2026 announcement) — <span class="not-verified">comparison period not verified</span>.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Continued ramp narrative; third-party ore deals separately flagged to add ~300t/month of cathode from Q4 2026.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Unverified secondary guidance targets 500-700t/month by Dec 2026 and 1,500t/month by Dec 2027.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Consistent with the already-communicated ramp-up narrative — not a step-change surprise.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Copper prices and the "copper shortage" thematic remain broadly supportive for small producers executing turnarounds.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks"><li>Small-scale operation; ramp-up execution risk; verify the specific "50%" claim against company guidance.</li></ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch at/after open:</strong> Whether this is standalone or tied to a fuller quarterly report.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://www.miningweekly.com/article/cobre-achieves-positive-cashflow-from-newly-owned-sierra-atacama-project-2026-07-06">Mining Weekly</a> · <a href="https://www.marketindex.com.au/asx/cbe/announcements/cbe-targets-25-000tpa-copper-cathode-upside-to-50-000-tpa-2A1703598">Market Index</a></div>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr><td><strong>DTR</strong></td><td>Dateline Resources</td><td>9:22am</td><td class="not-verified">Not verified — possibly Colosseum litigation or a capital raise</td><td>Halted</td><td>High — see Section 1 #6; binary litigation risk</td></tr>
+<tr><td><strong>GAS</strong></td><td>Not independently confirmed</td><td>9:03am</td><td class="not-verified">Not verified</td><td>Halted</td><td class="not-verified">Not verified</td></tr>
+<tr><td><strong>MAN</strong></td><td>Not independently confirmed</td><td>9:10am</td><td class="not-verified">Not verified</td><td>Halted</td><td class="not-verified">Not verified</td></tr>
+<tr><td><strong>JGH</strong></td><td>Jade Gas Holdings</td><td>9:24am</td><td class="not-verified">Not verified — history of halts tied to funding/partnership announcements</td><td>Halted</td><td>Moderate if pattern holds</td></tr>
+<tr><td><strong>LEX</strong></td><td>Not independently confirmed</td><td>9:33am</td><td class="not-verified">Not verified</td><td>Halted</td><td class="not-verified">Not verified</td></tr>
+</tbody>
+</table>
+<p style="font-size:0.85rem;color:var(--muted);margin-top:-12px;">Company identities for GAS, MAN and LEX were not independently confirmed this scan — treat ticker-to-company mapping as indicative only.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td><strong>MFD</strong><br>Mayfield Childcare</td><td>"MFD Revised FY26 Guidance" (~9:21am, price-sensitive)</td><td>Guidance withdrawn 10 Jul 2026, reinstated 15 Oct 2026 at ~$2.4-2.7m EBITDA (~half original $4.7-5.3m range) amid occupancy pressure and a board-shakeup push from major shareholder Embark. <span class="not-verified">Today's direction not verified.</span></td><td class="not-verified">Not verified</td><td>Given repeated downward revisions this year, treat any further change as presumptively negative until confirmed</td></tr>
+<tr><td><strong>ALX</strong><br>Atlas Arteria</td><td>"French taxes and 2026 and 2027 distribution guidance update" (8:35am, price-sensitive)</td><td>2026 distribution guidance stood at 40.0cps; possible French TEILD tax increase (4.6%→up to 12.2%) and TST extension flagged as 2027 risk, pending French budget legislation.</td><td class="not-verified">Not verified — likely reiteration rather than new deterioration</td><td>Moderate for a large-cap toll-road name; recurring overhang</td></tr>
+</tbody>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td><strong>EMP</strong></td><td>$6.8m placement</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Advance drilling "Judith2"</td><td>Standard small-cap exploration funding risk</td></tr>
+<tr><td><strong>AVE</strong><br>Avecho Biotechnology</td><td>$5.5m capital raise</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Accelerate Ph III trial</td><td>Clinical-stage biotech — binary trial-outcome risk ahead regardless</td></tr>
+<tr><td><strong>OB1</strong></td><td>Placement + up to $1m convertible loan</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not stated</td><td>Convertible loan adds potential future dilution on conversion</td></tr>
+<tr><td><strong>PPY</strong><br>Papyrus</td><td>$1.5m placement</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Lonsdale Pulp Line</td><td>Small quantum — modest standalone impact</td></tr>
+<tr><td><strong>AP2 / APA</strong></td><td>Security Purchase Plan</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Likely follow-on retail offer</td><td>Confirm whether this is large-cap APA Group before weighting</td></tr>
+</tbody>
+</table>
+<p style="font-size:0.85rem;color:var(--muted);margin-top:-12px;">All figures as stated in ASX headlines only; none independently verified against underlying PDFs this scan.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td><strong>AKN</strong></td><td>Rare earths (TREO)</td><td>152m @ 1.09% TREO (deep hole, Tundulu, Malawi)</td><td>High for stage</td><td>See Section 1 #4 — maiden deep intercept</td></tr>
+<tr><td><strong>JRL</strong></td><td class="not-verified">Not verified (likely gold)</td><td>"Strong Assays" — White Cockatoo</td><td class="not-verified">Not verified</td><td>Headline only</td></tr>
+<tr><td><strong>MBG</strong></td><td class="not-verified">Not verified</td><td>Maiden diamond drill program completed</td><td class="not-verified">Not verified</td><td>Completion ≠ results; assays presumably pending</td></tr>
+<tr><td><strong>CHR</strong><br>Charger Metals</td><td>Lithium</td><td>Further positive intercepts at Medcalf</td><td>Moderate</td><td>Continuation of existing drilling story</td></tr>
+<tr><td><strong>ARN</strong></td><td>Ag-Mo</td><td>"Major Greenfield Ag-Mo Breakthrough"</td><td>Moderate-high if genuine</td><td>Verify scale before weighting</td></tr>
+<tr><td><strong>AVM</strong></td><td>Ag-Au</td><td>High-grade west of Gavilanes MRE</td><td>Moderate</td><td>Resource-extension style result</td></tr>
+<tr><td><strong>SLA</strong></td><td>Lithium (pegmatite)</td><td>Massive pegmatite swarm mapped, Crystal Mountain</td><td>Early-stage (mapping only)</td><td>Not assay-confirmed grades</td></tr>
+<tr><td><strong>PC2</strong></td><td>Gold</td><td>High-grade intercepts, Spring Hill</td><td>Moderate</td><td>Continuation story</td></tr>
+<tr><td><strong>ORD</strong></td><td class="not-verified">Not verified</td><td>Aircore drilling expands footprint, Barimaia</td><td>Low-moderate</td><td>Not price-sensitive-tagged</td></tr>
+<tr><td><strong>AAR</strong><br>Astral Resources</td><td>Gold</td><td>High-grade at Theia Deeps</td><td>Moderate</td><td>Actively-drilled Mandilla project</td></tr>
+<tr><td><strong>MHK</strong></td><td class="not-verified">Not verified</td><td>Diamond drilling completed, Numbat Shear</td><td>Low (completion only)</td><td>Assays presumably pending</td></tr>
+<tr><td><strong>WTM</strong></td><td class="not-verified">Not verified</td><td>High-grade at Consols and Spur</td><td>Moderate</td><td>Headline only</td></tr>
+<tr><td><strong>QEM</strong></td><td>Tungsten</td><td>QEM expands Big It Tungsten Project</td><td>Moderate</td><td>Critical-minerals thematic support</td></tr>
+<tr><td><strong>PNN</strong></td><td class="not-verified">Not verified</td><td>Passive seismic — new targets at MDF</td><td>Early-stage</td><td>Geophysics only, pre-drill</td></tr>
+<tr><td><strong>AT4</strong></td><td>Tungsten (APT)</td><td>First APT produced at Del Sol</td><td>Moderate-high</td><td>Genuine step from exploration/dev to product output</td></tr>
+</tbody>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><strong>Could not retrieve a dated, reliable Wall Street close / SPI 200 futures / commodity price snapshot for the 20 Dec 2026 overnight session this scan</strong> — search results returned only undated or historically-stamped market-wrap content. Flagged as a genuine data gap rather than assumed neutral.</p>
+<table>
+<thead><tr><th>Sector</th><th>Read</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Gold/gold producers</td><td>NEUTRAL</td><td>No verified overnight price move; today's news is company-specific</td></tr>
+<tr><td>Rare earths/critical minerals</td><td>SUPPORTED (thematic)</td><td>Continued run of company-specific REE catalysts (MEI, AKN, ION); no verified macro data</td></tr>
+<tr><td>Copper</td><td>NEUTRAL</td><td>CBE update is company-specific; no verified overnight price data</td></tr>
+<tr><td>Defence</td><td>SUPPORTED (thematic)</td><td>EOS and AL3 both lodged genuine defence deals today — AUKUS/counter-drone thematic</td></tr>
+<tr><td>Healthcare/US-exposed earners</td><td>SUPPORTED</td><td>PME continues a well-supported pattern of US healthcare IT wins</td></tr>
+<tr><td>AUD, bond yields, broad index direction</td><td class="not-verified">Not verified</td><td>No reliable dated data retrieved this scan</td></tr>
+</tbody>
+</table>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group watch-high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>PME</strong> — Large, binding US contract; watch for re-rating given "more of the same but bigger."</li>
+    <li><strong>RMS</strong> — Permitting de-risking on Rebecca-Roe; verify first-gold timing inconsistency.</li>
+    <li><strong>MEI</strong> — Brazilian court injunction reverses a recent setback tied to the Lynas scheme.</li>
+    <li><strong>DTR</strong> — Trading halt, unknown cause, against live binary US litigation risk.</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-med">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>AKN</strong> — Thick rare-earth intercept at depth; more assays due, small-cap volatility likely.</li>
+    <li><strong>EOS</strong> — Second counter-drone bolt-on; confirm dilution and 2027 completion timing.</li>
+    <li><strong>AL3 / TMK / CBE</strong> — Each a continuation of an established, lower-surprise narrative; confirm specific figures before acting.</li>
+    <li><strong>USC</strong> — Federal Court of Australia judgment on US REE tenement dispute listed tomorrow, 22 Dec — linked to the DTR halt context.</li>
+    <li><strong>SFX</strong> — Thunderbird standstill still unsigned as of 18 Dec; waiver reportedly extended to 29 Jan 2027 (<span class="not-verified">not verified against primary filing</span>) — ongoing overhang.</li>
+    <li><strong>PAR</strong> — Second creditors' meeting on the DOCA proposal occurring today (~9:00am AWST); outcome not known at scan time.</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-low">
+  <h4>⚠️ Avoid / Low Priority</h4>
+  <ul>
+    <li><strong>MFD</strong> — Repeated guidance cuts/reinstatements this year; treat any further revision with caution until direction confirmed.</li>
+    <li><strong>ALX French tax item</strong> — Likely reiteration of a known, year-long overhang rather than new information.</li>
+    <li>Routine items: NTA updates, buy-back notices, director's interest notices, substantial-holder notices (dozens in today's feed) — none assessed as independently material.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. MEI (Meteoric Resources)</h3>
+<p><strong>Why it made the list:</strong> A live, foreign-court-driven catalyst directly affecting the timetable of a major pending takeover (by Lynas Rare Earths).<br>
+<strong>What the market may be reacting to:</strong> Relief that the Brazilian licensing pathway reopened after the 11-14 Dec suspension scare.<br>
+<strong>What would confirm/invalidate the thesis:</strong> Confirmation (or reversal) of the injunction on appeal; any schedule slippage in the Lynas scheme documentation.<br>
+<strong>Biggest risk:</strong> The underlying TCEMG jurisdictional dispute is unresolved — this could flip back.<br>
+<strong>What to monitor:</strong> TCEMG's response (due within 10 days); any Lynas (LYC) announcement on scheme timing.</p>
+
+<h3>2. DTR (Dateline Resources)</h3>
+<p><strong>Why it made the list:</strong> Trading halt of unknown cause sitting on top of a live US federal court appeal and a parallel, linked Federal Court of Australia judgment (USC) due tomorrow.<br>
+<strong>What the market may be reacting to:</strong> Unknown until the halt-ending announcement.<br>
+<strong>What would confirm/invalidate the thesis:</strong> The actual halt-ending announcement (due within 2 trading days).<br>
+<strong>Biggest risk:</strong> Binary outcome in either direction — do not assume direction pre-announcement.<br>
+<strong>What to monitor:</strong> DTR's own announcement; USC's Federal Court judgment (listed 10:15am US time, 22 Dec 2026).</p>
+
+<h3>3. RMS (Ramelius Resources)</h3>
+<p><strong>Why it made the list:</strong> A credible mid-cap gold producer clearing a genuine permitting milestone, with one inconsistency (first-gold timing) worth resolving.<br>
+<strong>What the market may be reacting to:</strong> De-risking of the growth pipeline ahead of a capital/development decision.<br>
+<strong>What would confirm/invalidate the thesis:</strong> The primary ASX release's stated first-gold date and any capex/funding commentary.<br>
+<strong>Biggest risk:</strong> Permitting ≠ funded/committed development — FID still required.<br>
+<strong>What to monitor:</strong> Any follow-up development-decision or capex-guidance announcement.</p>
+
+<div class="final-box">
+  <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>PME — A$288M Advocate Health contract (Score 74)</strong> — largest, most concrete, most liquid name in today's feed.</li>
+    <li><strong>RMS — Rebecca-Roe fully permitted (Score 68)</strong> — real de-risking event for a mid-cap gold producer.</li>
+    <li><strong>MEI — Brazilian court injunction reopens LI process (Score 64)</strong> — directly affects the Lynas takeover timetable.</li>
+  </ol>
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li><strong>Data gap:</strong> No verified overnight Wall Street/SPI futures/commodity-price read was available this scan — confirm index direction before drawing sector-wide conclusions.</li>
+    <li><strong>DTR/USC litigation cluster:</strong> Two linked, binary US-rare-earths-litigation outcomes (DTR halt today; USC judgment tomorrow) could move sentiment across the broader ASX critical-minerals complex.</li>
+    <li><strong>Unresolved SFX Thunderbird financing:</strong> A standstill agreement that has missed at least one deadline (18 Dec) remains unsigned.</li>
+    <li><strong>PAR creditors' vote (today):</strong> A binary DOCA-vs-liquidation outcome expected within hours of this report.</li>
+    <li><strong>Volume of routine disclosure:</strong> 233 announcements by 9:35am (vs. 4 at 8:15am) raises the risk a genuinely material item is buried among routine notices — later sweeps should re-check.</li>
+  </ul>
+</div>
+
+<h2>Sources</h2>
+<p class="sources">
+<a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+<a href="https://www.tipranks.com/news/company-announcements/pro-medicus-signs-a288m-7-year-contract-with-advocate-health">TipRanks — PME</a> ·
+<a href="https://stockwirex.com/asx-stock-news/biotech-health/pme-pro-medicus-advocate-health-contract-december-2026/">StockwireX — PME</a> ·
+<a href="https://discoveryalert.com/asx-stock-news/mining/rms-ramelius-resources-rebecca-roe-approvals-december-2026/">Discovery Alert — RMS</a> ·
+<a href="https://www.australianmining.com.au/ramelius-secures-key-works-approval-for-roe-gold-project/">Australian Mining — RMS</a> ·
+<a href="https://discoveryalert.com/asx-stock-news/mining/mei-meteoric-resources-caldeira-installation-licence-december-2026/">Discovery Alert — MEI</a> ·
+<a href="https://kalkinemedia.com/au/news/announcements/meteoric-resources-challenges-tcemgs-suspension-of-caldeira-rare-earth-project-installation-licence-process">Kalkine — MEI</a> ·
+<a href="https://discoveryalert.com/asx-stock-news/mining/akn-auking-mining-tundulu-drill-results-december-2026/">Discovery Alert — AKN</a> ·
+<a href="https://www.addleshawgoddard.com/en/news/2026/ag-advises-electro-optic-systems-50-million-acquisition-german-defence-technology-company-ats/">Addleshaw Goddard — EOS</a> ·
+<a href="https://smallcaps.com.au/article/electro-optic-systems-holdings-to-buy-german-defence-technology-business-ats">Smallcaps — EOS</a> ·
+<a href="https://stockhead.com.au/resources/resources-top-5-trump-backed-dateline-battles-on-at-colosseum-equus-lands-alcoa-gas-deal/">Stockhead — DTR</a> ·
+<a href="https://stocksdownunder.com/dateline-resources-asxdtr-ninth-circuit-stay/">Stocksdownunder — DTR</a> ·
+<a href="https://smallcaps.com.au/article/tmk-energy-nears-completion-of-eighth-pilot-gas-well-at-gurvantes">Smallcaps — TMK</a> ·
+<a href="https://www.miningweekly.com/article/cobre-achieves-positive-cashflow-from-newly-owned-sierra-atacama-project-2026-07-06">Mining Weekly — CBE</a> ·
+<a href="https://www.marketindex.com.au/asx/cbe/announcements/cbe-targets-25-000tpa-copper-cathode-upside-to-50-000-tpa-2A1703598">Market Index — CBE</a> ·
+<a href="https://discoveryalert.com/asx-stock-news/mining/sfx-sheffield-resources-thunderbird-loan-facilities-december-2026/">Discovery Alert — SFX</a> ·
+<a href="https://stockwirex.com/asx-stock-news/biotech-health/par-paradigm-biopharmaceuticals-doca-recapitalisation-december-2026/">StockwireX — PAR</a> ·
+<a href="https://kalkine.com.au/news/dividend-stocks/what-does-2026-distribution-guidance-mean-for-atlas-arteria-asxalx">Kalkine — ALX</a> ·
+<a href="https://stockwirex.com/asx-stock-news/consumer-discretionary/mfd-mayfield-childcare-revised-fy26-guidance-october-2026/">StockwireX — MFD</a> ·
+reports/2026-12-21/0815_sweep.md for continuity.
+</p>
+
+</div>
+</body>
+</html>
