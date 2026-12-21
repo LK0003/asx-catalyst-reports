@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASX Afternoon Catalyst Report — 21 Dec 2026, 15:45</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card-bg: #ffffff;
+    --text: #1b1f24;
+    --muted: #5b6472;
+    --border: #e1e4e9;
+    --accent: #2563eb;
+    --green-bg: #eafbf1;
+    --green-border: #22a06b;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff8e6;
+    --amber-border: #d99a1b;
+    --table-head: #eef1f5;
+    --table-alt: #fafbfc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14161a;
+      --card-bg: #1d2026;
+      --text: #e7e9ec;
+      --muted: #9aa3af;
+      --border: #30343c;
+      --accent: #5b8cff;
+      --green-bg: #0f2a1d;
+      --green-border: #2fa972;
+      --red-bg: #2c1515;
+      --red-border: #e06464;
+      --amber-bg: #2b2412;
+      --amber-border: #e3ab3a;
+      --table-head: #25292f;
+      --table-alt: #202329;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14161a;
+    --card-bg: #1d2026;
+    --text: #e7e9ec;
+    --muted: #9aa3af;
+    --border: #30343c;
+    --accent: #5b8cff;
+    --green-bg: #0f2a1d;
+    --green-border: #2fa972;
+    --red-bg: #2c1515;
+    --red-border: #e06464;
+    --amber-bg: #2b2412;
+    --amber-border: #e3ab3a;
+    --table-head: #25292f;
+    --table-alt: #202329;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 16px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header.report-header { padding: 32px 0 20px; border-bottom: 2px solid var(--border); margin-bottom: 28px; }
+  h1 { font-size: 1.7rem; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); font-size: 0.95rem; }
+  .carryover-note { margin-top: 10px; font-size: 0.88rem; color: var(--muted); }
+  .disclaimer {
+    margin-top: 14px; padding: 10px 14px; background: var(--amber-bg);
+    border-left: 4px solid var(--amber-border); border-radius: 4px; font-size: 0.9rem; color: var(--text);
+  }
+  h2 { font-size: 1.3rem; margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1.08rem; margin: 28px 0 10px; }
+  .catalyst-card {
+    background: var(--card-bg); border: 1px solid var(--border); border-left-width: 6px;
+    border-radius: 8px; padding: 16px 18px; margin-bottom: 20px;
+  }
+  .dir-green { border-left-color: var(--green-border); }
+  .dir-red { border-left-color: var(--red-border); }
+  .dir-amber { border-left-color: var(--amber-border); }
+  .cat-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+  .cat-title { font-weight: 700; font-size: 1.05rem; }
+  .score-badge {
+    display: inline-block; font-size: 0.82rem; font-weight: 600; padding: 2px 9px; border-radius: 999px;
+    background: var(--table-head); color: var(--muted); border: 1px solid var(--border);
+  }
+  .tagline { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+  .cat-card-section { margin: 8px 0; }
+  .cat-card-section strong { display: inline; }
+  ul.risks { margin: 6px 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 24px; font-size: 0.92rem; }
+  caption { text-align: left; font-weight: 600; margin-bottom: 6px; }
+  th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--table-head); font-weight: 600; }
+  tbody tr:nth-child(even) { background: var(--table-alt); }
+  .row-green td:first-child { border-left: 4px solid var(--green-border); }
+  .row-red td:first-child { border-left: 4px solid var(--red-border); }
+  .row-amber td:first-child { border-left: 4px solid var(--amber-border); }
+  .not-verified { color: var(--muted); font-style: italic; }
+  .watch-group { margin-bottom: 18px; padding: 14px 16px; border-radius: 8px; border: 1px solid var(--border); }
+  .watch-high { background: var(--red-bg); border-left: 5px solid var(--red-border); }
+  .watch-med { background: var(--amber-bg); border-left: 5px solid var(--amber-border); }
+  .watch-low { background: var(--table-head); border-left: 5px solid var(--border); }
+  .watch-group h4 { margin: 0 0 8px; }
+  .watch-group ul { margin: 0; padding-left: 20px; }
+  .final-box { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; margin: 18px 0; }
+  .sources { font-size: 0.82rem; color: var(--muted); line-height: 1.7; word-break: break-word; }
+  .sources a { color: var(--accent); }
+  a { color: var(--accent); }
+  .pill { display: inline-block; font-size: 0.78rem; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); margin-right: 4px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="report-header">
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <div class="meta">
+    <strong>Date:</strong> Monday 21 December 2026 &nbsp;|&nbsp;
+    <strong>Scan time:</strong> ~3:45pm AEDT (Melbourne), ahead of the 4:00pm close &nbsp;|&nbsp;
+    <strong>Announcements reviewed:</strong> 459 (full feed to ~3:38pm) &nbsp;|&nbsp;
+    <strong>Material items found:</strong> ~15 of 105 price-sensitive &nbsp;|&nbsp;
+    <strong>High-priority candidates:</strong> 4
+  </div>
+  <div class="carryover-note">
+    Section 1 below is built almost entirely from announcements the 9:35am full report and the 10:15am/12:37pm sweeps did <strong>not</strong> cover in full — mainly the 12:37pm–3:38pm wave plus several price-sensitive items from the 9:31–10:08am window flagged earlier as "missed" but never written up. This morning's top stories (PME, RMS, AKN, EOS, TMK, AL3, CBE) are <strong>not</strong> repeated as they have no confirmed new development since 9:35am; MEI (this morning's #3) gets a material update via the new VMM item below.
+  </div>
+  <div class="disclaimer">
+    Research/screening tool only — <strong>not financial advice</strong>. Nothing here is a recommendation to buy, sell, enter or short any security. Anything not confirmed against a primary ASX filing is marked <span class="not-verified">Not verified</span>.
+  </div>
+</header>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="catalyst-card dir-amber">
+  <div class="cat-head">
+    <span class="cat-title">1. MVF — Monash IVF Group 🟡</span>
+    <span class="score-badge">Score 64/100</span>
+  </div>
+  <div class="tagline">9:34am (confirmed via primary PDF; given full Section 1 treatment for the first time) | "Consortium proposal" | Acquisition/Takeover | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> MVF has received an unsolicited email from Genesis Capital Investment Management, on behalf of its previously-disclosed consortium with WHSP Holdings (Soul Patts), proposing "terms of engagement" for due diligence based on a Scheme of Arrangement at an <strong>indicative $0.80/share</strong>. This is the consortium's <strong>third approach</strong>: a $0.80/share bid was rejected as "opportunistic" in November 2025 and withdrawn in December 2025; a revised $0.90/share proposal was also rejected in April 2026. Today's indicative price is <strong>below</strong> the $0.90 the board already called inadequate.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> The consortium confirms it "remains on foot" after an eight-month public silence, but has returned at a <strong>lower</strong> indicative price than its last rejected offer.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> $0.80/share is a real premium to Monday's pre-announcement price (stock traded +16.5% intraday per the 12:37pm sweep, to ~$0.665), but an ~11% discount to the $0.90 the board previously rejected.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Partially anticipated (interest was "previously disclosed"), but the re-engagement and $0.80 figure are new. <strong>Not a clean bullish surprise</strong> — a lower re-approach after a higher bid was rejected is, if anything, a signal the board may push back again, and this is only a request for DD terms, not even a firm non-binding offer.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Healthcare-services M&amp;A/consolidation remains active in Australia; IVF-sector earnings have been under margin pressure, which may explain why the consortium judges a lower price could now land.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> +16.5% intraday as of 12:37pm per the prior sweep's TradingView data; end-of-day closing reaction <span class="not-verified">not verified</span> this scan.</div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Non-binding, preliminary — only a request for DD access; "no certainty of a transaction."</li>
+      <li>Board has twice already rejected higher prices ($0.80 then $0.90) — a repeat rejection is a plausible base case.</li>
+      <li>Market enthusiasm (+16%) may be pricing in a higher deal probability than the board's own track record suggests is warranted.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch into the close/after hours:</strong> Any MVF board statement; whether the stock holds its gain into the 4pm close or fades once the "lower than last rejected bid" detail is more widely digested.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782gsx3rnz150.pdf">ASX — MVF Consortium proposal</a> · <a href="https://www.sharecafe.com.au/2025/11/24/monash-ivf-rejects-takeover-bid/">ShareCafe — Nov 2025 rejection</a> · <a href="https://www.capitalbrief.com/briefing/monash-ivf-rejects-improved-takeover-bid-by-genesis-capital-soul-patts-1e8d139e-1e93-4a9c-898c-bec21b855a0a/">CapitalBrief — Apr 2026 rejection</a></div>
+</div>
+
+<div class="catalyst-card dir-red">
+  <div class="cat-head">
+    <span class="cat-title">2. VMM — Viridis Mining and Minerals 🔴</span>
+    <span class="score-badge">Score 58/100</span>
+  </div>
+  <div class="tagline">9:40am | "Colossus Installation Licence Update" | Litigation/Regulatory | Price-sensitive: Y | Material update to this morning's MEI story</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> This is the mirror image of this morning's #3 story (Meteoric Resources/MEI). Both VMM's Colossus project and MEI's Caldeira project are rare-earths projects in Minas Gerais, Brazil, both had their Installation Licence (LI) assessments suspended by the same state audit body (TCE-MG) on the same date, and both sought interim relief from the same court (TJMG) on the <strong>identical legal question</strong>. On 18 December, a TJMG judge <strong>granted</strong> MEI interim relief (reported this morning as a positive) — but a <strong>different judge of the same court declined</strong> Viridis's application on the same day.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> A split outcome on an identical legal question, within the same court, on the same day, directly undercuts the read that MEI's win represents a settled legal position. Viridis is preparing an appeal; the underlying jurisdictional question remains genuinely contested.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> No direct P&amp;L impact for either company; a pure risk-reassessment input. For VMM, only the LI assessment (not the licence) remains suspended; the Preliminary Environmental Licence is unaffected.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Genuinely surprising relative to this morning's MEI read — a single consistent ruling would have been the more "expected" outcome; a split result reduces confidence that either outcome is durable.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Reinforces that Brazilian rare-earths permitting risk (TCE-MG vs TJMG) is an active, unresolved legal theme affecting at least two ASX names and, by extension, the Lynas/Meteoric takeover timetable.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Interlocutory on both sides — neither the MEI grant nor the VMM refusal is final.</li>
+      <li>Treat this morning's MEI "positive" framing with more caution — the same court produced the opposite outcome for an essentially identical case the same day.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch into the close:</strong> Any VMM appeal filing; TCE-MG's response (due within 10 days of the original order); any follow-up MEI/Lynas commentary.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782hvs0wh88sj.pdf">ASX — VMM Colossus Installation Licence Update</a> · <code>reports/2026-12-21/0935_full.md</code> Section 1 #3 (MEI)</div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">3. POL — Polymetals Resources 🟢</span>
+    <span class="score-badge">Score 59/100</span>
+  </div>
+  <div class="tagline">9:31am | "Endeavor Mine: 2026 Ore Reserve" | Resource upgrade | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Polymetals' underground Ore Reserve at Endeavor Mine has grown to 2.34Mt at 5.65% Zn, 2.40% Pb and 95g/t Ag (~132,000t zinc, 56,000t lead, 7.12Moz silver) — contained silver <strong>up 33%</strong> (+1.8Moz) and silver grade up 25% versus the 2023 Ore Reserve, with reserve tonnes up 7% after replacing ~273,000t of mining depletion.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> A genuine reserve-base increase at an operating/near-operating mine, not just an exploration result — reserve growth outpaced depletion.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Not independently modelled this scan, but a 33% increase in contained silver at a mine already producing base metals is directly relevant to NPV/mine-life assumptions.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> A scheduled annual reserve update, so timing isn't a surprise, but the magnitude of the silver increase is larger than routine depletion-replacement would suggest.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Silver has been a strong performer through 2026 on the data available; reserve growth at a polymetallic mine with meaningful silver credits benefits from that.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Reserve estimate, not a cash-flow guarantee — conversion depends on metal prices and costs not detailed in the highlights.</li>
+      <li>No separate grade/cost reconciliation provided this scan.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch into the close:</strong> Any broker note on NAV impact; confirmation of updated mine-life guidance.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782g9mbbcy1gq.pdf">ASX — Polymetals Endeavor Mine 2026 Ore Reserve</a></div>
+</div>
+
+<div class="catalyst-card dir-red">
+  <div class="cat-head">
+    <span class="cat-title">4. SRH — Saferoads Holdings 🔴</span>
+    <span class="score-badge">Score 56/100</span>
+  </div>
+  <div class="tagline">1:39pm | "Trading Update" | Guidance down | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Saferoads now expects a December 2026 half-year <strong>operating loss of $300k–$350k</strong>, versus an operating <strong>profit of $504k</strong> in the December 2025 half — a genuine negative swing. Headline half-year sales are guided to $5,300k–$5,400k, down from $6,897k (December 2025).</div>
+  <div class="cat-card-section"><strong>What changed:</strong> The company had already flagged reduced sales to its largest customer (Onsite Rental Group) at its AGM, but today confirms the deterioration continued and worsened into the final quarter — sales for the last three months are ~20% below the first three months of the half, attributed to heavy competition plus seasonal slowdown on top of the ORG loss.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> A swing from +$504k to a projected -$300k/-$350k operating result is material for a company of this size. Excluding ORG, underlying product sales are still growing (+13% half-on-half) — the one offsetting positive.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> A genuine negative surprise on magnitude and trajectory, even though the broad direction had been flagged before. <strong>Despite the "relaunch" language around the Chameleon trailer range, the headline number is a swing to loss — not bullish because of the product commentary.</strong></div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Small-cap industrial/trailer manufacturer; no evident sector tailwind offsetting the company-specific customer-concentration issue.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Heavily reliant on one lost customer relationship (ORG) not expected to reverse "in the near future."</li>
+      <li>Illiquid micro-cap — price reaction could be exaggerated or muted depending on volume.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch into the close:</strong> Confirmation of the actual loss figure at half-year results; whether ex-ORG growth can offset the gap into FY27.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782wsj8z5wcc4.pdf">ASX — Saferoads Holdings Trading Update</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">5. SMI — Santana Minerals 🟢</span>
+    <span class="score-badge">Score 50/100</span>
+  </div>
+  <div class="tagline">2:12pm | "Ardgour Station Land Acquisition Completed" | Resource/project de-risking | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Santana has completed the NZ$25m acquisition of Ardgour Station land for its Bendigo-Ophir Gold Project (New Zealand) — securing freehold title over ~2,880ha covering the planned process plant site, and <strong>nullifying a 1% gross production royalty</strong> over roughly half of the defined RAS orebody and the down-plunge potential of the RAS/CIT/SRX deposits. Follows the Expert Panel's favourable draft decision under NZ's Fast-track Approvals Act on 4 December.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Converts a previously flagged, pending land/royalty overhang into a completed, de-risked position ahead of a final investment decision.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> NZ$25m total consideration (NZ$2m deposit already paid, NZ$18m cash, NZ$5m in shares); funded from existing cash. Removing a 1% royalty on part of the resource base is a direct, if modest, NPV positive.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Expected step (deal flagged July 2025; FTA draft decision early December); today is scheduled completion, not a directional surprise, though it's a concrete milestone.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Supportive — gold-sector permitting/de-risking stories have generally been well received this cycle, stacking with the FTA draft approval, mining permit and Overseas Investment consent.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Final FTA decision still pending (20 January 2027) — not yet fully approved.</li>
+      <li>Project debt financing discussions "continuing" — FID and construction still contingent on financing.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch into the close/into January:</strong> The Expert Panel's final FTA decision (20 Jan 2027); any financing/FID announcement.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782y5tdyfg0vn.pdf">ASX — Santana Minerals Ardgour Station Land Acquisition</a></div>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <div class="cat-head">
+    <span class="cat-title">6. MXO — Motio 🟡</span>
+    <span class="score-badge">Score 41/100</span>
+  </div>
+  <div class="tagline">12:48pm (+1:37pm replacement filing) | "Court approves Schemes of Arrangement at Second Court Hearing and Schemes of Arrangement become legally Effective" | Acquisition/Takeover (completion) | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> The NSW Supreme Court has approved both the Share Scheme and Option Scheme for IVE Group Australia's acquisition of Motio (announced 21 September 2026); the Schemes are now legally Effective, orders lodged with ASIC, and <strong>Motio will request suspension of its ASX quotation from the close of trading today.</strong> A previously flagged Permitted Dividend of $0.002321/share (partially franked at 54%) will be paid on the record date (23 Dec).</div>
+  <div class="cat-card-section"><strong>What changed:</strong> This is the final, binding step — the deal is done, not merely progressing. For remaining MXO holders this is the terminal event for the stock on ASX.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Small per-share dividend; the main financial event (scheme consideration) was already locked in when terms were agreed in September.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> No surprise — the scheduled conclusion of an already-disclosed, already-approved scheme process.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Routine M&amp;A completion; no broader sector read-through.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong> <ul class="risks"><li>None material for new positions — stock is being suspended from today's close; relevant only to existing/former holders' settlement and dividend timing.</li></ul></div>
+  <div class="cat-card-section"><strong>What to watch:</strong> None — closed item; included for completeness.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782tzrxvpfkzf.pdf">ASX — Motio Second Court Hearing results</a></div>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <div class="cat-head">
+    <span class="cat-title">7. SRL — Sunrise Energy Metals 🟡</span>
+    <span class="score-badge">Score 39/100</span>
+  </div>
+  <div class="tagline">1:25pm | "Scheme Meeting and Scheme Booklet" | Other (corporate redomiciliation) | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> Sunrise is proceeding with its previously flagged plan to redomicile to the US via a new Delaware holding company, with Holdco shares listed on Nasdaq as the <strong>primary</strong> listing and CHESS Depositary Interests retaining a secondary ASX listing. The Federal Court has made orders convening a Scheme Meeting; the Scheme Booklet has today been registered with ASIC, and the Independent Expert (Lonergan Edwards) has concluded the Scheme is in shareholders' best interests.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Formal procedural progression (Scheme Booklet registered/despatched) rather than new strategic news — the redomiciliation itself was previously announced.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Exchange ratio is one-for-one with no stated dilution to existing holders; no direct earnings impact. Tax treatment for Australian resident shareholders of the CDI-vs-Holdco-share election is <strong>not addressed in this announcement and not verified</strong> this scan.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Low — a scheduled step in an already-disclosed process; all directors intend to vote in favour.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Reflects a broader thematic of ASX-listed critical-minerals names seeking primary US listings/capital-markets access.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong>
+    <ul class="risks">
+      <li>Scheme still requires shareholder vote, Federal Court approval, FIRB approval, SEC registration effectiveness and Nasdaq/ASX listing approvals — not yet final.</li>
+      <li>Unverified tax consequences for AU-resident holders choosing CDIs vs Holdco shares.</li>
+    </ul>
+  </div>
+  <div class="cat-card-section"><strong>What to watch:</strong> Scheme Meeting outcome; Nasdaq listing timing.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782w4hbbsb2n1.pdf">ASX — Sunrise Energy Metals Scheme Meeting and Scheme Booklet</a></div>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <div class="cat-head">
+    <span class="cat-title">8. ANT — Antimony 🟡</span>
+    <span class="score-badge">Score 34/100</span>
+  </div>
+  <div class="tagline">9:56am | "ANT lodges Application with US EXIM for Non-Dilutive Financing" | Government-permit/Other | Price-sensitive: Y | Non-ASX-native catalyst check</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> ANT has lodged an application with the US Export-Import Bank (EXIM) — the official US export credit agency — seeking a Letter of Interest for ~US$5.5m in potential debt financing to support a North American antimony concentrate supply chain. This is the kind of genuinely non-ASX-native, US-federal-agency-driven catalyst this process is specifically tasked with surfacing.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> New application lodged today; this is an early procedural step, not an approval.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> Small in absolute terms (~US$5.5m) and entirely contingent — EXIM has not yet issued a Letter of Interest, let alone approved financing.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Low-moderate; consistent with the broader Western push to fund critical-minerals supply chains outside China, but this specific application had not been previously confirmed this scan.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Antimony is a genuine critical-minerals thematic (China export restrictions a live issue through 2026); US agency engagement is a supportive, if early, signal.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong> <ul class="risks"><li>Application only — no certainty EXIM issues a Letter of Interest or that financing proceeds; small-cap, early-stage supply-chain story.</li></ul></div>
+  <div class="cat-card-section"><strong>What to watch:</strong> Any EXIM Letter of Interest; progress on ANT's North American antimony supply chain milestones.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782lc5vfgbq95.pdf">ASX — ANT lodges Application with US EXIM</a></div>
+</div>
+
+<div class="catalyst-card dir-green">
+  <div class="cat-head">
+    <span class="cat-title">9. MYX — Mayne Pharma Group 🟢</span>
+    <span class="score-badge">Score 31/100</span>
+  </div>
+  <div class="tagline">~12:47pm | "Court approves convening of scheme meeting" / Independent Expert concludes scheme in shareholders' best interests | Acquisition/Takeover | Price-sensitive: Y</div>
+  <div class="cat-card-section"><strong>Why it matters:</strong> The NSW Supreme Court has approved convening a Scheme Meeting (set for 3 February 2027) for Mayne Pharma's previously-agreed A$604m/A$6.40-per-share scheme with Gedeon Richter (announced 17 November 2026, board unanimously recommending). The Independent Expert has now concluded the Scheme is in shareholders' best interests.</div>
+  <div class="cat-card-section"><strong>What changed:</strong> Procedural de-risking of an already-agreed deal — removes one source of uncertainty without changing economics.</div>
+  <div class="cat-card-section"><strong>Financial impact:</strong> None — consideration (A$6.40/share cash) was fixed in November; today doesn't change deal economics.</div>
+  <div class="cat-card-section"><strong>Expectation/surprise:</strong> Very low — an unfavourable Independent Expert report was always a low-probability outcome for an already-agreed, board-recommended scheme.</div>
+  <div class="cat-card-section"><strong>Market/sector context:</strong> Continuation of an already-known large-cap pharma takeover; still subject to FIRB, US antitrust and Court approval, implementation guided mid-to-late March 2027.</div>
+  <div class="cat-card-section"><strong>Technical context:</strong> <span class="not-verified">Not verified</span></div>
+  <div class="cat-card-section"><strong>Key risks:</strong> <ul class="risks"><li>Remaining conditions (FIRB, US antitrust) still outstanding — incremental de-risking, not deal completion.</li></ul></div>
+  <div class="cat-card-section"><strong>What to watch:</strong> Scheme Meeting (3 Feb 2027); FIRB/antitrust clearances.</div>
+  <div class="cat-card-section sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf">ASX — Mayne Pharma Court approves scheme meeting</a> · <a href="https://stockwirex.com/asx-stock-news/healthcare/myx-mayne-pharma-gedeon-richter-scheme-november-2026/">StockwireX background</a></div>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<caption>All six halts from this morning remain unresolved into the close</caption>
+<tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+<tr class="row-red"><td>DTR</td><td>Dateline Resources</td><td>9:22am</td><td><span class="not-verified">Not verified</span> — company-requested, pending its own announcement. Live backdrop: US Colosseum litigation (Ninth Circuit appeal outstanding, DOJ/Dept. of War stay motion unresolved)</td><td>Halted; must resume by commencement of trading Wed 23 Dec unless ASX decides otherwise</td><td>High — no halt-lifting announcement found through 3:38pm; binary-outcome risk persists</td></tr>
+<tr><td>GAS</td><td>State Gas Limited</td><td>9:03am</td><td><span class="not-verified">Not verified</span></td><td>Halted; same Wed 23 Dec deadline</td><td>Not verified — no follow-up found</td></tr>
+<tr><td>MAN</td><td>Mandrake Resources</td><td>9:10am</td><td><span class="not-verified">Not verified</span></td><td>Halted; same deadline</td><td>Not verified — no follow-up found</td></tr>
+<tr><td>JGH</td><td>Jade Gas Holdings</td><td>9:24am</td><td><span class="not-verified">Not verified</span> (history of halts tied to development-partnership/funding announcements)</td><td>Halted; same deadline</td><td>Moderate if pattern holds</td></tr>
+<tr><td>LEX</td><td>Lefroy Exploration</td><td>9:33am</td><td><span class="not-verified">Not verified</span></td><td>Halted; same deadline</td><td>Not verified — no follow-up found</td></tr>
+<tr><td>RVT</td><td>Richmond Vanadium Technology</td><td>9:52am</td><td><span class="not-verified">Not verified</span></td><td>Halted; same deadline</td><td>Not verified — vanadium is a critical-minerals name worth tracking on resumption</td></tr>
+</table>
+<p style="font-size:0.85rem;color:var(--muted);">Company identities for all six are now confirmed against primary ASX halt notices (previously unconfirmed in the 9:35am report). None had a halt-lifting or substantive follow-up through ~3:38pm.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr>
+<tr class="row-red"><td>SRH (Saferoads Holdings)</td><td>Trading update, 1:39pm</td><td>H1 FY27 sales $5,300k–$5,400k (down from $6,897k pcp); projected operating loss $300k–$350k vs +$504k pcp</td><td>Genuine negative surprise on magnitude/trajectory — see Section 1 #4</td><td>Material for this micro-cap; ORG customer-concentration loss not expected to reverse near-term</td></tr>
+<tr><td>MFD (Mayfield Childcare)</td><td>Carried over from 9:35am report</td><td>Unchanged; specific revision direction still <span class="not-verified">not verified</span></td><td><span class="not-verified">Not verified</span></td><td>Treat any further change as presumptively negative given repeated downward revisions this year</td></tr>
+<tr><td>ALX (Atlas Arteria)</td><td>Carried over from 9:35am report</td><td>Unchanged; <span class="not-verified">not verified</span> whether today confirms a tax increase or reiterates known risk</td><td><span class="not-verified">Not verified</span></td><td>Likely reiteration of a known overhang</td></tr>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+<tr><td>EMP / AVE / OB1 / PPY / AP2</td><td>Carried over from 9:35am report</td><td colspan="4"><span class="not-verified">Not verified</span> — unchanged, see 0935_full report Section 4</td><td>Unchanged</td></tr>
+<tr><td>BUY</td><td>Update/quotation/unquoted-securities notices (1:38pm, 3:23pm, 3:34pm)</td><td colspan="3"><span class="not-verified">Not verified</span></td><td>Not stated in headlines</td><td>Appears to be completion/quotation of a previously-approved issue, not a new raise</td></tr>
+<tr><td>TTM</td><td>Proposed issue of securities + Cleansing Prospectus (3:03pm)</td><td colspan="3"><span class="not-verified">Not verified</span></td><td>Not stated</td><td>Cleansing-notice mechanics; not independently assessed</td></tr>
+<tr><td>AD1 / VBS</td><td>Cleansing notices only</td><td colspan="3">n/a</td><td>n/a</td><td>Post-raise compliance filings, not new capital-raising news</td></tr>
+</table>
+<p style="font-size:0.85rem;color:var(--muted);">No new, materially-sized capital raising was identified in the 12:37pm–3:38pm window; afternoon capital-markets activity was dominated by compliance/cleansing notices.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+<tr class="row-green"><td>POL</td><td>Zinc-lead-silver</td><td>Endeavor Mine 2026 Ore Reserve: contained silver +33% to 7.12Moz</td><td>High for an operating-adjacent mine</td><td>See Section 1 #3 — genuine reserve growth exceeding depletion</td></tr>
+<tr class="row-green"><td>SMI</td><td>Gold</td><td>Ardgour Station land acquisition completed (NZ$25m); 1% royalty nullified over part of RAS orebody</td><td>Moderate-high</td><td>See Section 1 #5 — concrete de-risking, FTA final decision pending (20 Jan 2027)</td></tr>
+<tr class="row-red"><td>VMM</td><td>Rare earths</td><td>TJMG declines Viridis's interim relief application (Colossus LI suspension stands, appeal to follow)</td><td>Moderate-high (negative)</td><td>See Section 1 #2 — contrasts with MEI's same-day, same-court positive outcome</td></tr>
+<tr class="row-red"><td>PFE (Pantera Minerals)</td><td>Silver-antimony / copper</td><td>Maiden drilling at Gilham (Arkansas, US) completed; no significant Ag or Sb mineralisation at Davis target; only minor Cu anomalism (0.17% Cu peak)</td><td>Low-moderate (negative)</td><td>Disappointing maiden result; awaiting stream-sediment results before deciding next steps</td></tr>
+<tr><td>AKN / TMK / CBE / AAR / etc.</td><td>Various</td><td>Carried over, no new development since 9:35am</td><td>Unchanged</td><td>See 0935_full report Section 5</td></tr>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<div class="cat-card-section"><strong>Overnight lead-in (US, Friday 18 December close — most recent session; no US trading on weekends):</strong> S&amp;P 500 closed at 7,301.33 (+~1.5%), Dow Jones at 49,574.63 (+~1.2%), Nasdaq Composite at 24,888.18 (+~1.9%) — a broad rally on hopes of easing US-China semiconductor tensions and AI-related strength; the Nasdaq/S&amp;P 500's first positive week for December. A constructive overnight lead-in for today's session, though two trading days stale and not indicative of how today itself traded.</div>
+<div class="cat-card-section"><strong>Today's actual ASX session performance:</strong> <span class="not-verified">Not verified</span> this scan — a live ASX 200 level for 21 December 2026 could not be retrieved (search tools and a direct index-data query were both rate-limited/undated). Check a live feed for the session's actual close.</div>
+<div class="cat-card-section"><strong>Commodities:</strong> Most recent dated figure found is from 14 December 2026 (a week old): gold $3,714.22/oz (-0.79% that day), silver $42.915/oz (-1.76%), copper $5.3975/lb (-1.22%). <strong>Not today's prices</strong> — stale context only. No dated iron ore price was retrieved for December 2026.</div>
+<div class="cat-card-section"><strong>AUD/USD:</strong> <span class="not-verified">Not verified</span> — search results returned inconsistent, undated cached values (~0.65–0.72); no single reliable dated rate for today was obtainable.</div>
+<table>
+<tr><th>Sector</th><th>Read</th><th>Basis</th></tr>
+<tr class="row-amber"><td>Healthcare services M&amp;A</td><td>SUPPORTED (thematic), MIXED (MVF specifics)</td><td>MVF and MYX both had scheme/takeover news today, but MVF's is a lower re-approach after two rejections — not unambiguously bullish</td></tr>
+<tr class="row-red"><td>Rare earths/critical minerals (Brazil permitting)</td><td>CONTRADICTED internally</td><td>VMM's negative ruling directly offsets this morning's MEI positive — same court, same day, opposite outcomes</td></tr>
+<tr class="row-green"><td>Antimony/critical minerals (US agency support)</td><td>SUPPORTED (thematic)</td><td>ANT's EXIM application fits the broader US critical-minerals financing push</td></tr>
+<tr class="row-green"><td>Gold/gold developers</td><td>SUPPORTED</td><td>SMI's de-risking continues a constructive theme for gold developers with credible permitting pathways</td></tr>
+<tr class="row-green"><td>Silver/base metals</td><td>SUPPORTED</td><td>POL's reserve upgrade; stale Dec 14 pricing data above should be verified before further conclusions</td></tr>
+<tr class="row-red"><td>Small-cap industrials</td><td>CONTRADICTED (company-specific)</td><td>SRH's guidance-down update is idiosyncratic (customer loss), not sector-wide evidence</td></tr>
+<tr><td>Broad index/AUD/rates</td><td><span class="not-verified">Not verified</span></td><td>No reliable dated data retrieved this scan for today specifically</td></tr>
+</table>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group watch-high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>MVF</strong> — Third consortium approach, but at a <em>lower</em> indicative price than the last rejected bid; read the board's response carefully before assuming this is simply bullish.</li>
+    <li><strong>VMM / MEI</strong> — Treat as a linked pair: same Brazilian court, same legal question, split outcome on the same day. Materially tempers confidence in this morning's MEI "win."</li>
+    <li><strong>DTR</strong> — Trading halt (confirmed: Dateline Resources) still unresolved as of 3:38pm, no cause disclosed; live US litigation backdrop unchanged. Must resume by Wed 23 Dec unless extended.</li>
+    <li><strong>SRH</strong> — Genuine negative earnings surprise (swing to operating loss); small/illiquid but a clean example of a "rising-sounding" narrative masking a real miss.</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-med">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>POL</strong> — Real reserve growth (silver +33%); confirm updated mine-life/NAV commentary.</li>
+    <li><strong>SMI</strong> — Concrete de-risking step; FTA final decision due 20 Jan 2027 and financing/FID still pending.</li>
+    <li><strong>MXO / MYX / SRL</strong> — Each a procedural/expected step in an already-known process; low surprise but worth noting for continuity.</li>
+    <li><strong>ANT</strong> — Early-stage but genuine non-ASX-native (US EXIM) catalyst; track for a Letter of Interest.</li>
+    <li><strong>GAS / MAN / JGH / LEX / RVT</strong> — Five other trading halts from this morning remain unresolved into the close; confirmed company identities above, causes still unknown.</li>
+    <li><strong>USC</strong> — Federal Court of Australia judgment on the US1 Critical Minerals REE tenement dispute remains listed for tomorrow (22 Dec, 10:15am) — directly relevant to the DTR/critical-minerals litigation cluster.</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-low">
+  <h4>⚠️ Avoid/Low Priority</h4>
+  <ul>
+    <li><strong>PFE (Pantera Minerals)</strong> — Disappointing maiden drilling result at Gilham (Arkansas); no significant Ag/Sb mineralisation found at the tested target.</li>
+    <li><strong>MFD / ALX</strong> — Unchanged overhangs carried from this morning; no new information to act on.</li>
+    <li>Routine items: dividend/distribution notices (GPT, V1A/OPP/AAS/MIC, CNI, VTS, WQG), cleansing notices (AD1, VBS, BUY, TTM), NTA updates (ARG, PCI, MFF, CIN, GCI), director's-interest and substantial-holder notices — none assessed as independently material today.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<div class="final-box">
+  <h3>1. VMM / MEI (Viridis Mining and Minerals / Meteoric Resources) — the Brazil rare-earths split ruling</h3>
+  <p><strong>Why it made the list:</strong> A single legal question, decided two opposite ways by the same court on the same day, for two ASX-listed companies — one of which (MEI) sits inside a live Lynas takeover timetable. Exactly the kind of foreign-court-driven, non-ASX-native catalyst this process exists to catch, and it directly revises this morning's read on MEI.</p>
+  <p><strong>What the market may be reacting to:</strong> Confusion/uncertainty rather than a clean directional signal — the split outcome raises the odds either ruling could be appealed and reversed.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Viridis's appeal outcome; TCE-MG's response (due within 10 days of its original 14 Dec order); any Lynas scheme-timetable commentary referencing the legal uncertainty.</p>
+  <p><strong>Biggest risk:</strong> Treating MEI's earlier "win" as settled when the same court just ruled the opposite way for an essentially identical case.</p>
+  <p><strong>What to monitor:</strong> Both companies' ASX feeds for appeal filings; TCE-MG's formal response.</p>
+</div>
+
+<div class="final-box">
+  <h3>2. MVF (Monash IVF Group) — third approach, lower price</h3>
+  <p><strong>Why it made the list:</strong> A genuinely new wrinkle on an old story — the consortium's return at a price below its last rejected bid is a pattern worth scrutinising rather than reflexively treating as a positive takeover catalyst.</p>
+  <p><strong>What the market may be reacting to:</strong> Renewed takeover speculation and headline premium to the undisturbed price, which may overstate the probability of a deal given the board's track record of rejecting higher offers.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Any MVF board statement on the Proposal; whether DD access is actually granted; whether a firmer, higher offer follows (as happened after the first rejection) or the consortium walks again.</p>
+  <p><strong>Biggest risk:</strong> Assuming "takeover interest" automatically means "higher price coming" — the historical pattern here is the opposite.</p>
+  <p><strong>What to monitor:</strong> MVF ASX announcements over the coming days/weeks; end-of-day closing price versus the $0.80 indicative level.</p>
+</div>
+
+<div class="final-box">
+  <h3>3. SRH (Saferoads Holdings) — negative guidance surprise</h3>
+  <p><strong>Why it made the list:</strong> A clean, quantified negative earnings surprise (swing from profit to loss) at a company whose own commentary emphasises a product-range "relaunch" — a useful reminder that positive-sounding management language can sit alongside a genuine miss.</p>
+  <p><strong>What the market may be reacting to:</strong> The magnitude of the swing (profit to loss) and the accelerating deterioration within the half, not just the previously-flagged ORG customer loss.</p>
+  <p><strong>What would confirm/invalidate the thesis:</strong> Actual half-year results when reported; any update on whether ex-ORG growth can offset the gap into FY27.</p>
+  <p><strong>Biggest risk:</strong> Illiquidity — thin trading could produce an exaggerated or muted price reaction unrelated to the fundamentals.</p>
+  <p><strong>What to monitor:</strong> H1 FY27 results release; any further customer-concentration disclosure.</p>
+</div>
+
+<div class="final-box">
+  <h3>Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>MVF</strong> — Consortium re-approach at $0.80/share (Score 64) — largest, most immediately price-reactive afternoon story, but with a genuine negative nuance (lower than the last rejected bid) the headline alone doesn't convey.</li>
+    <li><strong>POL</strong> — Endeavor Mine reserve upgrade, silver +33% (Score 59) — a concrete, fundamentals-based positive at an operating-adjacent asset, the cleanest "good news" item of the afternoon.</li>
+    <li><strong>VMM/MEI</strong> — Split Brazilian court ruling (Score 58, VMM side) — the most important risk-reassessment item of the day; revises confidence in this morning's #3 catalyst (MEI) without a single new ASX announcement from MEI itself.</li>
+  </ol>
+</div>
+
+<div class="final-box">
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li><strong>Data gap, again:</strong> No verified live ASX 200 index level, AUD/USD rate, or today-dated commodity prices could be retrieved this scan — confirm the actual session close and overnight-vs-today sector moves via a live feed before drawing conclusions from this report alone.</li>
+    <li><strong>Brazilian REE litigation now cuts both ways:</strong> The VMM/MEI split ruling means the rare-earths/critical-minerals complex carries genuine two-sided legal risk, not a one-directional tailwind, heading into TCE-MG's expected response and the Lynas/Meteoric scheme timetable.</li>
+    <li><strong>Unresolved trading-halt cluster:</strong> Six halts from this morning (DTR, GAS, MAN, JGH, LEX, RVT) remain unlifted into the close with no disclosed cause for any — all due to resume by Wednesday 23 December at the latest unless extended, so expect a cluster of announcements this week.</li>
+    <li><strong>DTR/USC litigation cluster (unchanged):</strong> USC's Federal Court of Australia judgment remains listed for tomorrow, 22 December — still the most dated, binary catalyst visible on the calendar.</li>
+    <li><strong>MVF's "lower re-approach" pattern:</strong> A reminder that headline takeover-premium reactions can mask an unfavourable trend in offer pricing — check the full bid history, not just today's headline, before weighting any "approach" story.</li>
+  </ul>
+</div>
+
+<p class="sources">
+<strong>Sources:</strong>
+<a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782gsx3rnz150.pdf">ASX — MVF Consortium proposal</a> ·
+<a href="https://www.sharecafe.com.au/2025/11/24/monash-ivf-rejects-takeover-bid/">ShareCafe — Monash IVF rejects takeover bid</a> ·
+<a href="https://www.capitalbrief.com/briefing/monash-ivf-rejects-improved-takeover-bid-by-genesis-capital-soul-patts-1e8d139e-1e93-4a9c-898c-bec21b855a0a/">CapitalBrief — Monash IVF rejects improved bid</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782hvs0wh88sj.pdf">ASX — VMM Colossus Installation Licence Update</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782g9mbbcy1gq.pdf">ASX — Polymetals Endeavor Mine 2026 Ore Reserve</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782wsj8z5wcc4.pdf">ASX — Saferoads Holdings Trading Update</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782y5tdyfg0vn.pdf">ASX — Santana Minerals Ardgour Station Land Acquisition</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782tzrxvpfkzf.pdf">ASX — Motio Second Court Hearing results</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782w4hbbsb2n1.pdf">ASX — Sunrise Energy Metals Scheme Meeting and Scheme Booklet</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782txjh11401b.pdf">ASX — Mayne Pharma Court approves scheme meeting</a> ·
+<a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0782lc5vfgbq95.pdf">ASX — ANT lodges Application with US EXIM</a> ·
+<a href="https://stockwirex.com/asx-stock-news/healthcare/myx-mayne-pharma-gedeon-richter-scheme-november-2026/">StockwireX — MYX/Gedeon Richter background</a> ·
+<a href="https://mining.com.au/sunrise-to-redomicile-to-us/">mining.com.au — Sunrise to redomicile to US</a> ·
+<a href="https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session">The Star — US stocks close higher, 19 Dec 2026</a> ·
+<a href="https://proactiveinvestors.com/companies/news/1103475">Proactive Investors — gold/silver/copper, 14 Dec 2026</a> ·
+<code>reports/2026-12-21/0935_full.md</code>, <code>reports/2026-12-21/1015_sweep.md</code>, <code>reports/2026-12-21/1237_sweep.md</code> for continuity.
+</p>
+
+</div>
+</body>
+</html>
