@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASX Afternoon Catalyst Report — 22 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card-bg: #ffffff;
+    --text: #1d2330;
+    --text-muted: #5a6472;
+    --border: #d8dce3;
+    --heading: #10151f;
+    --accent: #2457c5;
+    --green-bg: #eaf7ee;
+    --green-border: #2e9e4e;
+    --red-bg: #fdecec;
+    --red-border: #d64545;
+    --amber-bg: #fff6e6;
+    --amber-border: #e0a420;
+    --table-stripe: #f2f4f7;
+    --table-header: #e9edf3;
+    --code-bg: #eef1f6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 16px 80px;
+  }
+  h1 {
+    font-size: 1.7rem;
+    color: var(--heading);
+    margin: 0 0 6px;
+    line-height: 1.25;
+  }
+  h2 {
+    font-size: 1.25rem;
+    color: var(--heading);
+    margin: 42px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+  }
+  h3 {
+    font-size: 1.05rem;
+    color: var(--heading);
+    margin: 28px 0 8px;
+  }
+  p { margin: 0 0 12px; }
+  .meta {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+  }
+  .meta b { color: var(--text); }
+  .disclaimer {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    background: var(--amber-bg);
+    border-left: 4px solid var(--amber-border);
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin-bottom: 24px;
+  }
+  .catalyst-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+    border-left-width: 6px;
+  }
+  .dir-green { border-left-color: var(--green-border); background: linear-gradient(to right, var(--green-bg) 0%, var(--card-bg) 10%); }
+  .dir-red { border-left-color: var(--red-border); background: linear-gradient(to right, var(--red-bg) 0%, var(--card-bg) 10%); }
+  .dir-amber { border-left-color: var(--amber-border); background: linear-gradient(to right, var(--amber-bg) 0%, var(--card-bg) 10%); }
+  .catalyst-card h3 { margin-top: 0; }
+  .tag-row {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+  }
+  .tag-row b { color: var(--text); }
+  .score-pill {
+    display: inline-block;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--code-bg);
+    color: var(--heading);
+    font-size: 0.85rem;
+  }
+  .catalyst-card p { font-size: 0.95rem; margin-bottom: 10px; }
+  .catalyst-card ul { margin: 6px 0 10px 18px; font-size: 0.95rem; }
+  .catalyst-card .label { font-weight: 600; color: var(--heading); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 0.88rem;
+    background: var(--card-bg);
+  }
+  caption { caption-side: top; text-align: left; font-weight: 600; margin-bottom: 6px; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--table-header);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: var(--table-stripe); }
+  .row-green { box-shadow: inset 4px 0 0 var(--green-border); }
+  .row-red { box-shadow: inset 4px 0 0 var(--red-border); }
+  .row-amber { box-shadow: inset 4px 0 0 var(--amber-border); }
+  .watchlist-group {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .wl-high { background: var(--red-bg); border-left: 6px solid var(--red-border); }
+  .wl-watch { background: var(--amber-bg); border-left: 6px solid var(--amber-border); }
+  .wl-avoid { background: var(--table-stripe); border-left: 6px solid #9aa3af; }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 8px 0 0 18px; font-size: 0.93rem; }
+  .research-item {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+  }
+  .research-item h3 { margin-top: 0; }
+  .research-item p { font-size: 0.93rem; margin-bottom: 8px; }
+  .final-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+  }
+  .final-box ol, .final-box ul { font-size: 0.95rem; margin: 8px 0 0 18px; }
+  .sources {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+    padding-top: 16px;
+  }
+  a { color: var(--accent); }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 30px 0; }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c;
+      --card-bg: #1d222b;
+      --text: #dfe3ea;
+      --text-muted: #9aa3b0;
+      --border: #333a46;
+      --heading: #f1f3f6;
+      --accent: #6c9bff;
+      --green-bg: #15301e;
+      --green-border: #3fbb63;
+      --red-bg: #371a1a;
+      --red-border: #e2645f;
+      --amber-bg: #3a2f10;
+      --amber-border: #e3b23c;
+      --table-stripe: #242a34;
+      --table-header: #2a303c;
+      --code-bg: #262c37;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>ASX Afternoon Catalyst Report</h1>
+  <div class="meta">
+    <p><b>Date:</b> Tuesday 22 December 2026 &nbsp;|&nbsp; <b>Scan time:</b> ~3:45pm AEDT (Melbourne), ahead of the ~4:00pm close<br>
+    <b>Window covered:</b> Full trading day to date, primary research focus ~12:30pm–3:45pm (gap after the 12:40pm midday sweep)<br>
+    <b>Announcements reviewed:</b> ~420 ASX filings today (~104 price-sensitive); 8 primary PDFs read this scan<br>
+    <b>Material candidates surfaced:</b> 9 &nbsp;|&nbsp; <b>High-priority candidates:</b> 3 (DTR/USC, LRV, JAN)<br>
+    <b>Carried vs new:</b> The 9:35am report's top two items (USC/DTR court judgment; SDF scheme hearing) were unresolved watch items this morning — <b>both resolved this afternoon</b> and are re-reported in full below. NXT and other 9:35am items with no new development are not re-reported in full; see the Final Watchlist.</p>
+  </div>
+  <div class="disclaimer">
+    This is a research/screening tool only — <b>not financial advice</b>. Nothing in this report is a recommendation to buy, sell, enter or short any security. Facts, interpretation and speculation are kept visibly separate throughout. Anything that could not be confirmed against a primary source is explicitly marked <b>Not verified</b>.
+  </div>
+
+  <h2>Section 1 — Top Catalysts</h2>
+
+  <div class="catalyst-card dir-green">
+    <h3>1. DTR (Dateline Resources) / USC (US1 Critical Minerals) — Federal Court delivers decisive judgment: Dateline wins outright 🟢🔴</h3>
+    <div class="tag-row"><b>Time:</b> 12:46pm AEDT (DTR) &nbsp;|&nbsp; <b>Type:</b> Litigation (resolution) &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 74/100</span></div>
+    <p><span class="label">Why it matters:</span> Resolves the single highest-conviction binary catalyst from the 9:35am report. After a ten-day trial and a six-month reserved judgment, the Federal Court rejected USC's (formerly Gladiator Resources) substantive claims against Dateline CEO Stephen Baghdadi in their entirety. Per Dateline's release: <i>"the judgment confirms... there was no binding agreement, no fiduciary relationship, and no entitlement of USC or its subsidiary to the 252 mining claims."</i> Dateline retains 100% of the disputed tenements, including the Colosseum Gold-REE Project, Music Valley Heavy Rare Earth Project and Argos Strontium Project. Dateline is "reviewing its available avenues to recover its legal costs."</p>
+    <p><span class="label">What changed:</span> At 9:35am and 12:40pm this was unresolved. It is now a confirmed, decisive result — not narrow or procedural, but an outright rejection of every substantive element of USC's case.</p>
+    <p><span class="label">Financial impact:</span> Clearly positive for DTR (keeps 100% of a project portfolio including a completed gold BFS); clearly negative for USC (core growth thesis rejected outright, possible adverse costs exposure). <b>Caveat:</b> a separate, still-unresolved US District Court (Central District of California) injunction halting Colosseum operations, under 9th Circuit appeal, is untouched by today's ruling.</p>
+    <p><span class="label">Expectation/surprise:</span> Moderate-to-high — a six-month reserved judgment carried no directional signal; USC's own halt request shows management saw real uncertainty. A clean, comprehensive loss is a larger negative surprise than a partial one.</p>
+    <p><span class="label">Technical/price-reaction:</span> Not verified — USC/DTR intraday quotes unavailable. USC had <b>not filed its own confirmatory announcement or halt-lift</b> as of ~3:35pm — an outstanding watch item.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>USC has not yet filed its own response (appeal intentions, costs exposure unknown)</li>
+      <li>Separate US operational injunction on Colosseum remains unresolved regardless of this outcome</li>
+      <li>Legal-cost recovery for Dateline is an intention, not a confirmed outcome</li>
+    </ul>
+    <p><span class="label">What to watch:</span> USC's own ASX announcement/halt-lift; USC appeal statement; DTR price reaction; analyst commentary distinguishing this ruling from the separate US injunction appeal.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/0784hzy5cs7bzz.pdf" target="_blank">DTR ASX announcement, 22 Dec 2026</a> (read in full); prior context from <code>0935_full.md</code>, <code>1240_sweep.md</code>.</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <h3>2. SDF (Steadfast Group) — Scheme of Arrangement approved by Court, now legally effective 🟢</h3>
+    <div class="tag-row"><b>Time:</b> 11:19am AEDT &nbsp;|&nbsp; <b>Type:</b> M&amp;A/Takeover (resolution) &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 60/100</span></div>
+    <p><span class="label">Why it matters:</span> The NSW Supreme Court has approved Steadfast's scheme of arrangement with the Amwins/Dragoneer/KKR consortium ("Starboard BidCo") and it is now <b>legally effective</b> — the final gating step on a ~$6.00/share cash takeover of this ASX200 insurance-broking name.</p>
+    <p><span class="label">What changed:</span> This confirms the scheduled court hearing's outcome — the binary completion-risk question flagged unresolved at 9:35am and 10:15am is now resolved in favour of completion.</p>
+    <p><span class="label">Financial impact:</span> Large in absolute terms but low "surprise" value — price ($6.00) and structure were fixed and known; ASX200 removal was already pre-confirmed. The news is removal of completion risk, not a valuation surprise.</p>
+    <p><span class="label">Expectation/surprise:</span> Low-to-moderate — market was already pricing near-certain completion.</p>
+    <p><span class="label">Technical/price-reaction:</span> Not verified — intraday quote unavailable; SDF likely still halted/thinly traded pending confirmation.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>"Effective" ≠ "implemented" — final settlement/payment timing should still be confirmed</li>
+      <li>Residual ACCC/FIRB conditions (which caused an earlier 3-week hearing delay) should be checked as fully discharged</li>
+    </ul>
+    <p><span class="label">What to watch:</span> Implementation timetable; special dividend record date (23 Dec) and payment (29 Dec).</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/0784f3ppd0y9ly.pdf" target="_blank">SDF ASX announcement, 22 Dec 2026</a>; <code>0935_full.md</code>.</p>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <h3>3. LRV (Larvotto Resources) — A$38.8m placement at A$0.50/share; stock falls to placement price 🔴</h3>
+    <div class="tag-row"><b>Time:</b> 9:35am AEDT &nbsp;|&nbsp; <b>Type:</b> Capital raising/Dilution &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 61/100</span></div>
+    <p><span class="label">Why it matters:</span> Not in the 9:35am report. Per the midday sweep's screener data, today's <b>largest traded-value mover</b> (A$4.52m traded value as of ~12:34pm) — a A$38.8m non-underwritten institutional placement (plus up to A$5.0m SPP) funding the Hillgrove tungsten ramp-up and working capital.</p>
+    <p><span class="label">What changed:</span> New dilutive raise; share price moved to sit exactly at the A$0.50 placement price (screener showed −31.51% at ~12:34pm) — a textbook mechanical re-rating.</p>
+    <p><span class="label">Financial impact:</span> Materially dilutive (~77.6m new shares); funds a specific growth use (tungsten ramp-up), which mitigates the dilution somewhat.</p>
+    <p><span class="label">Expectation/surprise:</span> Moderate — institutional placements of this scale aren't unusual for a scaling producer, but the magnitude of the reset is large.</p>
+    <p><span class="label">Technical/price-reaction:</span> Price sat exactly at the placement price per the midday pull — classic "placement gap." Not independently re-verified at ~3:45pm.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>Non-underwritten — completion risk until settlement</li>
+      <li>Further SPP dilution (up to A$5.0m) still to come</li>
+    </ul>
+    <p><span class="label">What to watch:</span> Settlement confirmation; SPP terms/take-up; price stabilisation at/below A$0.50 into the close.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/07845mq5rwsk13.pdf" target="_blank">LRV ASX announcement</a> (read in full per <code>1240_sweep.md</code>).</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <h3>4. JAN (Janison Education Group) — Binding Volaris scheme confirmed at A$0.16/share, 78% premium 🟢</h3>
+    <div class="tag-row"><b>Time:</b> Lodged 5:44pm 21 Dec; terms confirmed this scan &nbsp;|&nbsp; <b>Type:</b> Acquisition/Takeover &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 57/100</span></div>
+    <p><span class="label">Why it matters:</span> The 9:35am report flagged this as entirely unverified after two research passes. Now confirmed via primary document: binding Scheme Implementation Deed with Volaris Education Australia at <b>A$0.16/share cash</b>, a <b>78% premium</b> to the 18 Dec close of A$0.09. Board unanimous rec; founder (~26%) intends to vote in favour.</p>
+    <p><span class="label">What changed:</span> Moves from "entirely unverified" to "confirmed binding deal." Screener showed <b>+63.98%</b> as of ~12:34pm.</p>
+    <p><span class="label">Financial impact:</span> High relative to JAN's size (A$24.2m market cap) — a 78% premium is a large, clearly positive repricing on a confirmed binding deal (not an MOU).</p>
+    <p><span class="label">Expectation/surprise:</span> High — this could have been a misread headline; instead it's a real, large-premium binding scheme.</p>
+    <p><span class="label">Technical/price-reaction:</span> As of ~12:34pm, JAN traded at A$0.1525 — ~5% below the A$0.16 deal value, a normal completion-risk discount, not a sign the market doubts the deal.</p>
+    <p><span class="label">Key risks:</span> Still subject to shareholder vote, regulatory and Court approval; completion timeline not addressed this scan.</p>
+    <p><span class="label">What to watch:</span> Scheme booklet/meeting date; any competing proposal (none identified this scan).</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261221/pdf/0783bd614qbj2m.pdf" target="_blank">JAN ASX announcement, 21 Dec 2026</a> (read in full per <code>1240_sweep.md</code>).</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <h3>5. MPP (Metro Performance Glass) — Independent Directors flag bidder's intention to raise offer to NZ$2.00/share 🟢</h3>
+    <div class="tag-row"><b>Time:</b> 12:04pm AEDT &nbsp;|&nbsp; <b>Type:</b> Takeover &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 53/100</span></div>
+    <p><span class="label">Why it matters:</span> New development on a known takeover. Amari's NZ$1.65/share offer (previously <b>not recommended</b> by directors on 18 Dec) is now accompanied by lock-up agreements with shareholders holding 20.4% of Metro (incl. the MD), under which Amari <b>states an intention to increase the Offer Price to NZ$2.00/share</b> — a ~21% increase. The lock-ups lapse if Amari hasn't raised the offer to $2.00 by 11:59pm 29 Jan 2027.</p>
+    <p><span class="label">What changed:</span> New and materially positive — a bidder signalling a higher price on an already-advanced bid is uncommon. Directors now say they'd <b>recommend acceptance</b> at $2.00 (still below their $2.09–$2.61 valuation range).</p>
+    <p><span class="label">Financial impact:</span> Meaningful re-rating potential (~21% above the original reference price).</p>
+    <p><span class="label">Expectation/surprise:</span> Moderate-to-high — converts a stalled bid into a bidder moving toward the directors' recommended price, though only a stated intention so far, not an executed variation.</p>
+    <p><span class="label">Key risks:</span></p>
+    <ul>
+      <li>Amari has not yet formally varied the Offer — only stated an intention</li>
+      <li>Metro's free float shrinks further at $2.00 (acceptances already ~81.9% in that scenario)</li>
+      <li>Still below the independent valuation range</li>
+    </ul>
+    <p><span class="label">What to watch:</span> Formal notice of variation to $2.00/share; whether Amari meets the implied 29 Jan 2027 deadline.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/0784gjgkyq8kqs.pdf" target="_blank">MPP ASX announcement, 22 Dec 2026</a> (read in full); <code>0935_full.md</code>.</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <h3>6. DWG (Dataworks Group) — A$27.6m NSW Government contract confirmed genuine; +38.10% 🟢</h3>
+    <div class="tag-row"><b>Time:</b> 8:59am AEDT &nbsp;|&nbsp; <b>Type:</b> Contract &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 51/100</span></div>
+    <p><span class="label">Why it matters:</span> The 9:35am report flagged this as "heavily discounted for unverified figure," warning it looked ~50x the company's only confirmed prior NSW deal (A$536k). The midday sweep's primary-document read <b>confirms the A$27.6m figure is genuine</b> — a statewide gaming self-exclusion register (DCITHS) contract, stated EBITDA-accretive and cash-flow positive, against a A$14.5m market cap.</p>
+    <p><span class="label">What changed:</span> Moves from "do not treat as confirmed" to "confirmed via primary PDF." Screener showed +38.10% as of ~12:34pm, traded value A$331,812.</p>
+    <p><span class="label">Financial impact:</span> Highly material relative to DWG's size, though the "up to" figure includes two optional extension years not all guaranteed.</p>
+    <p><span class="label">Expectation/surprise:</span> High — the scale relative to disclosed history was a genuine positive surprise once confirmed, reversing the morning's appropriate caution.</p>
+    <p><span class="label">Key risks:</span> Contract execution/delivery risk on a government IT system; optional-extension component not all guaranteed revenue.</p>
+    <p><span class="label">What to watch:</span> Delivery milestones; base-vs-optional contract value split if disclosed.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/07840gyn8hnq84.pdf" target="_blank">DWG ASX announcement</a> (read in full per <code>1240_sweep.md</code>).</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <h3>7. VFY (Vitrafy Life Sciences) — US FDA device listing for cryopreservation freezer; +15.29% 🟢</h3>
+    <div class="tag-row"><b>Time:</b> 8:22am AEDT &nbsp;|&nbsp; <b>Type:</b> Regulatory approval &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 41/100</span></div>
+    <p><span class="label">Why it matters:</span> Not in the 9:35am report. US FDA Class II, 510(k)-exempt device listing for Vitrafy's Guardion cryopreservation freezer (plasma validated first), which the company says unlocks US commercialisation with blood-collection centres.</p>
+    <p><span class="label">What changed:</span> A genuine regulatory gating step, but not itself a signed commercial contract.</p>
+    <p><span class="label">Financial impact:</span> Moderate — opens a US sales pathway; revenue timing not disclosed/verified.</p>
+    <p><span class="label">Key risks:</span> Listing ≠ contracted revenue; US commercialisation execution risk remains.</p>
+    <p><span class="label">What to watch:</span> Follow-on commercial agreements with US blood-collection centres.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/0783wp1p4r5sqg.pdf" target="_blank">VFY ASX announcement</a> (read in full per <code>1240_sweep.md</code>).</p>
+  </div>
+
+  <div class="catalyst-card dir-green">
+    <h3>8. E25 (Element 25) — A$50m NAIF facility reaches financial close (non-dilutive) 🟢</h3>
+    <div class="tag-row"><b>Time:</b> 10:40am AEDT &nbsp;|&nbsp; <b>Type:</b> Debt/Capital raising (non-dilutive) &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 40/100</span></div>
+    <p><span class="label">Why it matters:</span> Financial close on a A$42.5m term facility plus A$7.5m cost-overrun facility (NAIF) funding the Butcherbird expansion — non-dilutive funding removes a financing overhang.</p>
+    <p><span class="label">What changed:</span> New — the actual financial-close milestone, not merely an earlier conditional approval.</p>
+    <p><span class="label">Technical context:</span> +17.95% per the midday screener, though below that scan's liquidity threshold (traded value A$68,170) — genuine but thinner-liquidity reaction.</p>
+    <p><span class="label">Key risks:</span> Drawdown still subject to conditions precedent typical of project-finance facilities.</p>
+    <p><span class="label">What to watch:</span> Drawdown confirmation; construction milestones.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/0784c8l4vxxhc2.pdf" target="_blank">E25 ASX announcement</a> (read in full per <code>1240_sweep.md</code>).</p>
+  </div>
+
+  <div class="catalyst-card dir-red">
+    <h3>9. GEN (Genmin) — "Placement update" headline masks a negative substance: financing now at risk 🔴</h3>
+    <div class="tag-row"><b>Time:</b> 9:41am AEDT &nbsp;|&nbsp; <b>Type:</b> Capital raising/Regulatory risk &nbsp;|&nbsp; <b>Price-sensitive:</b> Y &nbsp;|&nbsp; <span class="score-pill">Score 37/100</span></div>
+    <p><span class="label">Why it matters:</span> A useful illustration that a headline's tone doesn't determine direction. The headline reads as a routine placement update; the primary document discloses that subscriber Renuka (associated with a substantial shareholder) flagged a <b>"material adverse matter"</b> regarding the Baniaka mining permit during due diligence — completion of the A$2.56m placement is <b>now conditional/at risk</b>.</p>
+    <p><span class="label">What changed:</span> A procedural-looking headline conceals a genuine negative development.</p>
+    <p><span class="label">Key risks:</span> Nature/severity of the permit "material adverse matter" not detailed this scan.</p>
+    <p><span class="label">What to watch:</span> Follow-up disclosure on the specific concern; whether the placement proceeds, is repriced, or withdrawn.</p>
+    <p><span class="label">Sources:</span> <a href="https://announcements.asx.com.au/asxpdf/20261222/pdf/07846tzmn1c1nx.pdf" target="_blank">GEN ASX announcement</a> (read in full per <code>1240_sweep.md</code>).</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr class="row-amber"><td>USC</td><td>US1 Critical Minerals</td><td>9:16am 22 Dec</td><td>Company-requested, "until judgment announcement or 24 Dec 2026"</td><td>Judgment landed (via DTR's 12:46pm announcement) but USC itself had not filed its own announcement or confirmed halt-lift as of ~3:35pm</td><td>High — see Section 1 #1</td></tr>
+      <tr class="row-green"><td>SDF</td><td>Steadfast Group</td><td>~4:58pm 21 Dec</td><td>Pending Supreme Court scheme hearing</td><td>Resolved — scheme approved and effective per 11:19am announcement; post-effectiveness halt status not re-confirmed</td><td>Resolved, see Section 1 #2</td></tr>
+      <tr><td>DTR</td><td>Dateline Resources</td><td>Carried from 21 Dec</td><td>Not verified</td><td>Not re-confirmed; DTR filed the winning announcement at 12:46pm, inconsistent with being halted then, but not independently verified</td><td>Low — likely resolved</td></tr>
+      <tr><td>LEX, GAS</td><td>Lefroy Exploration, State Gas</td><td>Carried from 21 Dec</td><td>Not verified</td><td>Not re-confirmed this scan</td><td>Low-moderate</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.85rem;color:var(--text-muted)">No dedicated ASX trading-halts list page was fetched this scan; statuses inferred from the day's announcement feed, same limitation as earlier reports today.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody>
+      <tr><td>GLF (GemLife)</td><td>FY26 Underlying EPS guidance <b>reaffirmed</b> 30.0–31.0c (27–31% growth vs FY25)</td><td>Unchanged</td><td>Mixed — reaffirmed, but flags "longer selling periods" and now expects 390 settlements (ex-Capital Partnership)</td><td>Moderate — a reaffirmed number alongside a flagged timing slip is mixed, not clean positive</td></tr>
+      <tr><td>NZM (NZME)</td><td>Lease-extension financial update</td><td>FY26 NPAT now expected ahead of FY25's $13.1m (one-off $2.0m rent refund, +~$1.4m NPAT); EBITDA guided similar to 2025 despite slower NZ recovery</td><td>Mixed — NPAT uplift largely non-operating; EBITDA guidance flat</td><td>Low-moderate; dual-listed NZ company, modest ASX liquidity</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount/Premium</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr class="row-red"><td>LRV</td><td>A$38.8m placement + up to A$5.0m SPP</td><td>A$0.50/sh</td><td>Price reset to placement price (~−31.5%)</td><td>~77.6m new shares — material</td><td>Hillgrove tungsten ramp-up, working capital</td><td>Non-underwritten; see Section 1 #3</td></tr>
+      <tr class="row-green"><td>RVT</td><td>~A$3.0m placement</td><td>A$0.065/sh</td><td><b>22.6% premium</b> to prior close</td><td>46.15m new shares</td><td>EIS/approvals, studies, working capital (Richmond–Julia Creek Vanadium)</td><td>Not underwritten; settlement expected 23 Dec; premium pricing is a positive signal</td></tr>
+      <tr class="row-red"><td>GEN</td><td>A$2.56m placement</td><td>Not re-stated this scan</td><td>N/A</td><td>Modest</td><td>Baniaka project</td><td><b>Now at risk</b> — permit due-diligence flag; see Section 1 #9</td></tr>
+      <tr><td>VEN</td><td>$12m, 20-yr loan (SA Govt Financing Authority)</td><td>N/A (debt)</td><td>N/A</td><td>None</td><td>Discharge PURE facility, working capital, Cooper Basin activities</td><td>Low-moderate — confirms already-flagged facility; CPs to first drawdown still pending</td></tr>
+      <tr><td>ADN</td><td>$1.87m R&amp;D tax refund (not a raise)</td><td>N/A</td><td>N/A</td><td>None</td><td>Great White kaolin / HPA projects</td><td>Low risk — non-dilutive; ~43% boost to last reported $4.3m cash</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr class="row-red"><td>LRV</td><td>Tungsten</td><td>A$38.8m placement to fund Hillgrove ramp-up</td><td>High (today's largest mover)</td><td>See Section 1 #3</td></tr>
+      <tr class="row-green"><td>E25</td><td>Manganese (Butcherbird)</td><td>A$50m NAIF financial close, non-dilutive</td><td>Moderate</td><td>See Section 1 #8</td></tr>
+      <tr class="row-green"><td>RVT</td><td>Vanadium</td><td>A$3m placement at 22.6% premium</td><td>Low-moderate</td><td>Positive shareholder-support signal; project remains pre-approval</td></tr>
+      <tr class="row-red"><td>GEN</td><td>Iron ore (Baniaka, Gabon — not re-confirmed)</td><td>Placement financing now conditional on permit flag</td><td>Negative</td><td>See Section 1 #9</td></tr>
+      <tr><td>ADN</td><td>Kaolin/HPA</td><td>$1.87m R&amp;D tax refund</td><td>Low (cash, not project news)</td><td>See Section 4</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.9rem">No new drill-result or resource-upgrade headlines of clear standalone materiality were identified beyond earlier carryovers (CML, MM8, LEX remain unconfirmed — no update found this scan).</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <ul>
+    <li><b>ASX 200 — how today actually traded:</b> Confirmed via live index data at ~3:45pm AEDT: <b>8,872.2, down 3.1 points (−0.03%)</b> from Monday's close of 8,875.3 — essentially flat into the close, absorbing several large idiosyncratic single-stock events without a clear net sector direction.</li>
+    <li><b>US equities/overnight:</b> No new dated close found beyond the 9:35am report's figures (S&amp;P 500 +0.66%, Nasdaq +0.52%). <b>SUPPORTED</b> for risk appetite generally; <b>Not verified</b> for tonight's SPI 200 futures level.</li>
+    <li><b>Commodities:</b> No dated, same-day commodity price could be obtained via tools used this scan. All levels cited in the 9:35am report (iron ore ~US$86.20/t, gold ~US$3,660–3,670/oz, copper ~US$11,952/t, Brent ~US$90.69/bbl) are carried as the last verified baseline, <b>not re-verified</b> for today. <b>NEUTRAL</b> stance maintained.</li>
+    <li><b>AUD/USD:</b> No same-day update obtained; 9:35am figure (~64.74 US cents) carried, not re-verified.</li>
+    <li><b>Critical-minerals/rare-earths read-through:</b> Today's DTR/USC judgment is the standout sector event — <b>SUPPORTED</b> for Dateline's own asset base; <b>NEUTRAL</b> for the broader ASX rare-earths complex (company-specific litigation, not a policy/commodity driver).</li>
+    <li><b>Thin pre-Christmas liquidity:</b> Continues to amplify large single-stock percentage moves (LRV −31.5%, JAN +64%, DWG +38% all today).</li>
+  </ul>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group wl-high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><b>USC / DTR</b> — Judgment landed, decisively negative for USC / positive for DTR; USC's own confirmatory announcement and halt-lift still outstanding — check before/at the close.</li>
+      <li><b>LRV</b> — Today's largest traded-value mover; placement-driven repricing, watch for stabilisation and SPP terms.</li>
+      <li><b>JAN</b> — Confirmed binding, large-premium takeover; price still trading below deal value, a normal completion-risk discount, not a red flag.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group wl-watch">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><b>MPP</b> — Bidder's stated (not yet formalised) intention to raise to NZ$2.00/share; watch for the actual notice of variation.</li>
+      <li><b>DWG</b> — Contract now confirmed genuine and material; watch delivery milestones.</li>
+      <li><b>SDF</b> — Scheme effective; watch for implementation/settlement timetable confirmation.</li>
+      <li><b>VFY, E25</b> — Confirmed positive regulatory/financing milestones; moderate materiality, not yet revenue-generating.</li>
+      <li><b>RVT</b> — Premium-priced placement, mildly positive signal; project remains pre-approval.</li>
+      <li><b>GLF</b> — Guidance reaffirmed but with a flagged settlement-timing slip; mixed.</li>
+      <li><b>NZM</b> — NPAT uplift largely non-operating; EBITDA guidance flat.</li>
+      <li><b>NXT</b> — Carried from 9:35am (class-action filing); no new development found today — not re-reported in full.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group wl-avoid">
+    <h3>⚠️ Avoid / Low Priority</h3>
+    <ul>
+      <li><b>GEN</b> — Headline reads routine, substance is a negative financing/permit risk; treat with caution.</li>
+      <li><b>VEN</b> — Confirms an already-flagged facility; limited incremental new information.</li>
+      <li><b>ADN</b> — Routine, non-dilutive cash inflow; positive but low-materiality.</li>
+      <li>Routine substantial-holder notices, director's-interest notices, dividend/distribution notices and procedural completions — not reassessed this scan.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="research-item">
+    <h3>1. DTR (Dateline Resources) / USC (US1 Critical Minerals)</h3>
+    <p><b>Why it made the list:</b> The day's cleanest, most decisive binary-catalyst resolution — a genuine Federal Court judgment with opposite, material implications for two tickers.</p>
+    <p><b>What the market may be reacting to:</b> Confirmation Dateline retains 100% of a multi-asset California project portfolio with a completed Bankable Feasibility Study, and that USC's core claim has been rejected outright.</p>
+    <p><b>What would confirm/invalidate the thesis:</b> USC's own forthcoming announcement — concession, appeal signal, or dispute of the characterisation; any analyst note distinguishing this ruling from the separate, still-live US Colosseum injunction appeal.</p>
+    <p><b>Biggest risk:</b> The separate US District Court injunction on Colosseum operations is untouched by today's ruling.</p>
+    <p><b>What to monitor:</b> USC's halt-lift announcement and costs-recovery commentary from Dateline; price action once available.</p>
+  </div>
+
+  <div class="research-item">
+    <h3>2. LRV (Larvotto Resources)</h3>
+    <p><b>Why it made the list:</b> Today's largest single-stock traded-value event — a major dilutive raise with a clean "placement gap" pattern, funding an active production ramp-up rather than a going-concern shortfall.</p>
+    <p><b>What the market may be reacting to:</b> The scale of dilution (~77.6m new shares) weighed against the strategic rationale in a sector with ongoing US-policy tailwinds.</p>
+    <p><b>What would confirm/invalidate the thesis:</b> Clean settlement; SPP take-up; whether the price stabilises at/above A$0.50 or weakens further.</p>
+    <p><b>Biggest risk:</b> Non-underwritten settlement risk; further SPP dilution (up to A$5.0m) still to come.</p>
+    <p><b>What to monitor:</b> Settlement confirmation; any Hillgrove operational update.</p>
+  </div>
+
+  <div class="research-item">
+    <h3>3. MPP (Metro Performance Glass)</h3>
+    <p><b>Why it made the list:</b> An unusual, genuinely positive development on an already-running takeover — the bidder signalling a price increase after directors rejected the original offer.</p>
+    <p><b>What the market may be reacting to:</b> The credibility of the $2.00/share signal, backed by binding lock-ups from 20.4% of shareholders (incl. the MD) conditioned on that price being reached.</p>
+    <p><b>What would confirm/invalidate the thesis:</b> A formal notice from Amari actually varying the Offer to $2.00/share — today's news is a stated intention, not an executed variation.</p>
+    <p><b>Biggest risk:</b> If Amari doesn't formalise the increase by the implied 29 Jan 2027 deadline, the arrangement lapses and the situation reverts to the directors-rejected $1.65 offer.</p>
+    <p><b>What to monitor:</b> Formal ASX notice of any Offer variation; timing statements from Amari.</p>
+  </div>
+
+  <div class="final-box">
+    <h3 style="margin-top:0">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><b>DTR/USC</b> — Federal Court judgment: Dateline wins outright, USC's claims rejected — <b>Score 74</b> — the cleanest resolution of a genuinely binary, previously-flagged catalyst; USC's own confirmatory filing remains outstanding.</li>
+      <li><b>LRV</b> — A$38.8m placement, largest traded-value mover of the day — <b>Score 61</b> — a major newly-disclosed dilutive event funding an active production ramp-up.</li>
+      <li><b>JAN</b> — Volaris scheme confirmed at a 78% premium — <b>Score 57</b> — converts an unverified overnight headline into a confirmed, large-premium binding takeover.</li>
+    </ol>
+    <h3>Key market-wide risks today</h3>
+    <ul>
+      <li>USC's own confirmatory announcement on the Federal Court judgment is still outstanding — today's #1 catalyst reaction is incomplete without it.</li>
+      <li>Thin pre-Christmas liquidity continues to amplify single-stock percentage moves (LRV −31.5%, JAN +64%, DWG +38% all seen today).</li>
+      <li>Commodity and overnight-market data could not be independently re-verified same-day via the tools used this scan — treat all levels as carried from the 9:35am baseline.</li>
+      <li>Non-binding bidder "intentions" (MPP's stated $2.00/share intention) are not the same as executed contractual variations.</li>
+      <li>Multiple unrelated large single-stock events (DTR/USC, SDF, LRV, JAN, MPP, DWG) landed within a few hours of each other — a dense pre-holiday window, not a single thematic driver.</li>
+    </ul>
+  </div>
+
+  <div class="sources">
+    <b>Sources used across this report:</b> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do" target="_blank">ASX today's announcements</a> (live feed pull, reviewed to ~3:35pm); primary ASX PDFs for DTR, MPP, SND, RVT, GLF, VEN, ADN, NZM (all read in full this scan); IBKR live index data for ASX 200 (XJO, ~3:40pm snapshot); prior reports for continuity: <code>reports/2026-12-22/0935_full.md</code>, <code>reports/2026-12-22/1015_sweep.md</code>, <code>reports/2026-12-22/1240_sweep.md</code>. A dedicated ASX trading-halts list page, live USC/DTR/SDF/LRV/JAN intraday quotes, and same-day commodity/FX levels could not be retrieved via the tools used this scan and are flagged as Not verified above.
+  </div>
+
+</div>
+</body>
+</html>
