@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Pre-Market Catalyst Report — 24 Dec 2026, 09:35 AEDT</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eafaf0;
+    --red: #c0392b;
+    --red-bg: #fdeeec;
+    --amber: #b7791f;
+    --amber-bg: #fdf6e8;
+    --border: #d8dee4;
+    --text: #1f2328;
+    --muted: #57606a;
+    --bg: #ffffff;
+    --row-alt: #f6f8fa;
+    --accent: #0969da;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: var(--text);
+    background: #f2f4f7;
+    margin: 0;
+    padding: 2.5rem 1rem;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: var(--bg);
+    padding: 2.5rem 3rem 4rem;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.04);
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 0.3rem;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 2.6rem;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border);
+    color: #0b1220;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.4rem;
+  }
+  h4 { font-size: 0.95rem; margin: 1rem 0 0.2rem; }
+  p { margin: 0.5rem 0; }
+  .meta {
+    background: var(--row-alt);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.3rem;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+  .meta p { margin: 0.25rem 0; }
+  .disclaimer {
+    font-style: italic;
+    color: var(--muted);
+    font-size: 0.92rem;
+    border-left: 3px solid var(--amber);
+    background: var(--amber-bg);
+    padding: 0.7rem 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+  }
+  .methodology {
+    font-size: 0.9rem;
+    color: var(--muted);
+    background: var(--row-alt);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.9rem;
+  }
+  caption { text-align: left; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef1f4;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: var(--row-alt); }
+  ul, ol { margin: 0.4rem 0 0.6rem; padding-left: 1.4rem; }
+  li { margin: 0.2rem 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { background: #eef1f4; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    margin: 1.1rem 0 1.6rem;
+  }
+  .catalyst.dir-green { border-left-color: var(--green); background: linear-gradient(to right, var(--green-bg) 0%, var(--bg) 10%); }
+  .catalyst.dir-red { border-left-color: var(--red); background: linear-gradient(to right, var(--red-bg) 0%, var(--bg) 10%); }
+  .catalyst.dir-amber { border-left-color: var(--amber); background: linear-gradient(to right, var(--amber-bg) 0%, var(--bg) 10%); }
+  .catalyst h3 { margin-top: 0; }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.4rem 0 0.8rem;
+    font-size: 0.82rem;
+  }
+  .badge {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: #eef1f4;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .badge.score { background: #e8f0fe; color: #0b4ea2; border-color: #c6d9f7; font-weight: 700; }
+  .dir-dot { font-size: 1rem; margin-right: 0.3rem; }
+
+  .watchlist-group {
+    border-radius: 8px;
+    padding: 1rem 1.3rem;
+    margin: 1rem 0;
+    border: 1px solid var(--border);
+  }
+  .watchlist-group.high { background: var(--red-bg); border-left: 6px solid var(--red); }
+  .watchlist-group.watch { background: var(--amber-bg); border-left: 6px solid var(--amber); }
+  .watchlist-group.low { background: var(--row-alt); border-left: 6px solid #8a94a6; }
+  .watchlist-group h3 { margin-top: 0; }
+
+  .best3 {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.3rem;
+    margin: 1rem 0 1.6rem;
+    background: #f8fafc;
+  }
+  .best3 h3 { margin-top: 0; color: var(--accent); }
+
+  .summary-box {
+    border: 2px solid var(--accent);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin: 1.5rem 0;
+    background: #f3f8ff;
+  }
+  .risks-box {
+    border: 2px solid var(--amber);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin: 1.5rem 0;
+    background: var(--amber-bg);
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .not-verified { color: var(--amber); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ASX Pre-Market Catalyst Report</h1>
+  <div class="meta">
+    <p><strong>Date:</strong> Thursday, 24 December 2026 — last ASX trading session before Christmas (early close expected ~2:10–2:30pm AEDT; market closed Friday 25 Dec and Monday 28 Dec).</p>
+    <p><strong>Scan time:</strong> ~9:35am AEDT (Melbourne)</p>
+    <p><strong>Announcements reviewed:</strong> ~155 ASX lodgements from 7:32am–9:34am this morning (direct ASX feed), plus follow-through research on carryover items from the 7:09pm (23 Dec) and 8:15am (24 Dec) sweeps.</p>
+    <p><strong>Material announcements found:</strong> ~35 flagged price-sensitive by the ASX feed; <strong>8 selected as genuine repricing candidates</strong> below.</p>
+    <p><strong>High-priority candidates:</strong> GEM (G8 Education), AWG (Haranga Resources — Saraya divestment), EBR Systems, CMM/FEX (Shine iron ore mine change of hands).</p>
+  </div>
+
+  <p class="disclaimer">This is a research/screening tool only — not financial advice. It presents evidenced research; it does not recommend buying, selling, entering or shorting any security.</p>
+
+  <p class="methodology"><strong>Methodology note on today's run:</strong> Because this report is compiled within minutes of the announcements themselves, most secondary/commentary sources (news aggregators, broker notes) have not yet indexed today's specific releases. Facts below are drawn primarily from the live ASX announcements feed (ticker, time, headline) cross-checked against each company's most recent confirmed history; specific dollar figures, consideration terms and the substance of some updates could not be verified against the primary ASX PDF in the time available and are explicitly marked <span class="not-verified">Not verified</span>. Treat this report as a screen for where to look next, not as a confirmed-facts briefing.</p>
+
+  <h2>Section 1 — Top Catalysts (ranked)</h2>
+
+  <div class="catalyst dir-amber">
+    <h3>1. GEM — G8 Education — "Update on Discussions with Majority Capital Partners" — 9:04am</h3>
+    <div class="badge-row">
+      <span class="badge">Takeover / Strategic review</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 66/100</span>
+      <span class="badge"><span class="dir-dot">🟡</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> G8 Education has been in a publicly disclosed, non-binding takeover process since mid-November, when Majority Capital Partners (MCP) proposed to acquire 100% of GEM at <strong>A$0.26/share cash</strong> via scheme of arrangement — a reported ~160% premium to GEM's prior close. The board entered a process deed giving MCP exclusive confirmatory due diligence (up to six weeks, with a hard exclusivity period reported as the first three weeks), with Allan Gray (~19.6% holder) indicating conditional support. Today's 9:04am announcement is explicitly titled as an update on those discussions — this is the natural point (roughly six weeks on) where the market finds out whether the deal is progressing to a binding scheme implementation deed, has been repriced, or has collapsed.</p>
+    <p><strong>What changed:</strong> <span class="not-verified">Not verified</span> — the content of today's specific update (progressing/binding vs. terminated vs. extended) could not be confirmed from the primary ASX PDF or from secondary sources in the time available; all sources found date to the original proposal/process-deed disclosure in November/early December.</p>
+    <p><strong>Financial impact:</strong> If the update confirms progress toward a binding A$0.26 scheme, this is highly material (full control premium crystallising for all shareholders). If it discloses the deal has lapsed or been repriced down, the stock could give back a large part of the premium already built into the price. Binary outcome.</p>
+    <p><strong>Expectation/surprise:</strong> Not verified — market has had ~6 weeks to price a probability-weighted outcome; today's update is the scheduled resolution point, not a surprise in timing.</p>
+    <p><strong>Market/sector context:</strong> Childcare/early-learning sector M&amp;A has been active in Australia; private equity appetite for scale operators is a known theme.</p>
+    <p><strong>Technical context:</strong> Not verified (no live price data obtained this scan).</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Deal remains non-binding; investment-committee approval and definitive documentation are still conditions precedent even under the original process deed.</li>
+      <li>A lapsed exclusivity period without a signed SID would be read as a negative outcome, not neutral.</li>
+      <li>Independent expert's report requirement adds a further hurdle even if a SID is signed.</li>
+    </ul>
+    <p><strong>What to watch at/after open:</strong> Read the actual 9:04am ASX PDF for GEM before the open — this single document determines whether today's reaction is positive (deal firming) or negative (deal at risk/collapsed).</p>
+    <p><strong>Sources:</strong> <a href="https://kalkine.com.au/news/consumer/what-does-g8-educations-asxgem-process-deed-mean-for-the-proposed-takeover">G8 Education process deed — Kalkine</a>; <a href="https://thesector.com.au/article/majority-capital-partners-g8-education-takeover-explained">G8 Education takeover explainer — The Sector</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>2. AWG (formerly HAR — Haranga Resources) — "Proposed Sale of 70% Interest in Saraya Uranium Project" — 9:31am</h3>
+    <div class="badge-row">
+      <span class="badge">Divestment / Strategic review</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 55/100</span>
+      <span class="badge"><span class="dir-dot">🟡</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> Haranga Resources (ASX: HAR) owns the Saraya Uranium Project in Senegal (previously reported resource approaching ~20Mlb eU₃O₈, JV with partner Mandinga Resources). HAR requested a trading halt on <strong>16 December 2026</strong> pending a proposed capital raising, and yesterday's 8:15am sweep flagged <strong>HAR (→AWG)</strong> among six still-unresolved halts. Today's 9:31am announcement — proposing to sell a 70% interest in Saraya — appears to be the substantive announcement that halt was called for, but it is a materially different outcome than a straight capital raise: <strong>divesting majority ownership of the company's flagship (effectively only) project</strong>, rather than just raising cash against it.</p>
+    <p><strong>What changed:</strong> A proposed sale of 70% of the company's core asset. <span class="not-verified">Not verified:</span> sale consideration, buyer identity, and whether this replaces or sits alongside the previously flagged capital raising.</p>
+    <p><strong>Financial impact:</strong> Potentially transformative but ambiguous — could bring in meaningful cash/a partner to fund development (de-risking), or could be a distressed sale that crystallises a much lower implied valuation for the project than prior resource-upgrade announcements implied. The ticker inconsistency in the feed (shown as "AWG"/"PBL" against public record showing "HAR") also needs direct confirmation — <strong>possibly a name/code change not yet reflected in secondary sources.</strong></p>
+    <p><strong>Expectation/surprise:</strong> Surprising relative to the halt's stated purpose (capital raising) if a majority-asset sale is confirmed instead.</p>
+    <p><strong>Market/sector context:</strong> Uranium equities have had a volatile 2026; a majority-project-interest sale by a junior is not unusual when development capital is scarce.</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Ticker/company identity itself needs direct confirmation before any trading decision — the feed capture explicitly flagged this row as sharing a document ID with another ticker (possible scraping/mislabelling artefact).</li>
+      <li>Terms (price, retained royalty/back-in rights, use of proceeds) all unverified.</li>
+      <li>Dilutive capital raising may still follow or run in parallel.</li>
+    </ul>
+    <p><strong>What to watch at/after open:</strong> Confirm ticker identity and read the primary PDF; watch for a second announcement finalising raising terms.</p>
+    <p><strong>Sources:</strong> <a href="https://kalkine.com.au/news/announcements/haranga-resources-enters-trading-halt-pending-capital-raising-announcement">Haranga Resources trading halt — Kalkine</a>; <a href="https://www.marketindex.com.au/asx/har/announcements/saraya-uranium-mineral-resource-approaches-20mlbs-eu3o8-6A1222091">Saraya resource background — Market Index</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>; prior sweep <code>reports/2026-12-24/0815_sweep.md</code>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>3. EBR — EBR Systems — "Update on FDA Approval for New Manufacturing Facility" — 9:06am</h3>
+    <div class="badge-row">
+      <span class="badge">Clinical/regulatory milestone</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 50/100</span>
+      <span class="badge"><span class="dir-dot">🟡</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> EBR's WiSE cardiac device commercial scale-up has been gated by FDA sign-off on its new Santa Clara manufacturing facility: ISO 13485 certification achieved in September 2026, the FDA completed its pre-approval inspection on 28 September 2026 and issued a Form 483 with two observations described by the company as "routine and minor," and EBR had guided to <strong>FDA approval of the facility by year-end 2026</strong>. Today's update lands squarely in that guided window — the scheduled resolution of a known, high-impact catalyst (facility approval unlocks ~5x production capacity for WiSE).</p>
+    <p><strong>What changed:</strong> Not verified whether the primary document confirms approval has been granted, confirms remaining delay, or reports on remediation of the Form 483 observations.</p>
+    <p><strong>Financial impact:</strong> If approval is confirmed, removes the single biggest near-term overhang on EBR's ability to scale WiSE commercial supply — high positive impact for a single-product medtech name. If delayed again, negative — the company's own guidance (year-end) would be missed.</p>
+    <p><strong>Expectation/surprise:</strong> Landing within previously guided timing is itself meaningful; the surprise is in the approve/delay binary, not the timing.</p>
+    <p><strong>Market/sector context:</strong> US medtech names reliant on single-facility FDA approval are typically high-beta around these catalysts.</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Company's own prior guidance ("expect to address during Q4") leaves room for a further-delay outcome.</li>
+      <li>Facility approval alone does not guarantee commercial ramp — reimbursement/uptake remain separate variables.</li>
+    </ul>
+    <p><strong>What to watch at/after open:</strong> Read the primary release for the words "approved"/"PMA supplement granted" vs. "continues to work with the FDA" — this distinction drives the reaction entirely.</p>
+    <p><strong>Sources:</strong> <a href="https://www.tipranks.com/news/company-announcements/ebr-systems-poised-for-growth-with-fda-approval-and-strategic-expansion">EBR Systems FDA inspection update — TipRanks</a>; <a href="https://kalkine.com.au/news/healthcare/ebr-systems-asxebr-manufacturing-certification-advances-wise-commercial-scale-up">EBR manufacturing certification — Kalkine</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>4. FEX (Fenix Resources) "Sale of Shine Mine Assets" / CMM (Capricorn Metals) "Acquisition of Shine Project" — 8:21–8:32am</h3>
+    <div class="badge-row">
+      <span class="badge">M&amp;A (producing asset)</span>
+      <span class="badge">Price-sensitive: Y (both)</span>
+      <span class="badge score">Score: 50/100</span>
+      <span class="badge"><span class="dir-dot">🟡</span>FEX <span class="dir-dot">🟡</span>CMM</span>
+    </div>
+    <p><strong>Why it matters:</strong> Shine is a genuine, currently producing Mid West (WA) open-pit iron ore mine — Fenix acquired it from Mount Gibson Iron in 2023 for ~A$25m, restarted mining in the December 2024 quarter, and by April 2025 was running at full production with better-than-forecast costs. A sale of this specific, cash-generating asset to Capricorn Metals (an active regional consolidator with a recent run of Murchison-area acquisitions — Ninghan, Claw, Mongers Lake, Mt Gibson Gold Project for A$39.6m) would be a real change of a producing cash-flow asset between two ASX-listed miners, not an exploration-stage deal.</p>
+    <p><strong>What changed:</strong> Not verified — consideration, whether this is 100% of Shine or a partial interest, and completion conditions are all unconfirmed from primary sources in the time available.</p>
+    <p><strong>Financial impact:</strong> For FEX, loses a producing, profitable mine — materiality depends entirely on sale price vs. ongoing cash flow being given up. For CMM, adds a second production centre in its expanding Murchison gold/iron portfolio — consistent with its stated consolidation strategy.</p>
+    <p><strong>Expectation/surprise:</strong> Not obviously flagged in advance by either company's recent public disclosure — treat as a fresh, unexpected transaction pending confirmation.</p>
+    <p><strong>Market/sector context:</strong> Iron ore prices have reportedly been near two-year lows (~US$91–92/t) on elevated Chinese port stocks and new Simandou (Guinea) supply ramping — a weak backdrop for an iron ore divestment/acquisition decision either way (<span class="not-verified">Not verified</span> for today's exact spot price).</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong></p>
+    <ul>
+      <li>Terms unconfirmed — cash vs. scrip, timing of payment, and net impact on each company's balance sheet all unknown.</li>
+      <li>Weak iron ore sector backdrop could mean this is a below-replacement-cost disposal for FEX rather than a strong outcome.</li>
+    </ul>
+    <p><strong>What to watch at/after open:</strong> Read both companies' primary announcements for consideration and completion date; compare FEX's reaction to CMM's to see which side the market judges got the better of the deal.</p>
+    <p><strong>Sources:</strong> <a href="https://www.miningweekly.com/article/fenix-flags-growth-ambitions-on-record-iron-ore-shipments-2025-04-15">Fenix Shine mine restart — Mining Weekly</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>5. AGL — "AGL establishes strategic investment platform" — 8:27am</h3>
+    <div class="badge-row">
+      <span class="badge">Strategic/capital allocation</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 44/100</span>
+      <span class="badge"><span class="dir-dot">🟡</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> AGL Energy has a track record of using dedicated investment vehicles/partnerships to fund the energy transition (e.g., the ~$2bn Energy Transition Investment Partnership with Global Infrastructure Partners, the ~$150m Kaluza platform stake). A new "strategic investment platform" announcement fits this established pattern of using third-party capital to fund growth without fully loading its own balance sheet.</p>
+    <p><strong>What changed:</strong> Not verified — structure, initial capital commitment, and target asset class (generation, storage, retail-tech) are unconfirmed from the primary document.</p>
+    <p><strong>Financial impact:</strong> For a company of AGL's scale, a single platform announcement is unlikely to be transformative on its own, but it signals continued capital-partner-funded growth strategy — moderate positive if sizeable, low impact if small/early-stage.</p>
+    <p><strong>Expectation/surprise:</strong> Consistent with known strategy, so a moderate-to-low surprise unless the capital commitment is unusually large.</p>
+    <p><strong>Market/sector context:</strong> Energy transition capital partnerships remain a well-supported theme among Australian utilities.</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong> Could be an early, non-binding framework rather than a committed capital deployment.</p>
+    <p><strong>What to watch at/after open:</strong> Confirm commitment size and partner identity in the primary release.</p>
+    <p><strong>Sources:</strong> <a href="https://www.itnews.com.au/news/agl-to-transform-consumer-business-with-150m-kaluza-stake-608691">AGL Kaluza investment — ITnews</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>6. TRE — Toubani Resources — "Toubani Executes US$35m Senior Debt Facility for Kobada" — 9:24am</h3>
+    <div class="badge-row">
+      <span class="badge">Debt/financing</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 41/100</span>
+      <span class="badge"><span class="dir-dot">🟢</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> Toubani has been assembling a large, multi-tranche financing package (reported variously: a US$208m/A$302m streaming package targeting Q3 2027 first gold, a US$73.3m Coris Group project-finance facility with a US$10.2m mezzanine tranche, and an AFG Bank-led senior facility of up to US$40m) to fund construction of the Kobada gold project in Mali. A US$35m senior debt facility executed today is consistent with (and may simply be the finalisation of) the previously flagged AFG Bank-led facility — incrementally positive news rather than a fresh, standalone catalyst.</p>
+    <p><strong>What changed:</strong> Execution/binding commitment of a US$35m tranche. <span class="not-verified">Not verified</span> whether this is new capital on top of the previously reported package or the formal signing of an already-flagged facility.</p>
+    <p><strong>Financial impact:</strong> Positive but incremental — Toubani's overall Kobada funding plan has been well-telegraphed; this looks like a scheduled financing-close milestone rather than a surprise.</p>
+    <p><strong>Expectation/surprise:</strong> Low-to-moderate — broadly expected given the company's stated financing timeline.</p>
+    <p><strong>Market/sector context:</strong> Gold prices have remained firm through 2026, supportive of new mine-development financing.</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong> Construction/execution risk on Kobada remains ahead; debt facility execution is a funding milestone, not a production milestone.</p>
+    <p><strong>What to watch at/after open:</strong> Confirm whether this is incremental or previously-flagged capital; check drawdown conditions.</p>
+    <p><strong>Sources:</strong> <a href="https://finimize.com/content/toubani-says-its-mali-gold-project-is-on-track">Toubani financing package — Finimize</a>; <a href="https://www.miningweekly.com/article/toubani-secures-financing-for-mali-project-construction-2026-07-13">Toubani Coris facility — Mining Weekly</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+  </div>
+
+  <div class="catalyst dir-amber">
+    <h3>7. EIQ — Echo IQ — "Proposed Acquisition of HeartLab" / Investor Presentation — 8:14–8:15am</h3>
+    <div class="badge-row">
+      <span class="badge">Acquisition</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 40/100</span>
+      <span class="badge"><span class="dir-dot">🟡</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> Echo IQ (cardiovascular AI diagnostics) has been an active small-cap with a volatile 2026 — including a Pro Medicus convertible-note investment of up to $20m to fund US commercialisation, and a reported ~66% single-day share-price fall on 27 July 2026 (cause not confirmed by this search). A new, named acquisition target ("HeartLab") with a dedicated investor presentation suggests a real, sized transaction rather than a minor bolt-on, but <strong>neither the transaction value nor strategic rationale could be verified</strong> in the time available.</p>
+    <p><strong>What changed:</strong> Proposed acquisition disclosed with investor presentation. Not verified: consideration, revenue/earnings contribution, funding structure.</p>
+    <p><strong>Financial impact:</strong> Potentially meaningful for a company of EIQ's size, but given EIQ's volatile recent history, treat headline enthusiasm cautiously until deal terms are confirmed.</p>
+    <p><strong>Expectation/surprise:</strong> Appears to be fresh news, not previously flagged.</p>
+    <p><strong>Market/sector context:</strong> Healthcare AI/diagnostics has been a well-supported ASX theme in 2026 (Pro Medicus's own strong run is a reference point).</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong> EIQ's own history this year (large single-day drawdown) argues for caution on headline-driven moves until primary terms are confirmed; dilution risk if acquisition is scrip/capital-raising funded.</p>
+    <p><strong>What to watch at/after open:</strong> Read the investor presentation for consideration structure and pro-forma financial impact.</p>
+    <p><strong>Sources:</strong> <a href="https://www.capitalbrief.com/briefing/pro-medicus-to-make-up-to-20m-convertible-note-investment-in-echo-iq-29f146df-471c-4d55-8f0f-d1ea6f2b9d2a/">Pro Medicus convertible note in Echo IQ — Capital Brief</a>; <a href="https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-eiq/2553096">EIQ price-sensitive history — InvestSMART</a>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+  </div>
+
+  <div class="catalyst dir-green">
+    <h3>8. RAN — "Operational Update – Record Orders and Expanded Production" — 8:29am</h3>
+    <div class="badge-row">
+      <span class="badge">Production/operational update</span>
+      <span class="badge">Price-sensitive: Y</span>
+      <span class="badge score">Score: 36/100</span>
+      <span class="badge"><span class="dir-dot">🟢</span>Direction</span>
+    </div>
+    <p><strong>Why it matters:</strong> A "record orders" headline is a genuinely positive operational signal if the underlying order book growth is real and not previously guided — but magnitude, margin and cash-conversion detail are all unverified, and record orders without pricing/margin context is not automatically a strong valuation catalyst.</p>
+    <p><strong>What changed:</strong> Not verified — quantum of "record" orders and production expansion detail not confirmed from primary source.</p>
+    <p><strong>Financial impact:</strong> Potentially positive; needs primary PDF to size.</p>
+    <p><strong>Expectation/surprise:</strong> Not verified against any prior guidance.</p>
+    <p><strong>Market/sector context:</strong> Not verified — company/sector identity for ticker RAN not independently confirmed in this scan's search results.</p>
+    <p><strong>Technical context:</strong> Not verified.</p>
+    <p><strong>Key risks:</strong> Headline-only positive read risks being "priced in" or overstated without margin detail.</p>
+    <p><strong>What to watch at/after open:</strong> Confirm company identity, sector and order quantum from the primary release before weighting further.</p>
+    <p><strong>Sources:</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> (primary; no secondary corroboration found this scan).</p>
+  </div>
+
+  <h2>Section 2 — Trading Halts</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Company</th><th>Time (halt start)</th><th>Reason</th><th>Status this scan</th><th>Potential significance</th></tr></thead>
+    <tbody>
+      <tr><td>NOX</td><td>Not independently confirmed</td><td>9:03am 23 Dec</td><td>Not verified</td><td><strong>Resumed</strong> — "Security Class Reinstatement to Quotation" lodged 8:48am today</td><td>Halt resolved; watch for residual information-risk reaction on reopening</td></tr>
+      <tr><td>AWG (ex-HAR)</td><td>Haranga Resources</td><td>Halted 16 Dec pending capital raising</td><td>Pending capital raising announcement (per 16 Dec request)</td><td>Likely resolved via today's 9:31am Saraya 70%-sale announcement — identity not fully confirmed, see Section 1 #2</td><td>High — outcome differs materially from the halt's stated purpose</td></tr>
+      <tr><td>MGU</td><td>Not verified</td><td>9:05am 23 Dec (per prior sweep)</td><td>Not verified</td><td><strong>Not verified</strong> — no resumption notice found in today's 7:32am–9:34am window</td><td>Needs direct ASX confirmation before open</td></tr>
+      <tr><td>PBL</td><td>Possible feed mislabelling, see Section 1 #2</td><td>9:10am 23 Dec (per prior sweep)</td><td>Not verified</td><td><strong>Not verified</strong> — appears only as a duplicated/shared document ID against the AWG Saraya announcement; may be a scraping artefact</td><td>Needs direct ASX confirmation — do not assume resumed</td></tr>
+      <tr><td>MKR</td><td>Not verified</td><td>10:06am 23 Dec (per prior sweep)</td><td>Not verified</td><td><strong>Not verified</strong> — no resumption notice found in today's window</td><td>Needs direct ASX confirmation before open</td></tr>
+      <tr><td>CPV</td><td>Not verified</td><td>11:32am 23 Dec (per prior sweep)</td><td>Not verified</td><td><strong>Not verified</strong> — no resumption notice found in today's window</td><td>Needs direct ASX confirmation before open; carries overnight/holiday information risk</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.9rem;color:var(--muted);">ASX's dedicated trading-halts page could not be reached directly this scan (404). The table above is reconstructed from yesterday's final sweep plus today's live announcements feed and should be treated as provisional — confirm directly on ASX before the open.</p>
+
+  <h2>Section 3 — Results/Guidance</h2>
+  <p>No new Appendix 4E/4D full- or half-year results were identified in today's 7:32am–9:34am window — consistent with standard ASX reporting seasons (Feb/Aug for most names), which do not fall in December. No earnings guidance upgrades or downgrades were identified as price-sensitive-flagged items this scan.</p>
+  <table>
+    <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+    <tbody><tr><td colspan="5" style="text-align:center;color:var(--muted);">None identified this scan</td></tr></tbody>
+  </table>
+
+  <h2>Section 4 — Capital Raisings/Dilution</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+    <tbody>
+      <tr><td>LRV</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>ASX waiver required for the SPP (granted 9:09am) — suggests a non-standard structure; confirm terms before assessing dilution</td></tr>
+      <tr><td>RMY</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Retail component of an institutional raise likely already completed; check for institutional pricing reference</td></tr>
+      <tr><td>AWG (Haranga)</td><td>Possible raise flagged 16 Dec, maybe superseded by Saraya sale</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Two possible funding paths running in parallel — confirm which is proceeding</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.9rem;color:var(--muted);">No other price-sensitive capital raising announcements were identified as new in today's window; the wide range of "Update – Notification of buy-back" lodgements seen across the feed (AFI, AMH, KIT, BOL, CAA, EHL, CVN, NAC, WHF, RG8, MMS, PE1, CAM, OEQ, QUE and others) are routine periodic buy-back notices, not new capital-raising events.</p>
+
+  <h2>Section 5 — Mining/Exploration</h2>
+  <table>
+    <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+    <tbody>
+      <tr><td>NPM</td><td>Gold</td><td>Phase 2 drilling intercepts targeted gold zone</td><td>Moderate — hit confirmed, grade/width not verified</td><td>Needs assay detail; "targeted zone" suggests confirmation of a known target, not a new discovery</td></tr>
+      <tr><td>FRS</td><td>Gold</td><td>First gold poured at Edna May</td><td>High for FRS — start-of-production milestone</td><td>Confirms commissioning complete; watch for ramp-up/nameplate guidance follow-up</td></tr>
+      <tr><td>AQN</td><td>Gold</td><td>"Lord Byron" first production blast</td><td>Moderate — another start-of-mining milestone</td><td>Early-stage production signal; grade/tonnage reconciliation to come</td></tr>
+      <tr><td>MEU</td><td>Gold</td><td>Campfire Bore drilling update</td><td>Not verified</td><td>Read primary release for assay grades/widths</td></tr>
+      <tr><td>HRE</td><td>Rare earths (LREO)</td><td>Secures option over "High-Grade Durack" LREO project</td><td>Moderate — optionality, not resource/reserve event yet</td><td>Option fees/earn-in terms not verified</td></tr>
+      <tr><td>AVL</td><td>Vanadium</td><td>Optimised Feasibility Study update (178-page doc)</td><td>Moderate-high for AVL, low sector tailwind</td><td>Needs NPV/IRR/capex headline figures from the document</td></tr>
+      <tr><td>CMM / FEX</td><td>Iron ore</td><td>Shine Project/Mine change of ownership</td><td>High — producing-asset M&amp;A</td><td>See Section 1, item 4</td></tr>
+      <tr><td>TRE</td><td>Gold</td><td>Kobada debt facility execution</td><td>Moderate — financing, not resource, catalyst</td><td>See Section 1, item 6</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Non-ASX-native catalyst check:</strong> Consistent with this morning's earlier 8:15am sweep, the main non-ASX-native-style story remains the <strong>DTR (Dateline Resources) win / USC (US1 Critical Minerals) loss</strong> in the US Federal Court Colosseum tenements judgment, confirmed via secondary sources as dated 22 December 2026 (Federal Court rejected USC's and co-applicant Apex's claims; DTR retains its full interest). <strong>No new USC or DTR ASX announcement was found in today's 7:32am–9:34am feed window</strong> — USC's own formal ASX response to the judgment, and any costs-order detail, remains <span class="not-verified">not yet lodged / not verified</span>. No other new US court/DOJ/federal-agency development was found this scan despite an explicit search.</p>
+
+  <h2>Section 6 — Overnight/Sector Catalysts</h2>
+  <table>
+    <thead><tr><th>Theme</th><th>Read</th></tr></thead>
+    <tbody>
+      <tr><td>US equities (Wall Street)</td><td><span class="not-verified">Not verified</span> for the actual 23 Dec close. Most recent confirmed data point: Tuesday 22 Dec saw ASX 200 futures indicated <strong>+14 points (+0.15%)</strong> ahead of that day's open, following continued Wall Street tech-led gains into Christmas week. <strong>CONTRADICTED/uncertain</strong> — one later data point described the S&amp;P 500 having shed ~US$4tn in market value during December (Nvidia alone &gt;US$800bn of losses), in tension with the "rebound into Christmas week" framing. Treat broad "risk-on into Christmas" framing as unconfirmed for today specifically.</td></tr>
+      <tr><td>US Federal Reserve</td><td>Fed officials were reported (as of ~22 Dec) expecting <strong>two to three rate hikes in 2027</strong> — a hawkish-leaning backdrop, with FOMC minutes due <strong>30 December 2026</strong>. SUPPORTED for USD strength / CONTRADICTED for rate-sensitive ASX sectors (REITs, highly geared small caps) if this holds.</td></tr>
+      <tr><td>AUD/USD, iron ore, gold, oil</td><td><span class="not-verified">Not verified</span> — no live quote for 24 Dec obtainable via search this scan. Most recent (dated, non-today) reference: iron ore reported near two-year lows (~US$91–92/t) on elevated Chinese port stocks and Simandou supply ramp-up; copper/gold ticker snapshots found were inconsistent/undated and not usable.</td></tr>
+      <tr><td>ASX 200 futures/SPI</td><td><span class="not-verified">Not verified</span> for this morning specifically.</td></tr>
+      <tr><td>Market structure note</td><td>Last full trading session before the Christmas break; early close expected ~2:10–2:30pm AEDT (exact minute not confirmed this scan). Liquidity typically thinner into an early-close holiday session, which can exaggerate single-stock moves.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Overall sector read:</strong> Given the lack of verified live data, no sector should be read as definitively SUPPORTED or CONTRADICTED by overnight conditions today — this is the most significant data gap in this report and should be filled with a live data terminal/feed before weighting any position around today's catalysts.</p>
+
+  <h2>Section 7 — Final Watchlist</h2>
+
+  <div class="watchlist-group high">
+    <h3>🔥 High Priority</h3>
+    <ul>
+      <li><strong>GEM</strong> (G8 Education) — binary takeover-update outcome due today; read the primary PDF before the open.</li>
+      <li><strong>AWG</strong> (Haranga Resources, ex-HAR) — Saraya 70% divestment is a bigger strategic shift than the halt's stated purpose; confirm ticker/identity and terms.</li>
+      <li><strong>EBR</strong> (EBR Systems) — FDA facility-approval update lands inside the company's own guided year-end window; approve/delay binary.</li>
+      <li><strong>FEX / CMM</strong> — producing iron-ore-mine change of ownership; watch which side the market favours.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group watch">
+    <h3>👀 Watch</h3>
+    <ul>
+      <li><strong>EIQ</strong> (Echo IQ) — HeartLab acquisition, fresh news but terms unconfirmed; EIQ's volatile 2026 history argues for caution.</li>
+      <li><strong>AGL</strong> — strategic investment platform; large-cap, likely modest standalone impact unless commitment size surprises.</li>
+      <li><strong>TRE</strong> (Toubani Resources) — Kobada debt facility execution; likely incremental/expected rather than a fresh surprise.</li>
+      <li><strong>RAN</strong> — "record orders" headline positive but needs primary-source magnitude check.</li>
+      <li><strong>USC / DTR</strong> — still watching for USC's own formal response to the 22 Dec Federal Court loss; not yet lodged.</li>
+    </ul>
+  </div>
+
+  <div class="watchlist-group low">
+    <h3>⚠️ Avoid / Low Priority</h3>
+    <ul>
+      <li>Routine buy-back notifications, NTA backing updates, distribution estimates (DAC/DAV/DSE group, RCB, RSM, RGB, RAR, JPO), and substantial-holder/director's-interest notices across the feed — administrative, not catalysts.</li>
+      <li><strong>CTD</strong> (Corporate Travel Management) litigation-filing headline flagged in yesterday evening's sweep — still <span class="not-verified">unconfirmed</span> against any primary source after a fresh search this scan; do not treat as confirmed news.</li>
+    </ul>
+  </div>
+
+  <h2>Section 8 — Best 3 to Research Further</h2>
+
+  <div class="best3">
+    <h3>1. GEM — G8 Education</h3>
+    <p><strong>Why it made the list:</strong> Scheduled resolution point of a well-documented, large-premium (reported ~160%) non-binding takeover process; today's announcement is the market's first real update since the process deed was signed.</p>
+    <p><strong>What the market may be reacting to:</strong> Whether Majority Capital Partners is proceeding toward a binding scheme implementation deed, renegotiating price, or walking away.</p>
+    <p><strong>What would confirm the thesis (deal progressing):</strong> Primary PDF language referencing a signed or near-final scheme implementation deed, continued exclusivity, or reaffirmed A$0.26 price.</p>
+    <p><strong>What would invalidate it:</strong> Language indicating the process deed has lapsed, exclusivity has ended without a deed, or the board no longer intends to recommend.</p>
+    <p><strong>Biggest risk:</strong> Headline risk — the word "update" alone is consistent with either outcome; do not infer direction from the mere existence of the announcement.</p>
+    <p><strong>What to monitor:</strong> The primary ASX PDF itself, then opening price action and volume in GEM.</p>
+  </div>
+
+  <div class="best3">
+    <h3>2. AWG (Haranga Resources, ex-HAR) — Saraya Uranium divestment</h3>
+    <p><strong>Why it made the list:</strong> A halt called for one stated purpose (capital raising) appears to have resolved with a materially different announcement (majority-asset sale) — this divergence is exactly the pattern worth digging into before the open.</p>
+    <p><strong>What the market may be reacting to:</strong> Whether the sale brings in a credible partner/cash at a reasonable implied project valuation, or signals distress.</p>
+    <p><strong>What would confirm/invalidate:</strong> Sale consideration relative to the project's previously disclosed ~20Mlb eU₃O₈ resource base; identity and credibility of the buyer; whether a capital raising is still proceeding in parallel (double dilution risk) or has been superseded.</p>
+    <p><strong>Biggest risk:</strong> This item carries the most basic data-quality risk in today's report — ticker identity itself needs confirming (feed showed shared/duplicated document IDs across AWG/PBL). Do not act before resolving that.</p>
+    <p><strong>What to monitor:</strong> Direct ASX company announcement page for Haranga/AWG; any follow-up capital raising notice.</p>
+  </div>
+
+  <div class="best3">
+    <h3>3. EBR Systems — FDA manufacturing facility approval update</h3>
+    <p><strong>Why it made the list:</strong> A well-telegraphed, binary regulatory catalyst (facility approval unlocking ~5x WiSE production capacity) landing inside the company's own guided year-end timeframe.</p>
+    <p><strong>What the market may be reacting to:</strong> Whether the FDA has formally approved the Santa Clara facility (PMA supplement granted) or whether the two Form 483 observations from September remain unresolved, pushing approval into 2027.</p>
+    <p><strong>What would confirm the thesis:</strong> Explicit confirmation of approval/clearance in the primary release.</p>
+    <p><strong>What would invalidate it:</strong> Language describing continued work with the FDA, a further Form 483 response cycle, or no firm approval date.</p>
+    <p><strong>Biggest risk:</strong> Binary regulatory outcomes are inherently hard to front-run; an "update" headline without the word "approved" should be read cautiously.</p>
+    <p><strong>What to monitor:</strong> Primary ASX release wording; any analyst/broker commentary reaction once published.</p>
+  </div>
+
+  <div class="summary-box">
+    <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+    <ol>
+      <li><strong>GEM</strong> — G8 Education takeover-process update — Score 66 — scheduled resolution point of a large-premium, non-binding scheme proposal; binary outcome for the whole company.</li>
+      <li><strong>AWG (ex-HAR)</strong> — Haranga Resources Saraya 70% divestment — Score 55 — halt resolves into a bigger strategic shift (majority asset sale) than its stated purpose, with basic identity/terms still needing confirmation.</li>
+      <li><strong>EBR</strong> — EBR Systems FDA facility update — Score 50 — binary regulatory catalyst landing inside the company's own guided window, material to production scale-up.</li>
+    </ol>
+  </div>
+
+  <div class="risks-box">
+    <h3 style="margin-top:0;">Key market-wide risks today</h3>
+    <ul>
+      <li><strong>Data gap on overnight conditions:</strong> This scan could not verify live Wall Street close, commodity prices, AUD/USD or ASX 200 futures for today — confirm all of this via a live feed before weighting any position.</li>
+      <li><strong>Thin holiday liquidity:</strong> Early close (~2:10–2:30pm AEDT) and the last session before a four-day-plus break typically mean thinner volumes and potentially exaggerated single-stock reactions to the catalysts above.</li>
+      <li><strong>Outstanding unresolved trading halts:</strong> MGU, MKR, CPV (and possibly PBL) could not be confirmed as resumed or still halted — any resuming tomorrow/after the break carries overnight information risk.</li>
+      <li><strong>Hawkish Fed backdrop:</strong> Reports of 2–3 expected 2027 rate hikes (minutes due 30 Dec) are a headwind for rate-sensitive sectors if sustained.</li>
+      <li><strong>Several headline items unconfirmed against primary sources:</strong> CTD litigation filing and USC's response to its Federal Court loss both remain unverified — avoid treating secondary-source headlines as confirmed fact.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p><strong>Sources (general):</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>; <a href="https://www.asx.com.au/asx/v2/statistics/prevBusDayAnns.do">ASX previous business day announcements</a>; prior sweep <code>reports/2026-12-24/0815_sweep.md</code>; prior sweep <code>reports/2026-12-23/1909_sweep.md</code>. Individual item sources are cited within each section above.</p>
+    <p>This is a research/screening tool only — not financial advice.</p>
+  </footer>
+
+</div>
+</body>
+</html>
