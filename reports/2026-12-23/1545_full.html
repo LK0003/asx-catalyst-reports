@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Afternoon Catalyst Report — 23 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eaf7ed;
+    --red: #c1121f;
+    --red-bg: #fdecec;
+    --amber: #b8860b;
+    --amber-bg: #fff8e6;
+    --border: #d8dde3;
+    --muted: #5b6573;
+    --ink: #1f2430;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--ink);
+    background: #f5f6f8;
+    margin: 0;
+    padding: 2.5rem 1rem 5rem;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 2.5rem 3rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.04);
+  }
+  h1 {
+    font-size: 1.65rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: 0.01em;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.4rem 0 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--border);
+    color: var(--ink);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 1.8rem 0 0.4rem;
+    color: var(--ink);
+  }
+  .meta {
+    font-size: 0.92rem;
+    color: var(--muted);
+    margin-bottom: 0.2rem;
+  }
+  .disclaimer {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: var(--muted);
+    background: #f0f2f5;
+    border-left: 3px solid var(--muted);
+    padding: 0.6rem 0.9rem;
+    margin: 1rem 0 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .carry-note {
+    font-size: 0.9rem;
+    color: var(--ink);
+    background: #eef1f5;
+    border-left: 3px solid var(--muted);
+    padding: 0.7rem 1rem;
+    margin: 1rem 0 0;
+    border-radius: 0 4px 4px 0;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0.8rem 0 1.4rem;
+    font-size: 0.9rem;
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 0.4rem; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef1f5;
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  ul { margin: 0.4rem 0 0.9rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.25rem; }
+  .card {
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--muted);
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1.1rem 0 1.6rem;
+  }
+  .card.dir-green { border-left-color: var(--green); background: linear-gradient(to right, var(--green-bg) 0%, #fff 7%); }
+  .card.dir-red { border-left-color: var(--red); background: linear-gradient(to right, var(--red-bg) 0%, #fff 7%); }
+  .card.dir-amber { border-left-color: var(--amber); background: linear-gradient(to right, var(--amber-bg) 0%, #fff 7%); }
+  .card h3 { margin-top: 0; }
+  .tag-row { margin: 0.3rem 0 0.8rem; font-size: 0.85rem; color: var(--muted); }
+  .tag {
+    display: inline-block;
+    background: #eef1f5;
+    border-radius: 3px;
+    padding: 0.12rem 0.5rem;
+    margin-right: 0.4rem;
+    font-size: 0.8rem;
+  }
+  .score {
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .dot { font-size: 1.05em; margin-right: 0.2rem; }
+  .sources { font-size: 0.82rem; color: var(--muted); margin-top: 0.6rem; }
+  .sources a { color: var(--muted); }
+  .watch-group {
+    border-radius: 6px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 1rem;
+  }
+  .watch-high { background: var(--green-bg); border: 1px solid #bfe3c9; }
+  .watch-mid { background: var(--amber-bg); border: 1px solid #f0ddaa; }
+  .watch-low { background: var(--red-bg); border: 1px solid #f3c4c4; }
+  .watch-group h3 { margin-top: 0; }
+  .final-box {
+    background: #eef1f5;
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin-top: 2rem;
+  }
+  .final-box h2 { border: none; margin-top: 0.4rem; }
+  tr.halt-row td { background: var(--amber-bg); }
+  code { background: #eef1f5; padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.85em; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+  a { color: #15539e; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>ASX AFTERNOON CATALYST REPORT</h1>
+<p class="meta"><strong>Date:</strong> Wednesday 23 December 2026 &nbsp;|&nbsp; <strong>Scan time:</strong> ~3:45pm AEDT (Melbourne), ahead of the ~4pm close &nbsp;|&nbsp; <strong>Window covered:</strong> Full day, with Section 1 focused on developments new since the 9:35am full report, through intermediate sweeps at 10:15am and 12:33pm</p>
+<p class="meta"><strong>Announcements reviewed:</strong> ~300+ lodged today (~80 in the 12:31pm–3:40pm afternoon window specifically) &nbsp;|&nbsp; <strong>Material announcements found:</strong> ~10 assessed in depth this report &nbsp;|&nbsp; <strong>High-priority candidates:</strong> 1 new (MVP takeover) plus carried-forward unresolved halts</p>
+<p class="carry-note"><strong>Carried over vs new:</strong> COL's 1H27 guidance upgrade and DTR's US$250m Trafigura financing (both covered in full earlier today) have had <strong>no confirmed new developments</strong> since 12:33pm and are only briefly noted below per standing instruction not to re-report them in full absent a significant update. Everything in Section 1 is <strong>new since the 9:35am report</strong>, led by a fresh, verified takeover scheme for Medical Developments International (MVP).</p>
+<p class="disclaimer">This is a research/screening tool only, not financial advice. It presents evidenced research — it does not recommend buying, selling, entering or exiting any position.</p>
+
+<h2>Section 1 — Top Catalysts (ranked, new-since-9:35am priority)</h2>
+
+<div class="card dir-green">
+<h3>1. MVP — Medical Developments International — 2:00pm — "MVP enters into Scheme Implementation Deed with Aspen APAC"</h3>
+<div class="tag-row">
+<span class="tag">Takeover/M&amp;A</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 78/100</span>
+<span class="dot">🟢</span>Direction: Positive
+</div>
+<p><strong>Why it matters:</strong> Medical Developments International (maker of the Penthrox/"green whistle" non-opioid pain-relief inhaler) has agreed to a scheme of arrangement under which Aspen APAC will acquire 100% of MDI for <strong>A$0.743 cash per share</strong>, a <strong>79% premium</strong> to MDI's last close of A$0.415–0.42 on 22 December 2026. Secondary coverage puts the implied equity value at roughly <strong>A$86 million</strong>. The MDI board has unanimously recommended the scheme, subject to no superior proposal and an independent expert opining the deal is in shareholders' best interests. This is a clean, high-premium cash exit — a rare, high-confidence catalyst type for a pre-Christmas afternoon.</p>
+<p><strong>What changed:</strong> MDI moves from standalone ASX-listed company to subject of a binding, board-recommended cash takeover scheme.</p>
+<p><strong>Financial impact:</strong> A$0.743/share cash vs a A$0.415–0.42 prior close is unambiguous and immediate value crystallisation for existing holders, assuming the scheme completes.</p>
+<p><strong>Expectation/surprise:</strong> High positive surprise — no prior reporting of an Aspen APAC approach was found; this reads as a bolt-from-the-blue announcement.</p>
+<p><strong>Market/sector context:</strong> Healthcare/pharma devices; Aspen APAC's stated rationale (complementary pain-management/anaesthetic portfolio, women's-health alignment) suggests a strategic buyer.</p>
+<p><strong>Technical/price-reaction context:</strong> Not verified — a 79% premium to a sub-$1 stock should produce a large, near-immediate re-rating toward the offer price; check MVP's live quote directly.</p>
+<p><strong>Key risks:</strong></p>
+<ul>
+<li>Scheme conditions (no superior proposal, independent expert opinion, shareholder and court approval) are not yet satisfied — this is an agreed deal, not a completed one.</li>
+<li>Break fee, full timetable and complete conditions precedent are <strong>not verified</strong> in secondary coverage; check the primary ASX scheme implementation deed.</li>
+<li>"Aspen APAC" itself is not independently profiled — its funding certainty for the cash consideration is <strong>not verified</strong>.</li>
+</ul>
+<p><strong>What to watch into/after the close:</strong> MVP's share price convergence toward A$0.743; any competing proposal given the explicit "superior proposal" carve-out; the primary ASX scheme booklet for deal mechanics.</p>
+<p class="sources">Sources: <a href="https://www.tipranks.com/news/company-announcements/medical-developments-international-enters-scheme-deed-for-proposed-aspen-apac-acquisition-at-0-743-a-share-79-premium-to-last-close">TipRanks — MVP/Aspen APAC at $0.743/share, 79% premium</a>; <a href="https://kalkinemedia.com/au/news/announcements/medical-developments-international-enters-scheme-implementation-agreement-with-aspen-apac-at-0743-per-share">Kalkine — MVP Scheme Implementation Agreement</a>; <a href="https://stockwirex.com/asx-stock-news/biotech-health/mvp-medical-developments-aspen-apac-takeover-december-2026/">StockWireX — MVP takeover</a>; <a href="https://6ix.com/news/mvp-enters-into-scheme-implementation-deed-with-aspen-apac">6ix — MVP scheme deed</a>; ASX todayAnns.do (2:00pm listing).</p>
+</div>
+
+<div class="card dir-amber">
+<h3>2. JGH — Red Lake Development — 9:28am — "Binding Agreement Signed for Red Lake Development Programme" (elevated here — missed by earlier sweeps)</h3>
+<div class="tag-row">
+<span class="tag">Contract/Partnership</span>
+<span class="tag">Foreign-state-linked financing</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 55/100</span>
+<span class="dot">🟡</span>Direction: Neutral/Positive
+</div>
+<p><strong>Why it matters:</strong> JGH has signed a binding agreement with HKCE Ltd, a Chinese-led consortium, to fund Stages 1–2 of its Red Lake development programme for up to <strong>US$75m (~A$116m)</strong> — large relative to typical small-cap ASX financing — covering a 175-well Phase 1 programme plus an LNG facility costed at <strong>US$820.9m</strong> in total. HKCE's drilling partner, SCEC, is reported as a subsidiary of <strong>CNPC</strong> (China National Petroleum Corporation), a Chinese state-owned enterprise. This is exactly the non-ASX-native, foreign-state-linked catalyst pattern this mandate screens for, and was missed by the 9:35am and 10:15am reports.</p>
+<p><strong>What changed:</strong> A funding/development counterparty for a large LNG-linked project is now locked in via a binding (not MOU/non-binding) agreement.</p>
+<p><strong>Financial impact:</strong> Up to US$75m in committed funding is material relative to JGH's likely market cap, but funds only Stages 1–2 of an US$820.9m total project.</p>
+<p><strong>Key risks:</strong> Foreign SOE involvement in energy infrastructure can attract FIRB/sovereign-risk scrutiny; the bulk of total project cost remains unfunded; binding does not mean all drawdown conditions are satisfied.</p>
+<p><strong>What to watch:</strong> Any FIRB/regulatory commentary; drawdown milestones; the project's jurisdiction (not confirmed this scan).</p>
+<p class="sources">Sources: <code>reports/2026-12-23/1233_sweep.md</code> (primary document read, idsId 03182198); ASX todayAnns.do (9:28am listing, price sensitive).</p>
+</div>
+
+<div class="card dir-amber">
+<h3>3. KNG — Kingsland Minerals — 9:42am — "Shareholder request for general meeting" (elevated — board-control contest identified)</h3>
+<div class="tag-row">
+<span class="tag">Management change / Strategic</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 42/100</span>
+<span class="dot">🟡</span>Direction: Neutral
+</div>
+<p><strong>Why it matters:</strong> The requisitioning holder is confirmed as <strong>Pine Creek SPV</strong>, a subsidiary of <strong>Tivan Ltd (ASX: TVN)</strong>, holding ≥5% of KNG and seeking removal of <strong>four named directors</strong> plus appointment of two new ones — a live, named inter-company board-control contest, not a routine filing. KNG also had ASX Takeovers Panel activity earlier in 2026 (a panel review application in June, withdrawn in July), suggesting prior tension between these parties.</p>
+<p><strong>What changed:</strong> An unnamed "shareholder request" is now identified as a competing listed company seeking to replace KNG's board.</p>
+<p><strong>Key risks:</strong> Proxy contests are often prolonged and can distract management; outcome is binary and timeline-dependent.</p>
+<p><strong>What to watch:</strong> KNG's board response; whether Tivan discloses its strategic rationale; the requisitioned meeting date.</p>
+<p class="sources">Sources: <code>reports/2026-12-23/1233_sweep.md</code> (primary document read, idsId 03182225); ASX todayAnns.do (9:42am listing).</p>
+</div>
+
+<div class="card dir-green">
+<h3>4. RRE — Right Resources — 2:52pm — "High-Grade Tungsten in Maiden Drilling at Moonlight"</h3>
+<div class="tag-row">
+<span class="tag">Exploration/Resource</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 44/100</span>
+<span class="dot">🟢</span>Direction: Positive
+</div>
+<p><strong>Why it matters:</strong> A genuine escalation: RRE's prior Moonlight news (30 Nov, standout 2.19% WO₃ from rock-chip sampling) was surface sampling only. Today's headline specifically references <strong>maiden drilling</strong> — the first drill-based assay results at this target, following the company's stated plan to mobilise an aircore rig in early December.</p>
+<p><strong>What changed:</strong> Surface rock-chip sampling (30 Nov) → actual maiden drilling assay results (23 Dec) at the same target.</p>
+<p><strong>Financial impact / expectation:</strong> <strong>Not verified</strong> — specific grades, widths and hole count were not accessible via secondary sources this scan (too fresh); check the ASX primary PDF directly.</p>
+<p><strong>Key risks:</strong> Tungsten lacks a liquid benchmark price; maiden results do not establish continuity; "high-grade" headline language should be checked against actual assay intervals.</p>
+<p><strong>What to watch:</strong> The primary ASX PDF for grades/widths; RRE's share-price reaction into the close.</p>
+<p class="sources">Sources: ASX todayAnns.do (2:52pm listing); <a href="https://www.marketindex.com.au/asx/rre/announcements/extensive-tungsten-defined-at-moonlight-ahead-of-drilling-6A1357778">MarketIndex — Moonlight rock-chip results (30 Nov)</a>; <a href="https://www.businessnews.com.au/article/Right-Resources-lights-up-3km-NSW-tungsten-corridor">Business News Australia — RRE</a>.</p>
+</div>
+
+<div class="card dir-green">
+<h3>5. MEI / LYC — Meteoric Resources / Lynas Rare Earths — 3:19pm — "Dispatch of Scheme Booklet"</h3>
+<div class="tag-row">
+<span class="tag">Acquisition (scheme progression)</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 40/100</span>
+<span class="dot">🟢</span>Direction: Positive
+</div>
+<p><strong>Why it matters:</strong> Confirms the next procedural step in Lynas's previously announced ~A$968m acquisition of Meteoric Resources (agreed 1 Oct 2026, implying A$0.286/MEI share, a 68.4% premium). Dispatch of the scheme booklet — including an independent expert's report — moves the deal toward a scheme meeting expected in January 2027, implementation targeted March 2027. Low-surprise confirmation the deal is on schedule.</p>
+<p><strong>Key risks:</strong> Still subject to the independent expert's opinion and shareholder/court approval; LYC's own share price reportedly sold off at announcement, reflecting market concern about dilution/overpayment that a booklet dispatch does not resolve.</p>
+<p><strong>What to watch:</strong> The independent expert's conclusion; the January 2027 scheme meeting.</p>
+<p class="sources">Sources: ASX todayAnns.do (3:19pm listing); <a href="https://mining.com.au/lynas-rare-earths-to-acquire-meteoric-resources-for-968-million/">Mining.com.au — Lynas/Meteoric deal</a>; <a href="https://www.marketindex.com.au/news/why-the-market-is-selling-lynas-on-its-1-billion-meteoric-takeover">Market Index — Lynas sell-off on Meteoric takeover</a>.</p>
+</div>
+
+<div class="card dir-green">
+<h3>6. SGI — Stealth Group Holdings — 1:27pm — "Completion of Pacific Optics acquisition"</h3>
+<div class="tag-row">
+<span class="tag">Acquisition (completion)</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 38/100</span>
+<span class="dot">🟢</span>Direction: Positive
+</div>
+<p><strong>Why it matters:</strong> Confirms completion of the previously announced (15 Dec) ~A$69–74m acquisition of Pacific Optics Australia and Signature Marketing NZ, funded via a $40m CBA facility, $2m cash, and a $27m vendor-funded convertible note. Completion was expected on or before 21 Dec; today's notice confirms it closed, slightly later than flagged, with no reason disclosed for the short delay.</p>
+<p><strong>Key risks:</strong> Integration risk for a sizeable bolt-on; the debt-funded portion increases leverage.</p>
+<p><strong>What to watch:</strong> Next quarterly/interim results for early integration commentary.</p>
+<p class="sources">Sources: ASX todayAnns.do (1:27pm listing); <a href="https://kalkine.com.au/news/announcements/stealth-group-holdings-to-acquire-pacific-optics-australia-and-signature-marketing-nz-for-69-million-upfront">Kalkine — SGI/Pacific Optics deal terms</a>.</p>
+</div>
+
+<div class="card dir-green">
+<h3>7. 8CO — 8common (Expense8) — 1:22pm — "Services Australia selects Expense8"</h3>
+<div class="tag-row">
+<span class="tag">Contract</span>
+<span class="tag">Price-sensitive: Y</span>
+<span class="tag score">Catalyst Score: 32/100</span>
+<span class="dot">🟢</span>Direction: Positive
+</div>
+<p><strong>Why it matters:</strong> 8common has a track record of incremental federal-government wins, including a confirmed A$1.95m 3-year ATO contract (July 2026). Today's Services Australia win is a further federal-agency deal — potentially larger given Services Australia's larger user base — but contract value is <strong>not verified</strong> this scan (too recent for secondary pickup).</p>
+<p><strong>Key risks:</strong> Government SaaS contracts can have long implementation lead times; 8CO is a micro-cap with thin liquidity.</p>
+<p><strong>What to watch:</strong> Confirmed contract value once available; next quarterly Appendix 4C.</p>
+<p class="sources">Sources: ASX todayAnns.do (1:22pm listing); <a href="https://www.marketindex.com.au/asx/8co/announcements/australian-taxation-office-signs-3-year-expense8-contract-2A1683076">MarketIndex — prior ATO contract, for context</a>.</p>
+</div>
+
+<h3>Carried forward, not re-reported in full</h3>
+<ul>
+<li><strong>COL (Coles)</strong> — 1H27 guidance upgrade (8:32am) linked to WOW's cyber incident; no confirmed price-reaction data obtained this scan. See the 9:35am report for the full writeup.</li>
+<li><strong>DTR (Dateline Resources)</strong> — US$250m Trafigura financing commitment (9:56am); no Ninth Circuit ruling on the stay motion has surfaced. See the 12:33pm sweep for full detail.</li>
+<li><strong>HAR</strong> — "Change of ASX Code to AWG" (2:19pm) confirms the rebrand but is <strong>not a halt resumption</strong> — HAR/AWG remains halted with no stated reason through 3:40pm.</li>
+</ul>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+<tbody>
+<tr class="halt-row"><td>HAR (→AWG)</td><td>Haranga Resources / American West Gold</td><td>Halted 9:26am; code changed 2:19pm</td><td>Not stated</td><td><strong>Still halted</strong> through 3:40pm</td><td>Second halt in two weeks atop a 66% gold-resource upgrade and oversubscribed raise; rebrand now formalised, reason unconfirmed</td></tr>
+<tr class="halt-row"><td>MGU</td><td>Magnum Mining and Exploration</td><td>9:05am</td><td>Not stated</td><td><strong>Still halted</strong></td><td>Second halt since August after positive Brazil TREO/REE assays</td></tr>
+<tr class="halt-row"><td>PBL</td><td>Parabellum Resources</td><td>9:10am</td><td>Not stated</td><td><strong>Still halted</strong></td><td>Little recent precursor newsflow; purpose unclear</td></tr>
+<tr class="halt-row"><td>NOX</td><td>Noxopharm</td><td>9:03am</td><td>"Security Class Suspension from Quotation"</td><td>Still suspended</td><td>Likely administrative</td></tr>
+<tr class="halt-row"><td>MKR</td><td>—</td><td>Pause 9:54am → Halt 10:06am</td><td>Not stated</td><td><strong>Still halted</strong></td><td>No reason surfaced across three sweeps</td></tr>
+<tr class="halt-row"><td>CPV</td><td>—</td><td>Pause 11:20am → Halt 11:32am</td><td><strong>Confirmed:</strong> pending a capital-raising announcement</td><td><strong>Still halted</strong></td><td>Reason known; dilution impact to be assessed on release</td></tr>
+</tbody>
+</table>
+<p>Six names remain halted or suspended into the close with no resumption through ~3:40pm — an unusually high number of live, unresolved halts heading into the pre-Christmas lull, several now overdue relative to the typical two-trading-day Listing Rule 17.1 guideline.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody>
+<tr><td>COL</td><td>No audited result (trading update only, carried from 9:35am)</td><td>1H27 Supermarkets EBIT: flat → above pcp</td><td>Positive surprise</td><td>No new price-reaction data this afternoon</td></tr>
+</tbody>
+</table>
+<p>No new results/guidance items in the 12:31pm–3:40pm window. Consistent with the pre-Christmas lull — the next major results cluster is expected around the February 2027 reporting season.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>GAS</td><td>$720,180 firm placement (incl. $284,000 director subscription via loan pending approval) + SPP up to $1.5m</td><td>$0.0034/share</td><td>Not verified</td><td>Significant at sub-half-cent pricing</td><td>Not verified</td><td>Director loan-funded (not cash) participation is a governance flag</td></tr>
+<tr><td>CPV</td><td>Pending — halt confirms a raise is imminent</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Still halted as of 3:40pm</td></tr>
+<tr><td>WQG</td><td>DRP underwriting (3:15pm)</td><td>Not verified</td><td>Not verified</td><td>Minor</td><td>Maintains distribution while managing cash</td><td>Routine for an income vehicle</td></tr>
+<tr><td>SAN</td><td>Still unverified — carried for a third report</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Flag for a primary-source check before year-end</td></tr>
+</tbody>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>RRE</td><td>Tungsten</td><td>Maiden drilling at Moonlight (2:52pm) — first drill assays after a 2.19% WO₃ rock-chip hit (30 Nov)</td><td>Moderate — genuine escalation in data quality</td><td>Tungsten lacks a liquid benchmark price; grades not yet independently verified</td></tr>
+<tr><td>RTR</td><td>Tungsten (by-product) / gold</td><td>Western Queen Mining Development/Closure Proposal approved (12:07pm, carried)</td><td>Moderate — last major approval before underground mining</td><td>Economics pending a March 2027 Scoping Study update</td></tr>
+<tr><td>HAR / MGU</td><td>Gold / rare earths</td><td>Both still halted; no new assay data this window</td><td>N/A pending halt resolution</td><td>See Section 2</td></tr>
+</tbody>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<ul>
+<li><strong>ASX 200 close today: NOT VERIFIED.</strong> Live search returned no confirmed, correctly dated close for 23 December 2026 — results conflated with 23 December 2025 data. Check a live index feed directly.</li>
+<li><strong>AUD/USD: PARTIALLY VERIFIED, directionally hawkish-RBA-adjacent.</strong> AUD/USD had touched a ~17-month low near 0.6375–0.6450 in mid-December before recovering; a 23 Dec morning headline references AUD/USD "rallying further to near 0.6680" with RBA minutes (released 22 Dec) reportedly showing the RBA discussing the <strong>need for interest-rate hikes</strong>. <strong>CONTRADICTED</strong> for a dovish-rates read vs the 8 Dec "held at 4.85%" data point in the morning report — if accurate, a headwind for rate-sensitive sectors. <strong>Not fully verified</strong> — confirm from a primary source.</li>
+<li><strong>Gold price: NOT VERIFIED for today.</strong> Most recent dated figure found was ~A$5,723/oz on 7 December 2026, ~25.8% below the 52-week high. Today's gold-exploration headlines should be judged on company-specific merit, not assumed to ride a rising gold price.</li>
+<li><strong>Takeover/M&amp;A activity: SUPPORTED.</strong> Three scheme/acquisition-process items in one afternoon (MVP, MEI/LYC, SGI) plus PPT's ongoing litigation point to an active pre-Christmas corporate-activity calendar.</li>
+<li><strong>Critical minerals/rare earths: Mixed.</strong> The Lynas-Meteoric consolidation proceeds on schedule and JGH shows continued foreign capital interest; but no new US court ruling on DTR's Colosseum injunction has surfaced, leaving the sector's largest binary catalyst unresolved.</li>
+<li><strong>Retail/consumer staples (COL/WOW):</strong> No confirmed price-reaction data obtained across any of today's four sweeps — the most persistent verification gap of the day.</li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group watch-high">
+<h3>🔥 High Priority</h3>
+<ul>
+<li><strong>MVP</strong> — Verified, binding 79%-premium cash takeover scheme; highest-confidence catalyst of the day.</li>
+<li><strong>HAR/MGU/PBL/NOX/MKR/CPV</strong> — Six live halts/suspensions unresolved into the close; binary information risk on reinstatement.</li>
+<li><strong>JGH</strong> — Binding US$75m foreign-state-linked financing agreement, missed by earlier sweeps.</li>
+</ul>
+</div>
+
+<div class="watch-group watch-mid">
+<h3>👀 Watch</h3>
+<ul>
+<li><strong>KNG</strong> — Live board-control contest with a named listed-company requisitioner; outcome still open.</li>
+<li><strong>RRE</strong> — Maiden drilling tungsten result; confirm grades/widths in the primary PDF.</li>
+<li><strong>MEI/LYC</strong> — Scheme booklet dispatched; watch the independent expert's report and January 2027 vote.</li>
+<li><strong>SGI</strong> — Pacific Optics acquisition completed; watch integration commentary.</li>
+<li><strong>8CO</strong> — Services Australia Expense8 contract; confirm value once available.</li>
+<li><strong>SAN / ACS / CVV / RKB</strong> — Still unverified for a third consecutive report.</li>
+<li><strong>COL / DTR</strong> — Carried forward; price-reaction data still not obtained across four sweeps today.</li>
+</ul>
+</div>
+
+<div class="watch-group watch-low">
+<h3>⚠️ Avoid / Low Priority</h3>
+<ul>
+<li><strong>WQG</strong> — Routine DRP underwriting; low dilution, low repricing probability.</li>
+<li><strong>GAS</strong> — Small-dollar placement/SPP at a deeply discounted sub-half-cent price.</li>
+<li><strong>PPT</strong> — Litigation overhang immaterial in dollar terms; unchanged since the morning report.</li>
+<li>Routine director's-interest notices, NTA updates, distribution estimates and monthly reports (SGL, AUG, LR1–LR9, MA1, REV, GCI, RF1, WHF, QGL, KGN, BOQ, etc.) — none price-moving.</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. MVP (Medical Developments International)</h3>
+<p><strong>Why it made the list:</strong> A verified, binding, board-recommended 79%-premium cash takeover — the cleanest, highest-confidence catalyst type in this scan, and the standout new item of the entire trading day.</p>
+<p><strong>What the market may be reacting to:</strong> Confirmation that Aspen APAC's offer price crystallises value well above MDI's recent trading range; possible speculation about a competing bidder given the explicit "superior proposal" carve-out.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> The independent expert's report and whether MVP's share price converges toward A$0.743.</p>
+<p><strong>Biggest risk:</strong> Deal-completion risk — shareholder vote, court approval, and the expert's opinion are all still pending; Aspen APAC's funding certainty is not independently verified.</p>
+<p><strong>What to monitor:</strong> The scheme booklet once dispatched; the scheme meeting date; any rival approach.</p>
+
+<h3>2. JGH (Red Lake development)</h3>
+<p><strong>Why it made the list:</strong> A binding, large-dollar (up to US$75m) financing agreement tied to Chinese state-linked capital funding a US$820.9m total project — exactly the kind of foreign-state-linked, non-obvious catalyst this mandate screens for, missed by two earlier sweeps today.</p>
+<p><strong>What the market may be reacting to:</strong> De-risking of near-term funding, offset by the strategic-sensitivity question of foreign SOE involvement.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> Confirmation of project jurisdiction and whether FIRB review applies; drawdown milestones.</p>
+<p><strong>Biggest risk:</strong> Regulatory/political risk around foreign SOE involvement in energy infrastructure; most of the total project cost remains unfunded.</p>
+<p><strong>What to monitor:</strong> Regulatory commentary; further funding-round announcements.</p>
+
+<h3>3. KNG (Kingsland Minerals)</h3>
+<p><strong>Why it made the list:</strong> A live, named inter-company board-control contest (Tivan's Pine Creek SPV seeking to remove four KNG directors) is materially more newsworthy than the bare headline suggested, following prior ASX Takeovers Panel friction between related parties in 2026.</p>
+<p><strong>What the market may be reacting to:</strong> Speculation about Tivan's strategic intent toward KNG.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> KNG's formal board response; Tivan's public rationale, if disclosed; the requisitioned meeting's date and resolutions.</p>
+<p><strong>Biggest risk:</strong> Proxy/board contests can be protracted without a clear resolution timeline.</p>
+<p><strong>What to monitor:</strong> KNG's and Tivan's respective ASX announcements over coming weeks.</p>
+
+<div class="final-box">
+<h2>Today's 3 most important catalysts</h2>
+<ol>
+<li><strong>MVP</strong> — Scheme Implementation Deed with Aspen APAC at $0.743/share (79% premium) — Score 78 — the single highest-confidence, highest-materiality catalyst across all four of today's reports.</li>
+<li><strong>JGH</strong> — Binding US$75m Red Lake funding agreement with a China-linked consortium — Score 55 — the clearest example today of the non-ASX-native/foreign-capital catalyst pattern this mandate screens for; missed by two earlier sweeps.</li>
+<li><strong>KNG</strong> — Board-control contest with Tivan's Pine Creek SPV — Score 42 — a named, listed-company requisitioner seeking to remove four directors is a live, binary corporate-control event.</li>
+</ol>
+
+<h2>Key market-wide risks today</h2>
+<ul>
+<li><strong>Six ASX-listed names remain halted or suspended into the close</strong> (HAR/AWG, MGU, PBL, NOX, MKR, CPV), several past the typical two-trading-day Listing Rule 17.1 guideline — each a live, unpriced information risk.</li>
+<li><strong>ASX 200's actual close today could not be verified</strong> — live search tools repeatedly returned same-calendar-date-prior-year data; check a live index feed.</li>
+<li><strong>AUD/USD and RBA rate signals may have shifted meaningfully within the week</strong> (from "held at 4.85%" on 8 Dec to reported RBA discussion of rate hikes on 22–23 Dec) — warrants independent confirmation before weighting rate-sensitive-sector moves.</li>
+<li><strong>COL vs WOW price-reaction data has not been obtained across four consecutive sweeps today</strong> — the morning's highest-conviction large-cap catalyst remains unconfirmed at the price level by the close.</li>
+<li><strong>Pre-Christmas holiday liquidity</strong> — thinner volumes into the final two trading sessions can exaggerate price moves and may delay verification of the freshest afternoon items (RRE, 8CO, JGH) until after the break.</li>
+</ul>
+</div>
+
+<p class="sources" style="margin-top:2rem;">Sources used this scan: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> (direct fetch, 12:31pm–3:40pm window, 80 announcements); <a href="https://www.tipranks.com/news/company-announcements/medical-developments-international-enters-scheme-deed-for-proposed-aspen-apac-acquisition-at-0-743-a-share-79-premium-to-last-close">TipRanks — MVP/Aspen APAC</a>; <a href="https://kalkinemedia.com/au/news/announcements/medical-developments-international-enters-scheme-implementation-agreement-with-aspen-apac-at-0743-per-share">Kalkine — MVP/Aspen APAC</a>; <a href="https://stockwirex.com/asx-stock-news/biotech-health/mvp-medical-developments-aspen-apac-takeover-december-2026/">StockWireX — MVP</a>; <a href="https://6ix.com/news/mvp-enters-into-scheme-implementation-deed-with-aspen-apac">6ix — MVP</a>; <a href="https://www.marketindex.com.au/asx/rre/announcements/extensive-tungsten-defined-at-moonlight-ahead-of-drilling-6A1357778">MarketIndex — RRE Moonlight</a>; <a href="https://www.businessnews.com.au/article/Right-Resources-lights-up-3km-NSW-tungsten-corridor">Business News Australia — RRE</a>; <a href="https://mining.com.au/lynas-rare-earths-to-acquire-meteoric-resources-for-968-million/">Mining.com.au — Lynas/Meteoric</a>; <a href="https://www.marketindex.com.au/news/why-the-market-is-selling-lynas-on-its-1-billion-meteoric-takeover">Market Index — Lynas sell-off</a>; <a href="https://kalkine.com.au/news/announcements/stealth-group-holdings-to-acquire-pacific-optics-australia-and-signature-marketing-nz-for-69-million-upfront">Kalkine — SGI/Pacific Optics</a>; <a href="https://www.marketindex.com.au/asx/8co/announcements/australian-taxation-office-signs-3-year-expense8-contract-2A1683076">MarketIndex — 8CO ATO contract</a>; <a href="https://www.fxstreet.com/amp/news/aud-usd-rallies-further-to-near-06680-rba-discusses-need-of-interest-rate-hikes-202512230840">FXStreet — AUD/USD, RBA rate-hike discussion</a>; <a href="https://www.fxstreet.com/news/australian-dollar-goes-through-065-to-a-13-month-low-202612142218">FXStreet — AUD/USD 13-month low</a>; <code>reports/2026-12-23/0935_full.md</code>, <code>reports/2026-12-23/1015_sweep.md</code>, <code>reports/2026-12-23/1233_sweep.md</code>, <code>reports/2026-12-23/0816_sweep.md</code> for continuity.</p>
+
+</div>
+</body>
+</html>
