@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASX Afternoon Catalyst Report — 24 December 2026, 3:45pm</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #e9f7ee;
+    --red: #c0341d;
+    --red-bg: #fbeae7;
+    --amber: #a86400;
+    --amber-bg: #fdf3e0;
+    --border: #d8dce1;
+    --muted: #5b6470;
+    --ink: #1f2428;
+    --accent: #2a5db0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--ink);
+    background: #f5f6f8;
+    margin: 0;
+    padding: 0 20px 60px;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px 48px 56px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  h1 {
+    font-size: 1.7rem;
+    margin: 0 0 4px;
+    color: var(--ink);
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 14px;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 2.4em 0 0.8em;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--border);
+    color: var(--accent);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 1.6em 0 0.5em;
+  }
+  .meta {
+    background: #f0f3f7;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 18px 0 8px;
+    font-size: 0.95rem;
+  }
+  .meta p { margin: 6px 0; }
+  .disclaimer {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: var(--muted);
+    background: #fafafa;
+    border-left: 3px solid var(--muted);
+    padding: 10px 14px;
+    margin: 16px 0;
+  }
+  .carryover-note {
+    font-size: 0.9rem;
+    background: #eef4fb;
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    margin: 16px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 24px;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef1f4;
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  .item {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 6px;
+    padding: 16px 20px 18px;
+    margin: 0 0 22px;
+    background: #fdfdfd;
+  }
+  .item.dir-green { border-left-color: var(--green); background: linear-gradient(to right, var(--green-bg) 0%, #fdfdfd 60px); }
+  .item.dir-red { border-left-color: var(--red); background: linear-gradient(to right, var(--red-bg) 0%, #fdfdfd 60px); }
+  .item.dir-amber { border-left-color: var(--amber); background: linear-gradient(to right, var(--amber-bg) 0%, #fdfdfd 60px); }
+  .item h3 { margin-top: 0; font-size: 1.08rem; }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 6px 0 12px;
+    font-size: 0.82rem;
+  }
+  .tag {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 12px;
+    background: #eef1f4;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .score { background: #e4ebf7; color: var(--accent); border-color: #c4d4ec; }
+  .dirlabel-green { background: var(--green-bg); color: var(--green); border-color: #b9e3c6; }
+  .dirlabel-red { background: var(--red-bg); color: var(--red); border-color: #f0c3b8; }
+  .dirlabel-amber { background: var(--amber-bg); color: var(--amber); border-color: #f3dca6; }
+  .item p { margin: 0.5em 0; }
+  .item ul { margin: 0.4em 0; padding-left: 1.3em; }
+  .item strong.label { color: var(--muted); font-weight: 700; }
+  .watchlist-group {
+    border-radius: 6px;
+    padding: 14px 20px;
+    margin: 0 0 16px;
+    border: 1px solid var(--border);
+  }
+  .wl-high { background: var(--red-bg); border-color: #f0c3b8; }
+  .wl-watch { background: var(--amber-bg); border-color: #f3dca6; }
+  .wl-avoid { background: #f0f1f3; border-color: var(--border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 0.4em 0; padding-left: 1.2em; }
+  .sources { font-size: 0.85rem; color: var(--muted); margin-top: 10px; }
+  .sources a { color: var(--accent); }
+  .final-box {
+    background: #eef4fb;
+    border: 1px solid #c4d4ec;
+    border-radius: 6px;
+    padding: 18px 22px;
+    margin-top: 30px;
+  }
+  .final-box h3 { margin-top: 0; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2.2em 0; }
+  code { background: #f0f1f3; padding: 1px 5px; border-radius: 3px; font-size: 0.9em; }
+  a { color: var(--accent); }
+  .not-verified { color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>ASX AFTERNOON CATALYST REPORT</h1>
+
+<div class="meta">
+<p><strong>Date:</strong> Thursday, 24 December 2026 — last ASX trading session before Christmas.</p>
+<p><strong>Scan time:</strong> ~3:45pm AEDT (Melbourne). The ASX 200 confirmed closed early today at <strong>2:10pm AEDT</strong>, down 0.41% to 8,759.30; the market does not reopen until <strong>Tuesday 29 December</strong>. All prices below are therefore last-traded/effective closing prices for the session, not live intraday quotes.</p>
+<p><strong>Announcements reviewed:</strong> Full day's ASX lodgement feed (7:32am–3:39pm, ~360 rows), cross-checked against the 9:35am full report, 10:15am and 12:33pm sweeps, plus targeted company-announcement-history pulls for GEM, ERD, WDS, CMM, FEX, AWG, PBL, HAR, USC, MGU, MKR, CPV, NOX, AXP, IPX.</p>
+<p><strong>Material announcements found:</strong> ~38 price-sensitive lodgements after 12:30pm (mostly routine Vanguard ETF distribution timetables); <strong>8 genuine repricing candidates</strong> selected below.</p>
+<p><strong>High-priority candidates:</strong> GEM (confirmed deal collapse, -27.78%), AWG/ex-Haranga (full uranium-to-gold rebrand now clarified), CMM/FEX (Shine mine — market's verdict now in), WDS (Browse/XRG sale now confirmed), ERD (closed +19.4% on rejected approach).</p>
+</div>
+
+<p class="disclaimer">This is a research/screening tool only — not financial advice. It presents evidenced research; it does not recommend buying, selling, entering or shorting any security.</p>
+
+<div class="carryover-note">
+<strong>Note on what's carried over vs new:</strong> GEM, AWG/HAR, CMM/FEX, WDS and ERD were all flagged (with unresolved questions) in the 9:35am report or the 10:15am/12:33pm sweeps. What's genuinely new here: (1) GEM's outcome is now <strong>confirmed negative</strong> (deal terminated) with a confirmed closing move; (2) the AWG/Haranga story is now fully resolved as a <strong>company-wide rebrand</strong> from uranium explorer to gold developer, with PBL (Parabellum Resources) confirmed as buy-side counterparty; (3) WDS/Browse-to-XRG is now <strong>confirmed by multiple independent sources</strong> (was flagged as unconfirmed/plausible mix-up this morning); (4) CMM/FEX now has a <strong>confirmed market verdict</strong> on deal quality; (5) <strong>AXP</strong> and <strong>RCM's Prophet River drill result</strong> are new standalone items not in the 9:35am report.
+</div>
+
+<h2>Section 1 — Top Catalysts</h2>
+
+<div class="item dir-red">
+<h3>1. GEM — G8 Education — Process Deed with Majority Capital Partners TERMINATED — 9:04am</h3>
+<div class="tag-row">
+  <span class="tag">Takeover/Strategic review</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 82/100</span>
+  <span class="tag dirlabel-red">🔴 Negative</span>
+</div>
+<p><strong class="label">Why it matters:</strong> This morning's report flagged GEM's 9:04am update as the scheduled, binary resolution point of the ~6-week-old Majority Capital Partners (MCP) non-binding scheme proposal (A$0.26/share cash, reported ~160% premium). That binary has now resolved <strong>negatively</strong>: the Process Deed has been <strong>terminated</strong>, exclusivity ended without a signed scheme implementation deed, and the announcement describes only non-exclusive talks continuing with no certainty of any transaction. Confirmed via the primary ASX PDF and corroborated by Reuters coverage describing it as GEM's "worst plunge in 13 years."</p>
+<p><strong class="label">What changed:</strong> A reported ~160%-premium, non-binding scheme proposal has lapsed. Non-exclusive discussions continue, but there is no deal, no price, no timetable.</p>
+<p><strong class="label">Financial impact:</strong> Large and confirmed — GEM closed at <strong>$0.13</strong>, from a $0.18 prior close (<strong>-27.78%</strong>), erasing most of the takeover-premium build-up since November.</p>
+<p><strong class="label">Expectation/surprise:</strong> Timing was expected; outright termination (rather than progression or extension) is a genuine negative surprise.</p>
+<p><strong class="label">Technical/price-reaction:</strong> Confirmed largest one-day decline in over a decade for GEM; traded value modest (~$880k), consistent with lower liquidity — read the percentage move with that caveat.</p>
+<p><strong class="label">Key risks:</strong></p>
+<ul>
+  <li>Non-exclusive talks could still produce a later, restructured proposal.</li>
+  <li>No independent expert's report or alternative bidder disclosed.</li>
+  <li>Next scheduled update is FY results, 23 February 2027 — a long information gap.</li>
+</ul>
+<p><strong class="label">What to watch:</strong> Any alternative-proposal lodgement before 29 Dec; FY25 commentary in February.</p>
+<p class="sources">Sources: <a href="https://announcements.asx.com.au/asxpdf/20261224/pdf/07872zhkk05cmw.pdf">ASX PDF idsId 03182715</a>; prior sweep <code>1233_sweep.md</code>; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>.</p>
+</div>
+
+<div class="item dir-amber">
+<h3>2. AWG (ex-HAR, Haranga Resources) — now American West Gold Ltd — full uranium-to-gold rebrand clarified</h3>
+<div class="tag-row">
+  <span class="tag">Strategic review / Divestment / Capital raising</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 57/100</span>
+  <span class="tag dirlabel-amber">🟡 Mixed</span>
+</div>
+<p><strong class="label">Why it matters:</strong> Three successive reports today flagged uncertainty about this ticker's identity. Direct confirmation of AWG's full ASX announcement history resolves it completely:</p>
+<ul>
+  <li><strong>18 Dec:</strong> Haranga (HAR) closed an <strong>oversubscribed A$3.25m placement at A$0.06/share</strong> (11.8% discount; cornerstone investor John Norup, A$1.25m) to fund PFS work, drilling and land acquisitions at the <strong>Lincoln Gold Project</strong> (California — 667koz Inferred @ 5.3g/t Au) — and flagged rebranding as American West Gold plus divesting Saraya Uranium and Ibel South Gold.</li>
+  <li><strong>21 Dec:</strong> Company name changed to American West Gold Ltd.</li>
+  <li><strong>23 Dec:</strong> Trading halt (9:26am); ASX code changed HAR → AWG (2:19pm).</li>
+  <li><strong>24 Dec, 9:31am:</strong> Proposed sale of 70% of Saraya Uranium Project.</li>
+  <li><strong>24 Dec, 10:04am (ticker PBL):</strong> Parabellum Resources lodges an option to acquire that same 70% — confirming PBL as buy-side counterparty.</li>
+</ul>
+<p><strong class="label">What changed:</strong> Not an isolated, possibly-distressed sale — a <strong>funded, pre-announced strategic pivot</strong> from African uranium/gold exploration to a US gold development asset.</p>
+<p><strong class="label">Financial impact:</strong> Removes capital-intensive African exposure while funding a higher-grade US resource — a reasonable trade if Saraya's sale terms (<span class="not-verified">not verified</span>) are fair.</p>
+<p><strong class="label">Technical/price-reaction:</strong> AWG last traded <strong>flat at $0.06</strong> — matching the placement price, no fresh re-rating, consistent with this being priced in gradually since 18 Dec.</p>
+<p><strong class="label">Key risks:</strong></p>
+<ul>
+  <li>Saraya sale consideration and retained interest remain <span class="not-verified">not verified</span>.</li>
+  <li>Lincoln is a 667koz <em>inferred</em> resource — PFS, funding and US permitting all still ahead.</li>
+</ul>
+<p class="sources">Sources: Direct ASX company announcement histories for AWG/HAR and PBL (pulled this scan); <a href="https://kalkine.com.au/news/mining/what-is-haranga-resources-asxhar-a325-million-placement-funding-at-the-lincoln-gold-project">Kalkine — Haranga A$3.25m placement</a>; <a href="https://kalkine.com.au/news/announcements/haranga-resources-closes-oversubscribed-325m-placement-at-006-per-share-to-fund-lincoln-gold-project-pfs">Kalkine — placement closes oversubscribed</a>; prior reports <code>0935_full.md</code>, <code>1015_sweep.md</code>, <code>1233_sweep.md</code>.</p>
+</div>
+
+<div class="item dir-green">
+<h3>3. CMM (Capricorn Metals) / FEX (Fenix Resources) — Shine iron ore mine — market verdict now in</h3>
+<div class="tag-row">
+  <span class="tag">M&amp;A (producing asset)</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 55/100</span>
+  <span class="tag dirlabel-green">🟢 CMM / 🟡 FEX</span>
+</div>
+<p><strong class="label">Why it matters:</strong> This morning flagged the Shine mine (producing Mid West WA open-pit iron ore) changing hands from Fenix to Capricorn, with the open question being which side the market favours. Now answered: <strong>CMM closed +3.37% ($15.94, from $15.42)</strong>; <strong>FEX closed flat (0.0%, $0.15)</strong>. Read as a clean, value-accretive bolt-on for Capricorn with no penalty to Fenix.</p>
+<p><strong class="label">What changed:</strong> Confirmed completion; CMM also lodged two "Proposed issue of securities" notices (12:30pm, 12:39pm) — plausibly linked to Shine funding/consideration, <span class="not-verified">not verified</span>.</p>
+<p><strong class="label">Financial impact:</strong> Moderate-positive for CMM; neutral for FEX — a flat FEX reaction despite losing a producing mine in a weak iron-ore tape is mildly reassuring on sale terms.</p>
+<p><strong class="label">Key risks:</strong> Full consideration terms, cash vs. scrip split, and completion conditions remain <span class="not-verified">not verified</span>.</p>
+<p class="sources">Sources: Direct ASX company announcement history for CMM (pulled this scan); prior report <code>0935_full.md</code> §1 item 4; prior sweep <code>1233_sweep.md</code>.</p>
+</div>
+
+<div class="item dir-green">
+<h3>4. ERD — EROAD — rejected Omegro approach — closed +19.4%</h3>
+<div class="tag-row">
+  <span class="tag">Takeover approach (disclosed, rejected)</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 50/100</span>
+  <span class="tag dirlabel-green">🟢 Positive</span>
+</div>
+<p><strong class="label">Why it matters:</strong> EROAD's board disclosed and rejected an unsolicited NZ$1.05–1.10/share cash approach from Omegro (Constellation Software/Volaris), stating it materially undervalues the company and declining DD access. Despite being a rejected approach, the stock re-rated meaningfully.</p>
+<p><strong class="label">Financial impact:</strong> <strong>ERD last traded $0.80</strong>, from a $0.67 prior close (<strong>+19.4%</strong>) — slightly below the +21.64% intraday figure noted earlier, suggesting a modest pullback into the close but still a very large one-day move.</p>
+<p><strong class="label">Expectation/surprise:</strong> High — the board explicitly said no shareholder action is needed; a near-20% re-rating on a declined offer is disproportionate and worth flagging as a possible overreaction, not a confirmed valuation event.</p>
+<p><strong class="label">Key risks:</strong></p>
+<ul>
+  <li>No live transaction exists.</li>
+  <li>A similar Volaris/Brillian approach was reportedly rejected in 2023 at $1.30/share — above both the old approach and today's close.</li>
+  <li>Omegro could walk away entirely.</li>
+</ul>
+<p class="sources">Sources: <a href="https://www.nzx.com/announcements/486171">NZX — EROAD confirms unsolicited approach</a>; live price snapshot this scan; prior sweeps <code>0815_sweep.md</code>, <code>1233_sweep.md</code>.</p>
+</div>
+
+<div class="item dir-amber">
+<h3>5. WDS — Woodside Energy — Browse 10.67% stake sale to XRG now confirmed</h3>
+<div class="tag-row">
+  <span class="tag">M&amp;A/Divestment (large-cap)</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 54/100</span>
+  <span class="tag dirlabel-amber">🟡 Mixed</span>
+</div>
+<p><strong class="label">Why it matters:</strong> Flagged this morning as plausible but unconfirmed, and potentially a ticker/content mix-up. Multiple independent sources (GuruFocus, Seeking Alpha, Newsquawk, The National, Zawya) now confirm it: Woodside sells a <strong>10.67% Browse JV interest to XRG</strong> (ADNOC) for <strong>up to US$400m</strong> (US$225m installments + US$175m contingent on first LNG/FID). Woodside retains 30.6% and operatorship. Follows XRG's earlier US$1.45–1.5bn purchase of Shell's North West Shelf stake.</p>
+<p><strong class="label">Financial impact:</strong> Moderate for Woodside's scale — a genuine de-risking step ahead of a Browse FID, not transformative.</p>
+<p><strong class="label">Technical/price-reaction:</strong> WDS last traded <strong>$33.09, -0.6%</strong> — muted, consistent with sensible capital management rather than a surprise.</p>
+<p><strong class="label">Key risks:</strong> Subject to regulatory approvals, JV consents, XRG maintaining a minimum NWS stake; the US$175m tranche depends on an FID not yet taken.</p>
+<p class="sources">Sources: <a href="https://www.gurufocus.com/news/9269933/woodside-wds-sells-1067-browse-stake-to-xrg">GuruFocus</a>; <a href="https://seekingalpha.com/news/4686514-woodside-sells-browse-gas-stake-to-abu-dhabi-s-xrg-for-up-to-400m">Seeking Alpha</a>; <a href="https://www.thenationalnews.com/business/2026/12/24/abu-dhabis-xrg-to-acquire-stake-in-browse-gas-project-as-it-boosts-australia-portfolio/">The National</a>; live price snapshot this scan; prior sweep <code>1015_sweep.md</code>.</p>
+</div>
+
+<div class="item dir-amber">
+<h3>6. AXP — AXP Energy — "Exits Colorado Operations to Focus on Oklahoma Oil &amp; Gas" — 3:02pm (fresh, unverified)</h3>
+<div class="tag-row">
+  <span class="tag">Strategic review/Divestment</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 42/100</span>
+  <span class="tag dirlabel-amber">🟡 Unverified</span>
+</div>
+<p><strong class="label">Why it matters:</strong> A fresh, price-sensitive lodgement late in today's session announcing a full exit from Colorado to concentrate on Oklahoma — going further than recent coverage, which still described Colorado as a "core operation" as of a 3 December share-issue notice, alongside a reported USD 190,800 Colorado regulatory penalty settled in October.</p>
+<p><strong class="label">What changed:</strong> <span class="not-verified">Not verified against the primary PDF</span> — ASX's bot-protection layer blocked automated retrieval this scan and no secondary source has indexed it yet. The headline itself is confirmed live on the ASX feed, not a scraping artefact.</p>
+<p><strong class="label">Financial impact:</strong> Potentially meaningful for a reportedly tight-liquidity microcap — exiting one of two producing jurisdictions is a material operational narrowing either way.</p>
+<p><strong class="label">Key risks:</strong> Could be sensible simplification or a response to funding pressure — primary document needed to tell which.</p>
+<p class="sources">Sources: <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX feed, idsId 03182920</a> (listing confirmed, content not verified); <a href="https://kalkine.com.au/news/energy/axp-energy-asxaxp-turns-to-oklahoma-and-colorado-after-syria-exit">Kalkine background</a> (pre-dates today).</p>
+</div>
+
+<div class="item dir-green">
+<h3>7. TCG — Turaco Gold — Completion of Afema Ownership Consolidation — 10:08am (carried forward)</h3>
+<div class="tag-row">
+  <span class="tag">M&amp;A completion</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 40/100</span>
+  <span class="tag dirlabel-green">🟢 Positive</span>
+</div>
+<p><strong class="label">Why it matters:</strong> Formal completion of Turaco's already-funded (A$120m placement, Oct 2026) buyout of Sodim's remaining ~20% of Afema (Côte d'Ivoire, 4.65Moz resource) — removes JV/partner overhang on the flagship asset.</p>
+<p><strong class="label">Key risks:</strong> Development funding, permitting and construction risk for Afema remain ahead.</p>
+<p class="sources">Sources: Prior sweep <code>1015_sweep.md</code>; <a href="https://www.sharecafe.com.au/2026/10/29/turaco-gold-secures-a120-million-for-afema-project-consolidation-and-advancement/">Sharecafe</a>.</p>
+</div>
+
+<div class="item dir-green">
+<h3>8. RCM — Strong Zinc-Germanium-Gallium Drill Results at Prophet River — 9:47am (missed by earlier reports)</h3>
+<div class="tag-row">
+  <span class="tag">Exploration</span>
+  <span class="tag">Price-sensitive: Y</span>
+  <span class="tag score">Score: 41/100</span>
+  <span class="tag dirlabel-green">🟢 Positive</span>
+</div>
+<p><strong class="label">Why it matters:</strong> Maiden drilling at Prophet River (British Columbia) returned <strong>30.0m @ 2.68% Zn, 15g/t Ge, 21g/t Ga from 33m</strong>. Germanium and gallium are both constrained-supply critical minerals (largely China-dominated), adding thematic tailwinds beyond the zinc content.</p>
+<p><strong class="label">Key risks:</strong> Single-hole/early-stage result — no resource estimate yet; continuity and scale unproven.</p>
+<p class="sources">Sources: Primary ASX PDF content read during <code>1233_sweep.md</code> compilation.</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Company</th><th>Halt start</th><th>Reason</th><th>Status this scan</th><th>Significance</th></tr></thead>
+<tbody>
+<tr><td>MGU</td><td class="not-verified">Not verified (rare earths/critical minerals explorer)</td><td>9:05am, 23 Dec</td><td class="not-verified">Not verified</td><td><strong>Still halted</strong> — no resumption found</td><td>Carries into the 29 Dec reopen</td></tr>
+<tr><td>MKR</td><td class="not-verified">Not verified</td><td>10:06am, 23 Dec</td><td class="not-verified">Not verified</td><td><strong>Still halted</strong></td><td>Unresolved into the break</td></tr>
+<tr><td>CPV</td><td class="not-verified">Not verified</td><td>11:32am, 23 Dec</td><td class="not-verified">Not verified</td><td><strong>Still halted</strong></td><td>Unresolved into the break</td></tr>
+<tr><td>NOX</td><td class="not-verified">Not verified</td><td>9:03am, 23 Dec</td><td>Security class suspension</td><td>Resumed 8:48am 24 Dec</td><td>Closed matter</td></tr>
+<tr><td>AWG (ex-HAR)</td><td>American West Gold</td><td>9:26am, 23 Dec</td><td>Pending Saraya sale</td><td>Resolved — see §1 item 2</td><td>Closed, now fully understood</td></tr>
+<tr><td>PBL</td><td>Parabellum Resources</td><td>9:10am, 23 Dec</td><td>Pending Saraya option</td><td>Resolved</td><td>Closed matter</td></tr>
+</tbody>
+</table>
+<p><strong>Key takeaway:</strong> Three halts (MGU, MKR, CPV) remain unresolved heading into the four-trading-day break (closed 25–28 Dec; reopens 29 Dec). Flag for the first report of the new trading year.</p>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No new Appendix 4E/4D results identified today, consistent with the ASX reporting calendar (Feb/Aug seasons).</p>
+<table>
+<thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+<tbody><tr><td>—</td><td>None identified</td><td>—</td><td>—</td><td>—</td></tr></tbody>
+</table>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+<tbody>
+<tr><td>AWG (ex-Haranga)</td><td>A$3.25m (oversubscribed)</td><td>A$0.06/sh</td><td>11.8%</td><td class="not-verified">Not verified</td><td>Lincoln PFS, drilling, land</td><td>Funding leg of full strategic pivot — see §1 item 2</td></tr>
+<tr><td>NTU</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Closing date extended — extensions can signal soft take-up</td></tr>
+<tr><td>CMM</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Plausibly Shine funding</td><td>Confirm against primary PDF before treating as routine</td></tr>
+<tr><td>MML</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td class="not-verified">Not verified</td><td>Routine closing-date reminder only</td></tr>
+</tbody>
+</table>
+<p>The block of 33 "Distribution Timetable &amp; Estimated Distribution Announcement" lodgements at 3:22pm (Vanguard-managed ETF codes) are routine, scheduled year-end fund distributions, not capital events.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+<tbody>
+<tr><td>RCM</td><td>Zn/Ge/Ga</td><td>Maiden drilling, Prophet River: 30.0m @ 2.68% Zn, 15g/t Ge, 21g/t Ga</td><td>Moderate</td><td>See §1 item 8</td></tr>
+<tr><td>CMM/FEX</td><td>Iron ore</td><td>Shine mine ownership change — verdict confirmed</td><td>High</td><td>See §1 item 3</td></tr>
+<tr><td>AWG (ex-Haranga)</td><td>Uranium (divested)/Gold (new focus)</td><td>Saraya 70% sale confirmed; pivot to Lincoln (667koz @ 5.3g/t)</td><td>High for AWG</td><td>See §1 item 2</td></tr>
+<tr><td>MGU</td><td>Rare earths/critical minerals</td><td>Still halted since 23 Dec</td><td class="not-verified">Not verified</td><td>Confirm before 29 Dec reopen</td></tr>
+</tbody>
+</table>
+<p><strong>Non-ASX-native catalyst check:</strong> Repeated explicit search for US federal court/DOJ/agency action affecting ASX resource companies — no new December 2026 development found. USC's most recent lodgement remains the 22 Dec 5:17pm Colosseum update; no follow-up lodged as of this scan.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<table>
+<thead><tr><th>Theme</th><th>Read</th></tr></thead>
+<tbody>
+<tr><td>ASX 200 (today)</td><td><strong>CONFIRMED:</strong> closed -0.41% to 8,759.30, finished 2:10pm AEDT. Reopens Tue 29 Dec.</td></tr>
+<tr><td>US equities/Wall Street</td><td class="not-verified">Not verified for last night's close — conflicting, unreconciled "Santa rally" vs. tech-drawdown reports found in December commentary generally.</td></tr>
+<tr><td>US Federal Reserve</td><td>Unchanged: 2–3 rate hikes expected 2027; FOMC minutes due 30 Dec — hawkish-leaning.</td></tr>
+<tr><td>AUD/USD, iron ore, gold, oil</td><td class="not-verified">Not verified for today — no reliable live quote obtained.</td></tr>
+<tr><td>Market structure</td><td>Last session before a 4-day break; thin liquidity likely exaggerated today's single-stock moves (GEM, ERD both on modest traded value).</td></tr>
+</tbody>
+</table>
+<p><strong>Overall sector read:</strong> No sector read as definitively SUPPORTED or CONTRADICTED given the live-data gap on Wall Street/commodities — unchanged limitation from this morning.</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group wl-high">
+<h3>🔥 High Priority</h3>
+<ul>
+<li><strong>GEM</strong> — confirmed deal collapse, -27.78% close; watch for alternative proposals before 29 Dec.</li>
+<li><strong>AWG</strong> — fully resolved pivot story; price flat, not yet re-rated — revisit once Saraya terms confirmed.</li>
+<li><strong>CMM / FEX</strong> — Shine deal verdict in (CMM +3.37%, FEX flat); confirm CMM's securities-issue purpose.</li>
+<li><strong>ERD</strong> — closed +19.4% on a rejected approach; watch whether this holds post-break.</li>
+</ul>
+</div>
+
+<div class="watchlist-group wl-watch">
+<h3>👀 Watch</h3>
+<ul>
+<li><strong>WDS</strong> — Browse/XRG sale confirmed; muted -0.6% reaction.</li>
+<li><strong>AXP</strong> — fresh, unverified "exits Colorado" headline.</li>
+<li><strong>RCM</strong> — maiden Zn/Ge/Ga hit; early-stage.</li>
+<li><strong>MGU / MKR / CPV</strong> — three halts unresolved into the break.</li>
+<li><strong>TCG</strong> — Afema completed as scheduled; no fresh near-term catalyst.</li>
+</ul>
+</div>
+
+<div class="watchlist-group wl-avoid">
+<h3>⚠️ Avoid/Low Priority</h3>
+<ul>
+<li>33-code block of routine Vanguard ETF distribution-timetable notices.</li>
+<li>Routine buy-backs, NTA updates, director's-interest and substantial-holder notices.</li>
+<li><strong>USC</strong> — no formal response yet to its 22 Dec Federal Court loss.</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. GEM — G8 Education (post-collapse)</h3>
+<p><strong class="label">Why it made the list:</strong> A confirmed, large, liquid-enough repricing on a clean binary catalyst resolving negatively — the cleanest, most evidenced story of the day.</p>
+<p><strong class="label">What the market may be reacting to:</strong> Loss of a reported ~160%-premium scheme proposal with no replacement transaction yet on the table.</p>
+<p><strong class="label">Confirm/invalidate:</strong> Confirmation = silence/no alternative proposal into February results; invalidation = a fresh, credible non-exclusive proposal emerging before the break ends.</p>
+<p><strong class="label">Biggest risk:</strong> Low liquidity (~$880k traded value) — the move may not be fully executable at scale and could reverse on thin post-holiday volume.</p>
+<p><strong class="label">Monitor:</strong> Any lodgement on alternative proposals; secondary-source digestion of the termination.</p>
+
+<h3>2. AWG (ex-Haranga) — American West Gold</h3>
+<p><strong class="label">Why it made the list:</strong> A full company repositioning that three successive reports struggled to correctly identify today — now fully resolved, but not yet re-rated, creating an information-asymmetry window.</p>
+<p><strong class="label">What the market may be reacting to:</strong> Apparently little yet — price flat at the placement level, suggesting gradual pricing-in since 18 Dec.</p>
+<p><strong class="label">Confirm/invalidate:</strong> Confirmation = a fairly-priced Saraya sale plus PFS progress at Lincoln; invalidation = a distressed-looking Saraya price or further dilutive capital need.</p>
+<p><strong class="label">Biggest risk:</strong> Lincoln is still an inferred resource requiring PFS, funding and US permitting.</p>
+<p><strong class="label">Monitor:</strong> Saraya completion terms; first PFS update; Ibel South Gold divestment news.</p>
+
+<h3>3. CMM/FEX — Shine mine transaction (resolved verdict)</h3>
+<p><strong class="label">Why it made the list:</strong> A producing asset changing hands with a now-confirmed, differentiated market reaction — a genuine read on deal quality.</p>
+<p><strong class="label">What the market may be reacting to:</strong> Confidence in Capricorn's consolidation strategy and fair-enough terms for Fenix.</p>
+<p><strong class="label">Confirm/invalidate:</strong> Confirmation = clear, fair consideration terms once primary PDFs are read; invalidation = CMM's securities issue turning out to be a large, dilutive, unpriced-in raise.</p>
+<p><strong class="label">Biggest risk:</strong> Terms remain genuinely unverified — this is an interpretation of price action, not of confirmed deal economics.</p>
+<p><strong class="label">Monitor:</strong> CMM's securities-issue purpose; FEX's next quarterly guidance ex-Shine.</p>
+
+<div class="final-box">
+<h3>Today's 3 most important catalysts</h3>
+<ol>
+<li><strong>GEM</strong> — G8 Education takeover deal terminated — Score 82 — confirmed, large, liquid-enough negative repricing on a clean binary outcome.</li>
+<li><strong>ERD</strong> — EROAD rejected Omegro approach, closed +19.4% — Score 50 — a disproportionately large re-rating on a declined offer; possibly a holiday-thin overreaction.</li>
+<li><strong>AWG (ex-Haranga)</strong> — American West Gold full strategic pivot now clarified — Score 57 — bigger and better-telegraphed story than earlier reports could confirm, though not yet re-rated.</li>
+</ol>
+<h3>Key market-wide risks today</h3>
+<ul>
+<li>Three trading halts (MGU, MKR, CPV) remain unresolved heading into a four-trading-day break — elevated information risk at the 29 Dec reopen.</li>
+<li>Persistent data gap on live Wall Street close, commodities and AUD/USD for today specifically.</li>
+<li>Thin holiday liquidity almost certainly exaggerated today's headline percentage moves (GEM, ERD both on modest traded value).</li>
+<li>AXP's "Colorado exit" headline is unverified against its primary document.</li>
+<li>Four-day market closure (25–28 Dec) means no fresh price discovery until 29 December — overnight and over-the-break news will gap into that reopen.</li>
+</ul>
+</div>
+
+<hr>
+<p class="sources"><strong>Sources (general):</strong> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>; <a href="https://www.asx.com.au/asx/v2/statistics/prevBusDayAnns.do">ASX previous business day announcements</a>; prior reports <code>0935_full.md</code>, <code>1015_sweep.md</code>, <code>1233_sweep.md</code>, <code>0815_sweep.md</code>. Individual item sources cited within each section above.</p>
+
+</div>
+</body>
+</html>
