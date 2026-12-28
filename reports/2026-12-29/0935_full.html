@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Pre-Market Catalyst Report — 29 Dec 2026, 09:35 AEDT</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eaf6ec;
+    --red: #c0392b;
+    --red-bg: #fbeae8;
+    --amber: #a66a00;
+    --amber-bg: #fdf3e0;
+    --border: #d8dde3;
+    --muted: #5b6673;
+    --ink: #1f2933;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: var(--ink);
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+    background: #fbfbfc;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin-bottom: 0.3rem;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.35rem;
+    margin-top: 2.6rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.4rem;
+    color: #10151a;
+  }
+  h3 {
+    font-size: 1.1rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.3rem;
+  }
+  h3 .rank {
+    display: inline-block;
+    background: var(--ink);
+    color: #fff;
+    border-radius: 50%;
+    width: 1.6em;
+    height: 1.6em;
+    text-align: center;
+    line-height: 1.6em;
+    font-size: 0.75em;
+    margin-right: 0.4em;
+  }
+  .meta-block {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .meta-block p { margin: 0.25rem 0; }
+  .disclaimer {
+    font-size: 0.88rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0.8rem 0 1.8rem;
+    padding: 0.6rem 1rem;
+    background: #f1f3f5;
+    border-left: 3px solid var(--border);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.55rem 0.7rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef1f4;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: #f6f8fa; }
+  .catalyst-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 6px;
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 1.4rem;
+  }
+  .dir-green { border-left-color: var(--green); }
+  .dir-red { border-left-color: var(--red); }
+  .dir-amber { border-left-color: var(--amber); }
+  .tag-row { margin: 0.3rem 0 0.8rem; font-size: 0.86rem; color: var(--muted); }
+  .tag {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-right: 0.4rem;
+  }
+  .tag-score { background: #e4e9ee; color: var(--ink); }
+  .tag-green { background: var(--green-bg); color: var(--green); }
+  .tag-red { background: var(--red-bg); color: var(--red); }
+  .tag-amber { background: var(--amber-bg); color: var(--amber); }
+  .catalyst-card p { margin: 0.5rem 0; }
+  .catalyst-card strong.lead { color: #10151a; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: 0.3rem; }
+  .sources { font-size: 0.85rem; }
+  .sources li { margin-bottom: 0.2rem; }
+  .watch-group {
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 1rem;
+  }
+  .watch-high { background: var(--red-bg); border: 1px solid #f0c9c3; }
+  .watch-mid { background: var(--amber-bg); border: 1px solid #ecd9ab; }
+  .watch-low { background: #eef1f4; border: 1px solid var(--border); }
+  .watch-group h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+  .watch-group ul { margin: 0; }
+  .final-box {
+    background: #10151a;
+    color: #f4f6f8;
+    border-radius: 8px;
+    padding: 1.3rem 1.5rem;
+    margin-top: 2rem;
+  }
+  .final-box h3 { color: #fff; margin-top: 0; }
+  .final-box ol, .final-box ul { margin-bottom: 0; }
+  .final-box li { margin-bottom: 0.5rem; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  code { background: #eef1f4; padding: 0.1rem 0.3rem; border-radius: 4px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>ASX Pre-Market Catalyst Report</h1>
+
+<div class="meta-block">
+  <p><strong>Date:</strong> Tuesday 29 December 2026 (first normal full session after the 28 Dec public holiday)</p>
+  <p><strong>Scan time:</strong> 9:35am AEDT (Melbourne)</p>
+  <p><strong>Announcements reviewed:</strong> ~160 rows on the ASX today's-announcements feed (7:30am&ndash;9:32am AEDT), plus full text of the 9 price-sensitive releases assessed as most material</p>
+  <p><strong>Material announcements found:</strong> 9 genuinely catalytic releases</p>
+  <p><strong>High-priority candidates:</strong> NXT, NMG, PBL</p>
+</div>
+
+<p class="disclaimer">This is a research/screening tool only — it does not constitute financial advice. Facts are drawn from primary ASX announcement PDFs unless marked &ldquo;Not verified.&rdquo;</p>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">1</span>NXT — NEXTDC Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 61/100</span>
+    <span class="tag tag-amber">🟡 Mixed</span>
+    8:35am AEDT &middot; Management change / Strategic review (takeover-defense) &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> NEXTDC's board unanimously rejected a non-binding proposal from Ackland Investments No.1 Pty Ltd — a vehicle equally owned by <strong>Goodman Group (GMG)</strong> and <strong>Digital Realty (NYSE: DLR)</strong>, both NEXTDC competitors — received by letter dated 26 December 2026. Ackland holds a 19.9% relevant interest (about half under total-return swaps it cannot yet vote, pending outstanding FIRB approval). The proposal sought two board seats (Goodman's and Digital Realty's own CEOs), a narrowed ANZ-only strategy, and a vend-in of Digital Realty's (and potentially some of Goodman's) local data-centre assets for new NEXTDC shares — with no cash premium to any shareholder.</p>
+  <p><strong class="lead">Why it matters:</strong> First time the escalating December stake-building saga has crystallised into a detailed proposal with numeric dilution math from the board itself: issuing A$0.5–1.5bn of new shares for assets would lift the combined Ackland/Goodman/Digital Realty stake from 19.9% to ~24–30%, with no payment to the other ~80% of holders. The board says it remains open to a genuine all-shareholder, premium-priced proposal.</p>
+  <p><strong class="lead">Financial impact:</strong> No direct change to earnings, guidance or the balance sheet today; potential dilution/control risk only if a future asset-for-shares deal proceeds, which the board has explicitly rejected in its current form.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Partially expected given the saga since early December (NXT jumped ~20% on 10 Dec when the raid was first disclosed), but the specific proposal and numeric rebuttal are new. <em>Not verified</em> how the market will price a firm rejection — it can read as shareholder-protective or as prolonging an overhang, hence the mixed call.</p>
+  <p><strong class="lead">Market/sector context:</strong> ASX100-class stock; a resolution either way is likely to be watched by data-centre/REIT-adjacent names, including Goodman itself.</p>
+  <p><strong class="lead">Technical context:</strong> Not verified.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Non-binding proposal — nothing compels a walk-away or an improved all-shareholder offer</li>
+    <li>FIRB approval for the swap shares still outstanding</li>
+    <li>Prolonged uncertainty could itself be an overhang independent of the eventual outcome</li>
+  </ul>
+  <p><strong class="lead">What to watch at/after open:</strong> NXT opening print and volume; any same-day response from Ackland/Goodman/Digital Realty; GMG's own reaction.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789k41r18zx96.pdf">NEXTDC ASX release, 29 Dec 2026</a> &middot; <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> &middot; <a href="https://www.rttnews.com/3722013/nextdc-flags-goodman-and-digital-realty-stake-building-without-takeover-offer.aspx">RTTNews coverage</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">2</span>NMG — New Murchison Gold Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 53/100</span>
+    <span class="tag tag-green">🟢 Positive</span>
+    8:24am AEDT &middot; Resource upgrade &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> Mineral Resource Estimate for the Lydia deposits at NMG's Garden Gully Gold Project (Meekatharra, WA) increased 53%, from 55,100oz to <strong>84,400oz</strong> contained gold (1,509,000t @ 1.74g/t), versus the maiden Lydia estimate of 23 September 2026. Lydia sits ~800m from NMG's active Crown Prince operation, within an existing granted mining lease.</p>
+  <p><strong class="lead">Why it matters:</strong> A resource that can plug into existing mined infrastructure typically implies a lower-capex, faster path to production. Mining studies (geotechnical, metallurgical, hydrogeological) are due in the March 2027 quarter.</p>
+  <p><strong class="lead">Financial impact:</strong> Resource, not reserve, yet — adds optionality to Garden Gully (NMG market cap per the release: A$559m at A$0.051/share; 10,967m shares on issue).</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Growth was flagged as plausible after the September maiden estimate and mid-2026 high-grade drilling — a continuation of a known story rather than a blindside positive, so moderate surprise value.</p>
+  <p><strong class="lead">Market/sector context:</strong> Lands into a strong gold-equity environment; gold producers led the ASX's last (24 Dec) session.</p>
+  <p><strong class="lead">Technical context:</strong> Not verified.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Resource, not reserve — March-quarter mining study could be uneconomic</li>
+    <li>Metallurgy and hydrogeology assumptions still to be confirmed</li>
+    <li>Gold price reversal would compress economics</li>
+  </ul>
+  <p><strong class="lead">What to watch:</strong> March-quarter mining study outcome; Crown Prince mine-plan integration update.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789gbg6z9nmtl.pdf">NMG ASX release</a> &middot; <a href="https://www.miragenews.com/murchison-gold-finds-high-grade-at-lydia-1600788/">Mirage News — Lydia drilling</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">3</span>PBL — Parabellum Resources Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 50/100</span>
+    <span class="tag tag-green">🟢 Positive</span>
+    9:32am AEDT &middot; Capital raising / Acquisition &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> PBL's 23 December trading halt lifted this morning on firm commitments for a <strong>$2.0m two-tranche placement at $0.06/share</strong> — a <strong>17.65% premium</strong> to the last close ($0.051) and 5-day VWAP. Tranche 1 ($934,500) is unconditional; Tranche 2 ($1.065m, incl. $130,000 from directors) needs shareholder approval at a general meeting expected mid-February 2027. Proceeds satisfy the funding condition precedent for PBL's proposed acquisition of 100% of MTF Holdings, which holds a binding option over 70% of the <strong>Saraya Uranium Project</strong> in Senegal (~17.6Mlb eU&#8322;O&#8328;, 6.7Mlb Indicated / 10.9Mlb Inferred).</p>
+  <p><strong class="lead">Why it matters:</strong> Pricing a placement at a premium to the last close — rather than the usual discount — is a genuine, verifiable demand signal, and directly unlocks a condition precedent for the Saraya acquisition.</p>
+  <p><strong class="lead">Financial impact:</strong> Adds a conditional, advanced, high-grade uranium resource; dilution from ~33.3m new shares plus the earlier 23.33m consideration shares / 11.67m performance rights for the MTF acquisition itself.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> A full raise completing at a premium is a positive surprise relative to the small-cap base case (commonly priced at a discount).</p>
+  <p><strong class="lead">Market/sector context:</strong> Uranium names have periodically drawn speculative interest through 2026; current spot pricing not verified.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Tranche 2 and the broader Saraya acquisition remain conditional on shareholder approval (mid-Feb 2027) and due diligence</li>
+    <li>Still an option-stage acquisition of a foreign (Senegal) asset</li>
+    <li>Small-cap liquidity</li>
+  </ul>
+  <p><strong class="lead">What to watch:</strong> PBL open/volume now the halt has lifted; progress to the February EGM.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789mn113gqs0b.pdf">PBL ASX release</a> &middot; <a href="https://www.sharecafe.com.au/2026/12/24/parabellum-resources-secures-option-for-saraya-uranium-project/">ShareCafe — Saraya option</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">4</span>29M — 29Metals Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 49/100</span>
+    <span class="tag tag-green">🟢 Positive (in-line)</span>
+    ~8:30am AEDT &middot; Production &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> 29Metals delivered <strong>first production from Oizon</strong> (high-grade copper, part of the Gossan Hill orebody) and <strong>first development ore from Gossan Valley</strong> at Golden Grove, both "as planned prior to year end." Oizon is expected to contribute ~150ktpa of ore once ramped up; Gossan Valley remains on track for first production mid-2027.</p>
+  <p><strong class="lead">Why it matters:</strong> Genuine, scheduled de-risking milestones adding higher-grade ore sources and mine-plan flexibility, replacing lower-grade remnants.</p>
+  <p><strong class="lead">Financial impact:</strong> No new guidance figures given; milestones support rather than change existing production assumptions.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Delivered "as planned" — an in-line confirmation, not a beat, despite the positive operational substance.</p>
+  <p><strong class="lead">Market/sector context:</strong> Copper/zinc; current spot pricing not verified for same-day read-through.</p>
+  <p><strong class="lead">Key risks:</strong> Ramp-up execution risk at both sites; Gossan Valley's full contribution is ~18 months away.</p>
+  <p><strong class="lead">What to watch:</strong> Quarterly production report for actual tonnes/grade delivered.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789j28cd8h06s.pdf">29Metals ASX release</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">5</span>ARR — American Rare Earths Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 48/100</span>
+    <span class="tag tag-green">🟢 Positive</span>
+    9:12am AEDT &middot; Management change &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> ARR appointed <strong>Wes Walraven</strong> (40-year Citi banker, former co-head of Citi's Global Industrials Group, &gt;US$150bn of deals) as Deputy Chair, and <strong>Paul Harris</strong> (former Citi Australia Head of Metals &amp; Mining) as Non-Executive Director — effective 28 Dec 2026 — ahead of ARR's planned Nasdaq listing and financing of the Halleck Creek rare earths project (Wyoming). Pilot program at Novex (US) targets separated NdPr oxide/metal specimens by end-Q1 2027.</p>
+  <p><strong class="lead">Why it matters:</strong> Senior, mining-finance-specific bankers joining the board is a concrete funding-readiness signal for a large US rare-earths project, at a time of elevated strategic/government attention on the sector.</p>
+  <p><strong class="lead">Financial impact:</strong> No immediate financial change; strengthens capacity to execute a Nasdaq listing and project financing.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Moderately unexpected in timing and seniority.</p>
+  <p><strong class="lead">Market/sector context:</strong> Rare earths/critical minerals sentiment is currently supported by heavy US federal engagement in the sector (see Section 6), raising the profile of US-exposed ASX rare-earths names generally.</p>
+  <p><strong class="lead">Key risks:</strong> Nasdaq listing and Halleck Creek financing not yet secured; appointments alone don't guarantee funding success.</p>
+  <p><strong class="lead">What to watch:</strong> Nasdaq listing timetable; Halleck Creek financing structure detail.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789ltn8b5p1nj.pdf">ARR ASX release</a></p>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">6</span>SCP — Scalare Partners Holdings Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 38/100</span>
+    <span class="tag tag-amber">🟡 Mixed</span>
+    9:02am AEDT &middot; Management change / Strategic review &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> Board reduced from five to three directors; independent Non-Executive Chair (Dr Adelle Howse) and independent Non-Executive Director (Neil Carter) resigned; CEO Carolyn Breeze resigned effective today (staying as a part-time consultant for three months); 50% pay cut for the five founding partners; an annualised <strong>$2.2m cost-reduction program</strong> to be completed by Q1 CY2027.</p>
+  <p><strong class="lead">Why it matters:</strong> Financially meaningful cost discipline for a small-cap targeting profitability, but the resulting board (three directors, majority executive/non-independent, no CEO search until "later 2027") is explicitly flagged by the company as outside ASX Corporate Governance Principles — a mixed signal.</p>
+  <p><strong class="lead">Financial impact:</strong> ~$2.2m annualised savings (~$600k from partner pay cuts); absolute revenue/cash figures not given in this release.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> The scale of governance rollback (both independents gone at once, no CEO search for an extended period) is larger than a routine cost-cut — a genuine surprise, but not unambiguously bullish despite the positive-sounding headline.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Zero independent directors is a red flag for institutional holders</li>
+    <li>No permanent CEO for an extended period</li>
+    <li>Cost cuts may reflect underlying pressure on the core business rather than simple efficiency</li>
+  </ul>
+  <p><strong class="lead">What to watch:</strong> Market/analyst commentary on the governance change; progress against the $2.2m target.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789lbnljzrjkx.pdf">Scalare Partners ASX release</a></p>
+</div>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">7</span>CPV — Clearvue Technologies Limited (trading as Augenium)</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 37/100</span>
+    <span class="tag tag-amber">🟡 Mixed</span>
+    9:28am AEDT &middot; Capital raising &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> CPV's 23 December halt lifted this morning on news of a <strong>$1.55m placement at $0.065/share</strong> (up to 23.85m shares plus up to 11.9m free-attaching options at $0.115, expiring Oct 2029). The company says it deliberately limited the raise size to minimise dilution, citing unspecified agreements expected to be executed in Q1 2027, and flagged a voluntary Shareholder Loyalty Option Program (details January 2027).</p>
+  <p><strong class="lead">Why it matters — read carefully:</strong> The headline ("Secures $1.55m as Significant Negotiations Advance") is framed positively, but the raise itself is small, and no binding terms of the referenced "strategic investor" talks or "commercial opportunities" are disclosed. A bullish-sounding announcement should not automatically be scored as strongly positive.</p>
+  <p><strong class="lead">Financial impact:</strong> Modest; CPV's total shares on issue / cash runway not verified from this release alone.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Resolution of a known halt was expected by today under its own terms; the size and vagueness of the "significant negotiations" claim is the open question.</p>
+  <p><strong class="lead">Key risks:</strong> No binding agreement disclosed for the flagged talks; additional dilution likely from the proposed Loyalty Option Program; small-cap liquidity.</p>
+  <p><strong class="lead">What to watch:</strong> January 2027 Loyalty Option Program detail; follow-up on the unnamed negotiations.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789mdys1wxbz5.pdf">CPV/Augenium ASX release</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">8</span>CC9 — Chariot Resources Ltd</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 33/100</span>
+    <span class="tag tag-green">🟢 Positive (incremental)</span>
+    9:15am AEDT &middot; Government-permit / Regulatory approval &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> Nigeria's Minister of Solid Minerals Development approved transfer of three mining leases from Continental Lithium to C&amp;C Minerals Ltd (Chariot's 66.667%-owned Nigerian JV) — completing ministerial approval for 10 of 11 titles in Chariot's Nigerian lithium portfolio acquisition. Completion still requires transfer/registration fees and MCO registration of each transfer.</p>
+  <p><strong class="lead">Why it matters — non-ASX-native angle:</strong> A foreign (Nigerian) regulatory approval that materially de-risks completion of Chariot's lithium JV — exactly the kind of overseas-regulator catalyst that doesn't show up in standard ASX-halt/result screens. Management flagged the Fonlo maiden drill program (JV with C&amp;D (Hainan) Co.) as the next step.</p>
+  <p><strong class="lead">Financial impact:</strong> No resource/production impact yet — a legal/completion milestone, not an exploration result.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Expected, incremental continuation of a process running since March 2026 — low surprise value.</p>
+  <p><strong class="lead">Key risks:</strong> Execution/registration risk in a foreign jurisdiction; one title still unapproved; no economic drilling result yet.</p>
+  <p><strong class="lead">What to watch:</strong> MCO registration completion; start of the Fonlo maiden drill program.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789lx73klkq0p.pdf">Chariot Resources ASX release</a></p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+<tr><td>NHE</td><td>Noble Helium</td><td>8:58am (29 Dec)</td><td>&ldquo;Operational matters at the drilling campaign&rdquo; (Kinambo-1 helium well, Kenya)</td><td><strong>New, active</strong> — lifts by the earlier of an announcement or the open Thu 31 Dec 2026</td><td>High — history of large single-day moves tied to Kinambo-1 news (reported ~45% single-day fall previously); binary, outcome unknown</td></tr>
+<tr><td>CPV</td><td>Clearvue/Augenium</td><td>Halted 23 Dec 11:32am</td><td>Pending capital-raising announcement</td><td><strong>Resolved this morning</strong> — $1.55m placement (see Section 1 #7)</td><td>Resolved — modest outcome relative to framing</td></tr>
+<tr><td>PBL</td><td>Parabellum Resources</td><td>Halted 23 Dec 9:10am</td><td>Pending capital-raising announcement</td><td><strong>Resolved this morning</strong> — premium-priced $2.0m placement (see Section 1 #3)</td><td>Resolved — premium pricing is a genuine positive signal</td></tr>
+<tr><td>MGU</td><td>Magnum Mining &amp; Exploration</td><td>Halted 23 Dec</td><td>Reported pending capital-raising announcement (secondary sources only)</td><td><strong>Not verified</strong> — no update in today's feed; carried over unresolved</td><td>Unknown — watch for resumption</td></tr>
+<tr><td>WEC</td><td>White Energy</td><td>No halt; Dartbrook deal (secondary reporting only, ~25 Dec)</td><td>N/A</td><td><strong>Not verified</strong> against a primary ASX filing</td><td>Carryover, no new facts this sweep</td></tr>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p><strong>None identified.</strong> No earnings results, trading updates with explicit guidance figures, or guidance revisions were found in today's feed as reviewed. KYN's &ldquo;Market Update&rdquo; (8:29am, price-sensitive) content could not be retrieved in this sweep — flagged for the next sweep; Not verified.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount/Premium</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+<tr><td>PBL</td><td>$2.0m (two tranches)</td><td>$0.06/share</td><td><strong>+17.65% premium</strong> to last close &amp; 5-day VWAP</td><td>33.33m new shares (Tranche 1 immediate; Tranche 2 conditional, incl. $130k directors)</td><td>Saraya acquisition cash condition; exploration; working capital</td><td>Tranche 2 and Saraya acquisition remain conditional on mid-Feb 2027 EGM and DD</td></tr>
+<tr><td>CPV</td><td>Up to $1.55m</td><td>$0.065/share</td><td>Not verified vs. last close</td><td>Up to 23.85m shares + 11.9m options (1-for-2, $0.115 strike)</td><td>Near-term working capital; company says deliberately limited</td><td>No binding terms disclosed for referenced negotiations; further Loyalty Option Program dilution flagged for January</td></tr>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+<tr><td>NMG</td><td>Gold</td><td>Lydia MRE +53% to 84,400oz (1.74g/t)</td><td>Moderate-high</td><td>Resource only; infrastructure proximity supports low-capex case; mining study due March 2027 quarter</td></tr>
+<tr><td>29M</td><td>Copper/zinc (+Au/Ag by-product)</td><td>First production Oizon; first development ore Gossan Valley, on schedule</td><td>Moderate</td><td>&ldquo;As planned,&rdquo; not a beat; Gossan Valley full ramp not until mid-2027</td></tr>
+<tr><td>PBL</td><td>Uranium</td><td>Saraya Project: 17.6Mlb eU&#8322;O&#8328; — acquisition progressing, not a new drill result</td><td>Moderate</td><td>Acquisition still conditional; resource figure is from a prior (Aug 2024) vendor estimate, not newly verified by PBL</td></tr>
+<tr><td>CC9</td><td>Lithium</td><td>Regulatory/completion milestone (lease transfers), not a drill result</td><td>Low-moderate</td><td>De-risks deal completion; no exploration/assay result yet</td></tr>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p class="disclaimer">Caveat on freshness: today's date sits ahead of most indexed news coverage at scan time, so several figures below are the most recent verifiable data points found but are 1&ndash;2 weeks old, not same-day. Confirm directly against the ASX 200/SPI 200 at open before relying on any pre-open &ldquo;sector tailwind&rdquo; read.</p>
+<ul>
+  <li><strong>ASX 200 (last session, Thu 24 Dec):</strong> Closed +58.4pts (+0.65%) at 9,026.9 — sixth consecutive winning session, first close above 9,000 since 10 Dec, led by gold producers and miners. <strong>SUPPORTED</strong> for risk appetite into today's reopen (no session between 24 Dec and today's open was captured in this scan).</li>
+  <li><strong>US equities (last confirmed close, Thu 24 Dec):</strong> S&amp;P 500 +0.7% to 7,430.93; Dow +0.9% to 50,539.15; Nasdaq +0.6% to 25,187.15, near record territory. Monday 28 Dec's session not verified. <strong>SUPPORTED (tentative)</strong> pending confirmation of the 28 Dec session.</li>
+  <li><strong>Gold:</strong> Last verified level (14 Dec) US$3,712/oz, easing on a hawkish Fed outlook — not verified for current level; gold producers were still cited as a leading ASX sector as recently as 24 Dec. <strong>SUPPORTED (tentative)</strong> for gold equities (relevant to NMG).</li>
+  <li><strong>Iron ore:</strong> Last verified level (14 Dec) ~US$88.80/t, a 4-year low — bearish read-through for BHP/RIO/FMG if unchanged; not verified for current level. <strong>CONTRADICTED/mixed</strong> — flag as a risk for the materials sector.</li>
+  <li><strong>AUD/USD:</strong> Last verified level (14 Dec) ~65.15 US cents, rising; not verified for current level.</li>
+  <li><strong>Rare earths/critical minerals (non-ASX-native):</strong> US DOJ and a Department of War official have been actively defending continued rare-earths work at Dateline Resources' (DTR) Colosseum project (Mojave, California) as a national-security matter, appealing a preliminary injunction; no confirmed outcome found in this scan. Separately, the Federal Court of Australia (not a US court) on 22 Dec dismissed US1 Critical Minerals' (USC) tenement claim against DTR, ordering ~A$173,500 repaid. Both carryover, unresolved. <strong>SUPPORTED</strong> elevated sector attention/volatility for US-exposed ASX rare-earths names (relevant to ARR).</li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group watch-high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>NXT</strong> — ASX100 takeover-control dispute reaches a detailed, numeric stage; high liquidity means a fast, visible reaction at open</li>
+    <li><strong>NMG</strong> — Credible, infrastructure-proximate resource growth in a supported gold-equity environment</li>
+    <li><strong>PBL</strong> — Halt resolved with a premium-priced raise; advances a conditional but concrete uranium acquisition</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-mid">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>29M</strong> — On-schedule production milestones; de-risking, not a surprise</li>
+    <li><strong>ARR</strong> — Senior banking appointments ahead of a Nasdaq listing, in a sector with elevated US-government attention</li>
+    <li><strong>CC9</strong> — Incremental but genuine de-risking of a foreign-jurisdiction lithium JV</li>
+    <li><strong>NHE</strong> — Binary, unresolved halt pending drilling news; historically very volatile on resolution</li>
+    <li><strong>CPV</strong> — Halt resolved but outcome is thin relative to its own framing</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-low">
+  <h4>⚠️ Avoid / Low Priority</h4>
+  <ul>
+    <li><strong>SCP</strong> — Cost program is real, but loss of both independent directors and an extended CEO vacancy are governance red flags</li>
+    <li><strong>MGU</strong> — Unresolved halt carried over from 23 Dec with no primary-source update found</li>
+    <li><strong>WEC</strong> — Dartbrook deal still unconfirmed against any primary ASX filing</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3 style="margin-top:1.2rem;">1. NXT — NEXTDC</h3>
+<ul>
+  <li><strong>Why it made the list:</strong> First detailed, numeric proposal (and rejection) in an escalating ASX100 ownership dispute involving two competitors.</li>
+  <li><strong>What the market may be reacting to:</strong> Clarity the board won't cede effective control without a premium, versus the risk the overhang persists.</li>
+  <li><strong>Confirms thesis:</strong> A genuine all-shareholder, premium-priced bid; FIRB resolving Ackland's swap position.</li>
+  <li><strong>Invalidates thesis:</strong> Ackland quietly reduces its stake or confirms no further action.</li>
+  <li><strong>Biggest risk:</strong> An extended stalemate weighing on the stock via uncertainty alone.</li>
+  <li><strong>Monitor:</strong> FIRB decision timing, substantial-holder notices, NEXTDC board-renewal appointments (flagged "early 2027").</li>
+</ul>
+
+<h3>2. NMG — New Murchison Gold</h3>
+<ul>
+  <li><strong>Why it made the list:</strong> 53% resource increase at a deposit close enough to existing infrastructure to plausibly support low-capex development.</li>
+  <li><strong>What the market may be reacting to:</strong> Prospect of a fast-tracked, infrastructure-leveraged production addition in a supported gold price environment.</li>
+  <li><strong>Confirms thesis:</strong> Positive March-quarter mining study and formal mine-plan inclusion.</li>
+  <li><strong>Invalidates thesis:</strong> Negative metallurgical/geotechnical/hydrogeological findings, or a reserve downgrade.</li>
+  <li><strong>Biggest risk:</strong> Still a resource estimate, not a mining decision; gold price reversal would compress economics.</li>
+  <li><strong>Monitor:</strong> March 2027 quarter mining study; Crown Prince mine-plan integration update.</li>
+</ul>
+
+<h3>3. PBL — Parabellum Resources</h3>
+<ul>
+  <li><strong>Why it made the list:</strong> A premium-priced raise is a real, verifiable demand signal, directly unlocking funding for an advanced uranium project acquisition.</li>
+  <li><strong>What the market may be reacting to:</strong> Confirmation the deal cleared its immediate cash hurdle, with Tranche 2 and the acquisition still to come.</li>
+  <li><strong>Confirms thesis:</strong> Shareholders approve Tranche 2 and Saraya completes at the mid-Feb 2027 EGM.</li>
+  <li><strong>Invalidates thesis:</strong> EGM rejection, or DD uncovering issues with the Saraya option/resource.</li>
+  <li><strong>Biggest risk:</strong> Still only an option over 70% of a foreign asset, not a completed, producing acquisition.</li>
+  <li><strong>Monitor:</strong> Mid-February 2027 general meeting outcome; interim DD updates; uranium price trend (not verified this scan).</li>
+</ul>
+
+<div class="final-box">
+  <h3>Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>NXT</strong> — Ackland Proposal rejected by NEXTDC board without a premium — <strong>Score 61</strong> — Largest-cap, highest-liquidity story of the morning; a detailed public escalation of an ASX100 ownership dispute involving two listed competitors.</li>
+    <li><strong>NMG</strong> — Lydia Mineral Resource Estimate +53% to 84,400oz — <strong>Score 53</strong> — Credible, infrastructure-proximate gold resource growth with a defined near-term study catalyst (March 2027 quarter).</li>
+    <li><strong>PBL</strong> — $2.0m placement at a 17.65% premium, Saraya uranium halt lifted — <strong>Score 50</strong> — Rare premium-priced small-cap raise that directly unlocks a conditional uranium project acquisition.</li>
+  </ol>
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li>Thin year-end liquidity (between Christmas and New Year) can exaggerate price reactions to both material and immaterial news.</li>
+    <li>Several macro inputs (AUD level, gold price, iron ore price, the 28 Dec Wall Street session) could not be freshly verified and may be up to two weeks stale — confirm against the ASX 200/SPI 200 at open before relying on any pre-open "sector tailwind" read.</li>
+    <li>The NEXTDC/Ackland/Goodman/Digital Realty dispute carries potential read-through for Goodman Group and the broader data-centre/REIT space.</li>
+    <li>Ongoing, unresolved US legal/regulatory exposure for rare-earths names (Dateline's Colosseum injunction appeal; US1 Critical Minerals' judgment) remains a live event-risk overhang with no confirmed resolution date.</li>
+    <li>Three unresolved trading halts (NHE, MGU, WEC) are event risks that could resolve intraday with no advance warning of direction.</li>
+  </ul>
+</div>
+
+<footer>
+  <p><strong>Primary sources:</strong></p>
+  <ul class="sources">
+    <li><a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> — fetched 9:35am AEDT</li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789k41r18zx96.pdf">NEXTDC — Ackland Proposal rejection, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789gbg6z9nmtl.pdf">New Murchison Gold — Lydia MRE, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789mn113gqs0b.pdf">Parabellum Resources — $2m Placement, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789j28cd8h06s.pdf">29Metals — First ore, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789ltn8b5p1nj.pdf">American Rare Earths — Board appointments, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789lbnljzrjkx.pdf">Scalare Partners — Board/exec changes, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789mdys1wxbz5.pdf">Clearvue/Augenium — $1.55m placement, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789lx73klkq0p.pdf">Chariot Resources — Nigerian lease transfers, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789kx1fxgdjmz.pdf">Noble Helium — Trading Halt, 29 Dec 2026</a></li>
+    <li><a href="https://www.commbank.com.au/articles/newsroom/2026/12/asx-christmas-eve-gain.html">Commbank Newsroom — ASX 200 back above 9,000</a></li>
+    <li><a href="https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-trade-flat-oil-retreats-on-peace-hopes.html">Commbank Newsroom — 14 Dec market wrap</a></li>
+    <li><a href="https://kalkinemedia.com/au/news/announcements/federal-court-rules-against-us1-critical-minerals-in-tenement-ownership-dispute-orders-dateline-to-refund-173500">Kalkine — Federal Court dismisses US1 Critical Minerals' claim</a></li>
+    <li><a href="https://kalkine.com.au/news/mining/dateline-resources-asxdtr-faces-preliminary-injunction-at-colosseum-project">Kalkine — Dateline Colosseum injunction</a></li>
+  </ul>
+  <p>Prior report: <code>reports/2026-12-29/0815_sweep.md</code></p>
+</footer>
+
+</body>
+</html>
