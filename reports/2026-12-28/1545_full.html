@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Afternoon Catalyst Report — 28 Dec 2026, 3:45pm</title>
+<style>
+  :root {
+    --green: #1b8a3a;
+    --green-bg: #eef9f1;
+    --red: #c0392b;
+    --red-bg: #fdefed;
+    --amber: #b8860b;
+    --amber-bg: #fdf6e3;
+    --border: #d8dce1;
+    --muted: #5b6472;
+    --ink: #1c2126;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--ink);
+    background: #f4f5f7;
+    margin: 0;
+    padding: 2.5rem 1rem;
+  }
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 2.5rem 3rem 3rem;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.3rem;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 2.4rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 2px solid var(--border);
+    color: var(--ink);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.4rem;
+  }
+  h4 {
+    font-size: 0.95rem;
+    margin: 1rem 0 0.2rem;
+  }
+  p { margin: 0.5rem 0; }
+  .meta-box {
+    background: #f7f8fa;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.95rem;
+  }
+  .meta-box div { margin: 0.2rem 0; }
+  .disclaimer {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+    border-left: 3px solid var(--border);
+    padding-left: 0.8rem;
+    margin: 1rem 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.8rem 0 1.2rem;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.65rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eceff2;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: #fafbfc; }
+  ul, ol { padding-left: 1.4rem; margin: 0.4rem 0; }
+  li { margin: 0.2rem 0; }
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1.2rem 0;
+  }
+  .dir-green { border-left-color: var(--green); background: var(--green-bg); }
+  .dir-red { border-left-color: var(--red); background: var(--red-bg); }
+  .dir-amber { border-left-color: var(--amber); background: var(--amber-bg); }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.8rem;
+    margin: 0.4rem 0 0.8rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .score {
+    display: inline-block;
+    font-weight: 700;
+    background: var(--ink);
+    color: #fff;
+    border-radius: 4px;
+    padding: 0.1rem 0.5rem;
+    font-size: 0.85rem;
+  }
+  .label { font-weight: 600; }
+  .sources { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }
+  .sources a { color: #2a5db0; }
+  a { color: #2a5db0; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .watchlist-item {
+    border-radius: 6px;
+    padding: 0.6rem 1rem;
+    margin: 0.5rem 0;
+    border: 1px solid var(--border);
+  }
+  .wl-hot { background: var(--red-bg); border-left: 5px solid var(--red); }
+  .wl-watch { background: var(--amber-bg); border-left: 5px solid var(--amber); }
+  .wl-low { background: #f2f3f5; border-left: 5px solid var(--muted); }
+  .final-callouts {
+    background: #f7f8fa;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.4rem;
+    margin-top: 1.5rem;
+  }
+  .footer-sources {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .footer-sources li { margin: 0.25rem 0; }
+  code { background: #eceff2; padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.85em; }
+  .nochange { display: inline-block; font-size: 0.78rem; font-weight: 600; color: var(--muted); background: #eceff2; border-radius: 4px; padding: 0.05rem 0.45rem; margin-left: 0.4rem; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>ASX Afternoon Catalyst Report</h1>
+<div class="meta-box">
+  <div><span class="label">Date:</span> Monday 28 December 2026 (Boxing Day substitute public holiday — ASX cash market closed)</div>
+  <div><span class="label">Scan time:</span> 3:45pm AEDT (Melbourne)</div>
+  <div><span class="label">Announcements reviewed today:</span> 0 — independently re-confirmed via a fresh direct fetch of the ASX announcements feed at ~3:44pm AEDT (HTTP 200): <em>"No company announcements have been published by ASX on 28 December 2026."</em> Fourth consecutive confirmation today (08:15, 09:35, 12:33, 15:44 AEDT all zero-row).</div>
+  <div><span class="label">Material announcements found (this run):</span> 0 new.</div>
+  <div><span class="label">High-priority candidates (unchanged, carried for Tuesday's reopen):</span> USC/DTR (Colosseum litigation + Trafigura financing), CPV/Augenium (capital raise, halt lifts at open), WEC (Dartbrook), MGU (halt).</div>
+  <div><span class="label">What's new since 9:35am:</span> Nothing. Targeted fresh searches this run found no information dated later than 23–25 December 2026.</div>
+</div>
+<p class="disclaimer">This is a research/screening tool only — not financial advice. Nothing below is a recommendation to buy, sell, enter or exit any position.</p>
+
+<h2>Why this report is short on new content</h2>
+<p>The ASX cash market and announcements platform have been closed all day for the Boxing Day substitute public holiday (26 Dec fell on a Saturday). Four separate checks of the ASX announcements feed today — at 08:15, 09:35, 12:33 and again at 15:44 AEDT for this report — have each independently returned the same result: zero company announcements published. There is no trading session behind this report, so there is no fresh price reaction to analyse either. This report exists to (a) formally re-confirm the market is still closed heading into the pre-close window, (b) verify whether any carryover items changed in the last ~3 hours (none did), and (c) refresh the best available non-ASX-native and overnight/sector context ahead of Tuesday's reopen. Per instructions, Section 1 below intentionally does not re-report the 9:35am catalysts in full — see <code>0935_full.md</code> for the complete writeups; only compressed "no change" summaries are given here.</p>
+
+<h2>Section 1 — Top Catalysts <span class="nochange">carried forward — no new developments since 9:35am</span></h2>
+
+<div class="catalyst dir-green">
+  <h3>1. DTR — Dateline Resources — US$250m Trafigura financing <span class="nochange">no change</span></h3>
+  <div class="tag-row">
+    <span>🟢 Direction: Positive</span>
+    <span>Catalyst type: Debt / Partnership</span>
+    <span>Price-sensitive: Y</span>
+    <span class="score">Score 58/100 (unchanged)</span>
+  </div>
+  <p><span class="label">Status check this run:</span> Web search for DTR/USC news dated 28 Dec 2026 returned nothing newer than the 23 Dec financing announcement and 22 Jul 2026 litigation background. No update on Ninth Circuit appeal status or the NPCA injunction stay motion.</p>
+  <p><span class="label">What to watch:</span> DTR's own ASX filing for the Trafigura commitment terms; Ninth Circuit docket activity — none found this run. Full writeup: <code>reports/2026-12-28/0935_full.md</code> item 1.</p>
+</div>
+
+<div class="catalyst dir-red">
+  <h3>2. USC — US1 Critical Minerals / DTR — Federal Court ruling on 252 claims <span class="nochange">no change</span></h3>
+  <div class="tag-row">
+    <span>🔴 Negative for USC / 🟢 Positive for DTR</span>
+    <span>Catalyst type: Litigation</span>
+    <span>Price-sensitive: Y (both)</span>
+    <span class="score">Score 55/100 (unchanged)</span>
+  </div>
+  <p><span class="label">Status check this run:</span> No new reporting found on a USC appeal decision or confirmation of USC's halt status. Full writeup: <code>reports/2026-12-28/0935_full.md</code> item 2.</p>
+</div>
+
+<div class="catalyst dir-amber">
+  <h3>3. CPV — Clearvue Technologies (Augenium) — Capital raising halt <span class="nochange">no change</span></h3>
+  <div class="tag-row">
+    <span>🟡 Direction: Unresolved</span>
+    <span>Catalyst type: Capital raising / Trading halt</span>
+    <span>Price-sensitive: Y</span>
+    <span class="score">Score 40/100 (unchanged)</span>
+  </div>
+  <p><span class="label">Status check this run:</span> Searched specifically for the raise terms (size/price/discount/use of funds) — still not disclosed anywhere in secondary coverage as of 15:44 AEDT. The halt remains scheduled to lift at the earlier of Tuesday 29 Dec's open or release of the announcement — still the most mechanically certain re-rating event on the board. Full writeup: <code>reports/2026-12-28/0935_full.md</code> item 3.</p>
+</div>
+
+<div class="catalyst dir-amber">
+  <h3>4. WEC — White Energy — Dartbrook coal debt/DOCA acquisition <span class="nochange">no change</span></h3>
+  <div class="tag-row">
+    <span>🟡 Direction: Unresolved</span>
+    <span>Catalyst type: Acquisition / Debt</span>
+    <span>Price-sensitive: Likely Y, if confirmed</span>
+    <span class="score">Score 35/100 (unchanged)</span>
+  </div>
+  <p><span class="label">Status check this run:</span> Still no primary WEC ASX filing located — now unconfirmed across four successive sweeps today. Secondary reporting (Kalkine, Sharecafe, FinNewsNetwork) unchanged from the 25 Dec story. Full writeup: <code>reports/2026-12-28/0935_full.md</code> item 4.</p>
+</div>
+
+<div class="catalyst dir-amber">
+  <h3>5. MGU — Magnum Mining and Exploration — Trading halt <span class="nochange">no change</span></h3>
+  <div class="tag-row">
+    <span>🟡 Direction: Unresolved</span>
+    <span>Catalyst type: Capital raising / Trading halt</span>
+    <span>Price-sensitive: Y</span>
+    <span class="score">Score 30/100 (unchanged)</span>
+  </div>
+  <p><span class="label">Status check this run:</span> No update found; still a pre-holiday halt (23 Dec, 9:05am AEST) pending a capital-raise announcement, expected to resolve on reopen. Full writeup: <code>reports/2026-12-28/0935_full.md</code> item 5.</p>
+</div>
+
+<p><strong>No new candidates qualified for Section 1 this run.</strong> No company-specific catalyst dated to the 28 December window exists, because no announcements were published and no trading occurred.</p>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+<tr><td>CPV</td><td>Clearvue Technologies (Augenium)</td><td>Requested 23/12/26</td><td>Pending capital raising announcement</td><td>Unchanged — due to resume Tue 29/12/26 at open or on release of announcement</td><td>Moderate — dilution risk, terms still undisclosed as of 15:44 AEDT</td></tr>
+<tr><td>MGU</td><td>Magnum Mining and Exploration</td><td>Published 23/12/26, 9:05am AEST</td><td>Pending capital raise announcement</td><td>Unresolved/carryover, unchanged</td><td>Low-moderate — frequent halter</td></tr>
+<tr><td>USC</td><td>US1 Critical Minerals</td><td>Reported halted pending court-ruling update (date not independently verified)</td><td>Awaiting market update on Federal Court judgment</td><td>Unconfirmed whether still halted — no update this run</td><td>High if confirmed — ties directly to item 2</td></tr>
+<tr><td>MKR</td><td>Manuka Resources</td><td>Flagged in 24 Dec evening sweep</td><td>Low-confidence/stale signal, not re-confirmed since</td><td>Unresolved, likely stale</td><td>Low confidence</td></tr>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No ASX results or guidance updates to report. No trading session has occurred since Thursday 24 December, and today (28 Dec) is a non-trading public holiday. Not applicable this run.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+<tr><td>CPV</td><td>Not verified (halt still pending announcement as of 15:44 AEDT)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Shares were down ~9.6% to $0.075 into the halt (22 Dec) — raise terms should be read against that weak starting price</td></tr>
+<tr><td>MGU</td><td>Not verified (halt still pending announcement)</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>Not verified</td><td>High historical frequency of capital-raise halts through 2026</td></tr>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+<tr><td>DTR</td><td>Gold / rare earths</td><td>Trafigura financing commitment + offtake (unchanged, item 1)</td><td>High if drawn, conditional</td><td>Drawdown gated on resolving Colosseum litigation overhang; no update on injunction/appeal this run</td></tr>
+<tr><td>USC</td><td>Rare earths (California claims)</td><td>Lost Federal Court claim to 252 claims (unchanged, item 2)</td><td>High for USC's asset base</td><td>Possible appeal still pending, status unconfirmed</td></tr>
+<tr><td>WEC</td><td>Thermal/met coal</td><td>Reported Dartbrook debt acquisition (unchanged, item 4)</td><td>Potentially high, still unconfirmed</td><td>Now unverified against primary filing across four sweeps</td></tr>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p>Holiday-period data coverage remains thin and several figures found this run are undated or inconsistent; treat all of the below as directional only, <strong>not verified</strong> against a live, clearly-dated 28 December print:</p>
+<ul>
+  <li><strong>US equities / SPI futures:</strong> No reliably-dated figure for the 26–28 December window found this run. <strong>NEUTRAL</strong> (no reliable read).</li>
+  <li><strong>Gold:</strong> Most recent reasonably-sourced figures found this run cluster around <strong>US$3,580–3,590/oz</strong>, dated 22 December 2026 (Kitco, pricegold.net) — 6 days stale. This differs materially from the ~US$3,650–4,376 range of conflicting figures surfaced in the 9:35am report, illustrating how unreliable secondary gold-price citations have been across today's sweeps. Given DTR's financing and gold-sector read-through, check against a live quote before Tuesday's open. <strong>NEUTRAL</strong> (treat with caution).</li>
+  <li><strong>Iron ore:</strong> No fresher figure than the ~US$89.6/dmt (62% Fe) level dated 16–18 December already noted in the 9:35am report — now 10+ days stale. <strong>NEUTRAL</strong> (no reliable read).</li>
+  <li><strong>AUD/USD:</strong> Figures found this run range ~0.68–0.70 across undated/differently-dated sources — internally inconsistent, not usable as a live level. <strong>NEUTRAL</strong> (no reliable read).</li>
+  <li><strong>Rates:</strong> Not verified — no data retrieved this run.</li>
+  <li><strong>Critical minerals/defense sector read-through:</strong> Unchanged background theme — continuing US federal (DOJ/DOW) support for critical-minerals and rare-earth projects remains <strong>SUPPORTED</strong> as a multi-month thematic tailwind, independent of any single day's news.</li>
+  <li><strong>How today's session actually traded:</strong> N/A — there was no trading session today (public holiday).</li>
+</ul>
+<p><strong>Recommendation for the next sweep (Tuesday's pre-market/open):</strong> prioritise a direct, live check of SPI 200 futures, AUD/USD, spot gold and iron ore at or just before the open — this remains the single biggest data gap after five sweeps today.</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+<div class="watchlist-item wl-hot">🔥 <strong>USC / DTR</strong> — Federal Court ruling on 252-claim ownership dispute + DTR's Trafigura financing. Unchanged since 9:35am; verify both companies' own ASX filings first thing Tuesday, including USC's halt status and any Ninth Circuit/injunction update.</div>
+<div class="watchlist-item wl-hot">🔥 <strong>CPV (Augenium)</strong> — Capital-raise halt resolves at Tuesday's open by rule; terms (still undisclosed as of 15:44 AEDT) will set the immediate price reaction.</div>
+<div class="watchlist-item wl-watch">👀 <strong>WEC</strong> — Reported Dartbrook debt-and-DOCA acquisition; still unconfirmed against primary filings after four sweeps — top verification priority for Tuesday.</div>
+<div class="watchlist-item wl-watch">👀 <strong>MGU</strong> — Capital-raise halt; lower conviction given frequent halt history; unchanged.</div>
+<div class="watchlist-item wl-low">⚠️ <strong>MKR</strong> — Stale/unconfirmed carryover flag from 24 Dec evening sweep; low priority until a genuine current-dated halt or announcement is found.</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. DTR (Dateline Resources)</h3>
+<p><span class="label">Why it made the list:</span> Intersection of a Federal Court ownership win and a US$250m conditional financing commitment, both on the same asset (Colosseum), both within the same week — unchanged top item.</p>
+<p><span class="label">What the market may be reacting to:</span> De-risking of ownership and funding path for a pre-production gold/REE project; most of the known reaction (reported ~50% intraday move on 23 Dec) likely already happened before this four-day holiday closure.</p>
+<p><span class="label">What would confirm/invalidate the thesis:</span> Primary ASX filing for the Trafigura terms; any Ninth Circuit or NPCA injunction update — none found across five sweeps today.</p>
+<p><span class="label">Biggest risk:</span> Financing drawdown is conditional and gated on litigation outcomes that remain genuinely unresolved.</p>
+<p><span class="label">What to monitor:</span> DTR/USC ASX announcement feeds and Ninth Circuit docket activity from Tuesday's reopen.</p>
+
+<h3>2. USC (US1 Critical Minerals)</h3>
+<p><span class="label">Why it made the list:</span> Direct counterparty to the DTR court ruling; asymmetric downside risk given the loss of its claimed asset interest.</p>
+<p><span class="label">What the market may be reacting to:</span> A ruling reportedly already partially priced in via pre-ruling share weakness.</p>
+<p><span class="label">What would confirm/invalidate the thesis:</span> USC's own announcement on the ruling and any appeal decision; current halt status — still unconfirmed after five sweeps today.</p>
+<p><span class="label">Biggest risk:</span> An appeal could prolong uncertainty without resolving it.</p>
+<p><span class="label">What to monitor:</span> USC's ASX announcement history directly from Tuesday's reopen.</p>
+
+<h3>3. CPV (Clearvue Technologies / Augenium)</h3>
+<p><span class="label">Why it made the list:</span> The only item on this list with a near-certain, dated catalyst event (halt lifts Tuesday by rule) rather than an open-ended litigation or M&A timeline.</p>
+<p><span class="label">What the market may be reacting to:</span> Uncertainty over raise size/discount following a weak pre-halt share price (-9.6% into the halt).</p>
+<p><span class="label">What would confirm/invalidate the thesis:</span> The capital raising announcement itself — still not released as of 15:44 AEDT.</p>
+<p><span class="label">Biggest risk:</span> A heavily discounted raise compounding pre-halt weakness.</p>
+<p><span class="label">What to monitor:</span> CPV's ASX announcement feed from Tuesday's open.</p>
+
+<div class="final-callouts">
+  <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>USC / DTR</strong> — 252-claim Federal Court ruling — Score 55 — Unchanged since 9:35am, the single highest-materiality unresolved item for Tuesday's reopen.</li>
+    <li><strong>DTR</strong> — Trafigura US$250m financing commitment — Score 58 — Unchanged, still the most consequential news flow of the week, though largely already reflected in DTR's price before this holiday closure.</li>
+    <li><strong>CPV</strong> — Capital-raise trading halt — Score 40 — Unchanged, still the most mechanically certain re-rating event due Tuesday since the halt resolves by rule at the open.</li>
+  </ol>
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li><strong>No trading today, re-confirmed a fourth time:</strong> ASX cash market and announcements platform remain closed for the Boxing Day substitute holiday; independently verified at 08:15, 09:35, 12:33 and 15:44 AEDT, each returning a zero-announcement result.</li>
+    <li><strong>Overnight/sector data remains unreliable:</strong> Gold-price citations found across today's sweeps have ranged from ~US$3,580 to ~US$4,376/oz depending on source and date — an implausible spread that cannot be reconciled from secondary sources alone. SPI futures, AUD/USD and iron ore levels are similarly stale or unverified.</li>
+    <li><strong>Primary-source access friction persists:</strong> marketindex.com.au and related primary sources remain difficult to access directly; WEC's Dartbrook transaction is now unconfirmed against a primary filing across four sweeps today, and CPV's raise terms remain undisclosed.</li>
+    <li><strong>Compounding litigation risk on one project:</strong> Colosseum (DTR) still carries two separate, unresolved US court threads (USC ownership dispute; NPCA environmental injunction) that could each independently move the stock on Tuesday.</li>
+    <li><strong>Four-day holiday liquidity gap into Tuesday's reopen:</strong> The reopen after Friday–Monday closure can produce wider spreads and gap moves not reflecting genuine new information, particularly in the smaller-cap names above (CPV, MGU, USC).</li>
+  </ul>
+</div>
+
+<div class="footer-sources">
+  <strong>Sources (this run, in addition to those already cited in <code>0935_full.md</code>):</strong>
+  <ul class="footer-sources">
+    <li><a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> — re-fetched 15:44 AEDT, HTTP 200, zero rows</li>
+    <li><a href="https://www.kitco.com/charts/gold?EdNo=181">Kitco Gold Charts</a></li>
+    <li><a href="https://pricegold.net/2026/december/">Pricegold.net — Gold price December 2026</a></li>
+    <li><a href="https://kalkine.com.au/news/mining/why-does-the-court-position-of-dateline-resources-asxdtr-matter-for-its-us250-million-financing">Kalkine — Dateline Resources court position / US$250m financing</a></li>
+    <li><a href="https://finimize.com/content/dateline-won-a-us-court-fight-over-rare-earth-claims">Finimize — Dateline won a US court fight over rare earth claims</a></li>
+    <li><a href="https://kalkine.com.au/stock-analysis/energy/white-energy-company-asxwec-shares-rise-488-what-is-behind-the-move">Kalkine — White Energy shares rise, Dartbrook context</a></li>
+    <li><a href="https://www.tipranks.com/news/company-announcements/magnum-mining-requests-trading-halt-for-capital-raise-announcement">TipRanks — Magnum Mining trading halt</a></li>
+    <li><a href="https://www.tipranks.com/news/company-announcements/clearvue-technologies-raises-a4-6-million-to-bolster-operations">TipRanks — Clearvue Technologies capital raise history</a></li>
+    <li>Prior reports: <code>reports/2026-12-28/0935_full.md</code>, <code>reports/2026-12-28/1015_sweep.md</code>, <code>reports/2026-12-28/1233_sweep.md</code>, <code>reports/2026-12-28/0815_sweep.md</code></li>
+  </ul>
+</div>
+
+</div>
+</body>
+</html>
