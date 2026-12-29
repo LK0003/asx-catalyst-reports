@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Pre-Market Catalyst Report — 30 Dec 2026, 09:35 AEDT</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eafaf0;
+    --red: #c21807;
+    --red-bg: #fdecea;
+    --amber: #a36a00;
+    --amber-bg: #fff8e6;
+    --border: #d9dde3;
+    --muted: #5b6472;
+    --ink: #1f2430;
+    --head-bg: #f3f5f8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--ink);
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+    background: #fff;
+  }
+  h1 {
+    font-size: 1.7rem;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 0.6rem;
+    margin-bottom: 0.3rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 2.6rem;
+    padding: 0.4rem 0.7rem;
+    background: var(--head-bg);
+    border-left: 5px solid var(--ink);
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin-top: 1.8rem;
+    color: var(--ink);
+  }
+  h4 { font-size: 0.95rem; margin-top: 1.2rem; }
+  p { margin: 0.6rem 0; }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+  .meta strong { color: var(--ink); }
+  .disclaimer {
+    background: var(--head-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    font-size: 0.92rem;
+    color: var(--muted);
+    margin-bottom: 1.5rem;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.6rem;
+    font-size: 0.92rem;
+  }
+  caption { text-align: left; font-weight: 600; margin-bottom: 0.4rem; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--head-bg);
+    font-weight: 600;
+  }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.25rem 0; }
+  .card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    margin: 1.2rem 0 1.8rem;
+    border-left-width: 6px;
+  }
+  .card.dir-green { border-left-color: var(--green); background: linear-gradient(to right, var(--green-bg), #fff 10%); }
+  .card.dir-red { border-left-color: var(--red); background: linear-gradient(to right, var(--red-bg), #fff 10%); }
+  .card.dir-amber { border-left-color: var(--amber); background: linear-gradient(to right, var(--amber-bg), #fff 10%); }
+  .card h3 { margin-top: 0; }
+  .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    margin-right: 0.4rem;
+    margin-bottom: 0.3rem;
+  }
+  .tag.score { background: var(--ink); color: #fff; }
+  .tag.dir-green-tag { background: var(--green-bg); color: var(--green); border: 1px solid var(--green); }
+  .tag.dir-red-tag { background: var(--red-bg); color: var(--red); border: 1px solid var(--red); }
+  .tag.dir-amber-tag { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber); }
+  .tag.type { background: #eef1f6; color: var(--muted); border: 1px solid var(--border); }
+  .notverified { color: var(--muted); font-style: italic; }
+  .sources { font-size: 0.85rem; color: var(--muted); }
+  .sources a { color: #3461a8; }
+  .other-items {
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    padding: 0.8rem 1.1rem;
+    margin: 1rem 0 1.6rem;
+    font-size: 0.93rem;
+  }
+  .watch-group {
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin: 1rem 0;
+  }
+  .watch-group.high { background: var(--green-bg); border: 1px solid var(--green); }
+  .watch-group.mid { background: var(--amber-bg); border: 1px solid var(--amber); }
+  .watch-group.low { background: #f1f1f3; border: 1px solid var(--border); }
+  .watch-group h4 { margin-top: 0; }
+  .final-box {
+    background: var(--head-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    margin-top: 1.2rem;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  code { background: #f1f1f3; padding: 0.1rem 0.3rem; border-radius: 4px; font-size: 0.85em; }
+</style>
+</head>
+<body>
+
+<h1>ASX Pre-Market Catalyst Report</h1>
+<p class="meta">
+  <strong>Date:</strong> Wednesday 30 December 2026 &nbsp;|&nbsp;
+  <strong>Scan time:</strong> ~9:35am AEDT (Melbourne) &nbsp;|&nbsp;
+  <strong>Announcements reviewed:</strong> ~74 (ASX today's-announcements feed) &nbsp;|&nbsp;
+  <strong>Material candidates found:</strong> 9 &nbsp;|&nbsp;
+  <strong>High-priority:</strong> ECH/CTP/CUE, TEA, RKT
+</p>
+<div class="disclaimer">
+  This is a research/screening tool only — <strong>not financial advice</strong>. Nothing in this report is a recommendation to buy, sell, enter or short any security. Facts, interpretation and speculation are kept visibly separate throughout; where a detail could not be independently verified it is marked <em>"Not verified."</em> This is the most important scan of the day — it captures the wave of announcements lodged ahead of the 10:00am open, building on the 8:15am lightweight sweep (<code>reports/2026-12-30/0815_sweep.md</code>).
+</div>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="card dir-red">
+  <h3>1. ECH / CTP / CUE — Echelon Resources / Central Petroleum / Cue Energy</h3>
+  <p><strong>Palm Valley PV-15 drilling concluded — no productive flow established</strong></p>
+  <span class="tag score">Score 58/100</span>
+  <span class="tag dir-red-tag">🔴 Negative</span>
+  <span class="tag type">Exploration / Production</span>
+  <span class="tag type">Price-sensitive: Yes</span>
+  <p><strong>Time:</strong> First lodged 7:47am AEDT (all three, price-sensitive); a second, overlapping filing lodged by operator <strong>Central Petroleum</strong> at ~9:10am, cross-referenced by ECH and CUE, plus a non-price-sensitive CUE notice at 9:21am.</p>
+  <p><strong>Why it matters:</strong> The PV-15 appraisal well reached 2,867m MD, intersecting the Pacoota 1 reservoir, but completion/clean-up work did not establish productive flow — water influx is cited as the obstacle, with reservoir pressure apparently too low to push gas to surface unassisted. The well has been temporarily shut in and the rig released. Affects all three JV partners: Central Petroleum (operator, 50%), Echelon Palm Valley (35%), Cue Palm Valley (15%).</p>
+  <p><strong>What changed:</strong> The campaign was framed as production-growth/reserves-upside ahead of a planned mid-January 2027 tie-in to the Palm Valley processing facility — now in doubt for PV-15. The 9:10am filing is operator Central Petroleum's own version of the same update, confirming the result is being treated identically by the operator, not downplayed.</p>
+  <p><strong>Financial impact:</strong> Not quantified in any filing seen — no cost write-off or reserves figure disclosed. ECH market cap (secondary data): ~A$66m.</p>
+  <p><strong>Expectation/surprise:</strong> Negative surprise — the JV had guided toward a production/reserves outcome and a mid-Jan 2027 tie-in; "no productive flow" is a clear miss against that framing.</p>
+  <p><strong>Market/sector context:</strong> East-coast gas supply has been a strong 2026 sector tailwind; a disappointing appraisal result at an already-connected field cuts against that narrative for this JV specifically.</p>
+  <p><strong>Technical context:</strong> <span class="notverified">Not verified (no live price/volume data in this scan).</span></p>
+  <p><strong>Key risks:</strong></p>
+  <ul>
+    <li>Further downside if January coiled-tubing remediation (flagged in secondary reporting) also fails</li>
+    <li>Cost overrun disclosure risk at next quarterly</li>
+    <li>Read-through to CTP may be proportionally smaller (larger company, 50% stake) than to the two smaller partners</li>
+  </ul>
+  <p><strong>What to watch:</strong> Price action across all three tickers; broker notes revising reserves/valuation; any filing quantifying write-offs.</p>
+  <p class="sources"><strong>Sources:</strong>
+    <a href="https://www.tipranks.com/news/company-announcements/echelon-resources-concludes-palm-valley-appraisal-well-drilling-programme-pv-15-productive-flow-not-established">TipRanks: Echelon Resources Concludes Palm Valley Appraisal Well Drilling Programme</a> ·
+    <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+    prior sweep <code>reports/2026-12-30/0815_sweep.md</code>
+  </p>
+</div>
+
+<div class="card dir-green">
+  <h3>2. TEA — Tasmea Limited</h3>
+  <p><strong>Completion of ABC Group acquisition</strong></p>
+  <span class="tag score">Score 52/100</span>
+  <span class="tag dir-green-tag">🟢 Positive</span>
+  <span class="tag type">Acquisition (completion)</span>
+  <span class="tag type">Time: 9:20am AEDT</span>
+  <p><strong>Why it matters:</strong> Tasmea signed on 23 November 2026 to acquire 100% of ABC Group (Mackay heavy engineering/industrial services — Australian Bearings Corporation and Tincone) for A$135.0m upfront (A$65.0m cash, A$70.0m scrip) plus up to A$50m earn-out over three years. Completion was targeted "on or about 31 December 2026," subject to ACCC approval. Today's filing confirms completion — slightly ahead of that target.</p>
+  <p><strong>What changed:</strong> Deal uncertainty (ACCC approval, conditions precedent) is now resolved, converting a conditional, previously-flagged transaction into a completed one.</p>
+  <p><strong>Financial impact:</strong> Company has previously guided (per secondary reporting, <span class="notverified">not independently verified against the primary guidance document</span>) ABC Group to contribute ~A$17.5m EBITA in 2H FY27 and ~14% EPS accretion in FY27 — reportedly excluded from prior base-case guidance, so completion crystallises upside not yet baked in.</p>
+  <p><strong>Expectation/surprise:</strong> Largely expected — signed five weeks ago with a clear completion date; this is confirmation, not a surprise. Scored lower on the surprise axis accordingly.</p>
+  <p><strong>Market/sector context:</strong> Mining-services roll-up theme — Tasmea has made several 2026 acquisitions (Vertex Group, JPS Group, Total Hoists); supportive if integration goes smoothly.</p>
+  <p><strong>Technical context:</strong> <span class="notverified">Not verified.</span></p>
+  <p><strong>Key risks:</strong></p>
+  <ul>
+    <li>Integration risk across multiple recent acquisitions in a short window</li>
+    <li>Earn-out means further consideration is contingent on ABC Group's performance</li>
+    <li>Scrip component means some dilution already priced in from November</li>
+  </ul>
+  <p><strong>What to watch:</strong> Any updated FY27 guidance alongside the completion notice; price reaction given the news was largely anticipated.</p>
+  <p class="sources"><strong>Sources:</strong>
+    <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+    <a href="https://kalkinemedia.com/au/news/announcements/tasmea-limited-finalizes-acquisition-of-abc-group-for-up-to-a185-million-boosting-fy27-eps-by-14">Kalkine: Tasmea Finalizes Acquisition of ABC Group</a> ·
+    <a href="https://shareholders.tasmea.com.au/DownloadFile.axd?file=%2FReport%2FComNews%2F20261123%2F03165258.pdf">Tasmea 23 Nov 2026 announcement</a>
+  </p>
+</div>
+
+<div class="card dir-green">
+  <h3>3. RKT — RocketDNA</h3>
+  <p><strong>Three-Year Framework Agreement with BMA</strong></p>
+  <span class="tag score">Score 50/100</span>
+  <span class="tag dir-green-tag">🟢 Positive (direction only)</span>
+  <span class="tag type">Contract</span>
+  <span class="tag type">Price-sensitive: Yes</span>
+  <span class="tag type">Time: 9:13am AEDT</span>
+  <p><strong>Why it matters:</strong> RocketDNA has supplied BHP Mitsubishi Alliance (BMA) autonomous drone services since 2022 via a series of discrete purchase orders (most recently ~A$1m extensions running to around October 2026). A named "Three-Year Framework Agreement" — if it replaces the rolling PO structure with a committed multi-year arrangement — would be a materially different, de-risked revenue profile for a company this size.</p>
+  <p><strong>What changed:</strong> <span class="notverified">Could not independently verify the contract's dollar value, exact scope or precise duration terms from the primary document in this scan</span> — too recent to be indexed by secondary sources as of 9:35am. Score deliberately conservative pending confirmation.</p>
+  <p><strong>Financial impact:</strong> <span class="notverified">Not verified.</span> Prior BMA purchase orders have run ~A$450k–$1m each; a three-year framework could be a step-change if it locks in larger recurring revenue — but this is speculation until the primary filing is read in full.</p>
+  <p><strong>Expectation/surprise:</strong> The BMA relationship has expanded steadily all year (secondary coverage describes it as "one of Australia's largest" autonomous drone deployments), so an upgrade to a framework agreement is a plausible next step rather than a surprise — but the structural change (PO-to-framework) is still a genuine positive if confirmed.</p>
+  <p><strong>Market/sector context:</strong> Mining-services automation/drone theme; BMA is a large, credit-quality counterparty (BHP/Mitsubishi JV), supporting contract durability.</p>
+  <p><strong>Technical context:</strong> <span class="notverified">Not verified.</span></p>
+  <p><strong>Key risks:</strong> Small-cap liquidity; framework agreements can be non-binding on volume (set terms/pricing without guaranteeing spend) — this distinction materially changes "how material" the news actually is and was not confirmed either way in this scan.</p>
+  <p><strong>What to watch:</strong> Primary ASX text for actual contract value, minimum commitments (if any), and whether binding or an umbrella/preferred-supplier arrangement.</p>
+  <p class="sources"><strong>Sources:</strong>
+    <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+    <a href="https://kalkine.com.au/news/technology/rocketdna-bma-contract-extension-supports-autonomous-drone-operations-expansion">Kalkine: RocketDNA BMA Contract Extension</a> ·
+    <a href="https://www.proactiveinvestors.com/companies/news/1092568/rocketdna-autonomous-drone-partnership-with-bma-scales-into-one-of-australia-s-largest-deployments-1092568.html">Proactive: BMA partnership scales into one of Australia's largest</a>
+  </p>
+</div>
+
+<div class="card dir-amber">
+  <h3>4. ARN — Aldoro Resources</h3>
+  <p><strong>Clarification regarding Kameelburg assay announcement</strong></p>
+  <span class="tag score">Score 38/100</span>
+  <span class="tag dir-amber-tag">🟡 Direction uncertain</span>
+  <span class="tag type">Disclosure clarification</span>
+  <span class="tag type">Price-sensitive: Yes</span>
+  <span class="tag type">Time: 9:17am AEDT</span>
+  <p><strong>Why it matters:</strong> Aldoro has run a strong December newsflow cycle on its Kameelburg niobium/REE project (Namibia), including a 23 December result (34.20m @ 0.71% Nb₂O₅, 1m assays to 2.00% Nb₂O₅) described as 3.7–5.5x the existing resource grade. A price-sensitive "clarification" filed today could mean several different things — a figure correction, a methodology point, or an ASX query response — and <span class="notverified">the specific content of today's clarification could not be verified in this scan.</span></p>
+  <p><strong>What changed:</strong> <span class="notverified">Not verified.</span> Aldoro has issued clarifications before (e.g. a 30 October 2026 filing correcting a counterparty name for Kameelburg performance options) that were administrative, not substantive. Today's could be similar, or could bear on the 23 December assay figures themselves — unresolved by available sources, and this distinction matters a great deal for materiality.</p>
+  <p><strong>Financial impact:</strong> <span class="notverified">Not verified.</span></p>
+  <p><strong>Expectation/surprise:</strong> Cannot be assessed without the clarification's content — flagged here precisely because "clarification" announcements on assay results carry asymmetric downside risk (a correction lowering a headline grade would be a negative surprise after a strong run of news) that the market may not yet have priced, given it is only ~18 minutes old at scan time.</p>
+  <p><strong>Market/sector context:</strong> Niobium/REE names have been in demand on critical-minerals policy tailwinds (Section 6); a negative read on Aldoro's numbers could spill over to peers, though this is speculative.</p>
+  <p><strong>Technical context:</strong> <span class="notverified">Not verified.</span></p>
+  <p><strong>Key risks:</strong> If the clarification corrects the 23 Dec interval/grade downward, this is a genuine negative catalyst despite the administrative-sounding label; if minor housekeeping (as with the October precedent), materiality is low.</p>
+  <p><strong>What to watch:</strong> The actual clarification text — the single highest-value unread primary source in this scan.</p>
+  <p class="sources"><strong>Sources:</strong>
+    <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+    <a href="https://kalkine.com.au/news/announcements/aldoro-resources-clarifies-performance-options-recipient-for-kameelburg-project-strategic-agreement">Kalkine: Aldoro Clarifies Performance Options Recipient</a> ·
+    <a href="https://www.tipranks.com/news/company-announcements/aldoro-reports-34-20m-at-0-71-nbo-from-kameelburg-hole-up-to-5-5-times-bulk-resource-average">TipRanks: Aldoro Reports 34.20m at 0.71% Nb₂O₅</a>
+  </p>
+</div>
+
+<div class="card dir-amber">
+  <h3>5. GEN — Genmin</h3>
+  <p><strong>Further update on A$2.56 million placement</strong></p>
+  <span class="tag score">Score 42/100</span>
+  <span class="tag dir-amber-tag">🟡 Binary / uncertain</span>
+  <span class="tag type">Capital raising</span>
+  <span class="tag type">Price-sensitive: Yes</span>
+  <span class="tag type">Time: 9:21am AEDT</span>
+  <p><strong>Why it matters:</strong> Genmin's A$2.56m placement to Renuka Energy Industries Nigeria (linked to substantial holder Mohit Barot; 640m shares at A$0.004) hit a complication on 17 December 2026 when Renuka flagged a "material adverse matter" re: the Baniaka large-scale mining permit, pushing the termination deadline to 11:59pm AWST on 29 December (last night). Today's filing is the next scheduled update, resolving whether the deal proceeds (revised allotment reportedly 4 January 2027) or is terminated.</p>
+  <p><strong>What changed:</strong> <span class="notverified">Not verified which outcome today's filing confirms</span> — a binary, genuinely uncertain event rather than a graded one.</p>
+  <p><strong>Financial impact:</strong> A$2.56m is small in absolute terms, but earmarked for Baniaka development and working capital; termination would remove a near-term funding source for a company that has previously run emergency capital raisings (per secondary reporting).</p>
+  <p><strong>Expectation/surprise:</strong> ~12 days' notice of the complication means some uncertainty is likely priced in; a clean termination would still be a negative surprise given management's stated confidence the placement could complete.</p>
+  <p><strong>Market/sector context:</strong> Small-cap iron ore developer (Gabon); junior-resource financing conditions have been a live theme into year-end.</p>
+  <p><strong>Technical context:</strong> <span class="notverified">Not verified.</span></p>
+  <p><strong>Key risks:</strong> If terminated, read-through to Genmin's broader funding plan and to the underlying Baniaka permit issue itself (which may be a standalone negative regardless of the placement's fate).</p>
+  <p><strong>What to watch:</strong> Confirmation of completion vs termination; any commentary on the permit matter that triggered the delay.</p>
+  <p class="sources"><strong>Sources:</strong>
+    <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> ·
+    <a href="https://kalkine.com.au/news/announcements/genmin-extends-a256-million-placement-deadline-to-29-december-2026-after-renuka-raises-baniaka-permit-matter">Kalkine: Genmin extends placement deadline</a>
+  </p>
+</div>
+
+<h3>Other items screened, below the cut</h3>
+<div class="other-items">
+  <ul>
+    <li><strong>FAU/JAV — First Au / Javelin Minerals:</strong> Notices of variation extending the takeover offer period (9:26am). Offer already unconditional, FAU holds ~74.7% of JAV per prior reporting; procedural mop-up, not a new development. Score ~22/100. 🟡</li>
+    <li><strong>OSL — OncoSil Medical:</strong> "Files for Percutaneous and Systemic Therapy Use" (8:48am). Company had flagged a 1H FY27 target to submit for a percutaneous-implantation label extension; today's filing may be that submission landing early, but exact content/FDA pathway is <span class="notverified">not verified</span>. Score ~34/100. 🟡</li>
+    <li><strong>PIM — Pinnacle Minerals:</strong> "Drilling Permit Applications Filed for Hero Tungsten Project" (8:49am). Progress on a US BLM permitting pathway (Notice of Intent) for the Hero Tungsten Project, Utah — conditional on completion of the pending APT Tungsten acquisition. Genuine progress, pre-revenue, multi-quarter timeline. Score ~28/100. 🟢</li>
+    <li><strong>AN1 — Anagenics:</strong> "Sale of Midkine Intellectual Property" (8:42am). Company had flagged active discussions to monetise non-haircare IP after its November 2026 évolis divestment; today's headline suggests this has executed, but buyer/price/terms <span class="notverified">not verified</span>. Score ~30/100. 🟢</li>
+  </ul>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+  <caption>No new trading halts</caption>
+  <thead><tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr></thead>
+  <tbody>
+    <tr><td colspan="6">No new trading halts identified on the ASX today's-announcements feed as of 9:35am AEDT, 30 December 2026. Consistent with the 8:15am sweep. Several halts from the week of 18–23 December (JGH, CPV/Augenium, PBL/Parabellum, others) were already resolved or outside today's window and are not repeated here.</td></tr>
+  </tbody>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+  <thead><tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>TEA</td>
+      <td>N/A — M&amp;A completion, not an earnings result</td>
+      <td>ABC Group previously flagged ~14% FY27 EPS accretion / ~A$17.5m 2H FY27 EBITA <span class="notverified">(secondary source, not verified against primary)</span></td>
+      <td>Low — largely pre-flagged</td>
+      <td>See Section 1, #2</td>
+    </tr>
+  </tbody>
+</table>
+<p>No Appendix 4E/4D full-year or half-year results, and no standalone earnings-guidance updates (up or down), were identified on the feed as of 9:35am — expected given the holiday-period lull in the reporting calendar.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+  <thead><tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>GEN</td>
+      <td>A$2.56m</td>
+      <td>A$0.004/share</td>
+      <td><span class="notverified">Not verified vs last close</span></td>
+      <td>640m new shares; subscriber to hold ~19.9% post-completion (secondary source)</td>
+      <td>Baniaka development, working capital, general corporate purposes (explicitly not for shareholder loan repayment)</td>
+      <td>Deal complication flagged 17 Dec re: Baniaka permit; termination deadline was 11:59pm AWST 29 Dec — see Section 1, #5</td>
+    </tr>
+  </tbody>
+</table>
+<p>No other placements, SPPs, entitlement offers or debt raisings were identified as new on today's feed as of 9:35am.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+  <thead><tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>ECH/CTP/CUE</td>
+      <td>Natural gas</td>
+      <td>PV-15 appraisal well: no productive flow established, well shut in, rig released</td>
+      <td>High for ECH/CUE; moderate for CTP (operator, larger co.)</td>
+      <td>See Section 1, #1. Negative result against a stated mid-Jan 2027 tie-in plan.</td>
+    </tr>
+    <tr>
+      <td>ARN</td>
+      <td>Niobium/REE</td>
+      <td>"Clarification" re: prior Kameelburg assay announcement</td>
+      <td><span class="notverified">Unverified — could range from administrative to material</span></td>
+      <td>See Section 1, #4. Flagged specifically because content is unknown.</td>
+    </tr>
+    <tr>
+      <td>PIM</td>
+      <td>Tungsten</td>
+      <td>Drilling permit applications (BLM NOI) filed, Hero Tungsten Project, Utah</td>
+      <td>Low-moderate; early-stage, conditional on pending acquisition</td>
+      <td>Non-ASX-native catalyst pathway (US federal land-management process) — see note below.</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>Non-ASX-native catalyst check (US court/regulatory):</strong> Performed as a standing check. No new US federal court or agency action was identified overnight beyond what was already known and reported in the 8:15am sweep — the Dateline Resources (DTR)/US1 Critical Minerals (USC) Australian Federal Court ruling (22 December, dismissing USC's tenement claims) and the separate, pre-existing US Ninth Circuit stay motion over Dateline's Colosseum project injunction (both already in the market) remain the only live items in this category; nothing new overnight. PIM's filing today is a routine step in an existing, previously-disclosed US permitting pathway rather than a surprise regulatory event.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<table>
+  <thead><tr><th>Theme</th><th>Read</th><th>Note</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>AUD/USD</td>
+      <td>NEUTRAL</td>
+      <td>AUD recovering from a 17-month low near 0.6375 in late December, holding just above 0.6500 into thin holiday trade as of ~1:23am AEDT 30 Dec; broadly supportive of unhedged offshore-revenue names but not a fresh catalyst. <span class="notverified">Not independently verified against RBA's own published rate for today.</span></td>
+    </tr>
+    <tr>
+      <td>RBA/rates</td>
+      <td>NEUTRAL–HAWKISH</td>
+      <td>RBA December minutes reportedly showed "rising concern that inflation pressures may be more persistent" <span class="notverified">(secondary-source characterisation, not verified against the primary minutes document)</span>. No rate action today.</td>
+    </tr>
+    <tr>
+      <td>US Fed</td>
+      <td>WATCH</td>
+      <td>US Fed December meeting minutes reportedly due 30 December 2026 <span class="notverified">(secondary source; not verified)</span> — a macro event that fires after the ASX open and is not itself a stock-specific catalyst.</td>
+    </tr>
+    <tr>
+      <td>Iron ore</td>
+      <td>NEUTRAL–SLIGHTLY NEGATIVE</td>
+      <td>62% Fe fines reportedly easing through December, last quoted near US$89–90/dmt, down from a mid-month high near US$93 and well below year-ago levels (~US$106–107). <span class="notverified">Single-source, not verified against a primary index.</span> Relevant for GEN (iron ore developer).</td>
+    </tr>
+    <tr>
+      <td>Gold</td>
+      <td><span class="notverified">NOT VERIFIED</span></td>
+      <td>No reliable December 2026 gold price point found; prior all-time-high references are dated January 2026 and should not be assumed current.</td>
+    </tr>
+    <tr>
+      <td>Broader ASX 200 / Wall Street overnight</td>
+      <td><span class="notverified">NOT VERIFIED</span></td>
+      <td>Market Index's regular live-blog/Morning Wrap coverage appears to be on holiday break (last found dated 23 December); no verified overnight close levels for the S&amp;P/ASX 200, S&amp;P 500 or SPI 200 futures were available. Flag this gap explicitly — do not infer market direction from its absence.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>TEA</strong> — ABC Group acquisition completion; clean, largely-expected positive crystallising prior guidance.</li>
+    <li><strong>ECH / CTP / CUE</strong> — Palm Valley PV-15 negative result, now reinforced by operator's own filing; watch all three.</li>
+    <li><strong>GEN</strong> — Binary placement outcome (complete vs terminate) resolves today.</li>
+  </ul>
+</div>
+
+<div class="watch-group mid">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>RKT</strong> — Potentially material BMA framework agreement, but value/terms unverified — read the primary filing before drawing conclusions.</li>
+    <li><strong>ARN</strong> — "Clarification" of unknown substance on recent strong assay news; asymmetric risk given it follows a run of positive headlines.</li>
+    <li><strong>OSL / PIM / AN1</strong> — Genuine but smaller/early-stage/unverified developments; lower conviction.</li>
+  </ul>
+</div>
+
+<div class="watch-group low">
+  <h4>⚠️ Avoid-Low Priority</h4>
+  <ul>
+    <li><strong>FAU/JAV</strong> — Procedural takeover-offer extension on an already-unconditional, already-74%-controlled bid; little new information.</li>
+    <li>Routine LIC/fund distribution notices (DIF, GIV, GLO, MON, SUB, PLU, FSU) and buy-back update notices (MEC, WHF, IFN, DCC, KGN, KIT, BOL, RDY, PGC, EDU, WJL, KYP, VLS) — administrative, not catalysts.</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. ECH / CTP / CUE (Palm Valley PV-15)</h3>
+<ul>
+  <li><strong>Why it made the list:</strong> Clearest, most unambiguous negative catalyst of the morning, confirmed twice (7:47am and operator's 9:10am filing), across three tickers.</li>
+  <li><strong>What the market may be reacting to:</strong> The gap between the JV's stated mid-January 2027 tie-in plan and today's "no productive flow" outcome.</li>
+  <li><strong>What would confirm/invalidate the thesis:</strong> A successful January coiled-tubing remediation would partially invalidate the negative read; a further delay or explicit write-off disclosure would confirm it.</li>
+  <li><strong>Biggest risk:</strong> Not knowing the cost/reserves impact — none of the three companies had quantified this as of scan time.</li>
+  <li><strong>What to monitor:</strong> Each company's next quarterly activities report; broker notes on reserves/valuation impact.</li>
+</ul>
+
+<h3>2. ARN (Aldoro Resources — Kameelburg clarification)</h3>
+<ul>
+  <li><strong>Why it made the list:</strong> The single biggest information gap in this scan — a price-sensitive "clarification" on a recent strong assay result whose content is unknown.</li>
+  <li><strong>What the market may be reacting to:</strong> Unknown — could be a non-event (per Aldoro's October precedent) or a genuine correction to 23 December's headline grade.</li>
+  <li><strong>What would confirm/invalidate the thesis:</strong> Reading the primary ASX filing directly — top priority follow-up action from this scan.</li>
+  <li><strong>Biggest risk:</strong> Treating "clarification" as automatically negative (or automatically benign) without reading it.</li>
+  <li><strong>What to monitor:</strong> ARN price action at the open relative to its recent run; the clarification's own text once available.</li>
+</ul>
+
+<h3>3. RKT (RocketDNA — BMA framework agreement)</h3>
+<ul>
+  <li><strong>Why it made the list:</strong> A structural upgrade (rolling POs → multi-year framework) with a credit-quality counterparty would be a genuine re-rating catalyst for a company this size, if terms match the label.</li>
+  <li><strong>What the market may be reacting to:</strong> The words "framework" and "three-year" themselves, ahead of the detail being digestible.</li>
+  <li><strong>What would confirm/invalidate the thesis:</strong> The primary filing's disclosed value and whether volume commitments are binding or indicative.</li>
+  <li><strong>Biggest risk:</strong> Assuming materiality from the headline alone — framework agreements can be non-binding on spend.</li>
+  <li><strong>What to monitor:</strong> Contract value disclosure (if any); next quarterly cash-flow report for revenue run-rate confirmation.</li>
+</ul>
+
+<div class="final-box">
+  <h3 style="margin-top:0;">Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>ECH/CTP/CUE</strong> — Palm Valley PV-15 no productive flow — Score 58 — Clear, twice-confirmed negative result against a stated production/tie-in timeline, affecting three ASX-listed JV partners.</li>
+    <li><strong>TEA</strong> — ABC Group acquisition completed — Score 52 — Crystallises a previously-flagged ~A$135m acquisition and associated EPS accretion guidance, removing deal-completion risk.</li>
+    <li><strong>RKT</strong> — Three-year BMA framework agreement — Score 50 — Potential structural upgrade to a growing, credit-quality customer relationship, though value/terms are unverified pending the primary filing.</li>
+  </ol>
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li>Information gap on overnight Wall Street/ASX 200 futures levels — this scan could not verify a current overnight market wrap; do not assume direction.</li>
+    <li>US Fed December minutes reportedly due today (not verified) — potential intraday volatility from a macro print landing after the local open.</li>
+    <li>Thin holiday liquidity generally, which can exaggerate price reactions to all of the above on relatively low volume.</li>
+    <li>Unverified "clarification" risk (ARN) — a reminder that a filing framed as administrative can still carry a negative surprise.</li>
+    <li>Multiple unverified contract/filing details (RKT, OSL, PIM, AN1, GEN) — today's feed is unusually dense with very recent (sub-30-minute-old) filings not yet digested by secondary sources; treat headline-only reads with caution until primary documents are checked.</li>
+  </ul>
+</div>
+
+<footer>
+  <strong>General sources:</strong>
+  <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> — checked ~9:32am AEDT, 30 December 2026 ·
+  prior report <code>reports/2026-12-30/0815_sweep.md</code> · individual sources cited inline above.
+  <br><br>
+  Research/screening tool only. Not financial advice.
+</footer>
+
+</body>
+</html>
