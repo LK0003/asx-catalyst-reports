@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Afternoon Catalyst Report — 29 Dec 2026, 15:45 AEDT</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eaf6ec;
+    --red: #c0392b;
+    --red-bg: #fbeae8;
+    --amber: #a66a00;
+    --amber-bg: #fdf3e0;
+    --border: #d8dde3;
+    --muted: #5b6673;
+    --ink: #1f2933;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: var(--ink);
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 5rem;
+    background: #fbfbfc;
+  }
+  h1 {
+    font-size: 1.9rem;
+    margin-bottom: 0.3rem;
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.35rem;
+    margin-top: 2.6rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.4rem;
+    color: #10151a;
+  }
+  h3 {
+    font-size: 1.1rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.3rem;
+  }
+  h3 .rank {
+    display: inline-block;
+    background: var(--ink);
+    color: #fff;
+    border-radius: 50%;
+    width: 1.6em;
+    height: 1.6em;
+    text-align: center;
+    line-height: 1.6em;
+    font-size: 0.75em;
+    margin-right: 0.4em;
+  }
+  h4 { font-size: 0.98rem; margin-top: 1.4rem; margin-bottom: 0.4rem; }
+  .meta-block {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .meta-block p { margin: 0.25rem 0; }
+  .disclaimer {
+    font-size: 0.88rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0.8rem 0 1.8rem;
+    padding: 0.6rem 1rem;
+    background: #f1f3f5;
+    border-left: 3px solid var(--border);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.92rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.55rem 0.7rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #eef1f4;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: #f6f8fa; }
+  .catalyst-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 6px;
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 1.4rem;
+  }
+  .dir-green { border-left-color: var(--green); }
+  .dir-red { border-left-color: var(--red); }
+  .dir-amber { border-left-color: var(--amber); }
+  .tag-row { margin: 0.3rem 0 0.8rem; font-size: 0.86rem; color: var(--muted); }
+  .tag {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-right: 0.4rem;
+  }
+  .tag-score { background: #e4e9ee; color: var(--ink); }
+  .tag-green { background: var(--green-bg); color: var(--green); }
+  .tag-red { background: var(--red-bg); color: var(--red); }
+  .tag-amber { background: var(--amber-bg); color: var(--amber); }
+  .catalyst-card p { margin: 0.5rem 0; }
+  .catalyst-card strong.lead { color: #10151a; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: 0.3rem; }
+  .sources { font-size: 0.85rem; }
+  .sources li { margin-bottom: 0.2rem; }
+  .watch-group {
+    border-radius: 8px;
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 1rem;
+  }
+  .watch-high { background: var(--red-bg); border: 1px solid #f0c9c3; }
+  .watch-mid { background: var(--amber-bg); border: 1px solid #ecd9ab; }
+  .watch-low { background: #eef1f4; border: 1px solid var(--border); }
+  .watch-group h4 { margin: 0 0 0.5rem; font-size: 1rem; }
+  .watch-group ul { margin: 0; }
+  .final-box {
+    background: #10151a;
+    color: #f4f6f8;
+    border-radius: 8px;
+    padding: 1.3rem 1.5rem;
+    margin-top: 2rem;
+  }
+  .final-box h3 { color: #fff; margin-top: 0; }
+  .final-box ol, .final-box ul { margin-bottom: 0; }
+  .final-box li { margin-bottom: 0.5rem; }
+  .carry-note {
+    background: #f1f3f5;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.8rem 1.1rem;
+    margin: 1rem 0 1.8rem;
+    font-size: 0.92rem;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  code { background: #eef1f4; padding: 0.1rem 0.3rem; border-radius: 4px; font-size: 0.9em; }
+  tr.row-green td { background: #eaf6ec; }
+  tr.row-red td { background: #fbeae8; }
+  tr.row-amber td { background: #fdf3e0; }
+</style>
+</head>
+<body>
+
+<h1>ASX Afternoon Catalyst Report</h1>
+
+<div class="meta-block">
+  <p><strong>Date:</strong> Tuesday 29 December 2026</p>
+  <p><strong>Scan time:</strong> ~3:45pm AEDT (Melbourne) — roughly 15 minutes ahead of today's close</p>
+  <p><strong>Announcements reviewed:</strong> 343 rows on the ASX today's-announcements feed (7:30am&ndash;3:43pm AEDT); ~60 lodged since the 12:33pm mid-day sweep</p>
+  <p><strong>Material announcements found:</strong> 4 newly material items since the mid-day sweep (MAY, MKR, MGU, DES)</p>
+  <p><strong>High-priority candidates:</strong> MAY, MGU, MKR (new this report); NXT and PBL remain on watch with confirmed price reaction but no new facts</p>
+</div>
+
+<div class="carry-note">
+  <strong>What's carried vs new:</strong> This report does <strong>not</strong> re-detail NXT, NMG, PBL, 29M, ARR, SCP, CPV or CC9 in full &mdash; see the 9:35am report (<code>0935_full.md</code>) for those. It gives brief price-reaction updates on NXT and PBL where confirmed, and focuses Section&nbsp;1 on genuinely new developments since 9:35am: Melbana Energy's (MAY) price-query response tying its unexplained morning spike to the US strike on Cuba, Manuka Resources' (MKR) forced ASX suspension for a missed disclosure deadline, the now-confirmed detailed figures behind Magnum Mining's (MGU) rare-earth resource, and DeSoto Resources' (DES) high-grade Guinea gold results, which no earlier report today captured.
+</div>
+
+<p class="disclaimer">This is a research/screening tool only — it does not constitute financial advice. Facts are drawn from primary ASX announcement PDFs unless marked &ldquo;Not verified.&rdquo;</p>
+
+<h2>Section 1 — Top Catalysts (ranked, prioritising what's new since 9:35am)</h2>
+
+<div class="catalyst-card dir-amber">
+  <h3><span class="rank">1</span>MAY — Melbana Energy Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 56/100</span>
+    <span class="tag tag-amber">🟡 Speculative</span>
+    12:48pm AEDT &middot; Other / regulatory price-query response (non-ASX-native geopolitical catalyst) &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> MAY shares spiked this morning on heavy volume &mdash; flagged "unexplained, research required" in the 12:38pm mid-day sweep, with the screener showing +200% intraday to ~$0.009 on ~103m shares traded (market cap ~$11.3m per Stockhead's lunchtime leaders table) against a 24 December close of $0.003, with an intraday high of $0.013. ASX issued a formal price query at lunchtime; MAY's response (released 12:48pm) states it holds <strong>no unannounced material information</strong> and is not relying on Listing Rule 3.1A. Instead, MAY points to <strong>"the US Government's statement of 28 December 2026 about military action in Cuba"</strong> as a possible explanation, given its interest in the offshore <strong>Block 9 production-sharing contract, Cuba</strong> (Melbana holds a 30% interest and is the operator). Independently verified by web search: Trump announced a US "precision strike" on Cuban military/naval targets in Havana on 28 December (a 2:08am EST White House statement), calling the strike "completely successful" in destroying "offensive weapons"; Secretary of State Rubio and Defense Secretary Hegseth both issued supporting statements; Senate Democrats criticised the action as unjustified. Oil spiked briefly then pared the move (Brent settled ~$90/bbl, WTI ~$80/bbl); Wall Street tech fell on the news but Asian markets, including the ASX 200, largely shrugged it off.</p>
+  <p><strong class="lead">Why it matters:</strong> This is a case of a dormant, sub-$15m market-cap stock being repriced purely on investor speculation about a major geopolitical/military event, not on any new company-specific fact &mdash; MAY's own board explicitly confirms it is not sitting on undisclosed information. The read-through to MAY's actual Cuban asset (Block 9 operations have been stalled by partner CUPET's US-sanctions exposure and non-payment) is itself <em>Not verified</em>.</p>
+  <p><strong class="lead">Financial impact:</strong> None disclosed. This is a sentiment/speculation-driven move, not new financial or operational information from the company.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> A genuine surprise &mdash; no market participant could have forecast a US strike on Cuba, and MAY's compliance response is itself just confirming it has nothing new to disclose.</p>
+  <p><strong class="lead">Market/sector context:</strong> Isolated to Cuba-exposed names; no other ASX-listed company with direct Cuban exposure was identified in this scan.</p>
+  <p><strong class="lead">Technical/price-reaction context:</strong> Thin, small-cap liquidity (sub-$15m cap) on an extreme percentage move is a classic setup for a sharp reversal once speculative momentum fades; no post-lunch price confirmed in this scan (Not verified).</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Pure speculation, with no confirmed operational link between the Cuba strike and MAY's Block 9 asset</li>
+    <li>Extreme thin-liquidity volatility — gains of this magnitude on a sub-$15m cap can reverse quickly</li>
+    <li>ASX may follow up again, or request a trading halt, if volatility continues without new information</li>
+  </ul>
+  <p><strong class="lead">What to watch into/after the close:</strong> Whether MAY's share price holds or reverses into the close; any follow-up ASX query; any actual Melbana announcement if Block 9 operations are affected by regional developments.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789tpfxy4yzy6.pdf">Melbana Energy — Response to ASX Price Query, 29 Dec 2026</a> &middot; <a href="https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-struck-military-targets-in-cuba-destroyed-weapons">US News — Trump Says US Struck Military Targets in Cuba</a> &middot; <a href="https://www.militarytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/">Military Times</a> &middot; <a href="https://stockhead.com.au/news/lunch-wrap-asx-keeps-the-barbie-sizzling-as-cuba-rattles-markets">Stockhead — Lunch Wrap</a></p>
+</div>
+
+<div class="catalyst-card dir-red">
+  <h3><span class="rank">2</span>MKR — Manuka Resources Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 40/100</span>
+    <span class="tag tag-red">🔴 Negative</span>
+    12:07pm AEDT &middot; Trading Halt / Regulatory (disclosure-deadline failure) &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> ASX Supervision <strong>forcibly suspended</strong> MKR's securities from quotation under Listing Rule 17.3.2 ("to prevent a disorderly or uninformed market"). MKR had been in a company-requested trading halt since 9:54am on 23 December 2026 under Listing Rule 17.1, pending a market-sensitive announcement. By today's deadline, MKR had <strong>neither released that announcement nor made a valid written request for a voluntary suspension</strong> under Listing Rule 17.2. The securities stay suspended until a market-appropriate announcement is received and it is otherwise suitable for reinstatement.</p>
+  <p><strong class="lead">Why it matters:</strong> An ASX-initiated (not company-requested) suspension for a missed disclosure deadline is uncommon and is a genuine governance/compliance red flag, independent of whatever substantive matter triggered the original halt — it suggests either a stalled negotiation, difficulty finalising bad news, or an internal process failure. MKR has had multiple trading halts through 2026 (per secondary sources), which adds context but was not independently confirmed as connected to this suspension.</p>
+  <p><strong class="lead">Financial impact:</strong> Unknown — the content of the still-pending announcement has not been disclosed.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> A genuine surprise; most halts resolve, or are extended by a fresh request, within ASX's standard timeframe.</p>
+  <p><strong class="lead">Market/sector context:</strong> Not verified — no sector read-through identified.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Securities are frozen with no stated timeline for reinstatement</li>
+    <li>The substance of the pending announcement, and why it wasn't ready, is unknown</li>
+    <li>A pattern of repeated halts (unverified) could indicate an unresolved underlying issue</li>
+  </ul>
+  <p><strong class="lead">What to watch:</strong> Any MKR announcement that satisfies ASX's bar for reinstatement; how long the suspension persists.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789rrps2ycrcf.pdf">ASX Supervision — Manuka Resources Suspension from Quotation, 29 Dec 2026</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">3</span>MGU — Magnum Mining &amp; Exploration Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 59/100</span>
+    <span class="tag tag-green">🟢 Positive</span>
+    9:51am AEDT (figures newly confirmed this report) &middot; Resource upgrade &middot; Price-sensitive: Yes
+  </div>
+  <p><strong class="lead">What changed:</strong> Maiden JORC Mineral Resource Estimate for the <strong>Piracanjuba North</strong> ionic-adsorption-clay rare-earths project (Brazil): <strong>436Mt at 604ppm TREO</strong> (252.6Mt Indicated @ 615ppm ≈58%, 183.6Mt Inferred @ 589ppm ≈42%), independently estimated by GE21 at a US$10.91/t ROM NSR cut-off. The resource contains an estimated <strong>~63,700t of magnet rare earth oxides (MREO)</strong> — including <strong>~56,900t NdPr</strong> and <strong>~6,830t DyTb</strong> (heavy rare earths) — plus <strong>~33,700t yttrium oxide</strong>. Laboratory (ammonium-sulphate, pH4) desorption recovery averages 40.08% — explicitly <strong>not</strong> industrial recovery. A further resource update (2,780m across 209 completed holes still outstanding) is due by end-January 2027; CETEM flowsheet development and a Scoping Study are targeted for February 2027.</p>
+  <p><strong class="lead">Why it matters:</strong> This is a large-tonnage maiden resource with meaningful magnet (NdPr) and heavy (DyTb) rare-earth content at shallow, flat, infrastructure-accessible ground (~7km from Piracanjuba township, existing roads/grid). It lands directly into a sector carrying elevated attention today: per Stockhead's lunchtime wrap, <strong>Lynas (+5%) and Iluka (+4%) rallied</strong>, with BHP +0.5%, on reports that Beijing could tighten rare-earth export curbs in response to new US chip-export restrictions — the same live US-China critical-minerals standoff that is the backdrop to this morning's ARR board appointments and the ongoing DTR/USC litigation (see Section 6).</p>
+  <p><strong class="lead">Financial impact:</strong> Resource only — no reserve, no proven industrial-scale processing route yet. Company has flagged a Scoping Study for February 2027 as the next economic-viability gate.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Moderate positive surprise — a maiden resource was expected, but the confirmed scale (436Mt) and the heavy-rare-earth (DyTb) content are stronger than a "typical" ionic-clay maiden estimate.</p>
+  <p><strong class="lead">Market/sector context:</strong> SUPPORTED — rare earths were a standout sector today on China-retaliation speculation tied to US chip export controls.</p>
+  <p><strong class="lead">Technical/price-reaction context:</strong> MGU traded up ~30% in the midday screener sweep, but on thin liquidity (traded value &lt;$100k) — a small-cap reaction to the news rather than a liquid, confirmable repricing.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Resource, not reserve; conversion of Inferred tonnes is not assured</li>
+    <li>Laboratory desorption recovery is not demonstrated at industrial scale</li>
+    <li>Scoping study and project funding are still ahead; foreign (Brazil) jurisdiction risk</li>
+  </ul>
+  <p><strong class="lead">What to watch:</strong> End-January 2027 resource update; February 2027 Scoping Study outcome.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789njv3mtztw5.pdf">Magnum Mining &amp; Exploration — Piracanjuba Maiden Rare Earth Resource, 29 Dec 2026</a> &middot; <a href="https://stockhead.com.au/news/lunch-wrap-asx-keeps-the-barbie-sizzling-as-cuba-rattles-markets">Stockhead — Lunch Wrap</a></p>
+</div>
+
+<div class="catalyst-card dir-green">
+  <h3><span class="rank">4</span>DES — DeSoto Resources Limited</h3>
+  <div class="tag-row">
+    <span class="tag tag-score">Score 27/100</span>
+    <span class="tag tag-green">🟢 Positive (early-stage)</span>
+    Originally 23 Dec; amended 3:02pm today &middot; Exploration &middot; Price-sensitive: No
+  </div>
+  <p><strong class="lead">What changed:</strong> Today's release is an <strong>amendment</strong> to a 23 December announcement, adding previously-omitted drill-hole collar information (Appendix 2); the substantive exploration content is unchanged. Not captured by any earlier report today. High-grade shallow power-auger gold results along a newly interpreted +5km N-S structural corridor at the <strong>Timbakouna Gold Project, Guinea</strong>, including <strong>4m @ 43.60g/t Au from 12m</strong> and <strong>4m @ 12.26g/t Au from surface</strong>, across 19 holes returning anomalous gold in their final sample (average hole depth only 11.4m) — 8 intervals ≥1.00g/t Au, 12 intervals ≥0.50g/t Au.</p>
+  <p><strong class="lead">Why it matters:</strong> Genuinely high grades for very shallow, wide-spaced power-auger drilling, but this is early-stage, non-JORC-resource exploration (auger, not RC/diamond core), and the company itself classified the original release as non-price-sensitive.</p>
+  <p><strong class="lead">Financial impact:</strong> None — pure exploration result, no resource or reserve implication yet.</p>
+  <p><strong class="lead">Expectation/surprise:</strong> Not assessable against a prior base case within this scan; presented as "first results" from this specific auger program.</p>
+  <p><strong class="lead">Key risks:</strong></p>
+  <ul>
+    <li>Auger results are indicative only (shallow, wide-spaced); no resource defined</li>
+    <li>No assurance that deeper primary mineralisation exists beneath the weathering profile</li>
+    <li>Small-cap, single-asset Guinea (foreign-jurisdiction) exposure</li>
+  </ul>
+  <p><strong class="lead">What to watch:</strong> Follow-up RC/diamond drilling testing primary mineralisation at depth.</p>
+  <p class="sources"><strong>Sources:</strong> <a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789yfsh3k9ygp.pdf">DeSoto Resources — Amended Announcement / High-Grade Auger Results, 29 Dec 2026</a></p>
+</div>
+
+<h4>Carryover price-reaction notes (no new facts — see 9:35am report for full detail)</h4>
+<table>
+  <tr><th>Ticker</th><th>This morning's catalyst (9:35am report)</th><th>Confirmed intraday reaction today</th></tr>
+  <tr><td>NXT</td><td>Board rejects Ackland/Goodman/Digital Realty proposal without a premium</td><td><strong>+0.2%</strong> (muted) per Stockhead's lunchtime wrap — consistent with the market reading the rejection as an expected, non-decisive step in an unresolved saga</td></tr>
+  <tr><td>PBL</td><td>$2.0m placement at 17.65% premium, Saraya halt lifted</td><td><strong>+47%</strong> intraday per Stockhead's lunchtime leaders table — strong confirmation of the positive read</td></tr>
+  <tr><td>NMG</td><td>Lydia MRE +53% to 84,400oz</td><td>No live price confirmed this scan (<em>Not verified</em>)</td></tr>
+  <tr><td>29M, ARR, SCP, CPV, CC9</td><td>See 9:35am report</td><td>No new facts or confirmed price reaction found this scan</td></tr>
+</table>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+  <tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+  <tr class="row-red"><td>MKR</td><td>Manuka Resources</td><td>Halted 23 Dec 9:54am; <strong>forcibly suspended 29 Dec 12:07pm</strong></td><td>ASX-initiated suspension under LR 17.3.2 — missed disclosure deadline, no valid LR 17.2 request</td><td><strong>New, active, indefinite</strong></td><td>Moderate-high — governance/compliance red flag</td></tr>
+  <tr><td>NHE</td><td>Noble Helium</td><td>Halted 8:58am, 29 Dec</td><td>"Operational matters" at the Kinambo-1 helium well, Kenya</td><td>Still active — lifts by the earlier of an announcement or the open on Thu 31 Dec 2026</td><td>High — binary, unresolved, history of large single-day moves</td></tr>
+  <tr class="row-green"><td>MGU</td><td>Magnum Mining &amp; Exploration</td><td>Halted 23 Dec; resolved before today's open</td><td>Resource announcement lodged 9:51am; company traded today (+30% midday)</td><td>Resolved</td><td>Moderate — see Section 1 #3</td></tr>
+  <tr class="row-green"><td>CPV, PBL</td><td>Clearvue/Augenium, Parabellum Resources</td><td>Both halted 23 Dec; both resolved this morning</td><td>Capital-raising announcements (see 9:35am report)</td><td>Resolved</td><td>See 9:35am report</td></tr>
+  <tr><td>WEC</td><td>White Energy</td><td>No halt</td><td>Dartbrook deal (24 Dec release); today's move assessed as delayed re-rating</td><td>N/A</td><td>Carryover, no new facts</td></tr>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p><strong>None new this report.</strong> SFG's "Appendix 4E Annual Report FY2026" (flagged ambiguous in the 10:15am sweep) is confirmed to be <strong>Seafarms Group Limited</strong>, a long-term-suspended aquaculture company (per secondary sources) — materiality is low given the stock cannot currently trade on this news regardless of content; not independently assessed further this scan.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<p><strong>None new since the mid-day sweep.</strong> PBL and CPV placements (both resolved this morning) remain as detailed in the 9:35am report.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+  <tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+  <tr class="row-green"><td>MGU</td><td>Rare earths (NdPr, DyTb, Y)</td><td>Maiden JORC MRE: 436Mt @ 604ppm TREO, Piracanjuba North, Brazil</td><td>High</td><td>Resource only; lab (not industrial) recovery; Scoping Study due Feb 2027</td></tr>
+  <tr class="row-green"><td>DES</td><td>Gold</td><td>High-grade shallow auger results, Timbakouna, Guinea (up to 43.60g/t Au)</td><td>Low-moderate</td><td>Auger-only, non-JORC; amendment of a 23 Dec release, not fresh drilling</td></tr>
+  <tr><td>AUQ</td><td>Copper (Oman)</td><td>75th copper-concentrate shipment from Al Wash-hi Majaza (1,271 WMT, ~255t Cu)</td><td>Low</td><td>Routine, non-price-sensitive operational update; no new guidance</td></tr>
+  <tr><td>NMG, 29M, PBL</td><td>Gold / Copper-zinc / Uranium</td><td>See 9:35am report</td><td>—</td><td>No new facts since 9:35am</td></tr>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<ul>
+  <li><strong>Dominant macro story — US strike on Cuba (28 Dec 2026):</strong> Trump announced a "precision strike" on Cuban military/naval targets in Havana (2:08am EST statement), calling it "completely successful." Oil spiked briefly then pared back — Brent settled around $90/bbl, WTI around $80/bbl, with early-Tuesday Asian trade showing Brent +1.1% to ~$89/bbl and WTI +1.2% to ~$81/bbl. Wall Street tech fell on the news (risk-off), but <strong>Asian equities, including the ASX 200, largely shrugged it off</strong> — per Stockhead, the ASX 200 was up ~0.5% at lunchtime, on track for a seventh straight session of gains, with Canberra reportedly pushing for diplomacy. <strong>NEUTRAL-to-SUPPORTED</strong> for the ASX broadly; <strong>isolated negative-to-speculative-positive</strong> for MAY specifically (Section 1 #1). <em>Not verified</em> against the official ASX close, which had not occurred at scan time.</li>
+  <li><strong>Rare earths/critical minerals:</strong> Lynas (+5%) and Iluka (+4%) led gains, with BHP (+0.5%), on reports Beijing could tighten rare-earth export curbs in retaliation for new US chip-export restrictions passed by Congress this year. <strong>SUPPORTED</strong> for rare-earths names generally — directly relevant to MGU (Section 1 #3) and ARR (9:35am report), and consistent with the elevated US-government attention around the DTR/USC litigation also carried from the 9:35am report. No new US court ruling on the Colosseum injunction appeal or the USC judgment was found today (carryover, unresolved).</li>
+  <li><strong>ASX 200 session:</strong> ~+0.5% at lunchtime per Stockhead, extending Thursday's (24 Dec) sixth-straight-session gain; discretionary and utilities cited as lunchtime leaders. <em>Not verified</em> against the actual 4pm close, which had not printed at scan time.</li>
+  <li><strong>Gold:</strong> Conflicting data points over the past 1–2 weeks (one report of a rebound toward US$3,700/oz around 20 Dec; another of a ~3.3% drop to ~US$3,532/oz around 21 Dec) — <em>Not verified</em> for today's level.</li>
+  <li><strong>Iron ore / AUD/USD:</strong> <em>Not verified</em> for today — no reliable same-day figure located in this scan.</li>
+  <li><strong>Other movers (context only):</strong> Per Stockhead's lunchtime leaders/laggards table — Austin Metals (AYT) +50%, State Gas (GAS) +33%, Fluence Corp (FLC) +21% (US$3.9m wastewater-to-gas contract, Italy); Skin Elements (SKN) −50%, Janus Electric (JNS) last shown around −29% (battery-fire fallout, per the midday sweep).</li>
+</ul>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watch-group watch-high">
+  <h4>🔥 High Priority</h4>
+  <ul>
+    <li><strong>MAY</strong> — Extreme speculative move now tied to a real geopolitical event (US strike on Cuba); thin liquidity means outsized continuation or reversal risk into the close</li>
+    <li><strong>MGU</strong> — Large, genuinely detailed maiden rare-earth resource landing into a sector-wide rare-earths rally today</li>
+    <li><strong>MKR</strong> — ASX-forced suspension for a missed disclosure deadline is a notable compliance red flag worth tracking for reinstatement</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-mid">
+  <h4>👀 Watch</h4>
+  <ul>
+    <li><strong>PBL</strong> — Confirmed strong (+47%) reaction to this morning's premium-priced raise/Saraya funding condition</li>
+    <li><strong>NHE</strong> — Still-unresolved binary halt pending Kinambo-1 drilling news (lifts by Thu 31 Dec at the latest)</li>
+    <li><strong>DES</strong> — High-grade shallow auger gold hits at Timbakouna; early-stage but worth a follow-up drilling check</li>
+    <li><strong>NXT</strong> — Muted (+0.2%) reaction to the board's rejection of the Ackland proposal; overhang remains unresolved</li>
+  </ul>
+</div>
+
+<div class="watch-group watch-low">
+  <h4>⚠️ Avoid/Low Priority</h4>
+  <ul>
+    <li><strong>SFG</strong> — Appendix 4E from a long-term-suspended entity; limited practical tradability</li>
+    <li><strong>AUQ</strong> — Routine, non-price-sensitive operational shipment update; no new guidance</li>
+    <li><strong>WEC</strong> — Dartbrook deal remains conditional and unconfirmed against fresh primary filings</li>
+  </ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<h3>1. MGU — Magnum Mining &amp; Exploration</h3>
+<p><strong class="lead">Why it made the list:</strong> A confirmed, large-tonnage maiden rare-earth resource (436Mt @ 604ppm TREO, including meaningful NdPr and DyTb) landing directly into a sector-wide rare-earths rally driven by US-China critical-minerals tension.</p>
+<p><strong class="lead">What the market may be reacting to:</strong> Confirmation that Piracanjuba North is a genuinely substantial deposit, in a week where Beijing's possible rare-earth retaliation against new US chip controls is actively repricing the sector.</p>
+<p><strong class="lead">What would confirm the thesis:</strong> A positive February 2027 Scoping Study and successful conversion of Inferred tonnes in the end-January 2027 resource update.</p>
+<p><strong class="lead">What would invalidate it:</strong> Poor metallurgical recovery at industrial scale, or a weak Scoping Study economics outcome.</p>
+<p><strong class="lead">Biggest risk:</strong> This remains a resource, not a reserve, in a foreign (Brazil) jurisdiction with no demonstrated industrial processing route.</p>
+<p><strong class="lead">What to monitor:</strong> End-January 2027 resource update; February 2027 Scoping Study; any further Beijing rare-earth export policy news.</p>
+
+<h3>2. MAY — Melbana Energy</h3>
+<p><strong class="lead">Why it made the list:</strong> A rare, directly verifiable instance of a geopolitical shock (a US military strike on a foreign country) triggering a same-day, 200%+ speculative repricing of a tiny ASX-listed junior with exposure to that country.</p>
+<p><strong class="lead">What the market may be reacting to:</strong> Speculation that heightened US attention on Cuba could somehow affect the stalled Block 9 PSC, even though MAY's own board states it has no undisclosed information and no confirmed operational link has been established.</p>
+<p><strong class="lead">What would confirm the thesis:</strong> Any genuine operational, political or partner (CUPET/sanctions) development at Block 9 following the Cuba strike.</p>
+<p><strong class="lead">What would invalidate it:</strong> The move fades without any follow-up announcement, confirming it was pure momentum/speculation disconnected from company fundamentals.</p>
+<p><strong class="lead">Biggest risk:</strong> Classic thin-liquidity, no-news repricing — history suggests these moves can reverse as fast as they appeared.</p>
+<p><strong class="lead">What to monitor:</strong> Any further MAY announcement; ASX's satisfaction (or not) with today's price-query response; broader Cuba-related news flow.</p>
+
+<h3>3. MKR — Manuka Resources</h3>
+<p><strong class="lead">Why it made the list:</strong> An unusual ASX-initiated (not company-requested) suspension for a missed disclosure deadline is a governance event worth tracking independent of the underlying (still unknown) substantive matter.</p>
+<p><strong class="lead">What the market may be reacting to:</strong> Nothing yet — the stock is suspended and cannot trade; the research value here is anticipatory.</p>
+<p><strong class="lead">What would confirm/invalidate a thesis:</strong> The content of the eventual market-sensitive announcement, once released, and how long the suspension persists.</p>
+<p><strong class="lead">Biggest risk:</strong> Total information vacuum — no visibility on timing or substance while suspended.</p>
+<p><strong class="lead">What to monitor:</strong> Any MKR announcement; the length of the suspension relative to MKR's apparent history of repeated halts in 2026 (unverified pattern, worth confirming independently).</p>
+
+<div class="final-box">
+  <h3>Today's 3 most important catalysts</h3>
+  <ol>
+    <li><strong>MGU</strong> — Piracanjuba maiden rare-earth MRE confirmed at 436Mt @ 604ppm TREO — Score 59 — Genuinely large resource with magnet/heavy rare-earth content, landing into a live sector-wide rare-earths rally.</li>
+    <li><strong>MAY</strong> — Price-query response ties unexplained 200%+ spike to the 28 Dec US strike on Cuba — Score 56 — The day's most dramatic single-stock move, now explained by a verified major geopolitical event rather than a company-specific fact.</li>
+    <li><strong>MKR</strong> — ASX forcibly suspends securities for a missed disclosure deadline — Score 40 — A notable compliance/governance red flag with an unresolved, unknown underlying matter.</li>
+  </ol>
+  <h3>Key market-wide risks today</h3>
+  <ul>
+    <li>The US strike on Cuba (28 Dec) is a live, evolving geopolitical event; oil, risk sentiment and any Cuba-exposed names (MAY) could move further on follow-up news before or after today's close.</li>
+    <li>Thin year-end liquidity (between Christmas and New Year) continues to exaggerate price reactions to both material and speculative news — illustrated starkly by MAY's move today.</li>
+    <li>Today's reported ASX 200 and sector moves (Section 6) are lunchtime, not confirmed-close, figures — verify against the official 4pm print before relying on them.</li>
+    <li>The unresolved US rare-earths/critical-minerals legal and trade backdrop (DTR/USC litigation; possible Chinese export retaliation against US chip controls) remains a live overhang for ARR, MGU and the broader sector.</li>
+    <li>MKR's suspension and NHE's still-unresolved halt (lifts by Thu 31 Dec at the latest) are both event risks that could resolve with no advance warning of direction.</li>
+  </ul>
+</div>
+
+<footer>
+  <p><strong>Sources (primary):</strong></p>
+  <ul class="sources">
+    <li><a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a> — fetched ~3:45pm AEDT (covers lodgements to ~3:43pm)</li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789tpfxy4yzy6.pdf">Melbana Energy — Response to ASX Price Query, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789rrps2ycrcf.pdf">ASX Supervision — Manuka Resources Suspension from Quotation, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789njv3mtztw5.pdf">Magnum Mining &amp; Exploration — Piracanjuba Maiden Rare Earth Resource, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789yfsh3k9ygp.pdf">DeSoto Resources — Amended Announcement / High-Grade Auger Results, 29 Dec 2026</a></li>
+    <li><a href="https://announcements.asx.com.au/asxpdf/20261229/pdf/0789yxwbxpqvz9.pdf">Alara Resources — 75th Copper Concentrate Shipment, 29 Dec 2026</a></li>
+    <li><a href="https://stockhead.com.au/news/lunch-wrap-asx-keeps-the-barbie-sizzling-as-cuba-rattles-markets">Stockhead — Lunch Wrap: ASX keeps the barbie sizzling as Cuba rattles markets</a></li>
+    <li><a href="https://www.usnews.com/news/world/articles/2026-12-28/trump-says-us-struck-military-targets-in-cuba-destroyed-weapons">US News — Trump Says US Struck Military Targets in Cuba, Destroyed Weapons</a></li>
+    <li><a href="https://www.militarytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/">Military Times — Trump says US hit military targets in Cuba</a></li>
+    <li><a href="https://cnbc.com/2026/12/28/oil-futures-stabilize-after-us-strike-on-cuba.html">CNBC — Oil prices edge lower, shaking off U.S. strike on Cuba</a></li>
+    <li>Prior reports: <code>reports/2026-12-29/0815_sweep.md</code>, <code>reports/2026-12-29/0935_full.md</code>, <code>reports/2026-12-29/1015_sweep.md</code>, <code>reports/2026-12-29/1233_sweep.md</code></li>
+  </ul>
+</footer>
+
+</body>
+</html>
