@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Afternoon Catalyst Report — 30 December 2026</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eafaf0;
+    --red: #c0392b;
+    --red-bg: #fdecea;
+    --amber: #a9690a;
+    --amber-bg: #fdf3e0;
+    --border: #d8dde3;
+    --muted: #5b6673;
+    --head-bg: #0f2740;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1d2530;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 2.5rem 1rem;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    padding: 2.5rem 3rem 3rem;
+  }
+  h1 {
+    font-size: 1.7rem;
+    color: var(--head-bg);
+    margin-bottom: 0.3rem;
+    border-bottom: 3px solid var(--head-bg);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    color: var(--head-bg);
+    margin-top: 2.5rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.4rem;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.4rem;
+    color: #142133;
+  }
+  .meta {
+    background: #f0f3f6;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    font-size: 0.92rem;
+    margin-bottom: 1.5rem;
+  }
+  .meta p { margin: 0.25rem 0; }
+  .disclaimer {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+    border-left: 3px solid var(--border);
+    padding-left: 0.8rem;
+    margin: 1.2rem 0 1.8rem;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.88rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--head-bg);
+    color: #fff;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: #f7f9fb; }
+
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1.2rem 0 1.8rem;
+    background: #fafbfc;
+  }
+  .catalyst.dir-green { border-left-color: var(--green); }
+  .catalyst.dir-red { border-left-color: var(--red); }
+  .catalyst.dir-amber { border-left-color: var(--amber); }
+  .catalyst h3 { margin-top: 0; }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    margin-left: 0.4rem;
+    vertical-align: middle;
+  }
+  .badge.green { background: var(--green-bg); color: var(--green); }
+  .badge.red { background: var(--red-bg); color: var(--red); }
+  .badge.amber { background: var(--amber-bg); color: var(--amber); }
+  .score {
+    font-weight: 700;
+    color: var(--head-bg);
+  }
+  .fieldlabel { font-weight: 600; color: var(--head-bg); }
+  ul.risks { margin: 0.3rem 0 0.6rem 1.2rem; }
+  .carryover {
+    background: #f0f3f6;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.9rem 1.2rem;
+    margin: 0.7rem 0;
+    font-size: 0.92rem;
+  }
+  .watchlist-group {
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1rem 0;
+  }
+  .watchlist-group.high { background: var(--red-bg); border: 1px solid #f3c6c0; }
+  .watchlist-group.watch { background: var(--amber-bg); border: 1px solid #f0dca8; }
+  .watchlist-group.avoid { background: #eceef0; border: 1px solid var(--border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 0.4rem 0 0.2rem 1.2rem; }
+  .research-item {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1rem 0;
+    background: #fafbfc;
+  }
+  .research-item h3 { margin-top: 0; }
+  .final-box {
+    background: var(--head-bg);
+    color: #fff;
+    border-radius: 8px;
+    padding: 1.3rem 1.5rem;
+    margin-top: 2rem;
+  }
+  .final-box h2 { color: #fff; border-bottom: 2px solid rgba(255,255,255,0.3); }
+  .final-box ol, .final-box ul { margin: 0.5rem 0 1rem 1.2rem; }
+  .final-box a { color: #a9d4ff; }
+  .sources {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 2rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+  }
+  .sources a { color: #2c6ea8; }
+  code { background: #eef1f4; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+  a { color: #2c6ea8; }
+  .nv { color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>ASX Afternoon Catalyst Report</h1>
+
+<div class="meta">
+  <p><strong>Date:</strong> Wednesday 30 December 2026</p>
+  <p><strong>Scan time:</strong> ~3:45pm AEDT (Melbourne), ahead of the ~4:00pm close</p>
+  <p><strong>Announcements reviewed:</strong> 189 items on the ASX today's-announcements feed (7:47am–3:43pm AEDT), plus primary-document reads for every item judged potentially material</p>
+  <p><strong>Material announcements found:</strong> 9 candidates scored into Section 1</p>
+  <p><strong>High-priority candidates:</strong> NVX (Event of Default), NXT/GMG (Ackland–NEXTDC standoff escalation), ARN (Kameelburg retraction)</p>
+  <p><strong>Carried over vs new:</strong> ECH/CTP/CUE (Palm Valley) and TEA (ABC Group completion) were covered in full in the 9:35am report and had no significant new development by this scan — only briefly recapped here. Everything else in Section 1 is new since 9:35am, or is a material resolution of an item earlier reports flagged as unverified.</p>
+</div>
+
+<p class="disclaimer">This is a research/screening tool only — not financial advice. Nothing below is a recommendation to buy, sell, enter or short any security. Facts are separated from interpretation and speculation throughout; where a detail could not be independently verified, it is marked <strong>&ldquo;Not verified.&rdquo;</strong></p>
+
+<h2>Section 1 — Top Catalysts (ranked)</h2>
+
+<div class="catalyst dir-red">
+<h3>1. NVX — Novonix — Event of Default on Yorkville convertible debentures <span class="badge red">🔴 Negative</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 11:35am AEDT ("Yorkville Funding Agreement") &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Debt / Litigation-adjacent (default) &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Yes</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">73/100</span> — Materiality 22/25, Surprise 14/20, Financial impact 17/20, Sector support 3/10, Liquidity 7/10, Technical 6/10 (unverified methodology), Freshness 3/5</p>
+<p><span class="fieldlabel">Why it matters:</span> Novonix failed to make a US$7m amortisation payment to Yorkville (YA II PN, Ltd) due 21 December 2026, and the grace period lapsed today without cure — a formal Event of Default. Interest jumps from 5% to 18% p.a. From 20 January 2027, Yorkville can demand immediate repayment of the full US$15.9m outstanding balance, or convert it into NVX shares at 80% of the lowest 10-day VWAP — a toxic/death-spiral conversion mechanic that would be heavily dilutive at current depressed prices.</p>
+<p><span class="fieldlabel">What changed:</span> This is the formal default declaration, harder than the September/October 2026 "amortisation event" disclosures. Per TradingView screener data (methodology not independently re-verified), NVX traded down ~27.3% intraday on elevated relative volume (~11.74x, traded value ~A$1.29m).</p>
+<p><span class="fieldlabel">Financial impact:</span> Company-reported cash of US$20.8m (~A$32m) gives runway to roughly June 2027 under normal operation, shortening to around mid-January 2027 if Yorkville forces full cash repayment. Conversion at 80% of VWAP would be materially dilutive.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Negative surprise — an actual default declaration with rate step-up and dilutive-conversion optionality now live is a harder, more immediate risk than the market had been pricing via earlier amortisation-event disclosures.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Battery-materials/anode names under broad pressure this year on weak end-demand and financing stress; this is company-specific but reinforces a sector-wide financing-risk narrative.</p>
+<p><span class="fieldlabel">Technical context:</span> TradingView screener shows −27.3% on elevated relative volume; <span class="nv">not independently cross-checked against a second quote source.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>If Yorkville elects conversion, expect material near-term dilution.</li>
+  <li>If cash repayment is demanded, runway compresses sharply (~mid-Jan 2027), raising going-concern questions absent fresh funding.</li>
+  <li>Broker/analyst downgrades likely once desks digest the filing.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any remediation filing from Novonix; how Yorkville's position is reported ahead of 20 January 2027; further price/volume follow-through into the close.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183435), primary PDF read in full; prior sweep <code>reports/2026-12-30/1239_sweep.md</code></p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>2. NXT (GMG-adjacent) — NEXTDC / Ackland (Goodman Group &amp; Digital Realty) — Public escalation of rejected proposal <span class="badge amber">🟡 Two-sided</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 10:27am AEDT (lodged under GMG) &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Strategic review / Takeover-adjacent activism &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Not asterisked, but a high-profile live contest</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">53/100</span> — Materiality 16/25, Surprise 8/20, Financial impact 10/20, Sector support 6/10, Liquidity 8/10, Technical <span class="nv">Not verified</span>/10, Freshness 5/5</p>
+<p><span class="fieldlabel">Why it matters:</span> Ackland Investments (the 50/50 Goodman Group / Digital Realty vehicle holding ~19.9% of NEXTDC) wrote to the NEXTDC Board on 26 December 2026 proposing a collaborative arrangement — explicitly not a change-of-control bid. Today's filing confirms the Board rejected/declined to engage meaningfully, and discloses Ackland's letter publicly, escalating a stake-building standoff into a public pressure campaign. Ackland states it does not currently intend a takeover offer.</p>
+<p><span class="fieldlabel">What changed:</span> First public exchange of substantive letters in the dispute — a genuine escalation in tone, though no new stake purchase, bid, or control premium was announced today.</p>
+<p><span class="fieldlabel">Financial impact:</span> Not quantified today. Earlier secondary reporting implied a multi-billion-dollar overall valuation context <span class="nv">(not independently re-verified against a primary source).</span></p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Low-to-moderate — the Board's resistance was already signalled; today mainly confirms that stance held after direct engagement.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Data-centre/AI-infrastructure consolidation is a live 2026 theme; an unresolved activist overhang at NXT is genuinely two-sided — optionality on a future higher offer vs. prolonged uncertainty.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Genuine two-way risk: eventual all-shareholder offer (upside) vs. persistent overhang with no near-term catalyst.</li>
+  <li>FIRB and bank-custody mechanics mean the 19.9% figure may not be straightforwardly votable.</li>
+  <li>Competitive-conflict concerns raised by the NEXTDC Board could harden its position further.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any further NXT or Ackland filing; NXT/GMG price and volume reaction.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183418), primary PDF read in full; background: <a href="https://w.media/nextdc-pushes-back-against-goodman-and-digital-realty-as-stake-reaches-19-9/" target="_blank">w.media</a>, <a href="https://www.mingtiandi.com/real-estate/data-centres/nextdc-pushes-back-as-goodman-digital-realty-boost-stake/" target="_blank">Mingtiandi</a></p>
+</div>
+
+<div class="catalyst dir-red">
+<h3>3. ARN — Aldoro Resources — Retraction of value/margin language on Kameelburg assay release <span class="badge red">🔴 Negative</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 9:17am AEDT — content now read in full, resolving the 9:35am report's flagged gap &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Other (compliance/disclosure retraction) &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Yes</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">47/100</span> — Materiality 16/25, Surprise 15/20, Financial impact 8/20, Sector support 4/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 4/5</p>
+<p><span class="fieldlabel">Why it matters:</span> The 23 December 2026 Kameelburg DD003D assay release used value-laden language — "materially lifting starter-pit ore value per tonne," "high-margin starter feed," "highest-margin path to early cash flow" — and referred to "ore." Today's filing formally <strong>retracts</strong> those value/margin/cash-flow statements, as Aldoro has not yet published a technical/financial scoping or feasibility study under ASX Listing Rule 5.17, and JORC Code Clause 51 restricts in-situ/in-ground financial valuations. "Ore" references are reclassified as "mineralisation," with no implied JORC Ore Reserve.</p>
+<p><span class="fieldlabel">What changed:</span> Plausibly a compliance-driven retraction, most likely prompted by an ASX query <span class="nv">(not explicitly confirmed in the filing — an inference, not a verified fact).</span> Underlying assay/drilling data are explicitly stated unchanged; only the commercial-value framing is withdrawn.</p>
+<p><span class="fieldlabel">Financial impact:</span> Not quantified; no resource/reserve change, but any valuation uplift investors attributed to the 23 December "high-margin" language should be discounted.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Clear negative surprise — a public retraction of a recent release's central value claims, following a strong run of positive assay headlines.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Niobium/REE names have run hard on critical-minerals tailwinds in December; this retraction is a reminder of real disclosure risk around promotional framing of early-stage results.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Reputational/credibility risk for future Aldoro announcements.</li>
+  <li>Possible read-through to how the market treats similar value-per-tonne language from other niobium/REE juniors this cycle.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> ARN price/volume reaction relative to its December run; any further ASX correspondence or company follow-up.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183372), primary PDF read in full; prior report <code>reports/2026-12-30/0935_full.md</code></p>
+</div>
+
+<div class="catalyst dir-red">
+<h3>4. SER — Strategic Energy Resources — Canobie drill results confirmed disappointing <span class="badge red">🔴 Negative</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 9:56am AEDT — content now read in full &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Exploration &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Yes</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">42/100</span> — Materiality 14/25, Surprise 14/20, Financial impact 6/20, Sector support 5/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 3/5</p>
+<p><span class="fieldlabel">Why it matters:</span> SER's Canobie project is an IOCG copper-gold farm-in with Fortescue (earning up to 80% for $8m over six years), run under an "Ernest Henry 2.0" thesis. Results: best intercept at Alcala only 1m @ 1.25% Cu, 0.23g/t Au; Charcoal Bore returned no significant copper, best 2m @ 0.27g/t Au. The MD is quoted saying targets "did not return the widths and grades we were looking for."</p>
+<p><span class="fieldlabel">What changed:</span> The headline was neutral, but the content is a clear miss against the stated exploration thesis.</p>
+<p><span class="fieldlabel">Financial impact:</span> Not quantified; early-stage, no resource defined — no direct balance-sheet impact, but weakens the thesis underpinning continued Fortescue farm-in spend.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Negative — management's own language is an explicit admission of a below-expectation outcome.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Copper exploration broadly supported by electrification themes; individual drill misses assessed on their own merits.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Further negative read-through if Fortescue scales back future farm-in spend.</li>
+  <li>Narrow, low-grade results at two separate targets raise questions about the IOCG thesis specifically at Canobie.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Fortescue commentary on continued farm-in intent; SER's next target-generation update.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183406), primary PDF read in full; prior sweep <code>reports/2026-12-30/1239_sweep.md</code></p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>5. RLG — RooLife Group — Record Q1 FY2027 revenue and cash receipts <span class="badge green">🟢 Positive (framing caveat)</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 3:43pm AEDT &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Guidance (informal) / Other &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Not asterisked</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">38/100</span> — Materiality 12/25, Surprise 10/20, Financial impact 8/20, Sector support 4/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 4/5</p>
+<p><span class="fieldlabel">Why it matters:</span> RooLife reports unaudited Q1 FY2027 revenue of $7.9m — 80% of all of FY2026's $9.9m revenue in one quarter — and cash receipts of $4.8m, up 884% on Q1 FY2026. Annualised staff/director costs are down ~$250,000, and renewable-energy subsidiary Aurora's commercial model is highlighted.</p>
+<p><span class="fieldlabel">What changed:</span> A non-statutory "shareholder letter," not a formal Appendix 4C or 4D/4E result — the underlying figures were largely already disclosed across July–October; today's value-add is the consolidated framing and the specific cash-receipts growth figure.</p>
+<p><span class="fieldlabel">Financial impact:</span> If the unaudited $7.9m holds through audit, a materially higher run-rate than FY2026's full-year $9.9m — but unaudited and company-authored.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Low-to-moderate — framed as building on already-disclosed quarters; promotional language warrants some discount.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Small-cap consumer/renewables story; not a sector-wide catalyst.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Figures unaudited, self-reported, non-mandated format.</li>
+  <li>Aurora's commercial model is described as newly established, not yet contracted/revenue-generating.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> The formal Appendix 4C to confirm cash-receipt figures; any Aurora contract announcements.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183490), primary PDF read in full</p>
+</div>
+
+<div class="catalyst dir-red">
+<h3>6. SP3 — Spectur — Non-renounceable entitlement offer <span class="badge red">🔴 Dilutive</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 1:52pm AEDT &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Capital raising &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Yes</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">36/100</span> — Materiality 12/25, Surprise 10/20, Financial impact 10/20, Sector support 3/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 4/5</p>
+<p><span class="fieldlabel">Why it matters:</span> Spectur is raising up to ~$1,996,429 via a 4-for-5 non-renounceable entitlement offer at $0.006/share, fully underwritten by Henslow — a large proportional raise relative to the existing share base.</p>
+<p><span class="fieldlabel">What changed:</span> New capital-raising event, not previously flagged today.</p>
+<p><span class="fieldlabel">Financial impact:</span> Up to ~$2.0m before costs; meaningful dilution given the 4:5 ratio, though full underwriting removes completion risk.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> <span class="nv">Not verified</span> whether pre-flagged via a trading halt — none was identified on today's feed, so this may be the first public disclosure.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Small-cap IoT/camera-hardware name; sub-cent capital raisings are common in the microcap segment into year-end.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Significant dilution at a very low pre-raise valuation.</li>
+  <li>Underwriter fee/economics not disclosed in the excerpt reviewed.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> SP3 price reaction; take-up rates as the offer (closing 15 January 2027) progresses.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183465), primary Offer Document read in part</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>7. RKT — RocketDNA — BMA framework confirmed non-binding, no minimum spend <span class="badge amber">🟡 Downgraded</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 9:13am AEDT (original); terms now confirmed via primary document &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Contract (resolved, downgraded) &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Yes</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">32/100</span> (revised down from the morning's conservative 50/100 placeholder) — Materiality 8/25, Surprise 12/20, Financial impact 4/20, Sector support 5/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 3/5</p>
+<p><span class="fieldlabel">Why it matters:</span> The primary filing confirms the three-year BMA framework sets standing terms and an agreed rate schedule, but is explicitly <strong>non-exclusive, has no minimum spend</strong>, and does not commit BMA to issue any purchase orders or future work. Revenue depends entirely on orders BMA chooses to place — functionally similar to the prior ad-hoc PO arrangement, not the step-change the headline implied.</p>
+<p><span class="fieldlabel">What changed:</span> Resolves the morning report's explicitly conservative score; a modest negative surprise relative to the framing, roughly neutral relative to the pre-existing relationship.</p>
+<p><span class="fieldlabel">Financial impact:</span> Not quantified and inherently unpredictable — BMA retains full discretion over volume and timing.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Negative relative to the headline's implied structural upgrade.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Mining-services automation/drone theme remains supportive generally, but this announcement alone does not de-risk RKT's revenue profile.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Investors reading "three-year framework agreement" as a binding win should recalibrate.</li>
+  <li>Actual order flow — not the framework itself — is what to watch.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any near-term purchase order issued under the new framework.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183369), primary PDF read in full; prior report <code>reports/2026-12-30/0935_full.md</code></p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>8. GEN — Genmin — Placement proceeding; due diligence condition satisfied <span class="badge green">🟢 Positive resolution</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 9:45am AEDT — resolves the 9:35am report's flagged binary outcome &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Capital raising (resolved) &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Not asterisked today</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">28/100</span> — Materiality 10/25, Surprise 5/20, Financial impact 6/20, Sector support 4/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 3/5</p>
+<p><span class="fieldlabel">Why it matters:</span> The A$2.56m Renuka Energy Industries placement — delayed after a "material adverse matter" re the Baniaka permit — has satisfied its due diligence condition. Revised issue date: 6 January 2027. The deal is proceeding, not lapsing.</p>
+<p><span class="fieldlabel">What changed:</span> Resolves the genuine binary uncertainty flagged this morning; outcome is the positive branch.</p>
+<p><span class="fieldlabel">Financial impact:</span> A$2.56m secured for Baniaka development and working capital as originally intended.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Low — this is the "deal proceeds" outcome management had expressed confidence in.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Small-cap iron ore developer financing conditions remain a live theme into year-end.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>The underlying Baniaka permit matter that triggered the delay is not itself resolved by today's filing.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Confirmation of the 6 January 2027 allotment; further commentary on the Baniaka permit issue.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183390), primary Appendix 3B read in part</p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>9. ICE — icetana — $207,000 order from Millennium Services Group <span class="badge green">🟢 Positive</span></h3>
+<p><span class="fieldlabel">Announcement time:</span> 12:50pm AEDT &nbsp;|&nbsp; <span class="fieldlabel">Catalyst type:</span> Contract &nbsp;|&nbsp; <span class="fieldlabel">Price-sensitive:</span> Yes</p>
+<p><span class="fieldlabel">Catalyst Score:</span> <span class="score">27/100</span> — Materiality 6/25, Surprise 8/20, Financial impact 4/20, Sector support 5/10, Liquidity <span class="nv">Not verified</span>/10, Technical <span class="nv">Not verified</span>/10, Freshness 4/5</p>
+<p><span class="fieldlabel">Why it matters:</span> icetana AI received a further $207,000 order (billed annually as SaaS over three years) from Millennium Services Group for Antara Core — the company's fourth commercial sale of this product. Millennium's majority owner, SoftBank Robotics, is also icetana's strategic partner and significant shareholder.</p>
+<p><span class="fieldlabel">What changed:</span> New, incremental order under an existing, growing channel relationship.</p>
+<p><span class="fieldlabel">Financial impact:</span> Small (~$69,000/year average), but recurring SaaS revenue via a strategically aligned channel is a modest positive data point.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Low — consistent with an already-disclosed, expanding relationship.</p>
+<p><span class="fieldlabel">Market/sector context:</span> AI-driven physical-security software is a thematically supported niche; company-specific here.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p class="fieldlabel">Key risks:</p>
+<ul class="risks">
+  <li>Small-cap microcap liquidity; single-order lumpiness, not an established run-rate on its own.</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Further Antara Core sales through the Millennium/SoftBank channel.</p>
+<p><span class="fieldlabel">Sources:</span> ASX today's announcements (idsId 03183449), primary PDF read in full</p>
+</div>
+
+<h3>Carried over from the 9:35am full report — no significant new development</h3>
+<div class="carryover">
+<p><strong>ECH / CTP / CUE (Palm Valley PV-15 — no productive flow):</strong> No further update since the 9:35am report (<code>reports/2026-12-30/0935_full.md</code>, Section 1 #1). Well remains shut in, rig released; no cost/reserves write-off disclosed as of this scan.</p>
+<p><strong>TEA (Tasmea — ABC Group acquisition completion):</strong> No further update since the 9:35am report (Section 1 #2). Completion stands as reported this morning.</p>
+<p><strong>HAS (Hastings Technology Metals — unexplained +31.6% move, first flagged in the 12:39pm sweep):</strong> Remains unexplained. No ASX announcement was found for HAS today, and no dated news for 30 December 2026 was found. <strong>Flagged as an open item, not resolved.</strong></p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+<tr><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>No trading halts were identified on the ASX today's-announcements feed for 30 December 2026 (189 items reviewed, 7:47am–3:43pm). The ASX's dedicated halts page could not be retrieved directly (404 on the URL attempted), and a web search for halts on this date returned only halts already resolved from 15–23 December (CPV, GAS, JGH, OB1, EMD, PPY, DWG). Absence from the main feed is treated as reasonably reliable given no "Trading Halt" headline appeared in 189 items, but the dedicated halts register itself was not independently cross-checked.</td></tr>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<table>
+<tr><th>Ticker</th><th>Result</th><th>Guidance</th><th>Surprise</th><th>Potential impact</th></tr>
+<tr><td>RLG</td><td>Unaudited Q1 FY2027 revenue $7.9m (= 80% of FY2026 full-year revenue); cash receipts $4.8m, up 884% on Q1 FY2026</td><td>No formal forward figure; informal "significant progress" framing</td><td>Low-moderate — builds on already-disclosed strong quarters; unaudited, self-reported</td><td>See Section 1, #5</td></tr>
+<tr><td>TEA</td><td>N/A — carried over, no new result today</td><td>~14% FY27 EPS accretion from ABC Group (secondary-source, not verified)</td><td>Already assessed in the 9:35am report</td><td>No update</td></tr>
+</table>
+<p>No Appendix 4E/4D full-year or half-year results were identified on today's feed — consistent with the holiday-period reporting lull.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+<tr><td>SP3</td><td>Up to ~$1,996,429</td><td>$0.006/share</td><td><span class="nv">Not verified</span> vs last close</td><td>4 new shares for every 5 held (large proportional dilution)</td><td>Not disclosed in excerpt reviewed</td><td>Fully underwritten by Henslow (removes completion risk) but large dilution ratio at a sub-cent price; no prior trading halt identified</td></tr>
+<tr><td>GEN</td><td>A$2.56m (resolved — proceeding)</td><td>A$0.004/share</td><td><span class="nv">Not verified</span></td><td>640m new shares; subscriber to hold ~19.9% post-completion (secondary source)</td><td>Baniaka development, working capital</td><td>See Section 1, #8 — financing resolved positively; underlying permit matter not itself resolved</td></tr>
+<tr><td>NVX</td><td>N/A (debt, not equity) — dilution risk flagged</td><td>Conversion at 80% of lowest 10-day VWAP if Yorkville elects to convert post-default</td><td>N/A</td><td>Potentially material share-count dilution if US$15.9m balance is converted</td><td>N/A — existing debt facility</td><td>See Section 1, #1 — the largest dilution/financing risk flagged today</td></tr>
+</table>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+<tr><td>SER</td><td>Copper-gold (IOCG)</td><td>Canobie: best 1m @ 1.25% Cu, 0.23g/t Au (Alcala); no significant Cu at Charcoal Bore, best 2m @ 0.27g/t Au</td><td>Moderate-low; explicit management admission of below-expectation result</td><td>See Section 1, #4</td></tr>
+<tr><td>ARN</td><td>Niobium/REE</td><td>Retraction of value/margin language on 23 Dec assay release; underlying assay data unchanged</td><td>Moderate; compliance/disclosure negative, not a resource/reserve change</td><td>See Section 1, #3</td></tr>
+<tr><td>ROG</td><td>Natural gas (Cooper Basin)</td><td>Santos (operator, 80%) commenced stimulation of Yarrow 4 and 5 on 30 Dec; Yarrow North 1 to follow; no production test yet</td><td>Low-moderate; program-progress milestone, not a result</td><td>New today (1:38pm); watch for the next update when flowback begins</td></tr>
+<tr><td>ECH/CTP/CUE</td><td>Natural gas</td><td>Carried over — no update</td><td>High for ECH/CUE, moderate for CTP</td><td>See carryover note and <code>reports/2026-12-30/0935_full.md</code></td></tr>
+</table>
+<p><strong>Non-ASX-native catalyst check (US court/regulatory):</strong> Repeated the standing search for US federal court/agency action affecting ASX-listed critical-minerals or resource names. No new development beyond the already-reported 22 December Federal Court ruling (US1 Critical Minerals v Dateline Resources) and the pre-existing Ninth Circuit stay-motion matter on Dateline's Colosseum project injunction — both carried forward, nothing new found this scan.</p>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<table>
+<tr><th>Theme</th><th>Read</th><th>Note</th></tr>
+<tr><td>AUD/USD</td><td>NEUTRAL</td><td>Could not obtain a dated 30 Dec 2026 quote — search returned undated snapshots spanning ~0.65–0.72. <span class="nv">Not verified.</span> No change from the 9:35am report's characterisation of thin holiday trade.</td></tr>
+<tr><td>US Fed FOMC minutes</td><td>WATCH — NOT YET FIRED</td><td>Per a dated calendar source, due 19:00 GMT / 14:00 EST 30 Dec — ~6:00am AEDT 31 December, i.e. <strong>after today's ASX close.</strong> A watch item for tomorrow, not today.</td></tr>
+<tr><td>Iron ore (62% Fe fines)</td><td>SLIGHTLY NEGATIVE, drifting lower</td><td>Most recent dated reference ~US$89.6/dmt as at 18 Dec (one aggregator); a competing source cites ~US$87.6/t as at 17 Dec. No 19–31 Dec figure found — latest point is ~12 days stale. Relevant to GEN.</td></tr>
+<tr><td>ASX 200 / Wall Street overnight</td><td>NOT VERIFIED</td><td>Could not retrieve a verified ASX 200 close for 30 Dec 2026 or an overnight Wall Street close. Most recent dated reference: Christmas Eve 2026 close (above 9,000, +0.65%). Do not infer today's direction from this gap.</td></tr>
+<tr><td>Gold</td><td>NOT VERIFIED</td><td>No dated December 2026 gold price point found, consistent with the 9:35am report.</td></tr>
+<tr><td>Data-centre/AI infrastructure theme</td><td>SUPPORTED, with an idiosyncratic overhang</td><td>The Ackland/NEXTDC standoff is company-specific, but sits within a broadly supportive 2026 data-centre capacity theme.</td></tr>
+</table>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group high">
+<h3>🔥 High Priority</h3>
+<ul>
+  <li><strong>NVX</strong> — Formal Event of Default on Yorkville debentures; rate step-up and dilutive-conversion mechanism now live.</li>
+  <li><strong>NXT / GMG</strong> — Public escalation of the Ackland proposal rejection; genuinely two-sided, large-cap.</li>
+  <li><strong>ARN</strong> — Compliance retraction of value/margin language following a run of positive headlines.</li>
+</ul>
+</div>
+
+<div class="watchlist-group watch">
+<h3>👀 Watch</h3>
+<ul>
+  <li><strong>SER</strong> — Confirmed disappointing Canobie drill results; early-stage, but weakens the near-term thesis.</li>
+  <li><strong>RLG</strong> — Strong unaudited Q1 figures, but self-reported and non-statutory.</li>
+  <li><strong>SP3</strong> — Large proportional dilution via entitlement offer; underwritten, so completion risk is low.</li>
+  <li><strong>RKT</strong> — Contract terms resolved as non-binding/no minimum spend; downgrade expectations.</li>
+  <li><strong>GEN</strong> — Placement proceeding; underlying Baniaka permit issue still unresolved.</li>
+  <li><strong>ICE</strong> — Small but genuine recurring-revenue contract win.</li>
+  <li><strong>HAS</strong> — Unexplained price move carried over from the 12:39pm sweep; still no announcement found.</li>
+</ul>
+</div>
+
+<div class="watchlist-group avoid">
+<h3>⚠️ Avoid-Low Priority</h3>
+<ul>
+  <li><strong>ECH / CTP / CUE / TEA</strong> — No new information since the 9:35am full report.</li>
+  <li><strong>BUS</strong> — Routine board-change announcement following a general meeting; administrative.</li>
+  <li><strong>ILA</strong> — Response to an ASX price query; no undisclosed material information; points to a pending, unresolved Galidesivir Marburg dose-optimisation readout.</li>
+  <li>Routine LIC/ETF distribution notices, buy-back updates, director's-interest notices, cleansing notices and quotation applications — administrative, not catalysts.</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<div class="research-item">
+<h3>1. NVX (Novonix — Event of Default)</h3>
+<p><strong>Why it made the list:</strong> The clearest, most consequential negative catalyst of the day — a formal default with a live dilutive-conversion mechanism and a materially shortened funding runway under a cash-demand scenario.</p>
+<p><strong>What the market may be reacting to:</strong> The transition from "amortisation event" (cash repayment, already seen twice) to a harder "Event of Default" status with rate step-up and conversion optionality now live.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> Confirmation of which path Yorkville takes after 20 January 2027 (cash demand vs. discounted-VWAP conversion) would resolve the dilution-vs-liquidity question.</p>
+<p><strong>Biggest risk to this research:</strong> The TradingView-sourced price move was not independently cross-checked against a second quote source.</p>
+<p><strong>What to monitor:</strong> Any Novonix remediation announcement; the 20 January 2027 date; the next quarterly cash-flow report.</p>
+</div>
+
+<div class="research-item">
+<h3>2. NXT / GMG (Ackland–NEXTDC standoff)</h3>
+<p><strong>Why it made the list:</strong> A public, large-cap corporate-control-adjacent dispute reaching a new, more confrontational stage, with genuinely two-sided implications for NXT shareholders.</p>
+<p><strong>What the market may be reacting to:</strong> The Board's continued refusal to engage, set against Ackland's public reiteration that it does not (yet) intend a formal takeover offer.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> A subsequent all-shareholder offer would confirm the "optionality" read; continued stalemate with no further stake growth would support the "overhang" read.</p>
+<p><strong>Biggest risk to this research:</strong> The FIRB/bank-custody mechanics around the 19.9% stake's votability were not independently verified and could materially affect Ackland's practical leverage.</p>
+<p><strong>What to monitor:</strong> Any further ASX filing from either NXT or GMG/Ackland; price/volume reaction into and after the close.</p>
+</div>
+
+<div class="research-item">
+<h3>3. ARN (Aldoro Resources — Kameelburg retraction)</h3>
+<p><strong>Why it made the list:</strong> Resolves the biggest information gap flagged in the 9:35am report, and the resolution is a genuine negative — a formal retraction of value/margin claims from a recent, strongly-received release.</p>
+<p><strong>What the market may be reacting to:</strong> The gap between the 23 December release's promotional framing and today's compliance-driven walk-back of exactly that language.</p>
+<p><strong>What would confirm/invalidate the thesis:</strong> Confirmation (or denial) that this was ASX-query-driven would clarify the disclosure-risk angle; a subsequent compliant scoping study could partially rehabilitate the narrative.</p>
+<p><strong>Biggest risk to this research:</strong> Whether this was ASX-initiated or company-initiated was not confirmed — treat as open.</p>
+<p><strong>What to monitor:</strong> Any further ASX correspondence; ARN price/volume reaction; the eventual scoping/feasibility study.</p>
+</div>
+
+<div class="final-box">
+<h2>Today's 3 most important catalysts</h2>
+<ol>
+  <li><strong>NVX</strong> — Event of Default on Yorkville convertible debentures — Score 73 — Clear, unambiguous negative catalyst with a live dilutive-conversion mechanism and a materially shortened funding runway.</li>
+  <li><strong>NXT/GMG</strong> — Ackland's rejected NEXTDC proposal made public — Score 53 — Genuine escalation of a large-cap, high-profile activist standoff with two-sided implications.</li>
+  <li><strong>ARN</strong> — Kameelburg value/margin language retracted — Score 47 — A negative resolution to this morning's biggest information gap, following a strong run of positive headlines.</li>
+</ol>
+
+<h2>Key market-wide risks today</h2>
+<ul>
+  <li>Verified overnight/intraday market context remains largely unavailable — no confirmed AUD/USD level, ASX 200 close, or Wall Street overnight close obtained in this scan.</li>
+  <li>US Fed December FOMC minutes are due to land after today's ASX close (~6am AEDT 31 December, not independently re-verified) — a watch item for tomorrow.</li>
+  <li>Thin holiday liquidity generally, which can exaggerate price reactions to all of today's catalysts, NVX's large move included.</li>
+  <li>NVX dilution/default mechanics are time-sensitive — the 20 January 2027 date is a hard marker; today's move is the start of a process, not its conclusion.</li>
+  <li>Several items remain genuinely unresolved (HAS's unexplained move; the FIRB/votability nuance in the NXT/Ackland stake) — flagged explicitly rather than guessed at.</li>
+</ul>
+</div>
+
+<div class="sources">
+<p><strong>Sources (general):</strong></p>
+<p><a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do" target="_blank">ASX today's announcements</a> — checked ~3:45pm AEDT, 30 December 2026 (189 items, 7:47am–3:43pm)</p>
+<p>Prior reports today: <code>reports/2026-12-30/0815_sweep.md</code>, <code>reports/2026-12-30/0935_full.md</code>, <code>reports/2026-12-30/1015_sweep.md</code>, <code>reports/2026-12-30/1239_sweep.md</code></p>
+<p>Individual primary-document and secondary sources cited inline above.</p>
+</div>
+
+</div>
+</body>
+</html>
