@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ASX Afternoon Catalyst Report — 31 December 2026</title>
+<style>
+  :root {
+    --green: #1a7f37;
+    --green-bg: #eafaf0;
+    --red: #c0392b;
+    --red-bg: #fdecea;
+    --amber: #a9690a;
+    --amber-bg: #fdf3e0;
+    --border: #d8dde3;
+    --muted: #5b6673;
+    --head-bg: #0f2740;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1d2530;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 2.5rem 1rem;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    padding: 2.5rem 3rem 3rem;
+  }
+  h1 {
+    font-size: 1.7rem;
+    color: var(--head-bg);
+    margin-bottom: 0.3rem;
+    border-bottom: 3px solid var(--head-bg);
+    padding-bottom: 0.6rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    color: var(--head-bg);
+    margin-top: 2.5rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.4rem;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin-top: 1.8rem;
+    margin-bottom: 0.4rem;
+    color: #142133;
+  }
+  .meta {
+    background: #f0f3f6;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    font-size: 0.92rem;
+    margin-bottom: 1.5rem;
+  }
+  .meta p { margin: 0.25rem 0; }
+  .disclaimer {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+    border-left: 3px solid var(--border);
+    padding-left: 0.8rem;
+    margin: 1.2rem 0 1.8rem;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.88rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--head-bg);
+    color: #fff;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: #f7f9fb; }
+
+  .catalyst {
+    border: 1px solid var(--border);
+    border-left-width: 6px;
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1.2rem 0 1.8rem;
+    background: #fafbfc;
+  }
+  .catalyst.dir-green { border-left-color: var(--green); }
+  .catalyst.dir-red { border-left-color: var(--red); }
+  .catalyst.dir-amber { border-left-color: var(--amber); }
+  .catalyst h3 { margin-top: 0; }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    margin-left: 0.4rem;
+    vertical-align: middle;
+  }
+  .badge.green { background: var(--green-bg); color: var(--green); }
+  .badge.red { background: var(--red-bg); color: var(--red); }
+  .badge.amber { background: var(--amber-bg); color: var(--amber); }
+  .score {
+    font-weight: 700;
+    color: var(--head-bg);
+  }
+  .fieldlabel { font-weight: 600; color: var(--head-bg); }
+  ul.risks { margin: 0.3rem 0 0.6rem 1.2rem; }
+  .carryover {
+    background: #f0f3f6;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.9rem 1.2rem;
+    margin: 0.7rem 0;
+    font-size: 0.92rem;
+  }
+  .watchlist-group {
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1rem 0;
+  }
+  .watchlist-group.high { background: var(--red-bg); border: 1px solid #f3c6c0; }
+  .watchlist-group.watch { background: var(--amber-bg); border: 1px solid #f0dca8; }
+  .watchlist-group.avoid { background: #eceef0; border: 1px solid var(--border); }
+  .watchlist-group h3 { margin-top: 0; }
+  .watchlist-group ul { margin: 0.4rem 0 0.2rem 1.2rem; }
+  .research-item {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin: 1rem 0;
+    background: #fafbfc;
+  }
+  .research-item h3 { margin-top: 0; }
+  .final-box {
+    background: var(--head-bg);
+    color: #fff;
+    border-radius: 8px;
+    padding: 1.3rem 1.5rem;
+    margin-top: 2rem;
+  }
+  .final-box h2 { color: #fff; border-bottom: 2px solid rgba(255,255,255,0.3); }
+  .final-box ol, .final-box ul { margin: 0.5rem 0 1rem 1.2rem; }
+  .final-box a { color: #a9d4ff; }
+  .sources {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 2rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+  }
+  .sources a { color: #2c6ea8; }
+  code { background: #eef1f4; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.85em; }
+  a { color: #2c6ea8; }
+  .nv { color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>ASX Afternoon Catalyst Report</h1>
+
+<div class="meta">
+  <p><strong>Date:</strong> Thursday 31 December 2026</p>
+  <p><strong>Scan time:</strong> ~3:50pm AEDT (Melbourne) — note: today's ASX cash session <strong>closed early at 2:10pm AEDT</strong> ahead of the New Year's Day holiday, so this report is written just after today's (and the year's) final close, not ahead of it.</p>
+  <p><strong>Announcements reviewed:</strong> Full day's ASX feed (7:35am–3:40pm, ~290 rows), with primary-source PDF text read for 10 of today's highest-materiality items</p>
+  <p><strong>Material announcements found:</strong> 10 (prioritised below)</p>
+  <p><strong>High-priority candidates:</strong> JNS, WOW, ATR, LLC, NFL</p>
+</div>
+
+<p class="disclaimer">This is a research/screening report, not financial advice. Nothing here is a recommendation to buy, sell, enter or short any security — evidence is presented for the reader to evaluate.</p>
+
+<div class="carryover">
+<strong>What's carried vs new since the 9:35am report:</strong> Five of this morning's top items (ATR, LLC, JNS, NFL, ODY) had <strong>outcome-defining follow-up content released later today</strong> that the 9:35am report could not access (its PDF source was blocked). This afternoon's primary-source document reads resolve most of those "Not verified" gaps — in several cases the actual outcome is materially different from what the bare headline implied. Five additional items are newly identified this afternoon (WOW's revised cyber-cost disclosure, CYM's corrected halt reason, RWL, TML, NAG). PEB (Section 1 #5 this morning) is unchanged and not repeated below; see the 9:35am report for that item.
+</div>
+
+<h2>Section 1 — Top Catalysts (ranked, prioritising what's new/resolved since 9:35am)</h2>
+
+<div class="catalyst dir-red">
+<h3>1. JNS — Janus Electric Holdings — "Update on Moorebank investigation and Australian fleet stand-down" — 9:14am <span class="badge red">🔴 Negative</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Other (safety incident / operational disruption) &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">65/100</span> (Materiality 20/25, Surprise 14/20, Financial impact 14/20, Sector support 3/10, Liquidity 5/10, Technical 4/10, Freshness 5/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> This confirms and significantly extends the morning report's flagged item. Independent fire investigators have identified an <strong>early-generation Janus-manufactured battery as the likely source</strong> of the 27 December Moorebank thermal event, with preliminary findings pointing to thermal runaway in one or more cells. As a direct consequence, Janus will <strong>permanently retire all legacy Janus-manufactured batteries in its entire Australian fleet</strong> (not just Moorebank). Replacement batteries are being sourced from Microvast, with initial deliveries not expected until the <strong>March 2027 quarter</strong>, and Australian operations will resume "only following battery replacement, relevant safety assessments, required infrastructure upgrades and Board approval" — <strong>no resumption date has been set</strong>.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183625): root cause narrowed to a specific battery generation; scope confirmed as the full Australian fleet, not a single site; minimum ~3-month replacement timeline before any resumption is even possible. The company's US program (Electrovaya batteries) and the ARENA-backed Melbourne–Newcastle network project (new-generation batteries only) are both stated to be unaffected.</p>
+<p><span class="fieldlabel">Financial impact:</span> Materially negative for near-term Australian revenue — an indefinite, fleet-wide stand-down for a company whose commercial model depends on truck-swap uptime. Legacy batteries carry an estimated book value of only ~A$2m (limited direct write-off), but the revenue/customer-continuity impact is unquantified. Insurance coverage extent is still under assessment.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> A negative surprise in scope versus the 29 December "precautionary" framing — this is now a confirmed, open-ended outage with an identified cause, not a brief precaution.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Company-specific; EV/battery-swap safety has been a recurring risk theme for this name specifically (documented prior incidents). Per secondary (unverified) market commentary, JNS shares were already down ~30% in the days before today and fell a further ~1.4% today — consistent with, but not confirming, the negative reading here.</p>
+<p><span class="fieldlabel">Technical context:</span> Reported (not independently verified via live feed) ~30% decline this week, extending with today's update.</p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Customer/contract attrition risk during an open-ended outage</li>
+  <li>Insurance coverage extent still under assessment</li>
+  <li>Replacement-battery delivery timeline (March 2027) could itself slip</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any customer/partner statements on continuity; insurance recovery disclosure; regulator (Fire &amp; Rescue NSW/SafeWork) findings when released; any update on the Microvast delivery schedule.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> <a href="https://www.asx.com.au/asx/v2/statistics/todayAnns.do">ASX today's announcements</a>; JNS ASX announcement idsId 03183625 (31 Dec 2026, read directly); <a href="https://grafa.com/en/news/australia/asx-slides-0-5-on-final-day-of-2026">Grafa — ASX market wrap mentioning JNS price reaction</a> (secondary, price figures not independently verified)</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>2. WOW — Woolworths Group — "Update on Woolworths Group cyber incidents" — 9:40am <span class="badge amber">🟡 Mixed</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Other (cyber incident / operational disruption, large-cap) &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">68/100</span> (Materiality 20/25, Surprise 16/20, Financial impact 15/20, Sector support 4/10, Liquidity 9/10, Technical 0/10, Freshness 4/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> Woolworths has sharply escalated its own disclosed estimate of the financial damage from its December cyber incidents. Its 14 December update put the cumulative sales hit at <strong>~$180m</strong> (8–13 Dec). Today's update, read directly from the primary PDF, discloses the cumulative impact from <strong>8–30 December is now ~$1.0 billion</strong> (~$860m Australian Food, NZ$90m NZ Food, $80m BIG W) — more than 5x the previously disclosed figure, reflecting both a longer window and the compounding effect of the pre-Christmas demand peak coinciding with constrained availability.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified directly from the ASX PDF, idsId 03183645): cumulative sales impact figure revised sharply upward; critical systems (SAP, warehouse management, core cloud infrastructure) are now reported operational; online shopping in Australia is expected back before end of January; full systems environment restoration guided to Q3 FY27; H1 FY27 financial-impact quantification (profit/cash flow, not just sales) deferred to the February results.</p>
+<p><span class="fieldlabel">Financial impact:</span> Large in absolute dollar terms for a top-20 ASX company, though the per-announcement magnitude of <em>earnings</em> impact (as opposed to gross sales) remains undisclosed until February, and some portion will likely be insured or recovered via cost offsets.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> A negative surprise in magnitude relative to the $180m figure the market had been anchored to since mid-December — however, per secondary market commentary (not independently verified), WOW shares actually <strong>rose</strong> on the day, which would be consistent with the market reading this as "the bad news is now fully on the table and smaller than feared for H2," or as removing an overhang of uncertainty about how bad the number could get. This is a case where a large negative disclosed number does not necessarily imply a negative market reaction — treat the two as separate facts.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Company-specific; broader read-through to cyber-risk exposure and insurance costs across ASX-listed retailers with large customer databases.</p>
+<p><span class="fieldlabel">Technical context:</span> Not independently verified — secondary sources reported a ~1.3% rise on the day, but the same source showed internally inconsistent closing-price figures; treat as directional only.</p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Actual earnings/cash-flow impact (versus gross sales impact) still undisclosed</li>
+  <li>Full systems restoration not guided until Q3 FY27 — further incremental cost risk through H2</li>
+  <li>Reputational/regulatory risk from ~14 million Australian customer records reportedly affected in the underlying breach remains separate and ongoing</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> February H1 FY27 results for the quantified profit/cash-flow impact; any regulatory (OAIC) findings on the data breach; online shopping restoration progress through January.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> WOW ASX announcement idsId 03183645 (31 Dec 2026, read directly); <a href="https://stockwirex.com/asx-stock-news/consumer-staples/wow-woolworths-group-cyber-incident-update-december-2026/">prior $180m figure, 14 Dec 2026 — Stockwirex</a>; <a href="https://grafa.com/en/news/australia/woolworths-group-cyber-incidents-hit-1b">Grafa — WOW cyber update and share reaction</a> (secondary, price figures internally inconsistent — not independently verified); <code>reports/2026-12-31/1239_sweep.md</code></p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>3. ATR — Astron Corporation — "Donald Project FID update" — 8:30am <span class="badge amber">🟡 Mixed</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Strategic review / Capital raising (project finance) &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">56/100</span> (Materiality 18/25, Surprise 10/20, Financial impact 12/20, Sector support 7/10, Liquidity 4/10, Technical 0/10, Freshness 5/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> This resolves the morning report's central open question. The headline "FID Update" was <strong>not</strong> a positive FID announcement: Astron confirms the final investment decision for the Donald Project <strong>will not be made by 31 December 2026 as previously foreshadowed</strong>, and is now pushed to <strong>Q1 2027</strong> — the third slippage this year (Q2 2026 → Q3 2026 → Q1 2027). This is a negative-surprise outcome relative to the (slim) possibility of a positive FID that the morning report flagged, though it was also the more probable outcome given the repeated prior delays.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183592): FID delayed again; however, project financing has genuinely progressed — Export Finance Australia and the National Reconstruction Fund Corporation have given <strong>conditional credit approval for up to A$180m of the A$200m</strong> senior debt package, with the remaining ~A$30m commercial tranche "progressing well." Astron and offtake partner XXLG have agreed (subject to documentation) to extend the FID deadline under their HMC offtake agreement by three months to 31 March 2027, avoiding automatic termination of that agreement. Astron and JV partner Energy Fuels remain committed to first production by end-2028.</p>
+<p><span class="fieldlabel">Financial impact:</span> Mixed — removes near-term binary upside (no FID today) but reduces financing-completion risk, since 90% of the senior debt package now has conditional credit approval; the offtake agreement survives via the negotiated extension rather than lapsing.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Negative on timing (third delay), but the offtake-agreement extension and advanced financing detail are incrementally de-risking relative to a worst case (e.g., offtake agreement lapsing or financing stalling entirely).</p>
+<p><span class="fieldlabel">Market/sector context:</span> Rare earths/critical-minerals sector tailwinds continue (US policy support, Section 6).</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified this run.</span></p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>A fourth slippage cannot be ruled out given the track record</li>
+  <li>Remaining A$30m commercial lending tranche and final finance documentation not yet signed</li>
+  <li>31 March 2027 offtake deadline is now a new hard date to watch</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Finalisation of definitive finance documents; confirmation of the A$30m commercial tranche; any further update before 31 March 2027.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> ATR ASX announcement idsId 03183592 (31 Dec 2026, read directly); <code>reports/2026-12-31/0935_full.md</code></p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>4. LLC — Lendlease Group — "Lendlease announces sale of MSG North" — 8:38am <span class="badge amber">🟡 Mixed</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Capital raising / Debt (asset sale resolution), large-cap &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">60/100</span> (Materiality 18/25, Surprise 10/20, Financial impact 14/20, Sector support 4/10, Liquidity 9/10, Technical 3/10, Freshness 2/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> This resolves the morning report's open question on the exact deadline day. Lendlease has sold its MSG North (Milano Santa Giulia) interest to <strong>Intesa Sanpaolo S.p.A., Italy's largest banking group</strong> — not the original Bizzi &amp; Partners structure. Completion removes the previously flagged ~$160m of 1H FY27 funding obligations entirely. However, the sale is expected to book a <strong>pre-tax operating loss of ~$100m</strong> in FY27 (largely non-cash, reflecting write-down of the remaining $83m "Held for Sale" asset plus transaction/financing/holding costs to 31 December).</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183596): buyer identity (Intesa Sanpaolo, not Bizzi), full removal of the funding overhang, and the ~$100m loss quantified. Completion remains subject to conditions (not yet unconditional).</p>
+<p><span class="fieldlabel">Financial impact:</span> Clearly removes balance-sheet/liquidity risk (the stated strategic objective — "strengthen liquidity, simplify the Group, remove future capital obligations"), at the cost of a confirmed ~$100m non-cash-weighted loss — actually somewhat better than the ~$175m loss previously flagged in October's context, a modestly positive detail.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Timing was expected (deadline-driven); the identity of a major bank as buyer (rather than a smaller developer-led consortium) and the lower-than-previously-flagged ~$100m loss are the incremental new information.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Read-through for broader property-development balance-sheet de-risking; reported (unverified) +2.5% share reaction today is directionally consistent with the market reading this as overhang-removal outweighing the loss.</p>
+<p><span class="fieldlabel">Technical context:</span> Reported +2.5% on the day (secondary source, not independently verified via live feed).</p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Completion is still conditional, not unconditional</li>
+  <li>Full terms (cash vs non-cash consideration split) not disclosed in this announcement</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Confirmation of completion; FY27 guidance commentary incorporating the ~$100m loss.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> LLC ASX announcement idsId 03183596 (31 Dec 2026, read directly); <code>reports/2026-12-31/0935_full.md</code></p>
+</div>
+
+<div class="catalyst dir-red">
+<h3>5. NFL — Norfolk Metals — "Ciclón Copper Project – Termination of Proposed Acquisition" — 8:36am <span class="badge red">🔴 Negative</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Acquisition (termination), suspended stock &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">44/100</span> (Materiality 16/25, Surprise 8/20, Financial impact 10/20, Sector support 3/10, Liquidity 2/10, Technical 0/10, Freshness 3/5 — lower than this morning as the outcome is now confirmed rather than speculative)</p>
+<p><span class="fieldlabel">Why it matters:</span> Confirms the morning report's negative reading. The Ciclón Share Purchase Agreement has been formally terminated; Norfolk's associated minimum $75m capital raising does not proceed on this structure. Norfolk will continue progressing its Carmen Copper Project and says it is in <strong>active, ongoing discussions with a number of potential parties regarding alternative transactions</strong> that could facilitate reinstatement of its ASX-suspended securities — but explicitly states "there can be no certainty that an alternative transaction will eventuate."</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183593): termination confirmed; the company retains a right to some cost recovery under its Minera Fénix–Ciclón option agreements (amount to be determined); securities remain suspended, not reinstated.</p>
+<p><span class="fieldlabel">Financial impact:</span> Removes the Ciclón growth thesis and its associated $75m dilution overhang, but leaves Norfolk without a confirmed funded path forward; going-concern/cash-runway considerations persist pending an alternative deal.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Low — largely confirms what the headline already signalled this morning; the "alternative transactions in active discussion" language is the one incrementally new (cautiously positive optionality) detail.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Company-specific; copper sector sentiment generally supportive.</p>
+<p><span class="fieldlabel">Technical context:</span> Not applicable — stock remains suspended from trading.</p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>No certainty an alternative transaction completes</li>
+  <li>Reinstatement timeline unknown</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any announcement of an alternative transaction; reinstatement application.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> NFL ASX announcement idsId 03183593 (31 Dec 2026, read directly); <code>reports/2026-12-31/0935_full.md</code></p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>6. ODY / NMG — Odyssey Gold / New Murchison Gold — Monument proposal rejected as not superior — 9:37am <span class="badge green">🟢 Positive</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Acquisition / Takeover (deal-risk resolution) &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">46/100</span> (Materiality 14/25, Surprise 10/20, Financial impact 10/20, Sector support 4/10, Liquidity 4/10, Technical 0/10, Freshness 4/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> Resolves the deal-completion uncertainty the morning report flagged (its #6 item). ODY's board has formally determined that Monument's non-binding indicative proposal for Tuckanarra is <strong>not a Superior Proposal</strong>, and continues to unanimously recommend the existing binding ~$44.4m NMG transaction. NMG's binding agreement terms are unchanged.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183643, read in the 12:39pm sweep): board rejection of the competing proposal as not superior; existing deal reaffirmed unchanged.</p>
+<p><span class="fieldlabel">Financial impact:</span> Removes (rather than merely raises) the deal-completion risk flagged this morning — positive for certainty of the existing transaction proceeding to its targeted Feb 2027 completion.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Resolves what was a genuine open question as of 9:35am; outcome favours deal continuity.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Gold-sector M&amp;A activity remains elevated.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Monument could still revise its proposal</li>
+  <li>The processing-collaboration relationship with Odyssey's Burnakura mill could become a separate point of friction, not addressed here</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any revised Monument proposal; NMG/ODY deal completion milestones into February 2027.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> NMG/ODY ASX announcement idsId 03183643 (31 Dec 2026, read in <code>reports/2026-12-31/1239_sweep.md</code>)</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>7. CYM — Cyprium Metals — Trading Halt (Corrected) — 11:35am <span class="badge amber">🟡 Uncertain</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Trading halt / Production update (corrected disclosure) &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">38/100</span> (Materiality 10/25, Surprise 10/20, Financial impact 6/20, Sector support 4/10, Liquidity 3/10, Technical 0/10, Freshness 5/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> Corrects a specific assumption in the morning report. The 9:19am halt request was <strong>not</strong> about a capital raising, as the morning report's pattern-based inference suggested — a corrected halt notice released at 11:35am confirms CYM mis-stated the reason in its original filing and that the actual reason is a pending <strong>"material update to its Phase 1 Copper Cathode Restart project"</strong> at the Nifty Copper Complex. The halt is expected to remain until the earlier of Tuesday 5 January 2027 or release of that update.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183679): stated reason corrected from an unspecified capital-raise inference to an operational/project-update reason.</p>
+<p><span class="fieldlabel">Financial impact:</span> Not verified pending the actual update; a "material update" on a restart project could be positive (ahead of schedule, cost/grade result) or negative (delay, cost overrun) — genuinely unknown.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Corrects the morning report's speculative read; removes the capital-raising/dilution framing entirely.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Copper sentiment broadly supportive.</p>
+<p><span class="fieldlabel">Technical context:</span> Not verified; halt remains in effect.</p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Read the actual Phase 1 restart update before drawing any directional conclusion — it could go either way</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> The substantive announcement, due by 5 January 2027 at the latest.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> CYM ASX announcement idsId 03183679 (31 Dec 2026, read directly); <code>reports/2026-12-31/0935_full.md</code></p>
+</div>
+
+<div class="catalyst dir-green">
+<h3>8. RWL — Rubicon Water — "Rubicon secures a contract with Middle Rio Grande Conservancy District in the USA" — 1:25pm <span class="badge green">🟢 Positive</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Contract &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">39/100</span> (Materiality 10/25, Surprise 10/20, Financial impact 8/20, Sector support 4/10, Liquidity 3/10, Technical 0/10, Freshness 5/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> A genuinely fresh, small-cap positive catalyst with no prior flagging. Rubicon has secured a new contract to modernise part of the Middle Rio Grande Conservancy District irrigation network in New Mexico, USA — fully funded by a corporate hyperscaler's water-stewardship program, expected to contribute <strong>A$3.2m to FY27 revenue</strong>. This brings Rubicon's total new major contract wins for FY27 to date to <strong>A$22.7m</strong>, versus A$16.0m for the whole of FY26 — i.e., this year's win rate already exceeds last year's full-year total.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183726): new contract, revenue contribution quantified, and a meaningful year-over-year acceleration in corporately-funded contract wins ($9.1m of hyperscaler-funded project funding secured in FY27 to date, this being the largest single such project).</p>
+<p><span class="fieldlabel">Financial impact:</span> Modest in absolute dollar terms relative to group revenue, but the trend (FY27 wins already above FY26's full-year total, this early in the year) is the more material signal than the single contract.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Genuine positive surprise — no prior market expectation of this specific contract.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Growing addressable market in corporate water-stewardship-funded irrigation infrastructure, a theme with limited ASX-listed pure-play exposure.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Single-contract announcements of this size are not individually transformational</li>
+  <li>Execution/delivery risk on the underlying project is standard</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Further hyperscaler-funded contract announcements; FY27 order-book updates.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> RWL ASX announcement idsId 03183726 (31 Dec 2026, read directly)</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>9. TML — Timah Resources — "Completion of Acquisition of 40% Interest in Cash Horse (M) Sdn. Bhd." — 2:38pm <span class="badge amber">🟡 Neutral</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Acquisition (completion) &nbsp; <span class="fieldlabel">Price-sensitive:</span> Y &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">27/100</span> (Materiality 8/25, Surprise 4/20, Financial impact 6/20, Sector support 2/10, Liquidity 2/10, Technical 0/10, Freshness 5/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> Timah has completed its previously announced (3 March 2026) acquisition of a 40% equity interest in Cash Horse (M) Sdn. Bhd., a Malaysian biomass power generation operator, from Cash Nexus. Total consideration is <strong>RM31.6m</strong>, payable in cash on a <strong>deferred basis over up to 10 years</strong>, with interest accruing at the RBA cash rate.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183753): completion confirmed following EGM shareholder approval (9 December 2026); deferred-payment structure means minimal near-term cash outflow.</p>
+<p><span class="fieldlabel">Financial impact:</span> Low immediate cash impact given the 10-year deferred structure; strategic expansion of Timah's renewable-energy/biomass portfolio in Malaysia.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Low — this was pre-flagged in March 2026 and approved by shareholders in December; today's announcement is procedural completion, not new strategic information.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Not sector-wide; company-specific.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>Execution risk integrating a biomass power asset in a new jurisdiction</li>
+  <li>Deferred-payment counterparty risk over a 10-year term</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Any operational update on Cash Horse's biomass generation performance.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> TML ASX announcement idsId 03183753 (31 Dec 2026, read directly)</p>
+</div>
+
+<div class="catalyst dir-amber">
+<h3>10. NAG — Nagambie Resources — "Amended Announcement: Replacement Announcement: Analysis of Alkane's ADD007 Drillhole Intersection" — 2:13pm <span class="badge amber">🟡 Minor negative</span></h3>
+<p><span class="fieldlabel">Catalyst type:</span> Exploration (disclosure correction) &nbsp; <span class="fieldlabel">Price-sensitive:</span> N (not flagged price-sensitive on today's feed) &nbsp; <span class="fieldlabel">Catalyst Score:</span> <span class="score">21/100</span> (Materiality 6/25, Surprise 6/20, Financial impact 2/20, Sector support 2/10, Liquidity 2/10, Technical 0/10, Freshness 3/5)</p>
+<p><span class="fieldlabel">Why it matters:</span> Nagambie has issued a second replacement of its own 18 December announcement analysing a neighbour's (Alkane Resources) drillhole result, this time specifically to <strong>add a Competent Person's Statement and remove the promotional headline phrase "A Big West Pit could be very profitable and very long life"</strong> from all headline statements. Walking back a bullish headline phrase on compliance grounds (twice) is a mild negative signal about the original disclosure's rigour, though it is a governance/compliance correction rather than a change in the underlying geological data.</p>
+<p><span class="fieldlabel">What changed:</span> Fact (verified via full PDF, idsId 03183740): second amendment in two weeks to the same announcement, this time removing promotional language and adding the required Competent Person's Statement — consistent with an ASX compliance query or self-identified JORC Code disclosure issue, though this is not stated explicitly in the document.</p>
+<p><span class="fieldlabel">Financial impact:</span> Minimal direct impact; signals a compliance/disclosure-quality issue rather than new project information.</p>
+<p><span class="fieldlabel">Expectation/surprise:</span> Not a surprise in substance; the removal of promotional language after the fact is the notable detail.</p>
+<p><span class="fieldlabel">Market/sector context:</span> Lithium/gold exploration sentiment; not sector-wide.</p>
+<p><span class="fieldlabel">Technical context:</span> <span class="nv">Not verified.</span></p>
+<p><span class="fieldlabel">Key risks:</span></p>
+<ul class="risks">
+  <li>If ASX did query the original release, further compliance follow-up cannot be ruled out</li>
+</ul>
+<p><span class="fieldlabel">What to watch:</span> Whether ASX issues a formal price query or aware letter relating to the original 18 December release.</p>
+<p class="sources"><span class="fieldlabel">Sources:</span> NAG ASX announcement idsId 03183740 (31 Dec 2026, read directly)</p>
+</div>
+
+<h2>Section 2 — Trading Halts</h2>
+<table>
+<tr><th>Ticker</th><th>Company</th><th>Time</th><th>Reason</th><th>Status</th><th>Potential significance</th></tr>
+<tr><td>CYM</td><td>Cyprium Metals</td><td>9:19am (corrected 11:35am)</td><td><strong>Corrected:</strong> pending a material update to its Phase 1 Copper Cathode Restart project — <strong>not</strong> a capital raise as the morning report inferred</td><td>Halted until earlier of 5 Jan 2027 or the update</td><td>Moderate — direction unknown pending the update, could be positive or negative</td></tr>
+<tr><td>ILA</td><td>Island Pharmaceuticals</td><td>9:19am</td><td>Pending release of results from its Galidesivir Marburg dose-optimisation study (per 1239 sweep, verified)</td><td>Halted, expected by 5 Jan 2027 at the latest</td><td>Moderate-high — binary clinical-readout risk; direction unknown</td></tr>
+<tr><td>CCO</td><td>The Calmer Co International</td><td>8:38am</td><td class="nv">Not verified</td><td>Halted</td><td>Low, small consumer-defensive microcap</td></tr>
+<tr><td>NHE</td><td>Noble Helium</td><td>8:49am (Suspension)</td><td class="nv">Not verified; company has a documented pattern of prior price queries/suspensions</td><td>Suspended from quotation</td><td>Low-moderate; likely compliance-related per pattern</td></tr>
+</table>
+
+<h2>Section 3 — Results/Guidance</h2>
+<p>No FY/HY results or Appendix 4E/4D filings appeared on today's feed. Consistent with the thin, year-end announcement pattern noted in every sweep since 29 December. WOW's cyber-incident update (Section 1 #2) is a sales/trading update rather than a formal results filing, but is the closest today's feed came to a quantified financial disclosure.</p>
+
+<h2>Section 4 — Capital Raisings/Dilution</h2>
+<table>
+<tr><th>Ticker</th><th>Amount</th><th>Price</th><th>Discount</th><th>Dilution</th><th>Use of funds</th><th>Risk</th></tr>
+<tr><td>NFL</td><td>Terminated — the ~$75m minimum raise associated with the now-terminated Ciclón acquisition does not proceed</td><td>—</td><td>—</td><td>—</td><td>N/A</td><td>Norfolk's forward funding plan is unclear pending an alternative transaction; securities remain suspended</td></tr>
+<tr><td>CYM</td><td>Confirmed <strong>not</strong> a capital raise this run (corrected halt notice)</td><td>—</td><td>—</td><td>—</td><td>N/A</td><td>See Section 2 / Section 1 #7</td></tr>
+</table>
+<p>No new capital raising announcements were identified on today's feed.</p>
+
+<h2>Section 5 — Mining/Exploration</h2>
+<table>
+<tr><th>Ticker</th><th>Commodity</th><th>Result</th><th>Materiality</th><th>Key consideration</th></tr>
+<tr><td>ATR</td><td>Rare earths / mineral sands</td><td>FID delayed to Q1 2027; financing 90% conditionally approved</td><td>High (mixed)</td><td>See Section 1 #3</td></tr>
+<tr><td>NFL</td><td>Copper (Chile)</td><td>Ciclón acquisition termination confirmed</td><td>High (negative)</td><td>See Section 1 #5</td></tr>
+<tr><td>ODY/NMG</td><td>Gold</td><td>Competing proposal rejected as not superior; existing sale reaffirmed</td><td>Moderate (positive for deal certainty)</td><td>See Section 1 #6</td></tr>
+<tr><td>CYM</td><td>Copper</td><td>Halt reason corrected to a Phase 1 restart project update, pending</td><td>Uncertain</td><td>See Section 1 #7</td></tr>
+<tr><td>NAG</td><td>Gold</td><td>Disclosure correction on neighbour's drillhole analysis</td><td>Low</td><td>See Section 1 #10</td></tr>
+</table>
+
+<h2>Section 6 — Overnight/Sector Catalysts</h2>
+<p><strong>US equities (Wall Street) overnight:</strong> Per secondary market-wrap commentary (not independently verified via a primary index feed), Wall Street finished weaker overnight heading into today's ASX session, with Federal Reserve minutes read as supportive of a further rate increase — markets reportedly pricing an ~85% probability of a quarter-point hike at the next (January 2027) FOMC meeting. This is a <strong>hawkish</strong> read-through relative to the "Santa Claus rally"/near-record-highs framing in the 9:35am report's background context (S&amp;P 500 at 7,430.93 on 24 December was the last figure independently found); the 30 December close could not be independently confirmed this run.</p>
+<p><strong>ASX 200 today:</strong> Per secondary commentary (not independently verified), the index opened down ~45 points (~0.5%) at ~9,030.8, with 9 of 11 sectors lower and miners/banks cited as the main drag. <strong>Today's cash session closed early at 2:10pm AEDT</strong> (year-end shortened trading day) — by this report's 3:50pm scan time, the final close level for 2026 could not be independently confirmed from a primary source. Readers should check a live/official source for the confirmed final close.</p>
+<p><strong>Commodities:</strong> Not independently verified this run — no live same-day gold/iron ore/copper price data found. Qualitatively, rare earths/critical-minerals sentiment remains a live theme (ATR financing progress, ongoing DTR litigation below); copper sentiment remains supportive per company-level activity (CYM, NFL) even as NFL's Chile copper deal fell through specifically on financing/market-sentiment grounds, which it directly attributed to "prevailing market sentiment" causing delays — a company-specific rather than sector-wide negative, per NFL's own wording.</p>
+<p><strong>AUD:</strong> Per a secondary headline only (not independently verified), the Australian dollar is "forecast to rebound to US67¢–70¢" — no supporting detail found; flagged as an information gap rather than asserted as fact.</p>
+<p><strong>Rare earths/critical minerals (non-ASX-native catalyst check — standing item, explicit search run this scan):</strong> No new development found. The Ninth Circuit's decision on the US Government's/Dateline Resources' (DTR) motion to stay the Colosseum preliminary injunction remains outstanding and unchanged from prior sweeps — the District Court's injunction remains in effect in the interim, and no ruling date has surfaced. This remains the clearest standing example of a binary, non-ASX-native catalyst (US federal court action rather than an ASX announcement) that could move DTR and critical-minerals peers on short notice at any time, including over the holiday period when ASX-native news flow is thin.</p>
+
+<h2>Section 7 — Final Watchlist</h2>
+
+<div class="watchlist-group high">
+<h3>🔥 High Priority</h3>
+<ul>
+<li><strong>JNS</strong> — Confirmed fleet-wide Australian stand-down with an identified root cause and no resumption date; replacement batteries not expected until March 2027 quarter. Clearest negative, open-ended catalyst of the day.</li>
+<li><strong>WOW</strong> — Confirmed ~$1.0bn cumulative cyber-incident sales impact (vs $180m previously disclosed) — large-cap, highly liquid, but the market's reported same-day reaction (a modest rise) does not straightforwardly match the scale of the negative headline number; worth independent verification of both figures.</li>
+<li><strong>ATR</strong> — FID delayed for the third time (now Q1 2027), but financing substantially de-risked (A$180m of A$200m conditionally approved); mixed outcome worth tracking into the 31 March 2027 offtake deadline.</li>
+<li><strong>LLC</strong> — Large-cap overhang resolved (Intesa Sanpaolo buys MSG North, $160m funding risk removed) at the cost of a confirmed ~$100m loss; reported positive share reaction.</li>
+</ul>
+</div>
+
+<div class="watchlist-group watch">
+<h3>👀 Watch</h3>
+<ul>
+<li><strong>NFL</strong> — Termination confirmed; "active discussions" on an alternative transaction are the only forward-looking detail, with no certainty of outcome; stock remains suspended.</li>
+<li><strong>ODY/NMG</strong> — Deal-completion risk resolved in favour of the existing NMG transaction; lower urgency than this morning but worth confirming completion proceeds into February 2027.</li>
+<li><strong>CYM</strong> — Halt reason corrected away from a capital raise to an operational project update; genuinely unknown direction pending the release (by 5 Jan 2027).</li>
+<li><strong>ILA</strong> — Binary clinical-trial halt outcome still pending (by 5 Jan 2027 at the latest).</li>
+<li><strong>RWL</strong> — Small but genuine positive contract-win momentum (FY27 wins already exceeding FY26's full year); a name to track for further hyperscaler-funded contract announcements.</li>
+</ul>
+</div>
+
+<div class="watchlist-group avoid">
+<h3>⚠️ Avoid/Low Priority</h3>
+<ul>
+<li><strong>TML</strong> — Procedural completion of an already-approved, deferred-payment acquisition; limited near-term cash/earnings impact.</li>
+<li><strong>NAG</strong> — Compliance-driven disclosure correction, not new project information; low materiality but worth noting if ASX follows up formally.</li>
+</ul>
+</div>
+
+<h2>Section 8 — Best 3 to Research Further</h2>
+
+<div class="research-item">
+<h3>1. JNS — Janus Electric Holdings (Fleet-wide stand-down)</h3>
+<p><span class="fieldlabel">Why it made the list:</span> The day's clearest, most open-ended negative catalyst — a confirmed root cause, a fleet-wide (not site-specific) stand-down, and no resumption date, against a stock already reportedly down ~30% in the prior week.</p>
+<p><span class="fieldlabel">What the market may be reacting to:</span> Uncertainty over how long Australian operations will be suspended and whether customers tolerate the outage without switching away; the March 2027 Microvast delivery guidance is itself unconfirmed as a hard date.</p>
+<p><span class="fieldlabel">What would confirm/invalidate the thesis:</span> Any customer/partner statement on continuity during the stand-down; regulator findings on root cause; confirmation (or slippage) of the Microvast battery delivery timeline.</p>
+<p><span class="fieldlabel">Biggest risk:</span> The US business (Electrovaya batteries) is stated to be unaffected, so any read-through to the broader group thesis should be scoped specifically to the Australian operations.</p>
+<p><span class="fieldlabel">What to monitor:</span> Any trading halt request from JNS if the situation escalates further; insurance-recovery disclosure; investigation findings.</p>
+</div>
+
+<div class="research-item">
+<h3>2. WOW — Woolworths Group (Cyber incident cost escalation)</h3>
+<p><span class="fieldlabel">Why it made the list:</span> A 5x-plus upward revision in a disclosed, quantified cost figure for a top-20 ASX company is a genuinely material fact, and the apparent disconnect between that fact and the reported (modest positive) share-price reaction is itself worth independently verifying before drawing conclusions either way.</p>
+<p><span class="fieldlabel">What the market may be reacting to:</span> Possibly relief that systems are being restored on a defined timeline (core systems by late January, full environment by Q3), or that the worst-case number is now known and bounded rather than open-ended.</p>
+<p><span class="fieldlabel">What would confirm/invalidate the thesis:</span> Independent confirmation of today's actual WOW closing price and % change from a primary market-data source (not yet available to this report); the February H1 FY27 results, which will quantify the <em>profit</em> (not just sales) impact.</p>
+<p><span class="fieldlabel">Biggest risk:</span> The $1.0bn figure is a sales-impact estimate, not a profit or cash-flow figure — the eventual bottom-line hit could be smaller (insurance, cost offsets) or the disruption could still be ongoing into H2 FY27 given the Q3 full-restoration guidance.</p>
+<p><span class="fieldlabel">What to monitor:</span> February H1 FY27 results; OAIC regulatory findings on the underlying data breach; online shopping restoration progress in January.</p>
+</div>
+
+<div class="research-item">
+<h3>3. ATR — Astron Corporation (Donald Project FID delay + financing progress)</h3>
+<p><span class="fieldlabel">Why it made the list:</span> A name the morning report flagged as the single highest-materiality item on the feed if positive — today's confirmation that FID has again slipped (to Q1 2027) is a negative data point in isolation, but the accompanying detail (90% of the senior debt package conditionally credit-approved, offtake deadline extended rather than lapsed) is a genuinely de-risking update that a headline-only read would miss entirely.</p>
+<p><span class="fieldlabel">What the market may be reacting to:</span> Whether the market treats "FID delayed again" as a continuation of a tired pattern (negative) or "financing effectively locked in bar paperwork" as the more decision-relevant fact (less negative, or even mildly positive).</p>
+<p><span class="fieldlabel">What would confirm/invalidate the thesis:</span> Finalisation of definitive finance documents; confirmation of the remaining A$30m commercial lending tranche; any update before the new 31 March 2027 hard deadline.</p>
+<p><span class="fieldlabel">Biggest risk:</span> A fourth delay, given the track record of Q2→Q3→Q1 2027 slippage, cannot be ruled out, and the offtake extension is itself only "subject to documentation."</p>
+<p><span class="fieldlabel">What to monitor:</span> Any interim finance-related announcement; Energy Fuels' own disclosures as JV partner.</p>
+</div>
+
+<div class="final-box">
+<h2>Today's 3 most important catalysts</h2>
+<ol>
+<li><strong>JNS — Confirmed fleet-wide stand-down — Score 65 —</strong> Open-ended operational outage with an identified cause and no resumption date, for a company whose entire commercial model depends on fleet uptime.</li>
+<li><strong>WOW — $1.0bn cyber-incident sales impact disclosed — Score 68 —</strong> Large-cap, highly liquid name with a 5x-plus upward revision to a previously quantified cost figure — the single largest confirmed dollar number on today's feed, though its market-reaction direction needs independent verification.</li>
+<li><strong>ATR — Donald Project FID delayed to Q1 2027, financing 90% approved — Score 56 —</strong> Mixed but highly consequential update on a project whose own feasibility study values it at ~$450–750m NPV; headline alone would mislead in either direction without the financing detail.</li>
+</ol>
+
+<h2>Key market-wide risks today</h2>
+<ul>
+<li><strong>Early close / year-end thin trade:</strong> Today's ASX cash session closed early (2:10pm AEDT) for the New Year's Eve holiday calendar — this report is written after today's (and 2026's) final close, not ahead of it, and no primary-source confirmation of the actual closing index level was available at scan time.</li>
+<li><strong>Secondary-source price data not independently verified:</strong> Several share-price reaction figures cited in this report (JNS, WOW, LLC) come from a single secondary aggregator whose own page showed internally inconsistent price figures; treat all price-reaction percentages in this report as directional only, pending confirmation from a live/official quote source.</li>
+<li><strong>Hawkish Fed-minutes read-through:</strong> Reported overnight Wall Street weakness tied to Fed minutes seen as supportive of a further rate rise is itself unverified from a primary source this run, but if accurate would be a broad risk-off input for the first ASX session of 2027.</li>
+<li><strong>WOW earnings-impact gap:</strong> The $1.0bn figure is a sales-impact estimate; the actual profit/cash-flow effect is not due until February — a real gap between "known bad number" and "known financial impact" that could still surprise either way.</li>
+<li><strong>Rare earths/critical-minerals policy overhang:</strong> The Ninth Circuit's pending decision on the Colosseum injunction stay (DTR) remains an open, binary, non-ASX-native catalyst that could move several critical-minerals names (including ATR, by sector association) at any time via a US court filing rather than an ASX announcement.</li>
+</ul>
+</div>
+
+</div>
+</body>
+</html>
